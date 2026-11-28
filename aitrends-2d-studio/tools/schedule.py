@@ -22,5 +22,5 @@ for l in open(f"{ROOT}/docs/publishing-plan.md").read().split("\n"):
     c = [x.strip() for x in l.strip("|").split("|")]
     if not (a.frm <= c[0] <= a.to): continue
     s = c[2].replace("✅ ", "").split(" ")[0]; k = s[:2] + "/" + s.split("/", 1)[1] if "/" in s else s
-    m = re.search(r"\((\d\d-[a-z]+)\)", c[3])
+    m = re.search(r"\((\d\d-[a-z-]+)\)", c[3])
     print(f"| {c[0]} {c[1]} | {T.get(k, s)} | {E.get(m.group(1)) if m else c[3]} |")
