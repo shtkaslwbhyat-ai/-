@@ -57,7 +57,7 @@ transitions. Silence is a deliberate tool.
 -   Narrator: **male**, mature, warm, calm MSA documentary voice.
 -   Voice source: Claude selects a suitable voice from the ElevenLabs
     library and sends a short sample for approval before the full VO.
--   Selected narrator (pending owner's final approval): ElevenLabs
+-   Approved narrator (owner approved): ElevenLabs
     **"Celil - Arabic Narrator"** (voice_id `BrKeRgI6Ivb2zWjD6qte`, MSA,
     male, middle-aged), model `eleven_v4`, stability 50, similarity 75.
     Test file: `ORIGIN_EMPIRE/_brand/voice/OE_VOICE_TEST_Celil_v4_s50_sim75.mp3`.
@@ -77,6 +77,13 @@ transitions. Silence is a deliberate tool.
 -   Dramatization label: small corner text «مشهد تمثيلي» on
     AI-generated reconstructions.
 -   Subtitles: separate SRT uploaded to YouTube, not burned in.
+-   Visual pace: something must change on screen about every 5 seconds
+    --- a new shot, a camera move, an element entering, on-screen text,
+    a map/chart, or a transition. Never hold a static frame longer than
+    ~5 s unless a deliberate dramatic pause calls for it.
+-   VO workflow: Claude delivers the clean script split into numbered
+    segments; the owner generates the audio in ElevenLabs and sends the
+    files back; Claude then builds the shot list on the real timings.
 -   Real people: never show a recognizable face of a real person. Use a
     silhouette, rear view, hands/objects, or a stylized
     non-identifiable figure that stays within the brand style.
@@ -268,8 +275,8 @@ prompt. - Negative prompt / things to avoid. - Continuity notes. - Sound
 effects and transition.
 
 Use varied shot lengths. Do not generate one image for an entire long
-paragraph. Prefer a new visual beat every 4--8 seconds, but let
-important cinematic moments breathe.
+paragraph. Use a new visual beat about every 5 seconds (owner rule); let
+only deliberate dramatic pauses run longer.
 
 ### Stage E --- Image and video generation prompts
 
