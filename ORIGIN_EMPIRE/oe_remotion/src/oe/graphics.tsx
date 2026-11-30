@@ -174,13 +174,13 @@ export const BoardVote: React.FC = () => {
 };
 
 /* 4 — powers struck off a card one by one */
-export const PowersRevoked: React.FC = () => {
+export const PowersRevoked: React.FC<{ transparent?: boolean }> = ({ transparent }) => {
   const f = useCurrentFrame();
   // Verified: in May 1985 he was removed from running the Macintosh division and left with no operating role.
   const items = ["قيادة قسم ماكنتوش", "أي دورٍ تنفيذي"];
   return (
     <AbsoluteFill>
-      <GridBG />
+      {transparent ? null : <GridBG />}
       <div
         style={{
           position: "absolute",
