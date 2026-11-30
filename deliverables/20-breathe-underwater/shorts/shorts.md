@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-gills.mp4 | — |
-| 02-liquid-mice.mp4 | — |
-| 03-why-water-fails.mp4 | — |
-| 04-fake-gills.mp4 | — |
+| 01-gills.mp4 | 0:33 |
+| 02-liquid-mice.mp4 | 0:39 |
+| 03-why-water-fails.mp4 | 0:34 |
+| 04-fake-gills.mp4 | 0:32 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 

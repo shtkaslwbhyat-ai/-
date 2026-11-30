@@ -66,3 +66,8 @@
 - قوالب جديدة: tvnews، flashwin، fertbars، schoolgrid، station، dolls، quintland.
 - خطأ نُسخ من حلقة سابقة: yencourt (¥ 38,000,000) استُعمل لتعويض أونتاريو؛ استُبدل ببطاقة بيانات. القاعدة: لا تُعِد استعمال قالب فيه رقم أو عملة محددة دون مراجعة نصه (يُضاف yencourt إلى STALE في check_inserts).
 - أول حلقة ببرومبتين (أ/ب) و14 فصلًا.
+
+## 2026-11-30 — الحلقة 20 (التنفس تحت الماء)
+- قوالب جديدة: sea (عالم بحري لـ"أنت" مع خياشيم متحركة)، gills، mouseliquid، o2jars، counter، heatloss، gillair، lungfish، axo2 (بديل axolotl القديم الذي يحمل نص حلقة الشفاء)، incubator، triton، ramshark.
+- whale أُضيف إلى STALE (يعرض "222 دقيقة" افتراضيًا). axolotl وshark يحملان أيضًا نصوصًا قديمة: لا تُستعمل بلا مراجعة.
+- لا يوجد مكان "شاطئ"؛ استُعمل seacafe. مرشح لمكان جديد (beach) للحلقات البحرية.
