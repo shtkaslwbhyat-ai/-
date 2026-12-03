@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-riyadh-jeddah.mp4 | — |
-| 02-struck-seven-times.mp4 | — |
-| 03-sonic-city.mp4 | — |
-| 04-fastest-man.mp4 | — |
+| 01-riyadh-jeddah.mp4 | 0:33 |
+| 02-struck-seven-times.mp4 | 0:38 |
+| 03-sonic-city.mp4 | 0:32 |
+| 04-fastest-man.mp4 | 0:28 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
