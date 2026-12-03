@@ -1,0 +1,4762 @@
+{
+ "title": "ماذا لو كنت آخر طفل على وجه الأرض؟",
+ "duration": 523.583,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.55,
+   "line": "تستيقظ صباحا على أضواء تلمع خلف نافذتك.",
+   "scene": "title ",
+   "set": "",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو كنت آخر طفل",
+     "على وجه الأرض؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s002",
+   "start": 2.55,
+   "end": 4.28,
+   "line": "تزيح الستارة، فترى مئات الكاميرات موجهة إليك أنت.",
+   "scene": "insert flashwin",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "flashwin",
+    "label": "مئات الكاميرات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.28,
+   "end": 6.33,
+   "line": "تزيح الستارة، فترى مئات الكاميرات موجهة إليك أنت.",
+   "scene": "insert flashwin",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "flashwin",
+    "label": "مئات الكاميرات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 6.33,
+   "end": 8.6,
+   "line": "وفي التلفاز يقول المذيع: صباح الخير يا آخر طفل على وجه الأرض.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 8.6,
+   "end": 11.25,
+   "line": "وفي التلفاز يقول المذيع: صباح الخير يا آخر طفل على وجه الأرض.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 11.25,
+   "end": 15.79,
+   "line": "ماذا لو كنت آخر طفل على وجه الأرض… والعالم كله يراقبك؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو كنت آخر طفل على وجه الأرض… والعالم كله يراقبك؟",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s007",
+   "start": 15.79,
+   "end": 18.85,
+   "line": "منذ سنوات لم يولد طفل واحد في أي مكان.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "0",
+    "label": "مولود جديد منذ سنوات",
+    "size": 220,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 18.85,
+   "end": 21.07,
+   "line": "وأنت الأصغر بين كل البشر.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 21.07,
+   "end": 23.27,
+   "line": "فصار كل شيء يدور حولك.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.25,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.7,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.82,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 23.27,
+   "end": 25.38,
+   "line": "في البداية يبدو الأمر رائعا. تصلك الهدايا من كل بلدان العالم.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.45,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "🎁 🎁 🎁",
+      "x": 0.5,
+      "y": 0.22,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 25.38,
+   "end": 27.89,
+   "line": "في البداية يبدو الأمر رائعا. تصلك الهدايا من كل بلدان العالم.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.45,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "🎁 🎁 🎁",
+      "x": 0.5,
+      "y": 0.22,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 27.89,
+   "end": 31.01,
+   "line": "ويقف القطار أمام بيتك لأجلك أنت.",
+   "scene": "insert station",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "station",
+    "label": "قطار لأجلك وحدك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 31.01,
+   "end": 33.64,
+   "line": "وتفتح لك مدرسة كاملة، بمعلمين كثيرين، وتلميذ واحد.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.3
+     },
+     {
+      "c": "TEACHER",
+      "x": 0.2,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MAYA",
+      "x": 0.82,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "تلميذ واحد",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 33.64,
+   "end": 35.41,
+   "line": "وتفتح لك مدرسة كاملة، بمعلمين كثيرين، وتلميذ واحد.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.3
+     },
+     {
+      "c": "TEACHER",
+      "x": 0.2,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MAYA",
+      "x": 0.82,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "تلميذ واحد",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 35.41,
+   "end": 39.29,
+   "line": "هذا خيال. لكن أجزاء منه تحدث الآن فعلا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن أجزاء منه تحدث الآن",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s016",
+   "start": 39.29,
+   "end": 45.19,
+   "line": "وفي آخر هذه الحلقة ستعرف: هل أن يراقبك العالم كله… حب، أم سجن؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "في آخر الحلقة: حب… أم سجن؟",
+    "set": "archive",
+    "size": 62
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s017",
+   "start": 45.19,
+   "end": 48.43,
+   "line": "في شهر مارس من عام ألفين وأربعة وعشرين،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مارس 2024",
+    "label": "كوريا الجنوبية",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 48.43,
+   "end": 51.46,
+   "line": "دخلت طفلة صغيرة إلى مدرسة ابتدائية في مقاطعة غونوي، قرب مدينة دايغو في كوريا الجنوبية.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "KRKID",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.25
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "غونوي — قرب دايغو",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 51.46,
+   "end": 54.67,
+   "line": "دخلت طفلة صغيرة إلى مدرسة ابتدائية في مقاطعة غونوي، قرب مدينة دايغو في كوريا الجنوبية.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "KRKID",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.25
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "غونوي — قرب دايغو",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 54.67,
+   "end": 57.03,
+   "line": "كان ذلك حفل دخول الصف الأول.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "KRKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.25
+     },
+     {
+      "c": "TEACHER",
+      "x": 0.25,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MAYA",
+      "x": 0.78,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "حفل الصف الأول",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 57.03,
+   "end": 59.86,
+   "line": "لكن الحفل كان لها وحدها، فهي التلميذة الجديدة الوحيدة في الصف الأول.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "تلميذة جديدة فقط",
+    "size": 240
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 59.86,
+   "end": 62.59,
+   "line": "لكن الحفل كان لها وحدها، فهي التلميذة الجديدة الوحيدة في الصف الأول.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "تلميذة جديدة فقط",
+    "size": 240,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 62.59,
+   "end": 65.66,
+   "line": "وذكرت التقارير يومها أن عشرات المدارس في البلاد تقيم حفلات مثله، بتلميذ جديد واحد فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "عشرات المدارس",
+    "label": "حفل دخول بتلميذ واحد",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 65.66,
+   "end": 68.81,
+   "line": "وذكرت التقارير يومها أن عشرات المدارس في البلاد تقيم حفلات مثله، بتلميذ جديد واحد فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "عشرات المدارس",
+    "label": "حفل دخول بتلميذ واحد",
+    "size": 130,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 68.81,
+   "end": 72.3,
+   "line": "وفي عام ألفين وخمسة وعشرين، أقامت مدرسة ابتدائية في مدينة غوانغجو، عمرها أكثر من مئة عام، حفل دخول لطفل واحد، حضره والداه والمدير والمعلمون.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.2
+     },
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "DAD",
+      "x": 0.7,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "غوانغجو 2025 — مدرسة عمرها 118 عامًا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 72.3,
+   "end": 76.42,
+   "line": "وفي عام ألفين وخمسة وعشرين، أقامت مدرسة ابتدائية في مدينة غوانغجو، عمرها أكثر من مئة عام، حفل دخول لطفل واحد، حضره والداه والمدير والمعلمون.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.2
+     },
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "DAD",
+      "x": 0.7,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "غوانغجو 2025 — مدرسة عمرها 118 عامًا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 76.42,
+   "end": 79.99,
+   "line": "وفي عام ألفين وخمسة وعشرين، أقامت مدرسة ابتدائية في مدينة غوانغجو، عمرها أكثر من مئة عام، حفل دخول لطفل واحد، حضره والداه والمدير والمعلمون.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.2
+     },
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "DAD",
+      "x": 0.7,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "غوانغجو 2025 — مدرسة عمرها 118 عامًا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 79.99,
+   "end": 85.02,
+   "line": "بل إن بعض المدارس الصغيرة في الريف الكوري، حين نفد الأطفال، صارت تسجل جدات كبيرات في السن لم يتعلمن القراءة في صغرهن، حتى لا تغلق أبوابها.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.35,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.35
+     },
+     {
+      "c": "GRANNY",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.35,
+      "look": -1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "جدّات في الصف الأول",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 85.02,
+   "end": 90.13,
+   "line": "بل إن بعض المدارس الصغيرة في الريف الكوري، حين نفد الأطفال، صارت تسجل جدات كبيرات في السن لم يتعلمن القراءة في صغرهن، حتى لا تغلق أبوابها.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.35,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.35
+     },
+     {
+      "c": "GRANNY",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.35,
+      "look": -1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "جدّات في الصف الأول",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 90.13,
+   "end": 93.68,
+   "line": "وفي اليابان، انتشرت في العالم قصة محطة قطار صغيرة في جزيرة هوكايدو، اسمها كيو شيراتاكي.",
+   "scene": "insert station",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "station",
+    "label": "محطة كيو شيراتاكي — هوكايدو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 93.68,
+   "end": 97.49,
+   "line": "وفي اليابان، انتشرت في العالم قصة محطة قطار صغيرة في جزيرة هوكايدو، اسمها كيو شيراتاكي.",
+   "scene": "insert station",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "station",
+    "label": "محطة كيو شيراتاكي — هوكايدو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 97.49,
+   "end": 100.48,
+   "line": "قيل إن شركة القطارات أبقتها مفتوحة لأجل طالبة واحدة تركب منها إلى مدرستها، حتى تتخرج.",
+   "scene": "insert station",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "station",
+    "label": "«مفتوحة لطالبة واحدة؟»",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 100.48,
+   "end": 103.59,
+   "line": "قيل إن شركة القطارات أبقتها مفتوحة لأجل طالبة واحدة تركب منها إلى مدرستها، حتى تتخرج.",
+   "scene": "insert station",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "station",
+    "label": "«مفتوحة لطالبة واحدة؟»",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 103.59,
+   "end": 106.56,
+   "line": "وفعلا، أغلقت المحطة في مارس من عام ألفين وستة عشر، بعد تخرجها بأيام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مارس 2016",
+    "label": "أُغلقت المحطة بعد تخرجها",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 106.56,
+   "end": 109.57,
+   "line": "وفعلا، أغلقت المحطة في مارس من عام ألفين وستة عشر، بعد تخرجها بأيام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مارس 2016",
+    "label": "أُغلقت المحطة بعد تخرجها",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 109.57,
+   "end": 112.82,
+   "line": "لكن تقارير أخرى قالت إن إغلاق المحطة كان مقررا أصلا، وإن القصة بسطت كثيرا وهي تنتشر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قصة بُسّطت",
+    "label": "الإغلاق كان مقررًا أصلًا",
+    "size": 140,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 112.82,
+   "end": 116.33,
+   "line": "لكن تقارير أخرى قالت إن إغلاق المحطة كان مقررا أصلا، وإن القصة بسطت كثيرا وهي تنتشر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قصة بُسّطت",
+    "label": "الإغلاق كان مقررًا أصلًا",
+    "size": 140,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 116.33,
+   "end": 118.5,
+   "line": "فحتى القصة الجميلة تتغير حين يراقبها العالم كله.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews",
+    "ticker": "العالم يراقب… والقصة تتغير"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 118.5,
+   "end": 120.61,
+   "line": "فحتى القصة الجميلة تتغير حين يراقبها العالم كله.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews",
+    "ticker": "العالم يراقب… والقصة تتغير",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 120.61,
+   "end": 123.32,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 123.32,
+   "end": 126.45,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 126.45,
+   "end": 128.49,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا تبدأ المشكلة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s043",
+   "start": 128.49,
+   "end": 130.85,
+   "line": "تدخل مدرستك الكبيرة في اليوم الأول.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.3
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 130.85,
+   "end": 134.11,
+   "line": "مقاعد كثيرة… وكلها فارغة.",
+   "scene": "face classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "classroom",
+    "expr": "sad",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 134.11,
+   "end": 137.24,
+   "line": "تخرج إلى الفسحة، ومعك كرة جديدة أهداها لك رئيس دولة. لكن لا أحد يلعب معك.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.3,
+      "prop": "ball"
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 137.24,
+   "end": 140.09,
+   "line": "تخرج إلى الفسحة، ومعك كرة جديدة أهداها لك رئيس دولة. لكن لا أحد يلعب معك.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.3,
+      "prop": "ball"
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 140.09,
+   "end": 142.9,
+   "line": "الكبار يصفقون لك، ويصورونك، ويبتسمون… ولا أحد منهم يركض خلف الكرة.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.45,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.65,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.77,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.89,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "MINISTER",
+      "x": 0.2,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 142.9,
+   "end": 146.21,
+   "line": "الكبار يصفقون لك، ويصورونك، ويبتسمون… ولا أحد منهم يركض خلف الكرة.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.45,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.65,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.77,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "REPORTER",
+      "x": 0.89,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.25
+     },
+     {
+      "c": "MINISTER",
+      "x": 0.2,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 146.21,
+   "end": 149.86,
+   "line": "وفي عيد ميلادك تمتلئ القاعة بالضيوف: وزراء، ومشاهير، وصحفيون. وكلهم كبار.",
+   "scene": "insert cake",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "cake",
+    "label": "عيد ميلاد… كل الضيوف كبار"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 149.86,
+   "end": 153.27,
+   "line": "وفي عيد ميلادك تمتلئ القاعة بالضيوف: وزراء، ومشاهير، وصحفيون. وكلهم كبار.",
+   "scene": "insert cake",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "cake",
+    "label": "عيد ميلاد… كل الضيوف كبار",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 153.27,
+   "end": 154.94,
+   "line": "تطفئ الشموع وحدك، وألف هاتف يصور اللحظة.",
+   "scene": "insert flashwin",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "flashwin",
+    "label": "ألف هاتف يصوّر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 154.94,
+   "end": 157.07,
+   "line": "تطفئ الشموع وحدك، وألف هاتف يصور اللحظة.",
+   "scene": "insert flashwin",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "flashwin",
+    "label": "ألف هاتف يصوّر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 157.07,
+   "end": 159.72,
+   "line": "وفي الليل تسأل أمك: لماذا ينظر إلي الجميع؟ فلا تعرف بماذا تجيب.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "MOM",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "«لماذا ينظر إليّ الجميع؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.6
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 159.72,
+   "end": 162.57,
+   "line": "وفي الليل تسأل أمك: لماذا ينظر إلي الجميع؟ فلا تعرف بماذا تجيب.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "MOM",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«لماذا ينظر إليّ الجميع؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 162.57,
+   "end": 165.23,
+   "line": "والأرقام الحقيقية تقترب من هذا الخيال.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والأرقام الحقيقية تقترب من الخيال",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s056",
+   "start": 165.23,
+   "end": 168.24,
+   "line": "فمعدل الخصوبة يعني عدد الأطفال الذين تلدهم المرأة في حياتها في المتوسط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "معدل الخصوبة",
+    "label": "أطفال لكل امرأة في المتوسط",
+    "size": 140
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 168.24,
+   "end": 170.91,
+   "line": "فمعدل الخصوبة يعني عدد الأطفال الذين تلدهم المرأة في حياتها في المتوسط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "معدل الخصوبة",
+    "label": "أطفال لكل امرأة في المتوسط",
+    "size": 140,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 170.91,
+   "end": 173.52,
+   "line": "ولكي يبقى عدد السكان ثابتا، يحتاج البلد إلى نحو طفلين لكل امرأة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "≈ 2",
+    "label": "لكي يبقى عدد السكان ثابتًا",
+    "size": 200
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 173.52,
+   "end": 175.91,
+   "line": "ولكي يبقى عدد السكان ثابتا، يحتاج البلد إلى نحو طفلين لكل امرأة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "≈ 2",
+    "label": "لكي يبقى عدد السكان ثابتًا",
+    "size": 200,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 175.91,
+   "end": 180.16,
+   "line": "أما في كوريا الجنوبية، فقد هبط هذا الرقم عام ألفين وثلاثة وعشرين إلى صفر فاصلة اثنين وسبعين، وهو أقل رقم سجلته دولة.",
+   "scene": "insert fertbars",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fertbars"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 180.16,
+   "end": 184.61,
+   "line": "أما في كوريا الجنوبية، فقد هبط هذا الرقم عام ألفين وثلاثة وعشرين إلى صفر فاصلة اثنين وسبعين، وهو أقل رقم سجلته دولة.",
+   "scene": "insert fertbars",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fertbars",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 184.61,
+   "end": 187.42,
+   "line": "ثم ارتفع قليلا في العام التالي إلى صفر فاصلة خمسة وسبعين، لأول مرة منذ تسع سنوات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "0.72 ← 0.75",
+    "label": "أول ارتفاع منذ 9 سنوات",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 187.42,
+   "end": 190.55,
+   "line": "ثم ارتفع قليلا في العام التالي إلى صفر فاصلة خمسة وسبعين، لأول مرة منذ تسع سنوات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "0.72 ← 0.75",
+    "label": "أول ارتفاع منذ 9 سنوات",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 190.55,
+   "end": 195.46,
+   "line": "وفي العام الدراسي ألفين وأربعة وعشرين، قالت وزارة التعليم الكورية إن مئة وسبعا وخمسين مدرسة ابتدائية ليس فيها تلميذ واحد جديد في الصف الأول.",
+   "scene": "insert schoolgrid",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "schoolgrid"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 195.46,
+   "end": 200.69,
+   "line": "وفي العام الدراسي ألفين وأربعة وعشرين، قالت وزارة التعليم الكورية إن مئة وسبعا وخمسين مدرسة ابتدائية ليس فيها تلميذ واحد جديد في الصف الأول.",
+   "scene": "insert schoolgrid",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "schoolgrid",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 200.69,
+   "end": 204.84,
+   "line": "وفي اليابان، ولد عام ألفين وأربعة وعشرين نحو ستمئة وستة وثمانين ألف طفل فقط، وهي أول مرة يقل فيها العدد عن سبعمئة ألف منذ بدأ التسجيل عام ألف وثمانمئة وتسعة وتسعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "686,061",
+    "label": "مولودًا في اليابان 2024 — الأقل منذ 1899",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 204.84,
+   "end": 209.22,
+   "line": "وفي اليابان، ولد عام ألفين وأربعة وعشرين نحو ستمئة وستة وثمانين ألف طفل فقط، وهي أول مرة يقل فيها العدد عن سبعمئة ألف منذ بدأ التسجيل عام ألف وثمانمئة وتسعة وتسعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "686,061",
+    "label": "مولودًا في اليابان 2024 — الأقل منذ 1899",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 209.22,
+   "end": 213.45,
+   "line": "وفي اليابان، ولد عام ألفين وأربعة وعشرين نحو ستمئة وستة وثمانين ألف طفل فقط، وهي أول مرة يقل فيها العدد عن سبعمئة ألف منذ بدأ التسجيل عام ألف وثمانمئة وتسعة وتسعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "686,061",
+    "label": "مولودًا في اليابان 2024 — الأقل منذ 1899",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 213.45,
+   "end": 215.54,
+   "line": "ونقص عدد سكان اليابان للعام الثامن عشر على التوالي.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "18 عامًا",
+    "label": "والسكان يتناقصون",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 215.54,
+   "end": 217.61,
+   "line": "ونقص عدد سكان اليابان للعام الثامن عشر على التوالي.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "18 عامًا",
+    "label": "والسكان يتناقصون",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 217.61,
+   "end": 220.46,
+   "line": "وكان الخبراء يتوقعون أن يصل العدد إلى هذا الحد بعد نحو خمسة عشر عاما… لا الآن.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "15 عامًا أبكر",
+    "label": "مما توقع الخبراء",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 220.46,
+   "end": 223.39,
+   "line": "وكان الخبراء يتوقعون أن يصل العدد إلى هذا الحد بعد نحو خمسة عشر عاما… لا الآن.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "15 عامًا أبكر",
+    "label": "مما توقع الخبراء",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 223.39,
+   "end": 228.127,
+   "line": "وقبل هذه الأرقام بسنوات طويلة، تخيلت الروائية البريطانية بي دي جيمس هذا العالم، في رواية نشرت عام ألف وتسعمئة واثنين وتسعين عنوانها: أطفال البشر، ثم صارت فيلما عام ألفين وستة.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PDJAMES",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "بي دي جيمس — 1992",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 228.127,
+   "end": 232.74,
+   "line": "وقبل هذه الأرقام بسنوات طويلة، تخيلت الروائية البريطانية بي دي جيمس هذا العالم، في رواية نشرت عام ألف وتسعمئة واثنين وتسعين عنوانها: أطفال البشر، ثم صارت فيلما عام ألفين وستة.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PDJAMES",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "بي دي جيمس — 1992",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 232.74,
+   "end": 237.63,
+   "line": "وقبل هذه الأرقام بسنوات طويلة، تخيلت الروائية البريطانية بي دي جيمس هذا العالم، في رواية نشرت عام ألف وتسعمئة واثنين وتسعين عنوانها: أطفال البشر، ثم صارت فيلما عام ألفين وستة.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PDJAMES",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "بي دي جيمس — 1992",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 237.63,
+   "end": 240.5,
+   "line": "عالم توقف فيه البشر عن الإنجاب، وصار أصغر إنسان فيه نجما يعرفه الجميع.",
+   "scene": "insert news",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "news",
+    "head": "أطفال البشر — رواية وفيلم",
+    "who": "PDJAMES"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 240.5,
+   "end": 242.71,
+   "line": "عالم توقف فيه البشر عن الإنجاب، وصار أصغر إنسان فيه نجما يعرفه الجميع.",
+   "scene": "insert news",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "news",
+    "head": "أطفال البشر — رواية وفيلم",
+    "who": "PDJAMES",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 242.71,
+   "end": 246.69,
+   "line": "لكنها قصة خيالية… أما ما سيأتي فحقيقي.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "خيال… أما ما سيأتي فحقيقي",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s079",
+   "start": 246.69,
+   "end": 250.28,
+   "line": "وفي قصتنا، تزداد الأمور غرابة. فقد قرر المسؤولون أن يسلوك، فوضعوا في فصلك دمى بحجم الأطفال.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "you": 1,
+    "board": "فصلك",
+    "label": "دمى بحجم الأطفال"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 250.28,
+   "end": 254.13,
+   "line": "وفي قصتنا، تزداد الأمور غرابة. فقد قرر المسؤولون أن يسلوك، فوضعوا في فصلك دمى بحجم الأطفال.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "you": 1,
+    "board": "فصلك",
+    "label": "دمى بحجم الأطفال",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 254.13,
+   "end": 256.03,
+   "line": "وهذا أيضا حدث فعلا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا أيضًا حدث فعلًا",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s082",
+   "start": 256.03,
+   "end": 259.02,
+   "line": "في قرية ناغورو اليابانية، في جزيرة شيكوكو، أغلقت المدرسة الابتدائية عام ألفين واثني عشر،",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "ناغورو — شيكوكو، اليابان",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "so": {
+     "mood": "dusk"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 259.02,
+   "end": 262.73,
+   "line": "في قرية ناغورو اليابانية، في جزيرة شيكوكو، أغلقت المدرسة الابتدائية عام ألفين واثني عشر،",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.5,
+      "pose": "walk",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "ناغورو — شيكوكو، اليابان",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "so": {
+     "mood": "dusk"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 262.73,
+   "end": 265.61,
+   "line": "بعد أن أنهى آخر تلميذين فيها الصف السادس.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2012",
+    "label": "آخر تلميذين… ثم أُغلقت المدرسة",
+    "size": 200
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 265.61,
+   "end": 269.4,
+   "line": "وكانت امرأة من أهل القرية اسمها تسوكيمي أيانو قد عادت إليها من مدينة أوساكا، فبدأت تصنع دمى بحجم البشر.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "تسوكيمي أيانو",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 269.4,
+   "end": 273.23,
+   "line": "وكانت امرأة من أهل القرية اسمها تسوكيمي أيانو قد عادت إليها من مدينة أوساكا، فبدأت تصنع دمى بحجم البشر.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "تسوكيمي أيانو",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 273.23,
+   "end": 275.32,
+   "line": "صنعت أول دمية على صورة أبيها، ووضعتها في الحقل.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.35,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "GRANDPA",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "دمية على صورة أبيها",
+      "x": 0.6,
+      "y": 0.2,
+      "box": true
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 275.32,
+   "end": 277.05,
+   "line": "صنعت أول دمية على صورة أبيها، ووضعتها في الحقل.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.35,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "GRANDPA",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "دمية على صورة أبيها",
+      "x": 0.6,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 277.05,
+   "end": 281.06,
+   "line": "ثم امتلأت القرية بالدمى، حتى صار عددها أكبر بكثير من عدد السكان، الذين لا يزيدون على بضعة وعشرين شخصا بالغا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "دمى > سكان",
+    "label": "بضعة وعشرون بالغًا فقط",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 281.06,
+   "end": 285.19,
+   "line": "ثم امتلأت القرية بالدمى، حتى صار عددها أكبر بكثير من عدد السكان، الذين لا يزيدون على بضعة وعشرين شخصا بالغا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "دمى > سكان",
+    "label": "بضعة وعشرون بالغًا فقط",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 285.19,
+   "end": 287.34,
+   "line": "وفي فصل المدرسة المغلقة، تجلس دمى أطفال على المقاعد.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "board": "ناغورو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 287.34,
+   "end": 289.31,
+   "line": "وفي فصل المدرسة المغلقة، تجلس دمى أطفال على المقاعد.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "board": "ناغورو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 289.31,
+   "end": 292.26,
+   "line": "ومنها دميتان صنعهما آخر تلميذين على صورتهما، وألبساهما ملابسهما.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "board": "آخر تلميذين",
+    "n": 2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 292.26,
+   "end": 295.09,
+   "line": "ومنها دميتان صنعهما آخر تلميذين على صورتهما، وألبساهما ملابسهما.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "board": "آخر تلميذين",
+    "n": 2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 295.09,
+   "end": 300.78,
+   "line": "بل تقيم القرية كل عام يوما رياضيا للمدرسة، يشارك فيه الناس… والدمى. وصارت القرية مشهورة، يأتيها الزوار ليروا الدمى… لا الأطفال.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.3,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "PLAIN",
+      "x": 0.55,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.2
+     },
+     {
+      "c": "PLAIN",
+      "x": 0.75,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.2
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    },
+    "labels": [
+     {
+      "s": "يوم رياضي… للناس والدمى",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 300.78,
+   "end": 305.65,
+   "line": "بل تقيم القرية كل عام يوما رياضيا للمدرسة، يشارك فيه الناس… والدمى. وصارت القرية مشهورة، يأتيها الزوار ليروا الدمى… لا الأطفال.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "AYANO",
+      "x": 0.3,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "PLAIN",
+      "x": 0.55,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.2
+     },
+     {
+      "c": "PLAIN",
+      "x": 0.75,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.2
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "يوم رياضي… للناس والدمى",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 305.65,
+   "end": 309.1,
+   "line": "فتجلس أنت في فصلك بين أطفال لا يتكلمون، ولا يضحكون، ولا يتشاجرون معك أبدا.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "you": 1,
+    "board": "فصلك",
+    "expr": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 309.1,
+   "end": 311.81,
+   "line": "فتجلس أنت في فصلك بين أطفال لا يتكلمون، ولا يضحكون، ولا يتشاجرون معك أبدا.",
+   "scene": "insert dolls",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dolls",
+    "you": 1,
+    "board": "فصلك",
+    "expr": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 311.81,
+   "end": 314.79,
+   "line": "والكاميرات تصورك وأنت تكلم دمية.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews",
+    "ticker": "الطفل الأخير يكلّم دمية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 314.79,
+   "end": 325.69,
+   "line": "وتبدأ تشتاق إلى أشياء لم تعرفها أبدا: أن يغلبك أحد في لعبة، أو أن يأخذ صديق قطعة من طعامك، أو أن تتشاجر مع أحد… ثم تتصالحا في اليوم نفسه.",
+   "scene": "face classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "classroom",
+    "expr": "sad",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 325.69,
+   "end": 327.47,
+   "line": "والآن إلى المفاجأة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "المفاجأة",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s102",
+   "start": 327.47,
+   "end": 331.39,
+   "line": "هل يمكن أن يصبح طفل حقيقي معرضا يتفرج عليه العالم؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هل يصبح طفل حقيقي… معرضًا؟",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s103",
+   "start": 331.39,
+   "end": 335.38,
+   "line": "في الثامن والعشرين من مايو، عام ألف وتسعمئة وأربعة وثلاثين، ولدت في قرية صغيرة في مقاطعة أونتاريو الكندية",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "28 مايو 1934",
+    "label": "أونتاريو — كندا",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 335.38,
+   "end": 339.39,
+   "line": "في الثامن والعشرين من مايو، عام ألف وتسعمئة وأربعة وثلاثين، ولدت في قرية صغيرة في مقاطعة أونتاريو الكندية",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "28 مايو 1934",
+    "label": "أونتاريو — كندا",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 339.39,
+   "end": 343.2,
+   "line": "خمس أخوات في ولادة واحدة: توائم ديون الخماسية. وكن أول خمس توائم يعرف أنهن عشن بعد الطفولة الأولى.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "label": "توائم ديون الخماسية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 343.2,
+   "end": 347.01,
+   "line": "خمس أخوات في ولادة واحدة: توائم ديون الخماسية. وكن أول خمس توائم يعرف أنهن عشن بعد الطفولة الأولى.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "label": "توائم ديون الخماسية",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 347.01,
+   "end": 348.95,
+   "line": "فصرن أشهر أطفال في العالم.",
+   "scene": "insert news",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "news",
+    "head": "أشهر أطفال في العالم",
+    "who": "SALMA"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 348.95,
+   "end": 353.56,
+   "line": "صورهن في الصحف والمجلات، ووجوههن في الإعلانات، والناس في زمن الكساد الكبير يبحثون عن خبر سعيد… فوجدوه فيهن.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الكساد الكبير",
+    "label": "والناس تبحث عن خبر سعيد",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 353.56,
+   "end": 357.89,
+   "line": "صورهن في الصحف والمجلات، ووجوههن في الإعلانات، والناس في زمن الكساد الكبير يبحثون عن خبر سعيد… فوجدوه فيهن.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الكساد الكبير",
+    "label": "والناس تبحث عن خبر سعيد",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 357.89,
+   "end": 362.94,
+   "line": "وفي عام ألف وتسعمئة وخمسة وثلاثين، أصدرت حكومة المقاطعة قانونا جعلهن تحت وصاية الدولة، وقيل يومها إنه لحمايتهن من المستغلين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1935",
+    "label": "قانون الوصاية: أطفال الدولة",
+    "size": 200,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 362.94,
+   "end": 367.53,
+   "line": "وفي عام ألف وتسعمئة وخمسة وثلاثين، أصدرت حكومة المقاطعة قانونا جعلهن تحت وصاية الدولة، وقيل يومها إنه لحمايتهن من المستغلين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1935",
+    "label": "قانون الوصاية: أطفال الدولة",
+    "size": 200,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 367.53,
+   "end": 370.2,
+   "line": "فأخذن من والديهن، وكبرن في مبنى خاص قرب بيت العائلة.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "DAD",
+      "x": 0.45,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "DOC",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 370.2,
+   "end": 372.45,
+   "line": "فأخذن من والديهن، وكبرن في مبنى خاص قرب بيت العائلة.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "DAD",
+      "x": 0.45,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "DOC",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 372.45,
+   "end": 376.08,
+   "line": "ثم حدث شيء لا يصدق. صار الزوار يأتون ليتفرجوا عليهن وهن يلعبن، من خلف حاجز خاص.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 376.08,
+   "end": 379.89,
+   "line": "ثم حدث شيء لا يصدق. صار الزوار يأتون ليتفرجوا عليهن وهن يلعبن، من خلف حاجز خاص.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 379.89,
+   "end": 382.0,
+   "line": "وسمى الناس المكان: كوينتلاند، أي أرض التوائم الخمس.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "label": "كوينتلاند",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 382.0,
+   "end": 383.85,
+   "line": "وسمى الناس المكان: كوينتلاند، أي أرض التوائم الخمس.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "label": "كوينتلاند",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 383.85,
+   "end": 388.52,
+   "line": "وبحسب مجلة سميثسونيان، جاء نحو ثلاثة ملايين متفرج بين عام ألف وتسعمئة وأربعة وثلاثين وعام ألف وتسعمئة وثلاثة وأربعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "≈ 3,000,000",
+    "label": "متفرج (1934 – 1943)",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 388.52,
+   "end": 393.25,
+   "line": "وبحسب مجلة سميثسونيان، جاء نحو ثلاثة ملايين متفرج بين عام ألف وتسعمئة وأربعة وثلاثين وعام ألف وتسعمئة وثلاثة وأربعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "≈ 3,000,000",
+    "label": "متفرج (1934 – 1943)",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 393.25,
+   "end": 395.5,
+   "line": "وتقول بعض التقديرات إنهن جلبن للمقاطعة مئات الملايين من الدولارات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مئات الملايين $",
+    "label": "للمقاطعة — بعض التقديرات",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 395.5,
+   "end": 398.07,
+   "line": "وتقول بعض التقديرات إنهن جلبن للمقاطعة مئات الملايين من الدولارات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مئات الملايين $",
+    "label": "للمقاطعة — بعض التقديرات",
+    "size": 130,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 398.07,
+   "end": 400.38,
+   "line": "وبقين تحت وصاية الحكومة حتى عام ألف وتسعمئة وثلاثة وأربعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "حتى 1943",
+    "label": "تحت وصاية الحكومة",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 400.38,
+   "end": 402.71,
+   "line": "وبقين تحت وصاية الحكومة حتى عام ألف وتسعمئة وثلاثة وأربعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "حتى 1943",
+    "label": "تحت وصاية الحكومة",
+    "size": 160,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 402.71,
+   "end": 407.26,
+   "line": "وبعد عقود طويلة، في عام ألف وتسعمئة وثمانية وتسعين، دفعت حكومة أونتاريو للأخوات الثلاث اللواتي بقين على قيد الحياة تعويضا بالملايين، عن السنوات التي قضينها معرضا للناس.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1998",
+    "label": "أونتاريو تدفع تعويضًا بالملايين",
+    "size": 200,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 407.26,
+   "end": 411.5,
+   "line": "وبعد عقود طويلة، في عام ألف وتسعمئة وثمانية وتسعين، دفعت حكومة أونتاريو للأخوات الثلاث اللواتي بقين على قيد الحياة تعويضا بالملايين، عن السنوات التي قضينها معرضا للناس.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1998",
+    "label": "أونتاريو تدفع تعويضًا بالملايين",
+    "size": 200,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 411.5,
+   "end": 415.83,
+   "line": "وبعد عقود طويلة، في عام ألف وتسعمئة وثمانية وتسعين، دفعت حكومة أونتاريو للأخوات الثلاث اللواتي بقين على قيد الحياة تعويضا بالملايين، عن السنوات التي قضينها معرضا للناس.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1998",
+    "label": "أونتاريو تدفع تعويضًا بالملايين",
+    "size": 200,
+    "color": "coral",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 415.83,
+   "end": 427.61,
+   "line": "وهنا المفاجأة الكبرى. فالعالم لم يكن يراقب لأنه يحبهن فقط… بل لأنهن نادرات. وأن تكون نادرا، يعني أن يراك الجميع… ولا يعرفك أحد.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "يراك الجميع… ولا يعرفك أحد",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s128",
+   "start": 427.61,
+   "end": 430.95,
+   "line": "أما الثمن غير المتوقع، فليس الوحدة وحدها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الثمن: طفولة بلا سرّ واحد",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s129",
+   "start": 430.95,
+   "end": 435.52,
+   "line": "إنه أن تخسر طفولتك نفسها: أن تلعب وأنت تعرف أن أحدا يتفرج، وأن تبكي أمام كاميرا، وأن تكبر دون أن يكون لك سر صغير واحد.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "YOUKID",
+    "pose": "stand",
+    "expr": "sad",
+    "n": 40,
+    "cards": [
+     "لعب أمام المتفرجين",
+     "بكاء أمام كاميرا",
+     "بلا سرّ"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 435.52,
+   "end": 440.25,
+   "line": "إنه أن تخسر طفولتك نفسها: أن تلعب وأنت تعرف أن أحدا يتفرج، وأن تبكي أمام كاميرا، وأن تكبر دون أن يكون لك سر صغير واحد.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "YOUKID",
+    "pose": "stand",
+    "expr": "sad",
+    "n": 40,
+    "cards": [
+     "لعب أمام المتفرجين",
+     "بكاء أمام كاميرا",
+     "بلا سرّ"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 440.25,
+   "end": 442.02,
+   "line": "وأن يصير كل خطأ صغير ترتكبه خبرا في نشرة الأخبار.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews",
+    "ticker": "عاجل: الطفل الأخير أوقع كوبًا!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 442.02,
+   "end": 444.21,
+   "line": "وأن يصير كل خطأ صغير ترتكبه خبرا في نشرة الأخبار.",
+   "scene": "insert tvnews",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tvnews",
+    "ticker": "عاجل: الطفل الأخير أوقع كوبًا!",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 444.21,
+   "end": 446.87,
+   "line": "والآن… إلى ما وعدتك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s134",
+   "start": 446.87,
+   "end": 449.79,
+   "line": "هل أن يراقبك العالم كله حب أم سجن؟",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "حب… أم سجن؟",
+    "label": "",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 449.79,
+   "end": 453.26,
+   "line": "الجواب: الاهتمام ليس حبا دائما. فالحب أن يعرفك أحد، والاهتمام أن ينظر إليك الجميع.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الحب ← أن يعرفك أحد",
+    "label": "الاهتمام ← أن ينظر إليك الجميع",
+    "size": 100
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 453.26,
+   "end": 456.29,
+   "line": "الجواب: الاهتمام ليس حبا دائما. فالحب أن يعرفك أحد، والاهتمام أن ينظر إليك الجميع.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الحب ← أن يعرفك أحد",
+    "label": "الاهتمام ← أن ينظر إليك الجميع",
+    "size": 100,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 456.29,
+   "end": 460.7,
+   "line": "والطفل يحتاج صديقا واحدا يلعب معه… أكثر من مليون شخص يصفقون له. فالاهتمام يأتي ويذهب مع الأخبار، أما الصديق فيبقى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1 > 1,000,000",
+    "label": "صديق واحد… أكثر من مليون يصفقون",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 460.7,
+   "end": 465.67,
+   "line": "والطفل يحتاج صديقا واحدا يلعب معه… أكثر من مليون شخص يصفقون له. فالاهتمام يأتي ويذهب مع الأخبار، أما الصديق فيبقى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1 > 1,000,000",
+    "label": "صديق واحد… أكثر من مليون يصفقون",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 465.67,
+   "end": 469.62,
+   "line": "وحكاية التوائم الخمس تقول ذلك بوضوح: ملايين العيون لم تعوضهن عن بيت عادي، وأب وأم، وباب يغلق.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "label": "بيت عادي… وباب يُغلق"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 469.62,
+   "end": 473.53,
+   "line": "وحكاية التوائم الخمس تقول ذلك بوضوح: ملايين العيون لم تعوضهن عن بيت عادي، وأب وأم، وباب يغلق.",
+   "scene": "insert quintland",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "quintland",
+    "label": "بيت عادي… وباب يُغلق",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 473.53,
+   "end": 477.48,
+   "line": "وفي آخر قصتنا، تغلق أنت الستارة. وتطلب من العالم كله طلبا واحدا: أطفئوا الكاميرات يوما واحدا.",
+   "scene": "insert flashwin",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "flashwin",
+    "label": "أطفئوا الكاميرات يومًا واحدًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 477.48,
+   "end": 481.65,
+   "line": "وفي آخر قصتنا، تغلق أنت الستارة. وتطلب من العالم كله طلبا واحدا: أطفئوا الكاميرات يوما واحدا.",
+   "scene": "insert flashwin",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "flashwin",
+    "label": "أطفئوا الكاميرات يومًا واحدًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 481.65,
+   "end": 484.44,
+   "line": "ثم تخرج إلى الحديقة، وتعطي الكرة لجارك العجوز، وتقول له: العب معي.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.3,
+      "prop": "ball"
+     },
+     {
+      "c": "OLDNEIGH",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "«العب معي»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 1.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 484.44,
+   "end": 487.11,
+   "line": "ثم تخرج إلى الحديقة، وتعطي الكرة لجارك العجوز، وتقول له: العب معي.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.3,
+      "prop": "ball"
+     },
+     {
+      "c": "OLDNEIGH",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«العب معي»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 487.11,
+   "end": 490.72,
+   "line": "فيضحك، ويركض خلفها ببطء… وتضحك أنت، لأول مرة منذ شهور، دون أن يصورك أحد.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.38,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "OLDNEIGH",
+      "x": 0.62,
+      "pose": "walk",
+      "expr": "laugh",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 490.72,
+   "end": 494.11,
+   "line": "فيضحك، ويركض خلفها ببطء… وتضحك أنت، لأول مرة منذ شهور، دون أن يصورك أحد.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.38,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.3
+     },
+     {
+      "c": "OLDNEIGH",
+      "x": 0.62,
+      "pose": "walk",
+      "expr": "laugh",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 494.11,
+   "end": 499.81,
+   "line": "وينظر الناس من خلف نوافذهم، فيرون لأول مرة طفلا يلعب… لا نجما.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "city",
+    "expr": "laugh",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 499.81,
+   "end": 504.08,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق طفولتك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع صديق طفولتك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 504.08,
+   "end": 508.69,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق طفولتك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع صديق طفولتك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 508.69,
+   "end": 513.43,
+   "line": "وفي الحلقة القادمة: ماذا لو قدرت تتنفس تحت الماء… مثل السمك؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو قدرت تتنفس تحت الماء… مثل السمك؟",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s151",
+   "start": 513.43,
+   "end": 523.583,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تكون مركز العالم كله… حتى لو كنت وحدك؟ أخبرنا في التعليقات.",
+   "scene": "endscreen ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "endscreen",
+    "q": "لو خُيّرت: مركز العالم كله… حتى لو كنت وحدك؟",
+    "cast": [
+     "YOUKID",
+     "KRKID",
+     "AYANO",
+     "OLDNEIGH",
+     "MOM",
+     "REPORTER"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 23.27,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 23.27,
+   "end": 45.19,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 45.19,
+   "end": 126.45,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 126.45,
+   "end": 162.57,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 162.57,
+   "end": 246.69,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 246.69,
+   "end": 325.69,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 325.69,
+   "end": 427.61,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 427.61,
+   "end": 444.21,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 444.21,
+   "end": 523.583,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
