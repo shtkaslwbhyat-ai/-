@@ -2,6 +2,7 @@
 
   python3 tools/check_opening.py --project projects/<p> --question "ماذا لو ..." [--bridge "هذا خيال"]
 
+Updated 2026-12-03 (owner, after retention curve): question before 0:07, bridge before 0:30 (defaults below).
 Channel rules (bible, 2026-11-18/21): the title question is spoken before 0:15 and the bridge
 to the first real case ("هذا خيال…") starts before 0:55. Ep14 shipped a first cut with the
 question at 0:24 because lines were added to the opening; this catches it from words.json.
@@ -9,7 +10,7 @@ Exit 1 when a rule is broken or a phrase is not found.
 """
 import argparse, json, re, sys
 ap = argparse.ArgumentParser(); ap.add_argument("--project", required=True); ap.add_argument("--question", required=True)
-ap.add_argument("--bridge", default="هذا خيال"); ap.add_argument("--qmax", type=float, default=15.0); ap.add_argument("--bmax", type=float, default=55.0)
+ap.add_argument("--bridge", default="هذا خيال"); ap.add_argument("--qmax", type=float, default=7.0); ap.add_argument("--bmax", type=float, default=30.0)
 a = ap.parse_args()
 W = json.load(open(f"{a.project}/timeline/words.json")); W = W.get("words", W)
 def n(w):

@@ -5,35 +5,7 @@
   {
    "id": "s001",
    "start": 0.0,
-   "end": 2.55,
-   "line": "تستيقظ صباحا على أضواء تلمع خلف نافذتك.",
-   "scene": "title ",
-   "set": "",
-   "bars": "scope",
-   "in": {
-    "type": "cut"
-   },
-   "sfx": [
-    {
-     "at": 0,
-     "name": "riser",
-     "gain": -12
-    }
-   ],
-   "params": {
-    "tpl": "title",
-    "lines": [
-     "ماذا لو كنت آخر طفل",
-     "على وجه الأرض؟"
-    ]
-   },
-   "notes": "",
-   "captions": false
-  },
-  {
-   "id": "s002",
-   "start": 2.55,
-   "end": 4.28,
+   "end": 2.14,
    "line": "تزيح الستارة، فترى مئات الكاميرات موجهة إليك أنت.",
    "scene": "insert flashwin",
    "set": "",
@@ -43,6 +15,11 @@
    },
    "sfx": [
     {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
      "at": 0.4,
      "name": "shimmer",
      "gain": -10
@@ -51,7 +28,45 @@
    "params": {
     "tpl": "insert",
     "kind": "flashwin",
-    "label": "مئات الكاميرات"
+    "label": "مئات الكاميرات",
+    "ttl": {
+     "lines": [
+      "ماذا لو كنت آخر طفل",
+      "على وجه الأرض؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.14,
+   "end": 4.28,
+   "line": "تزيح الستارة، فترى مئات الكاميرات موجهة إليك أنت.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو كنت آخر طفل",
+      "على وجه الأرض؟"
+     ],
+     "in": false,
+     "out": false
+    }
    },
    "notes": ""
   },
@@ -76,6 +91,14 @@
      "z1": 1.2,
      "x0": 40,
      "x1": -20
+    },
+    "ttl": {
+     "lines": [
+      "ماذا لو كنت آخر طفل",
+      "على وجه الأرض؟"
+     ],
+     "in": false,
+     "out": false
     }
    },
    "notes": ""
@@ -94,7 +117,15 @@
    "sfx": [],
    "params": {
     "tpl": "insert",
-    "kind": "tvnews"
+    "kind": "tvnews",
+    "ttl": {
+     "lines": [
+      "ماذا لو كنت آخر طفل",
+      "على وجه الأرض؟"
+     ],
+     "in": false,
+     "out": true
+    }
    },
    "notes": ""
   },
