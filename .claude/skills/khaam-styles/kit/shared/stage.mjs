@@ -78,8 +78,8 @@ const STORY = {
 };
 // the moments every look delivers (CONTRACT § 4): the same seconds in all three films
 function keyT(n) { const L = B.lines[n - 1], p = plan.lines[n - 1] || {}, k = [].concat(p.key ?? p.keys ?? [])[0]; const ws = WM.words.filter((w) => w.line === n); const kw = k ? ws.find((w) => Cap.norm(w.raw).startsWith(Cap.norm(k))) : null; return r3((kw ? kw.t0 : (L.start + L.end) / 2) + 0.3); }
-function thumbTimes() { return [3, 6].map((n) => ({ line: n, t: keyT(n) })); }
-function frameTimes() { return [{ line: 1, t: 0 }, ...[2, 3, 4, 5, 6, 7, 9].map((n) => { const s = B.lines[n - 1].slot; return { line: n, t: r3(Math.round(((s[0] + s[1]) / 2) * 30) / 30) }; })]; }
+function thumbTimes() { const N = B.lines.length; return [...new Set([3, 6].map((n) => Math.max(1, Math.round(n * N / 9))))].map((n) => ({ line: n, t: keyT(n) })); }
+function frameTimes() { return [{ line: 1, t: 0 }, ...[2, 3, 4, 5, 6, 7, 9].filter((n) => n <= B.lines.length).map((n) => { const s = B.lines[n - 1].slot; return { line: n, t: r3(Math.round(((s[0] + s[1]) / 2) * 30) / 30) }; })]; }
 
 fs.mkdirSync(path.join(dir, "assets", "shared", "fonts"), { recursive: true });
 fs.mkdirSync(path.join(dir, "assets", "story"), { recursive: true });
