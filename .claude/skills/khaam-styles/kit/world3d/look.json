@@ -1,0 +1,6 @@
+{
+ "make": "make.mjs",
+ "cues": "cues3.mjs",
+ "story_files": ["film3.js", "story3.js"],
+ "new_story": "README.md"
+}

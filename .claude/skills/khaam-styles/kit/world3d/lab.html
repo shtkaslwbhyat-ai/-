@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>world3d lab</title>
+    <style>
+      html, body { margin: 0; padding: 0; background: #101010; width: 1080px; height: 1920px; overflow: hidden; }
+      #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    </style>
+    <script src="three.min.js"></script>
+    <script src="w3d-core.js"></script>
+    <script src="w3d-engine.js"></script>
+    <script src="w3d-fareej.js"></script>
+    <script src="w3d-people.js"></script>
+    <script src="w3d-fx.js"></script>
+    <script src="w3d-cards.js"></script>
+    <script src="w3d-world.js"></script>
+    <script src="w3d-look3.js"></script>
+  </head>
+  <body>
+    <canvas id="gl" width="1080" height="1920"></canvas>
+    <script>
+      // The lab: builds the world once, then draws any named view on request (the shooting tool calls __w3dShoot).
+      (function () {
+        const q = new URLSearchParams(location.search);
+        const errors = [];
+        window.addEventListener("error", (e) => errors.push(String(e.message || e)));
+        window.__w3dErrors = errors;
+        try {
+          const t0 = performance.now();
+          const canvas = document.getElementById("gl");
+          const world = W3D.createWorld(canvas, { quality: q.get("q") || "best" });
+          if (W3D.Look3) W3D.Look3.install(world);
+          window.__w3dWorld = world;
+          window.__w3dBuildMs = Math.round(performance.now() - t0);
+          const gl = world.E.renderer.getContext();
+          window.__w3dShoot = (name, t, fmt) => {
+            const v = W3D.Look3 ? W3D.Look3.view(world, name, t || 0) : { cam: world.spot(name) };
+            const t1 = performance.now();
+            world.frame(t || 0, v);
+            const px = new Uint8Array(4); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+            const ms = performance.now() - t1;
+            const url = fmt === "none" ? "" : canvas.toDataURL(fmt === "jpg" ? "image/jpeg" : "image/png", 0.95);
+            return { ms: Math.round(ms * 10) / 10, url };
+          };
+          window.__w3dInfo = Object.assign(world.E.info(), { buildMs: window.__w3dBuildMs, views: W3D.Look3 ? W3D.Look3.names() : world.spots() });
+          window.__w3dReady = true;
+          document.title = "ready";
+        } catch (e) {
+          errors.push(String(e && e.stack ? e.stack : e));
+          window.__w3dReady = true;
+          document.title = "error";
+        }
+      })();
+    </script>
+  </body>
+</html>
+<!-- English footer: the world3d lab page: builds the world once and draws named views on request, for stills and tests. -->

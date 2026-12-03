@@ -1,0 +1,125 @@
+{
+ "_about": "The three looks of «ستايلات خام» as data. Pick by use_when, never by which sounds grandest; when a story fits none well, say so and offer the flat look. Numbers carry their source and method.",
+ "looks": [
+  {
+   "id": "flat",
+   "name": "كرتون مسطح",
+   "short": "مسطح",
+   "folder": "kit/flat/",
+   "leans_on": "the mechanism: the thing cut open, parts that land on their word, arrows of flow, a counter or gauge, a card that turns the thing or shows it from above",
+   "use_when": [
+    "the story is about the inside of something (the body, a machine, a building)",
+    "the answer is a process with two or three steps",
+    "the user wants the fastest film (it renders fastest)",
+    "the place is not an old Gulf quarter"
+   ],
+   "not_for": [
+    "a story whose whole point is one person's feeling with nothing to cut open"
+   ],
+   "rhythm": "each part lands on the word that names it (a hit about 70 ms before it); one framing a line with an eased move into it and a slow drift while it holds; nothing still over 2.5 s",
+   "camera": "a 2D camera on the drawing (x, y, zoom) per line; cards pop up over the scene for a close look",
+   "new_story": "Claude writes set.js (the places and parts) and film.js (the clock, the sounds, the camera, the cast) for the story, by kit/flat/README.md",
+   "people": [
+    "thobe (a man, plain ghutra)",
+    "elder",
+    "boy",
+    "grandpa",
+    "kid",
+    "girl",
+    "woman (abaya)",
+    "man (shirt)",
+    "hero (hoodie)"
+   ],
+   "measured": [
+    {
+     "what": "render of a 44.4 s film",
+     "value": "1 min 55 s",
+     "source": "the sample, film 1",
+     "method": "HyperFrames 0.8.225 render log, one worker, build PC shared with other renders, 2026-12-02"
+    },
+    {
+     "what": "sound cues in the sample",
+     "value": "40, none inside a word, longest gap 2.6 s",
+     "source": "sample film 1 report.json",
+     "method": "finish.mjs: cues placed by kit/shared/cues.js, checked on the voice stem"
+    },
+    {
+     "what": "a board of 9 stills",
+     "value": "16 s render",
+     "source": "build.mjs board on the sample plan",
+     "method": "PC clock, planned clock, 2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "paper3d",
+   "name": "شخصيات 2D في عالم 3D",
+   "short": "شخصيات في عالم 3D",
+   "folder": "kit/paper3d/",
+   "leans_on": "faces and reactions: flat drawn people who sweat, wonder and smile, standing in a lit 3D world whose light, shade and haze fall on them",
+   "use_when": [
+    "the story is about people in a situation",
+    "the place fits the world as built: an old Gulf quarter by the sea (lanes, coral-stone houses, a majlis, a roof, palms, boats, the sea)"
+   ],
+   "not_for": [
+    "a place the world does not have (a city street, a hospital, a kitchen of today): it must be built first, a big job"
+   ],
+   "rhythm": "a new shot about every second, on the faces; a cut lands two frames before its word",
+   "camera": "a shot table keyed to the lines and words (story2.js), the cast on cards lit by the world",
+   "new_story": "its own README.md in kit/paper3d/ says what to write for a new story",
+   "measured": [
+    {
+     "what": "sound cues in the sample",
+     "value": "34, none inside a word, 22 shots",
+     "source": "sample film 2 report.json",
+     "method": "finish.mjs on the voice stem, 2026-12-02"
+    },
+    {
+     "what": "render of a 44.4 s film",
+     "value": "2 min 54 s (1,334 frames)",
+     "source": "the sample, film 2",
+     "method": "HyperFrames 0.8.225 render log, one worker, the build PC's graphics card, 2026-12-02"
+    },
+    {
+     "what": "a board of 9 stills",
+     "value": "34 s render",
+     "source": "build.mjs board from the installed zip, the sample plan",
+     "method": "PC clock, planned clock, 2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "world3d",
+   "name": "3D كامل",
+   "short": "3D كامل",
+   "folder": "kit/world3d/",
+   "leans_on": "the place: stone, wood, sunlight and haze, one camera that never stops moving through it",
+   "use_when": [
+    "the story is about a place, or why an old thing was built the way it was",
+    "the place fits the world as built (an old Gulf quarter by the sea)"
+   ],
+   "not_for": [
+    "a story inside the body or a small machine: the flat look shows those better",
+    "a place the world does not have, unless the user accepts the time it takes to build"
+   ],
+   "rhythm": "one continuous camera move from the first second to the last, slowed and quickened on the words",
+   "camera": "named spots and a path through the world (w3d-look3.js)",
+   "new_story": "its own README.md in kit/world3d/ says what to write for a new story",
+   "measured": [
+    {
+     "what": "a board of 9 stills",
+     "value": "35 s render (the world builds in about 4 s first)",
+     "source": "build.mjs board from the installed zip, the sample plan",
+     "method": "PC clock, planned clock, 2026-12-03"
+    },
+    {
+     "what": "render of a 44.4 s film",
+     "value": "3 min 14 s (1,334 frames, 0.14 s a frame); sound, mix and checks 22 s",
+     "source": "the sample film's render log and finish.mjs",
+     "method": "HyperFrames 0.8.225 on the build PC's graphics card, one worker, PC clock, 2026-12-03"
+    }
+   ]
+  }
+ ],
+ "_footer": "English footer: the three looks of «ستايلات خام» as data: what each leans on, use_when and not_for, its rhythm and camera, what a new story needs, and its measured numbers with source and method."
+}

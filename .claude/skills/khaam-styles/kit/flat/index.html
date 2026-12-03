@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/shared/captions.js"></script>
+    <script src="assets/story/story.js"></script>
+    <script src="assets/shared/cues.js"></script>
+    <script src="assets/board.js"></script>
+    <script src="assets/look/core.js"></script>
+    <script src="assets/look/people.js"></script>
+    <script src="assets/look/set.js"></script>
+    <script src="assets/look/film.js"></script>
+    <style>
+      @font-face { font-family: "Baloo Bhaijaan 2"; src: url("assets/shared/fonts/BalooBhaijaan2.ttf") format("truetype"); font-weight: 400 800; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      /* the page colour is a sentinel: a strip of it in a frame means the capture slipped */
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #ff00fe; }
+      #root { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-width="1080" data-height="1920" data-no-timeline>
+      <canvas id="stage" width="1080" height="1920"></canvas>
+      <div id="captions"></div>
+    </div>
+    <script>
+      (function () {
+        const fonts = document.fonts && document.fonts.load
+          ? document.fonts.load('800 54px "Baloo Bhaijaan 2"', "برجيل ٤٩°").then(() => document.fonts.ready)
+          : Promise.resolve();
+        const ready = Promise.all([KhaamCaptions.mount(document.getElementById("captions"), { cards: STORY.cards }), fonts])
+          .then(() => { Look1.mount(document.getElementById("stage")); return true; });
+        window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+        window.__hf.buildReady["khaam-styles-flat"] = ready;
+        // a board of stills is a short film whose frame n shows BOARD[n]
+        const timeFor = (t) => (window.BOARD && window.BOARD.length ? window.BOARD[Math.min(window.BOARD.length - 1, Math.floor(t * 30 + 1e-6))] : t);
+        const draw = (t0) => { const t = timeFor(t0); Look1.renderAt(t); KhaamCaptions.at(t); window.__info = Object.assign(Look1.info(t), { box: KhaamCaptions.boxAt(t) }); };
+        window.addEventListener("hf-seek", (e) => {
+          const t = e.detail.time;
+          if (e.detail.waitUntil) e.detail.waitUntil(ready.then(() => draw(t)));
+          else ready.then(() => draw(t));
+        });
+        const q = new URLSearchParams(location.search);
+        ready.then(() => { draw(q.has("t") ? parseFloat(q.get("t")) : 0); document.title = "ready"; })
+          .catch((err) => { document.title = "error " + (err && err.message); });
+      })();
+    </script>
+  </body>
+</html>
+<!-- English footer: the film page of look 1 (flat 2D) of «ستايلات خام»: one canvas (the house in section, its barjeel, the air, the cast) and the shared captions on top; the shared cue rule (cues.js) places the film's sounds before it draws; HyperFrames seeks it frame by frame; ?t= draws one still. -->
