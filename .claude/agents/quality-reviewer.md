@@ -27,3 +27,6 @@ description: المدقق في قناة "عالم لو". يستخدم بعد ك�
 
 ## فحص الإدراجات القديمة (2026-11-19)
 بعد build_shots وقبل لوحة اللقطات: `python3 tools/check_inserts.py --project projects/<p>`. أي تنبيه = بدّل الإدراج أو اكتب بطاقة data/bigline مناسبة، إلا في الحلقة الأصلية للإدراج. وللمشاهد الرياضية استخدم مكان `stadium` لا `pitch`.
+
+## فحص النصوص (2026-12-03)
+لا توافق على الرندر قبل أن يمر `tools/check_inserts.py` و`tools/check_labels.py` و`tools/check_opening.py` بلا تحذير.
