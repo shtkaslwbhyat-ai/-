@@ -8,7 +8,7 @@ wrong words on screen in Ep11/Ep12. This tool lists every shot that uses one of 
 storyboard can swap it before rendering. Exit code 1 when anything is found.
 """
 import argparse, json, sys
-STALE = { "whale": "222 دقيقة (breath ep default)", "yencourt": "¥ 38,000,000 (Tokyo court)",
+STALE = { "shark": "Greenland shark years", "axolotl": "healing ep text", "stars": "السها (vision ep)", "whale": "222 دقيقة (breath ep default)", "yencourt": "¥ 38,000,000 (Tokyo court)",
     "clock24": "23 ساعة يقظة / 1 نوم (حلقة النوم)",
     "nerve": "كلمة البوابة (حلقة الألم)",
     "breath": "نفسًا / دقيقة (حلقة النوم)",
