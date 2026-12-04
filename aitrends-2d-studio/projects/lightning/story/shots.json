@@ -42,14 +42,7 @@
      "x0": 0,
      "x1": -40
     },
-    "labels": [
-     {
-      "s": "الرياض — صباح الجمعة",
-      "x": 0.5,
-      "y": 0.18,
-      "box": true
-     }
-    ],
+    "labels": [],
     "ttl": {
      "lines": [
       "ماذا لو صرت أسرع من البرق…",
@@ -125,15 +118,7 @@
      "x0": 40,
      "x1": -20
     },
-    "labels": [
-     {
-      "s": "الرياض — صباح الجمعة",
-      "x": 0.5,
-      "y": 0.18,
-      "box": true,
-      "at": 0.05
-     }
-    ],
+    "labels": [],
     "ttl": {
      "lines": [
       "ماذا لو صرت أسرع من البرق…",
@@ -171,7 +156,6 @@
    "params": {
     "tpl": "insert",
     "kind": "ksamap",
-    "label": "خطوة واحدة…",
     "ttl": {
      "lines": [
       "ماذا لو صرت أسرع من البرق…",
@@ -342,7 +326,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "smile",
+    "expr": "scared",
     "side": 0.0,
     "rimSide": 1
    },
@@ -389,7 +373,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "worried",
+    "expr": "surprised",
     "side": 0.3,
     "rimSide": 1
    },
@@ -459,7 +443,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "scared",
+    "expr": "smile",
     "side": 0.3,
     "rimSide": 1
    },

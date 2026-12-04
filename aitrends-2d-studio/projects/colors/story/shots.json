@@ -120,7 +120,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "smile",
+    "expr": "scared",
     "side": 0.0,
     "rimSide": 1,
     "ttl": {
@@ -175,7 +175,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "scared",
+    "expr": "smile",
     "side": 0.3,
     "rimSide": 1
    },
@@ -269,7 +269,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "smile",
+    "expr": "scared",
     "side": 0.0,
     "rimSide": 1
    },
@@ -317,7 +317,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "home",
-    "expr": "worried",
+    "expr": "surprised",
     "side": 0.3,
     "rimSide": 1
    },
@@ -464,7 +464,7 @@
     "tpl": "face",
     "who": "YOU",
     "set": "classroom",
-    "expr": "scared",
+    "expr": "smile",
     "side": 0.3,
     "rimSide": 1
    },
