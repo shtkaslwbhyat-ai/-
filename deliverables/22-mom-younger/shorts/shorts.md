@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-mom-younger.mp4 | — |
-| 02-four-genes.mp4 | — |
-| 03-her-hand.mp4 | — |
-| 04-too-far-back.mp4 | — |
+| 01-mom-younger.mp4 | 0:25 |
+| 02-four-genes.mp4 | 0:32 |
+| 03-her-hand.mp4 | 0:30 |
+| 04-too-far-back.mp4 | 0:39 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
