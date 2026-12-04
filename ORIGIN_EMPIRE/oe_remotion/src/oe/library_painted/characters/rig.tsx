@@ -162,7 +162,7 @@ const Shaded: React.FC<{ d: string; shade: string; light?: string; fill: string;
   <>
     <path d={d} fill={fill} />
     {t.detail ? <path d={shade} fill={t.sh(fill)} /> : null}
-    {t.detail && light ? <path d={light} fill={W.cream} opacity={0.12} /> : null}
+    {t.detail && light ? <path d={light} fill={W.cream} opacity={0.07} /> : null}
     <Ink d={d} t={t} col={fill} />
   </>
 );
