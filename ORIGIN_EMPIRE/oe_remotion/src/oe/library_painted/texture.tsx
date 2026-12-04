@@ -219,12 +219,14 @@ export const PaintedSky: React.FC<{ light: Light; x0?: number; y0?: number; x1?:
         </radialGradient>
       </defs>
       <rect x={x0} y={y0} width={x1 - x0} height={y1 - y0} fill={`url(#${id})`} />
-      {/* uneven watercolour washes across the sky */}
-      <g filter={F.bleed} opacity={light === "night" ? 0.5 : 0.7}>
-        <ellipse cx={x0 + (x1 - x0) * 0.25} cy={y0 + (y1 - y0) * 0.3} rx={700} ry={140} fill={light === "dusk" ? W.plum : light === "night" ? W.nightMid : W.skyDeep} opacity={0.22} />
-        <ellipse cx={x0 + (x1 - x0) * 0.7} cy={y0 + (y1 - y0) * 0.55} rx={800} ry={120} fill={light === "dusk" ? W.orange : light === "night" ? W.dusk : W.skyLight} opacity={0.25} />
-        <ellipse cx={x0 + (x1 - x0) * 0.45} cy={y1 - 60} rx={1300} ry={120} fill={light === "dusk" ? "#FFD79C" : light === "night" ? W.nightLift : W.cream} opacity={0.35} />
-      </g>
+      {/* uneven watercolour washes across the sky (soft radial blobs: cheap, no filter) */}
+      {[
+        { cx: 0.25, cy: 0.3, rx: 760, ry: 170, c: light === "dusk" ? W.plum : light === "night" ? W.nightMid : W.skyDeep, o: 0.3 },
+        { cx: 0.7, cy: 0.55, rx: 860, ry: 150, c: light === "dusk" ? W.orange : light === "night" ? W.dusk : W.skyLight, o: 0.34 },
+        { cx: 0.45, cy: 0.97, rx: 1400, ry: 160, c: light === "dusk" ? "#FFD79C" : light === "night" ? W.nightLift : W.cream, o: 0.45 },
+      ].map((b, i) => (
+        <Glow key={i} cx={x0 + (x1 - x0) * b.cx} cy={y0 + (y1 - y0) * b.cy} rx={b.rx} ry={b.ry} color={b.c} opacity={b.o * (light === "night" ? 0.7 : 1)} />
+      ))}
       {light === "night" && stars
         ? new Array(90).fill(0).map((_, i) => {
             const tw = 0.6 + 0.4 * Math.sin(f / (40 + (i % 7) * 9) + i);

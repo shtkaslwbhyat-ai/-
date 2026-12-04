@@ -100,15 +100,12 @@ export const PaintedCity: React.FC<{ light: Light; base?: number; seed?: string;
           <Cumulus x={1560} y={base - 260} w={600} h={280} seed={`${seed}c2`} light={light} opacity={light === "night" ? 0.6 : 0.95} />
         </>
       ) : null}
+      {/* all three building rows share ONE wobble pass (render cost) */}
       <g filter={F.wobble}>
         <BuildingRow seed={`${seed}f`} base={base - 80} minH={70} maxH={280} minW={50} maxW={120} color={far} lit={lit * 0.5} win={3} light={light} />
-      </g>
-      <rect x={-400} y={base - 230} width={2720} height={170} fill={L.haze} opacity={light === "night" ? 0.18 : 0.3} filter={F.bleed} />
-      <g filter={F.wobble}>
+        <rect x={-400} y={base - 230} width={2720} height={170} fill={L.haze} opacity={light === "night" ? 0.14 : 0.24} />
         <BuildingRow seed={`${seed}m`} base={base - 30} minH={130} maxH={430} minW={70} maxW={160} color={mid} lit={lit * 0.7} win={4.5} light={light} />
-      </g>
-      <rect x={-400} y={base - 120} width={2720} height={120} fill={L.haze} opacity={light === "night" ? 0.12 : 0.18} filter={F.bleed} />
-      <g filter={F.wobble}>
+        <rect x={-400} y={base - 120} width={2720} height={120} fill={L.haze} opacity={light === "night" ? 0.1 : 0.15} />
         <BuildingRow seed={`${seed}n`} base={base} minH={140} maxH={430} minW={100} maxW={230} color={near} lit={lit} win={6} light={light} outline />
       </g>
     </g>
