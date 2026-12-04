@@ -11,7 +11,7 @@ ap.add_argument("--set", default=None); ap.add_argument("--until", type=float, d
 ap.add_argument("--max", type=float, default=3.2); a = ap.parse_args()
 f = f"{a.project}/story/shots.json"; story = json.load(open(f)); S = story["shots"]
 orig_bounds = [s["start"] for s in S]
-EXPR = ["surprised", "smile", "scared", "surprised"]
+EXPR = ["surprised", "smile"]
 def key(s): p = s["params"]; return (p.get("tpl"), p.get("kind") or p.get("set") or p.get("str", "")[:12])
 def face(src, i):
     st = a.set or src["params"].get("set") or "home"
@@ -41,7 +41,10 @@ for i in range(2, len(S)):
     if key(S[i]) == key(S[i - 1]) == key(S[i - 2]): S[i - 1]["params"] = face(S[i - 1], k); S[i - 1]["scene"] = "face"; k += 1
 # 4) title overlay on the first shots
 if lines:
-    ttl_shots = [s for s in S if s["start"] < a.ttl_until]
+    ttl_shots = []
+    for s in S:
+        if s["start"] >= a.ttl_until or s["params"].get("tpl") == "bigline": break  # never overlay the title on a text card
+        ttl_shots.append(s)
     for j, s in enumerate(ttl_shots):
         s["params"]["ttl"] = {"lines": lines, "in": j == 0, "out": j == len(ttl_shots) - 1}
         s["params"].pop("label", None)  # insert top label would collide with the title

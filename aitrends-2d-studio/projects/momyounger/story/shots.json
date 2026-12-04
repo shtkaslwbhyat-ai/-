@@ -1,0 +1,4342 @@
+{
+ "title": "ماذا لو بدأت أمك تكبر بالعكس… وأنت تكبر؟",
+ "duration": 509.764,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.615,
+   "line": "وتبدو أصغر منك.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.4,
+      "pose": "sit",
+      "expr": "surprised",
+      "f": 1,
+      "chair": true,
+      "s": 1.45
+     },
+     {
+      "c": "MOM",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.45
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "ttl": {
+     "lines": [
+      "ماذا لو بدأت أمك تكبر بالعكس…",
+      "وأنت تكبر؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.615,
+   "end": 3.23,
+   "line": "وتبدو أصغر منك.",
+   "scene": "face",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو بدأت أمك تكبر بالعكس…",
+      "وأنت تكبر؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.23,
+   "end": 7.17,
+   "line": "ماذا لو بدأت أمك تكبر بالعكس… وأنت تكبر؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو بدأت أمك تكبر بالعكس… وأنت تكبر؟",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 7.17,
+   "end": 9.92,
+   "line": "وفي آخر الحلقة ستعرف: هل يمكن إرجاع العمر فعلا… وما ثمنه؟",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "في آخر الحلقة: هل يمكن إرجاع العمر؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 9.92,
+   "end": 12.33,
+   "line": "وفي آخر الحلقة ستعرف: هل يمكن إرجاع العمر فعلا… وما ثمنه؟",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "في آخر الحلقة: هل يمكن إرجاع العمر؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 12.33,
+   "end": 14.07,
+   "line": "شعرها الأبيض صار أسود، وتجاعيدها اختفت.",
+   "scene": "insert agemeter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agemeter",
+    "to": 30
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 14.07,
+   "end": 15.81,
+   "line": "شعرها الأبيض صار أسود، وتجاعيدها اختفت.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.81,
+   "end": 17.32,
+   "line": "قبل عام كانت في الخمسين، واليوم تبدو في الثلاثين.",
+   "scene": "insert agemeter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agemeter",
+    "sub": "قبل عام… واليوم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 17.32,
+   "end": 19.47,
+   "line": "قبل عام كانت في الخمسين، واليوم تبدو في الثلاثين.",
+   "scene": "insert agemeter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agemeter",
+    "sub": "قبل عام… واليوم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 19.47,
+   "end": 21.28,
+   "line": "وتركض معك على كورنيش الإسكندرية… وتسبقك.",
+   "scene": "stage seacafe",
+   "set": "seacafe",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "seacafe",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.55,
+      "pose": "walk",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.38,
+      "pose": "walk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    },
+    "labels": [
+     {
+      "s": "كورنيش الإسكندرية",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 21.28,
+   "end": 23.09,
+   "line": "وتركض معك على كورنيش الإسكندرية… وتسبقك.",
+   "scene": "stage seacafe",
+   "set": "seacafe",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "seacafe",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.55,
+      "pose": "walk",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.38,
+      "pose": "walk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "كورنيش الإسكندرية",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 23.09,
+   "end": 27.91,
+   "line": "هذا خيال. لكن العلماء أرجعوا الزمن فعلا… داخل الخلايا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن العلماء أرجعوا الزمن داخل الخلايا",
+    "set": "archive",
+    "coral": true,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s013",
+   "start": 27.91,
+   "end": 29.738,
+   "line": "في عام ألفين وستة، نشر العالم الياباني شينيا ياماناكا وزميله كازوتوشي تاكاهاشي اكتشافا هز علم الأحياء.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "YAMANAKA",
+      "x": 0.4,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "TAKAHASHI",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "ياماناكا وتاكاهاشي — 2006",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 29.738,
+   "end": 31.565,
+   "line": "في عام ألفين وستة، نشر العالم الياباني شينيا ياماناكا وزميله كازوتوشي تاكاهاشي اكتشافا هز علم الأحياء.",
+   "scene": "face",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "clinic",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 31.565,
+   "end": 35.25,
+   "line": "في عام ألفين وستة، نشر العالم الياباني شينيا ياماناكا وزميله كازوتوشي تاكاهاشي اكتشافا هز علم الأحياء.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "YAMANAKA",
+      "x": 0.4,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "TAKAHASHI",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "ياماناكا وتاكاهاشي — 2006",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 35.25,
+   "end": 39.0,
+   "line": "بدأ الفريق بأربعة وعشرين جينا مرشحا، ثم أخذ يحذفها واحدا بعد الآخر، ليعرف أيها يصنع المعجزة حقا.",
+   "scene": "insert genes24",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "genes24"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 39.0,
+   "end": 43.05,
+   "line": "بدأ الفريق بأربعة وعشرين جينا مرشحا، ثم أخذ يحذفها واحدا بعد الآخر، ليعرف أيها يصنع المعجزة حقا.",
+   "scene": "insert genes24",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "genes24",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 43.05,
+   "end": 47.54,
+   "line": "أربعة جينات فقط، أدخلوها في خلايا جلد من فأر بالغ… فرجعت الخلايا إلى حال تشبه خلايا الجنين في أول أيامه.",
+   "scene": "insert ipscell",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ipscell"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 47.54,
+   "end": 51.45,
+   "line": "أربعة جينات فقط، أدخلوها في خلايا جلد من فأر بالغ… فرجعت الخلايا إلى حال تشبه خلايا الجنين في أول أيامه.",
+   "scene": "insert ipscell",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ipscell",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 51.45,
+   "end": 55.3,
+   "line": "خلية نسيت أنها خلية جلد، وصارت قادرة على أن تتحول إلى أي نوع من الخلايا: قلب، أو عصب، أو عظم.",
+   "scene": "insert ipscell",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ipscell",
+    "label": "قلب · عصب · عظم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 55.3,
+   "end": 59.25,
+   "line": "خلية نسيت أنها خلية جلد، وصارت قادرة على أن تتحول إلى أي نوع من الخلايا: قلب، أو عصب، أو عظم.",
+   "scene": "insert ipscell",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ipscell",
+    "label": "قلب · عصب · عظم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 59.25,
+   "end": 60.81,
+   "line": "وسميت هذه الخلايا: الخلايا الجذعية المستحثة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الخلايا الجذعية المستحثة",
+    "label": "iPS",
+    "size": 90
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 60.81,
+   "end": 63.03,
+   "line": "وسميت هذه الخلايا: الخلايا الجذعية المستحثة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الخلايا الجذعية المستحثة",
+    "label": "iPS",
+    "size": 90,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 63.03,
+   "end": 65.82,
+   "line": "وبعد عام واحد فقط، نجح ياماناكا في فعل الشيء نفسه بخلايا جلد بشرية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2007",
+    "label": "الشيء نفسه بخلايا جلد بشرية",
+    "size": 200
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 65.82,
+   "end": 68.09,
+   "line": "وبعد عام واحد فقط، نجح ياماناكا في فعل الشيء نفسه بخلايا جلد بشرية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2007",
+    "label": "الشيء نفسه بخلايا جلد بشرية",
+    "size": 200,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 68.09,
+   "end": 71.06,
+   "line": "واليوم تستعمل هذه الخلايا في مختبرات كثيرة لدراسة الأمراض واختبار الأدوية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "icon": "brain",
+    "value": "أمراض · أدوية",
+    "label": "في مختبرات كثيرة",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 71.06,
+   "end": 73.87,
+   "line": "واليوم تستعمل هذه الخلايا في مختبرات كثيرة لدراسة الأمراض واختبار الأدوية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "icon": "brain",
+    "value": "أمراض · أدوية",
+    "label": "في مختبرات كثيرة",
+    "size": 130,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 73.87,
+   "end": 77.64,
+   "line": "وفي عام ألفين واثني عشر، نال ياماناكا جائزة نوبل في الطب، مع العالم البريطاني جون غوردون، الذي أثبت قبله بعقود أن الخلية البالغة تحمل كل ما يلزم لتبدأ من جديد.",
+   "scene": "insert news",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "news",
+    "head": "نوبل الطب 2012",
+    "who": "YAMANAKA"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 77.64,
+   "end": 81.1,
+   "line": "وفي عام ألفين واثني عشر، نال ياماناكا جائزة نوبل في الطب، مع العالم البريطاني جون غوردون، الذي أثبت قبله بعقود أن الخلية البالغة تحمل كل ما يلزم لتبدأ من جديد.",
+   "scene": "insert news",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "news",
+    "head": "نوبل الطب 2012",
+    "who": "YAMANAKA",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 81.1,
+   "end": 84.97,
+   "line": "وفي عام ألفين واثني عشر، نال ياماناكا جائزة نوبل في الطب، مع العالم البريطاني جون غوردون، الذي أثبت قبله بعقود أن الخلية البالغة تحمل كل ما يلزم لتبدأ من جديد.",
+   "scene": "insert news",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "news",
+    "head": "نوبل الطب 2012",
+    "who": "YAMANAKA",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 84.97,
+   "end": 89.42,
+   "line": "ففي عام ألف وتسعمئة واثنين وستين، أخذ غوردون نواة من خلية أمعاء شرغوف ضفدع، ووضعها في بويضة، فنما منها شرغوف جديد.",
+   "scene": "insert frog",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frog"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 89.42,
+   "end": 93.77,
+   "line": "ففي عام ألف وتسعمئة واثنين وستين، أخذ غوردون نواة من خلية أمعاء شرغوف ضفدع، ووضعها في بويضة، فنما منها شرغوف جديد.",
+   "scene": "insert frog",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frog",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 93.77,
+   "end": 96.96,
+   "line": "والغريب أن أحد معلميه في المدرسة كتب عنه يوما أن فكرة أن يصير عالما فكرة سخيفة تماما.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "GURDON",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "kid": true,
+      "s": 1.2
+     },
+     {
+      "c": "TEACHER",
+      "x": 0.75,
+      "pose": "explain",
+      "expr": "angry",
+      "f": -1,
+      "s": 1.45
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "«فكرة سخيفة»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 96.96,
+   "end": 100.05,
+   "line": "والغريب أن أحد معلميه في المدرسة كتب عنه يوما أن فكرة أن يصير عالما فكرة سخيفة تماما.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "GURDON",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "kid": true,
+      "s": 1.2
+     },
+     {
+      "c": "TEACHER",
+      "x": 0.75,
+      "pose": "explain",
+      "expr": "angry",
+      "f": -1,
+      "s": 1.45
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "«فكرة سخيفة»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 100.05,
+   "end": 102.93,
+   "line": "ثم نال نوبل بعد نصف قرن من تجربته.",
+   "scene": "face studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "GURDON",
+    "set": "studio",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 102.93,
+   "end": 106.2,
+   "line": "أي إن ساعة الخلية يمكن أن تدور إلى الوراء. وللخلية فعلا ساعة يمكن قياسها.",
+   "scene": "insert epiclock",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "epiclock"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 106.2,
+   "end": 109.33,
+   "line": "أي إن ساعة الخلية يمكن أن تدور إلى الوراء. وللخلية فعلا ساعة يمكن قياسها.",
+   "scene": "insert epiclock",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "epiclock",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 109.33,
+   "end": 113.02,
+   "line": "ففي عام ألفين وثلاثة عشر، نشر العالم ستيف هورفاث طريقة تقدر العمر البيولوجي للإنسان من علامات كيميائية صغيرة على حمضه النووي. وسميت الساعة فوق الجينية.",
+   "scene": "insert epiclock",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "epiclock",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 113.02,
+   "end": 117.08,
+   "line": "ففي عام ألفين وثلاثة عشر، نشر العالم ستيف هورفاث طريقة تقدر العمر البيولوجي للإنسان من علامات كيميائية صغيرة على حمضه النووي. وسميت الساعة فوق الجينية.",
+   "scene": "insert epiclock",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "epiclock",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 117.08,
+   "end": 120.61,
+   "line": "ففي عام ألفين وثلاثة عشر، نشر العالم ستيف هورفاث طريقة تقدر العمر البيولوجي للإنسان من علامات كيميائية صغيرة على حمضه النووي. وسميت الساعة فوق الجينية.",
+   "scene": "insert epiclock",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "epiclock",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 120.61,
+   "end": 123.96,
+   "line": "وقد يختلف هذا العمر عن عمرك في شهادة الميلاد: فقد يكون جسم شخص في الأربعين أكبر أو أصغر من عمره.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "40 ≠ 40",
+    "label": "عمر الجسم قد لا يساوي عمرك",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 123.96,
+   "end": 127.67,
+   "line": "وقد يختلف هذا العمر عن عمرك في شهادة الميلاد: فقد يكون جسم شخص في الأربعين أكبر أو أصغر من عمره.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "40 ≠ 40",
+    "label": "عمر الجسم قد لا يساوي عمرك",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 127.67,
+   "end": 131.1,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 131.1,
+   "end": 134.07,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 134.07,
+   "end": 135.81,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا تبدأ المشكلة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s046",
+   "start": 135.81,
+   "end": 139.88,
+   "line": "في اجتماع أولياء الأمور في مدرستك، يبتسم المعلم ويسأل: هل هذه أختك الكبرى؟ وتضحك أمك… وأنت لا تضحك.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "TEACHER",
+      "x": 0.25,
+      "pose": "talk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MOM",
+      "x": 0.55,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": -1,
+      "s": 1.35
+     },
+     {
+      "c": "YOU",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "«أختك الكبرى؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.8
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 139.88,
+   "end": 144.25,
+   "line": "في اجتماع أولياء الأمور في مدرستك، يبتسم المعلم ويسأل: هل هذه أختك الكبرى؟ وتضحك أمك… وأنت لا تضحك.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "TEACHER",
+      "x": 0.25,
+      "pose": "talk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MOM",
+      "x": 0.55,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": -1,
+      "s": 1.35
+     },
+     {
+      "c": "YOU",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«أختك الكبرى؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 144.25,
+   "end": 148.84,
+   "line": "وفي البيت، ينظر أبوك في المرآة إلى شعره الأبيض، ثم إلى زوجته الشابة، ويصمت طويلا. والجيران في العمارة يتهامسون كلما مرت.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "MOM",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 148.84,
+   "end": 153.53,
+   "line": "وفي البيت، ينظر أبوك في المرآة إلى شعره الأبيض، ثم إلى زوجته الشابة، ويصمت طويلا. والجيران في العمارة يتهامسون كلما مرت.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "MOM",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 153.53,
+   "end": 158.31,
+   "line": "وأنت تشعر أن أمك تبتعد عنكم جميعا… إلى زمن لا تعرفونه.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "sad",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 158.31,
+   "end": 163.0,
+   "line": "ثم تأتي المشكلة الثانية. في إحدى الليالي، تريها صورة حفل تخرجك من العام الماضي، فتنظر إليها طويلا، ثم تسأل: متى كان هذا؟",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.4,
+      "pose": "holdFront",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MOM",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "«متى كان هذا؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 1.5
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 163.0,
+   "end": 168.13,
+   "line": "ثم تأتي المشكلة الثانية. في إحدى الليالي، تريها صورة حفل تخرجك من العام الماضي، فتنظر إليها طويلا، ثم تسأل: متى كان هذا؟",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.4,
+      "pose": "holdFront",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MOM",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«متى كان هذا؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 168.13,
+   "end": 171.18,
+   "line": "جسدها يصغر… والسنوات الأخيرة تخرج من ذاكرتها واحدة بعد الأخرى.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "caps": [
+     "يوم وُلدت",
+     "أول يوم دراسي",
+     "حفل التخرج",
+     "؟"
+    ],
+    "label": "تخرج من ذاكرتها واحدة بعد الأخرى"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 171.18,
+   "end": 173.93,
+   "line": "جسدها يصغر… والسنوات الأخيرة تخرج من ذاكرتها واحدة بعد الأخرى.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "caps": [
+     "يوم وُلدت",
+     "أول يوم دراسي",
+     "حفل التخرج",
+     "؟"
+    ],
+    "label": "تخرج من ذاكرتها واحدة بعد الأخرى",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 173.93,
+   "end": 178.36,
+   "line": "ثم تأتي المشكلة الثالثة. بعد شهور، تصير أمك مراهقة تحب أغاني قديمة لا تعرفها أنت. ثم طفلة صغيرة.",
+   "scene": "insert agemeter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agemeter",
+    "from": 30,
+    "to": 12,
+    "sub": "مراهقة… ثم طفلة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 178.36,
+   "end": 182.77,
+   "line": "ثم تأتي المشكلة الثالثة. بعد شهور، تصير أمك مراهقة تحب أغاني قديمة لا تعرفها أنت. ثم طفلة صغيرة.",
+   "scene": "insert agemeter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agemeter",
+    "from": 30,
+    "to": 12,
+    "sub": "مراهقة… ثم طفلة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 182.77,
+   "end": 185.54,
+   "line": "وفي شارع مزدحم قرب محطة الرمل، تمد يدها الصغيرة إليك لتعبر معك الطريق.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.45,
+      "pose": "walk",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.58,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "محطة الرمل",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 185.54,
+   "end": 188.25,
+   "line": "وفي شارع مزدحم قرب محطة الرمل، تمد يدها الصغيرة إليك لتعبر معك الطريق.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.45,
+      "pose": "walk",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.58,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "محطة الرمل",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 188.25,
+   "end": 193.05,
+   "line": "اليد التي أمسكتك وأنت تتعلم المشي… صارت هي التي تحتاج يدك.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "sad",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 193.05,
+   "end": 194.94,
+   "line": "وفي الليل تقرأ لها القصص نفسها التي كانت تقرؤها لك قبل النوم.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "smile",
+      "f": -1,
+      "s": 0.95
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 194.94,
+   "end": 196.77,
+   "line": "وفي الليل تقرأ لها القصص نفسها التي كانت تقرؤها لك قبل النوم.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "smile",
+      "f": -1,
+      "s": 0.95
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 196.77,
+   "end": 200.18,
+   "line": "وحين يدخل أبوك الغرفة، تنظر إليه طفلتك الصغيرة بخوف… وتسألك: من هذا الرجل؟",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.25,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.35
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.68,
+      "pose": "stand",
+      "expr": "scared",
+      "f": -1,
+      "s": 0.95
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«من هذا الرجل؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 1.0
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 200.18,
+   "end": 203.83,
+   "line": "وحين يدخل أبوك الغرفة، تنظر إليه طفلتك الصغيرة بخوف… وتسألك: من هذا الرجل؟",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.25,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.35
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.68,
+      "pose": "stand",
+      "expr": "scared",
+      "f": -1,
+      "s": 0.95
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«من هذا الرجل؟»",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 203.83,
+   "end": 205.83,
+   "line": "وهذا ليس خيالا كله.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا ليس خيالًا كله",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s065",
+   "start": 205.83,
+   "end": 209.56,
+   "line": "ففي عام ألف وتسعمئة وستة، وصف الطبيب الألماني ألويس ألزهايمر حالة مريضة اسمها أوغوست ديتر، كانت تنسى وتتيه وهي في الخمسين من عمرها، فحمل المرض اسمه منذ ذلك اليوم.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "ALZHEIMER",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "AUGUSTE",
+      "x": 0.62,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "chair": true,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "ألويس ألزهايمر — 1906",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 209.56,
+   "end": 213.7,
+   "line": "ففي عام ألف وتسعمئة وستة، وصف الطبيب الألماني ألويس ألزهايمر حالة مريضة اسمها أوغوست ديتر، كانت تنسى وتتيه وهي في الخمسين من عمرها، فحمل المرض اسمه منذ ذلك اليوم.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "ALZHEIMER",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "AUGUSTE",
+      "x": 0.62,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "chair": true,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "ألويس ألزهايمر — 1906",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 213.7,
+   "end": 217.61,
+   "line": "ففي عام ألف وتسعمئة وستة، وصف الطبيب الألماني ألويس ألزهايمر حالة مريضة اسمها أوغوست ديتر، كانت تنسى وتتيه وهي في الخمسين من عمرها، فحمل المرض اسمه منذ ذلك اليوم.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "ALZHEIMER",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "AUGUSTE",
+      "x": 0.62,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "chair": true,
+      "s": 1.4
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "ألويس ألزهايمر — 1906",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 217.61,
+   "end": 222.11,
+   "line": "ففي ثمانينيات القرن الماضي، لاحظ الطبيب الأمريكي باري ريسبرغ أن مرضى الزهايمر يفقدون قدراتهم بترتيب يشبه عكس ترتيب اكتساب الطفل لها.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "REISBERG",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "بري ريسبرغ",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 222.11,
+   "end": 226.27,
+   "line": "ففي ثمانينيات القرن الماضي، لاحظ الطبيب الأمريكي باري ريسبرغ أن مرضى الزهايمر يفقدون قدراتهم بترتيب يشبه عكس ترتيب اكتساب الطفل لها.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "REISBERG",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "بري ريسبرغ",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 226.27,
+   "end": 230.08,
+   "line": "فأول ما يضيع هو المهام المعقدة، مثل تدبير المال والتخطيط، وهي آخر ما يتعلمه الإنسان. ثم اختيار الثياب المناسبة لليوم. ثم لبس الثياب وحده.",
+   "scene": "insert retro",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "retro"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 230.08,
+   "end": 234.4,
+   "line": "فأول ما يضيع هو المهام المعقدة، مثل تدبير المال والتخطيط، وهي آخر ما يتعلمه الإنسان. ثم اختيار الثياب المناسبة لليوم. ثم لبس الثياب وحده.",
+   "scene": "insert retro",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "retro",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 234.4,
+   "end": 238.41,
+   "line": "فأول ما يضيع هو المهام المعقدة، مثل تدبير المال والتخطيط، وهي آخر ما يتعلمه الإنسان. ثم اختيار الثياب المناسبة لليوم. ثم لبس الثياب وحده.",
+   "scene": "insert retro",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "retro",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 238.41,
+   "end": 240.9,
+   "line": "ثم الكلام. ثم المشي… وهو من أول ما يتعلمه الطفل.",
+   "scene": "insert retro",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "retro",
+    "back": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 240.9,
+   "end": 242.95,
+   "line": "ثم الكلام. ثم المشي… وهو من أول ما يتعلمه الطفل.",
+   "scene": "insert retro",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "retro",
+    "back": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 242.95,
+   "end": 247.86,
+   "line": "وسمى ريسبرغ هذه الظاهرة: الارتداد التطوري. وهو تشابه تقريبي لا تطابق كامل، لكنه ساعد الأسر والأطباء على فهم ما يحدث ورعاية المريض.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الارتداد التطوري",
+    "label": "تشابه تقريبي… لا تطابق",
+    "size": 120
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 247.86,
+   "end": 252.95,
+   "line": "وسمى ريسبرغ هذه الظاهرة: الارتداد التطوري. وهو تشابه تقريبي لا تطابق كامل، لكنه ساعد الأسر والأطباء على فهم ما يحدث ورعاية المريض.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الارتداد التطوري",
+    "label": "تشابه تقريبي… لا تطابق",
+    "size": 120,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 252.95,
+   "end": 257.6,
+   "line": "وكثير من الأبناء يصفون هذه التجربة بكلمة واحدة: انقلبت الأدوار. فالابن يصير هو من يطعم، ويلبس، ويمسك اليد.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.42,
+      "pose": "holdFront",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "OLDMAN",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": -1,
+      "chair": true,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "انقلبت الأدوار",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 257.6,
+   "end": 262.29,
+   "line": "وكثير من الأبناء يصفون هذه التجربة بكلمة واحدة: انقلبت الأدوار. فالابن يصير هو من يطعم، ويلبس، ويمسك اليد.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.42,
+      "pose": "holdFront",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "OLDMAN",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": -1,
+      "chair": true,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "انقلبت الأدوار",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 262.29,
+   "end": 266.08,
+   "line": "وبحسب منظمة الصحة العالمية، كان في العالم عام ألفين وواحد وعشرين نحو سبعة وخمسين مليون مصاب بالخرف،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "57 مليون",
+    "label": "مصاب بالخرف في العالم (2021)",
+    "size": 180,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 266.08,
+   "end": 269.57,
+   "line": "وبحسب منظمة الصحة العالمية، كان في العالم عام ألفين وواحد وعشرين نحو سبعة وخمسين مليون مصاب بالخرف،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "57 مليون",
+    "label": "مصاب بالخرف في العالم (2021)",
+    "size": 180,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 269.57,
+   "end": 272.24,
+   "line": "وتظهر نحو عشرة ملايين حالة جديدة كل عام، والزهايمر أكثر أسبابه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "≈ 10 ملايين",
+    "label": "حالة جديدة كل عام",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 272.24,
+   "end": 274.73,
+   "line": "وتظهر نحو عشرة ملايين حالة جديدة كل عام، والزهايمر أكثر أسبابه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "≈ 10 ملايين",
+    "label": "حالة جديدة كل عام",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 274.73,
+   "end": 278.29,
+   "line": "أي إن ملايين الأبناء يعيشون قصتنا بطريقة ما، كل يوم.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "sad",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 278.29,
+   "end": 283.51,
+   "line": "والآن إلى المفاجأة. ماذا يحدث لو أرجعنا الزمن أكثر من اللازم؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "المفاجأة: ماذا لو رجعنا أكثر من اللازم؟",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s085",
+   "start": 283.51,
+   "end": 288.2,
+   "line": "في عام ألفين وثلاثة عشر، جرب فريق من المركز الوطني لأبحاث السرطان في مدريد تشغيل جينات ياماناكا الأربعة داخل أجسام فئران حية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مدريد 2013",
+    "label": "الجينات الأربعة داخل فئران حية",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 288.2,
+   "end": 292.41,
+   "line": "في عام ألفين وثلاثة عشر، جرب فريق من المركز الوطني لأبحاث السرطان في مدريد تشغيل جينات ياماناكا الأربعة داخل أجسام فئران حية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "مدريد 2013",
+    "label": "الجينات الأربعة داخل فئران حية",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 292.41,
+   "end": 295.15,
+   "line": "وفعلا، رجعت خلايا كثيرة إلى الوراء.",
+   "scene": "insert ipscell",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ipscell",
+    "label": "رجعت الخلايا…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 295.15,
+   "end": 299.32,
+   "line": "لكن بعد أسابيع، ظهرت في أعضاء مختلفة أورام غريبة تسمى الأورام المسخية: كتل فيها أنسجة مختلطة لا تعرف ما هي.",
+   "scene": "insert teratoma",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "teratoma"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 299.32,
+   "end": 303.85,
+   "line": "لكن بعد أسابيع، ظهرت في أعضاء مختلفة أورام غريبة تسمى الأورام المسخية: كتل فيها أنسجة مختلطة لا تعرف ما هي.",
+   "scene": "insert teratoma",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "teratoma",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 303.85,
+   "end": 306.97,
+   "line": "فالخلية رجعت إلى الوراء… حتى نسيت من هي.",
+   "scene": "insert teratoma",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "teratoma",
+    "label": "رجعت… حتى نسيت من هي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 306.97,
+   "end": 312.12,
+   "line": "بل وجد الباحثون في بعضها صفات أقرب إلى خلايا الجنين الأولى مما تصل إليه الخلايا في أطباق المختبر. أي إن الرجوع داخل الجسم كان أقوى… وأخطر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "أقوى… وأخطر",
+    "label": "الرجوع داخل الجسم",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 312.12,
+   "end": 317.45,
+   "line": "بل وجد الباحثون في بعضها صفات أقرب إلى خلايا الجنين الأولى مما تصل إليه الخلايا في أطباق المختبر. أي إن الرجوع داخل الجسم كان أقوى… وأخطر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "أقوى… وأخطر",
+    "label": "الرجوع داخل الجسم",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 317.45,
+   "end": 321.91,
+   "line": "فالمشكلة ليست أن نرجع إلى الوراء… بل أن نعرف متى نتوقف.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "المشكلة: أن نعرف متى نتوقف",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s094",
+   "start": 321.91,
+   "end": 326.74,
+   "line": "وهنا جاءت فكرة أذكى. في عام ألفين وستة عشر، شغل فريق في معهد سالك الأمريكي بقيادة العالم الإسباني خوان كارلوس إيزبيسوا بلمونتي، الجينات نفسها في دورات قصيرة متقطعة، عند فئران تصاب بشيخوخة مبكرة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BELMONTE",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "معهد سالك — 2016",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 326.74,
+   "end": 331.68,
+   "line": "وهنا جاءت فكرة أذكى. في عام ألفين وستة عشر، شغل فريق في معهد سالك الأمريكي بقيادة العالم الإسباني خوان كارلوس إيزبيسوا بلمونتي، الجينات نفسها في دورات قصيرة متقطعة، عند فئران تصاب بشيخوخة مبكرة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BELMONTE",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "معهد سالك — 2016",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 331.68,
+   "end": 336.19,
+   "line": "وهنا جاءت فكرة أذكى. في عام ألفين وستة عشر، شغل فريق في معهد سالك الأمريكي بقيادة العالم الإسباني خوان كارلوس إيزبيسوا بلمونتي، الجينات نفسها في دورات قصيرة متقطعة، عند فئران تصاب بشيخوخة مبكرة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BELMONTE",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "معهد سالك — 2016",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 336.19,
+   "end": 339.74,
+   "line": "أرجعوا الخلايا قليلا فقط، ثم أوقفوا. فتحسنت عندها علامات كثيرة للشيخوخة في أعضائها.",
+   "scene": "insert pulses",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "pulses"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 339.74,
+   "end": 343.41,
+   "line": "أرجعوا الخلايا قليلا فقط، ثم أوقفوا. فتحسنت عندها علامات كثيرة للشيخوخة في أعضائها.",
+   "scene": "insert pulses",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "pulses",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 343.41,
+   "end": 346.66,
+   "line": "وبحسب المعهد، عاشت هذه الفئران أطول بنحو ثلاثين في المئة، ولم يظهر عندها السرطان.",
+   "scene": "insert pulses",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "pulses",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 346.66,
+   "end": 349.67,
+   "line": "وبحسب المعهد، عاشت هذه الفئران أطول بنحو ثلاثين في المئة، ولم يظهر عندها السرطان.",
+   "scene": "insert pulses",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "pulses",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 349.67,
+   "end": 353.92,
+   "line": "وفي عام ألفين وعشرين، استعمل فريق ديفيد سنكلير في جامعة هارفارد ثلاثة فقط من هذه الجينات، وتركوا الرابع لأنه يرتبط بالسرطان.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "SINCLAIR",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "ديفيد سنكلير — هارفارد",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 353.92,
+   "end": 358.37,
+   "line": "وفي عام ألفين وعشرين، استعمل فريق ديفيد سنكلير في جامعة هارفارد ثلاثة فقط من هذه الجينات، وتركوا الرابع لأنه يرتبط بالسرطان.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "SINCLAIR",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "ديفيد سنكلير — هارفارد",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 358.37,
+   "end": 361.44,
+   "line": "فأعادوا البصر إلى فئران مسنة، وإلى فئران مصابة بمرض يشبه الماء الأزرق في العين.",
+   "scene": "insert mouseeye",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "mouseeye"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 361.44,
+   "end": 365.03,
+   "line": "فأعادوا البصر إلى فئران مسنة، وإلى فئران مصابة بمرض يشبه الماء الأزرق في العين.",
+   "scene": "insert mouseeye",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "mouseeye",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 365.03,
+   "end": 367.72,
+   "line": "وحذر الباحثون أنفسهم من أن النتائج تحتاج إلى تكرار قبل أي تجربة على البشر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "تحتاج تكرارًا",
+    "label": "قبل أي تجربة على البشر",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 367.72,
+   "end": 370.51,
+   "line": "وحذر الباحثون أنفسهم من أن النتائج تحتاج إلى تكرار قبل أي تجربة على البشر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "تحتاج تكرارًا",
+    "label": "قبل أي تجربة على البشر",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 370.51,
+   "end": 374.5,
+   "line": "ويقترح سنكلير أن الشيخوخة تشبه خدوشا على قرص مدمج: المعلومات الأصلية ما زالت موجودة، لكن الخلية لم تعد تقرؤها جيدا. وهي فكرة ما زال العلماء يختبرونها ويختلفون حولها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قرص مخدوش",
+    "label": "المعلومات موجودة… لكنها لا تُقرأ (فكرة مقترحة)",
+    "size": 140
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 374.5,
+   "end": 378.58,
+   "line": "ويقترح سنكلير أن الشيخوخة تشبه خدوشا على قرص مدمج: المعلومات الأصلية ما زالت موجودة، لكن الخلية لم تعد تقرؤها جيدا. وهي فكرة ما زال العلماء يختبرونها ويختلفون حولها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قرص مخدوش",
+    "label": "المعلومات موجودة… لكنها لا تُقرأ (فكرة مقترحة)",
+    "size": 140,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 378.58,
+   "end": 383.29,
+   "line": "ويقترح سنكلير أن الشيخوخة تشبه خدوشا على قرص مدمج: المعلومات الأصلية ما زالت موجودة، لكن الخلية لم تعد تقرؤها جيدا. وهي فكرة ما زال العلماء يختبرونها ويختلفون حولها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قرص مخدوش",
+    "label": "المعلومات موجودة… لكنها لا تُقرأ (فكرة مقترحة)",
+    "size": 140,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 383.29,
+   "end": 389.8,
+   "line": "وفي البحر كائن يفعل هذا وحده: قنديل البحر الذي يسميه العلماء الخالد. حين يصاب أو يجوع، يستطيع أن يرجع إلى مرحلة مبكرة من حياته، ثم يكبر من جديد. وقد وصف باحثون في إيطاليا هذه القدرة العجيبة في تسعينيات القرن الماضي، فصار هذا القنديل الصغير نجما في أبحاث الشيخوخة.",
+   "scene": "insert jelly",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "jelly"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 389.8,
+   "end": 396.34,
+   "line": "وفي البحر كائن يفعل هذا وحده: قنديل البحر الذي يسميه العلماء الخالد. حين يصاب أو يجوع، يستطيع أن يرجع إلى مرحلة مبكرة من حياته، ثم يكبر من جديد. وقد وصف باحثون في إيطاليا هذه القدرة العجيبة في تسعينيات القرن الماضي، فصار هذا القنديل الصغير نجما في أبحاث الشيخوخة.",
+   "scene": "insert jelly",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "jelly",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 396.34,
+   "end": 402.79,
+   "line": "وفي البحر كائن يفعل هذا وحده: قنديل البحر الذي يسميه العلماء الخالد. حين يصاب أو يجوع، يستطيع أن يرجع إلى مرحلة مبكرة من حياته، ثم يكبر من جديد. وقد وصف باحثون في إيطاليا هذه القدرة العجيبة في تسعينيات القرن الماضي، فصار هذا القنديل الصغير نجما في أبحاث الشيخوخة.",
+   "scene": "insert jelly",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "jelly",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 402.79,
+   "end": 405.08,
+   "line": "لكنه كائن بلا دماغ… لا يحمل ذكريات يخاف أن يفقدها.",
+   "scene": "insert jelly",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "jelly",
+    "label": "بلا دماغ… بلا ذكريات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 405.08,
+   "end": 407.55,
+   "line": "لكنه كائن بلا دماغ… لا يحمل ذكريات يخاف أن يفقدها.",
+   "scene": "insert jelly",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "jelly",
+    "label": "بلا دماغ… بلا ذكريات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 407.55,
+   "end": 416.77,
+   "line": "أما الثمن غير المتوقع، فهو هذا بالضبط. الجسد قد يرجع إلى الوراء… لكن الرجوع الكامل يعني أن يمحو الإنسان ما صنعته السنوات فيه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الثمن: الرجوع الكامل يمحو ما صنعته السنون",
+    "set": "archive",
+    "coral": true,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s116",
+   "start": 416.77,
+   "end": 419.16,
+   "line": "وأمك ليست وجها شابا فقط… إنها كل يوم عاشته معك.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "label": "أمك = كل يوم عاشته معك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 419.16,
+   "end": 421.13,
+   "line": "وأمك ليست وجها شابا فقط… إنها كل يوم عاشته معك.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "label": "أمك = كل يوم عاشته معك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 421.13,
+   "end": 423.23,
+   "line": "والآن… إلى ما وعدتك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s119",
+   "start": 423.23,
+   "end": 427.8,
+   "line": "هل يمكن إرجاع العمر فعلا؟ الجواب: جزئيا، في الخلايا والفئران، نعم. أما في البشر، فلم يثبت ذلك بعد.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "جزئيًا: خلايا وفئران ✓",
+    "label": "البشر: لم يثبت بعد",
+    "size": 110
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 427.8,
+   "end": 432.45,
+   "line": "هل يمكن إرجاع العمر فعلا؟ الجواب: جزئيا، في الخلايا والفئران، نعم. أما في البشر، فلم يثبت ذلك بعد.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "جزئيًا: خلايا وفئران ✓",
+    "label": "البشر: لم يثبت بعد",
+    "size": 110,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 432.45,
+   "end": 434.42,
+   "line": "والثمن أن الرجوع أكثر من اللازم يجعل الخلية تنسى من هي.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "رجوع زائد = نسيان الهوية",
+    "label": "",
+    "size": 110,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 434.42,
+   "end": 436.21,
+   "line": "والثمن أن الرجوع أكثر من اللازم يجعل الخلية تنسى من هي.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "رجوع زائد = نسيان الهوية",
+    "label": "",
+    "size": 110,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 436.21,
+   "end": 439.46,
+   "line": "فالعلم اليوم لا يحاول أن يرجعنا أطفالا، بل أن يصلح ما أفسده العمر… دون أن ننسى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "إصلاح… لا إرجاع",
+    "label": "دون أن ننسى",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 439.46,
+   "end": 442.61,
+   "line": "فالعلم اليوم لا يحاول أن يرجعنا أطفالا، بل أن يصلح ما أفسده العمر… دون أن ننسى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "إصلاح… لا إرجاع",
+    "label": "دون أن ننسى",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 442.61,
+   "end": 447.16,
+   "line": "وقد انطلقت في عام ألفين واثنين وعشرين شركة اسمها ألتوس لابس، بتمويل يقدر بثلاثة مليارات دولار، لتدرس هذا النوع من إعادة برمجة الخلايا. فالسباق بدأ… لكنه ما زال في أوله.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "3 مليارات $",
+    "label": "ألتوس لابس 2022 — السباق في أوله",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 447.16,
+   "end": 451.36,
+   "line": "وقد انطلقت في عام ألفين واثنين وعشرين شركة اسمها ألتوس لابس، بتمويل يقدر بثلاثة مليارات دولار، لتدرس هذا النوع من إعادة برمجة الخلايا. فالسباق بدأ… لكنه ما زال في أوله.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "3 مليارات $",
+    "label": "ألتوس لابس 2022 — السباق في أوله",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 451.36,
+   "end": 455.61,
+   "line": "وقد انطلقت في عام ألفين واثنين وعشرين شركة اسمها ألتوس لابس، بتمويل يقدر بثلاثة مليارات دولار، لتدرس هذا النوع من إعادة برمجة الخلايا. فالسباق بدأ… لكنه ما زال في أوله.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "3 مليارات $",
+    "label": "ألتوس لابس 2022 — السباق في أوله",
+    "size": 150,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 455.61,
+   "end": 457.68,
+   "line": "وفي آخر قصتنا، تجلس مع أمك الصغيرة على كورنيش الإسكندرية،",
+   "scene": "stage seacafe",
+   "set": "seacafe",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "seacafe",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.58,
+      "pose": "sit",
+      "expr": "smile",
+      "f": -1,
+      "s": 0.95
+     }
+    ],
+    "so": {
+     "mood": "dusk"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "كورنيش الإسكندرية",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 457.68,
+   "end": 459.99,
+   "line": "وفي آخر قصتنا، تجلس مع أمك الصغيرة على كورنيش الإسكندرية،",
+   "scene": "stage seacafe",
+   "set": "seacafe",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "seacafe",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "MOMKID",
+      "x": 0.58,
+      "pose": "sit",
+      "expr": "smile",
+      "f": -1,
+      "s": 0.95
+     }
+    ],
+    "so": {
+     "mood": "dusk"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "كورنيش الإسكندرية",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 459.99,
+   "end": 464.82,
+   "line": "وتفتح ألبوما صنعته لها: صورتها يوم ولدت، وصورتكما في أول يوم دراسي، وصورة حفل تخرجك. وتقرأ لها كل مساء صفحة واحدة.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 464.82,
+   "end": 470.07,
+   "line": "وتفتح ألبوما صنعته لها: صورتها يوم ولدت، وصورتكما في أول يوم دراسي، وصورة حفل تخرجك. وتقرأ لها كل مساء صفحة واحدة.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 470.07,
+   "end": 473.02,
+   "line": "وفي الصفحة الأخيرة كتبت بخط كبير: أنا ابنك… وهذا لن يتغير مهما تغير عمرك.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "caps": [
+     "يوم وُلدت",
+     "أول يوم دراسي",
+     "حفل التخرج",
+     "أنا ابنكِ"
+    ],
+    "label": "«أنا ابنكِ… وهذا لن يتغير»",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 473.02,
+   "end": 475.997,
+   "line": "وفي الصفحة الأخيرة كتبت بخط كبير: أنا ابنك… وهذا لن يتغير مهما تغير عمرك.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "caps": [
+     "يوم وُلدت",
+     "أول يوم دراسي",
+     "حفل التخرج",
+     "أنا ابنكِ"
+    ],
+    "label": "«أنا ابنكِ… وهذا لن يتغير»",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 475.997,
+   "end": 485.53,
+   "line": "فإن نسيت يوما… ستتذكر أنت عنها. وتفهم أخيرا أن العمر الذي يهمك ليس عمر جسدها… بل عمر الذكريات التي بينكما.",
+   "scene": "face seacafe",
+   "set": "seacafe",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "seacafe",
+    "expr": "smile",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 485.53,
+   "end": 489.16,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع أمك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع أمك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 489.16,
+   "end": 493.39,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع أمك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع أمك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 493.39,
+   "end": 499.99,
+   "line": "وفي الحلقة القادمة: ماذا لو كنت آخر طفل على وجه الأرض… والعالم كله يراقبك؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو كنت آخر طفل على وجه الأرض… والعالم كله يراقبك؟",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s138",
+   "start": 499.99,
+   "end": 509.764,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تصغر أمك… حتى لو نسيت كل يوم شيئا منك؟ أخبرنا في التعليقات.",
+   "scene": "endscreen ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "endscreen",
+    "q": "لو خُيّرت: تصغر أمك… حتى لو نسيت كل يوم شيئًا منك؟",
+    "cast": [
+     "MOM",
+     "YOU",
+     "YAMANAKA",
+     "SINCLAIR",
+     "DAD",
+     "MOMKID"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 27.91,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 27.91,
+   "end": 134.07,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 134.07,
+   "end": 203.83,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 203.83,
+   "end": 278.29,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 278.29,
+   "end": 407.55,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 407.55,
+   "end": 421.13,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 421.13,
+   "end": 509.764,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
