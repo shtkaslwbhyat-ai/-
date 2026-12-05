@@ -18,7 +18,7 @@ for k, sid in sorted(used.items()):
     body = src[m.start(): m.end() + (nxt.start() if nxt else len(src))]
     for t in re.finditer(r"text\(g,([^;]{0,160}?)E\.H \* (0\.\d+)\s*[,)]", body):
         y = float(t.group(2))
-        if y < 0.15 or 0.82 < y < 0.97:
+        if y < 0.15 or 0.76 < y < 0.97:
             bad += 1; why = "cropped by camera push" if y < 0.15 else "collides with captions"
             print(f"⚠ {k} (first used {sid}): text at y={y} — {why}")
 print("OK: labels in safe area" if not bad else f"{bad} label(s) to check")
