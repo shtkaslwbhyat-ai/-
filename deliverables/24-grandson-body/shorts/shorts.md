@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-the-key.mp4 | DUR01 |
-| 02-wife-grandma.mp4 | DUR02 |
-| 03-lost-in-mall.mp4 | DUR03 |
-| 04-bridey-murphy.mp4 | DUR04 |
+| 01-the-key.mp4 | 0:40 |
+| 02-wife-grandma.mp4 | 0:30 |
+| 03-lost-in-mall.mp4 | 0:28 |
+| 04-bridey-murphy.mp4 | 0:37 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
