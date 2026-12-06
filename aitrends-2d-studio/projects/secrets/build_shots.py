@@ -37,9 +37,9 @@ REP = lambda: L("تمثيل", x=0.93, y=0.08, size=34, cream=True, at=0.1)
 def sc(set_, chars, labels=None, **kw): return st(set_, chars, labels=[REP()] + (labels or []), **kw)
 
 IN = dict(z0=1.12, z1=1.22, x0=0, x1=-20)
-b("فوق راس صديقك المقرب", dict(tpl="title", lines=["ماذا لو قدرت تعرف أخطر سر…", "عند كل شخص… حتى أهلك؟"]), bars="scope", cap=False, sfx=[SFX("riser", 0, -12)])
-b("انها اخطر سر عنده", ins("secretbar", ppl=[["ADAM", True]], expr="smile"), sfx=[SFX("shimmer", 0.3, -10)])
-b("ماذا لو قدرت تعرف اخطر", bl("ماذا لو قدرت تعرف أخطر سر عند كل شخص… حتى أهلك؟", "archive", size=54), cap=False, sfx=[SFX("stinger", 0.1, -10)])
+b("صديقك ساكت", dict(tpl="title", lines=["ماذا لو قدرت تسمع أكبر سر…", "عند كل شخص… دون أن يتكلم؟"]), bars="scope", cap=False, sfx=[SFX("riser", 0, -12)])
+b("لكنك تسمع اكبر سر", ins("secretbar", ppl=[["ADAM", True]], expr="smile"), sfx=[SFX("shimmer", 0.3, -10)])
+b("ماذا لو قدرت تسمع اكبر", bl("ماذا لو قدرت تسمع أكبر سر عند كل شخص… دون أن يتكلم؟", "archive", size=54), cap=False, sfx=[SFX("stinger", 0.1, -10)])
 b("وفي اخر الحلقه ستعرف", st("seacafe", [C("YOU", 0.5, "sit", "thinking", 1, s=1.5)], so=dict(mood="day"), cam=IN, labels=[L("في آخر الحلقة: هل تصنع الأسرار الثقة… أم تقتلها؟", y=0.2, box=True, at=0.2)]))
 b("انت في مقهي بجبل عمان", ins("secretbar", ppl=[["MOM", True], ["ADAM", True], ["DAD", True], ["SALMA", True], ["OLDMAN", True]], label="مقهى في جبل عمّان"))
 b("تعرف من يكذب", fc("YOU", "seacafe", "surprised", side=0.0))
@@ -124,7 +124,7 @@ b("لكنك تتركه يحكي", st("city", [C("YOU", 0.42, "sit", "smile", 1, 
 b("بل انه اختار ان يحكيه", da(value="اختار أن يحكيه لك", label="", size=130))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع صديق تثق به"), sfx=[SFX("pop", 0.3, -10)])
 b("وفي الحلقه القادمه", bl("ماذا لو انولدت من جديد في جسد حفيدك… بكل ذكرياتك؟", "archive", str2="الحلقة القادمة", at2=0.8, size=52), cap=False, sfx=[SFX("riser", 0, -12)])
-b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: تعرف أخطر سر عند كل من تحب… حتى لو تغيّرت نظرتك إليهم؟", cast=["YOU", "ADAM", "DAD", "MOM", "SLEPIAN", "LENGSFELD"]), in_=FADE, cap=False)
+b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: تسمع أكبر سر عند كل من تحب… حتى لو تغيّرت نظرتك إليهم؟", cast=["YOU", "ADAM", "DAD", "MOM", "SLEPIAN", "LENGSFELD"]), in_=FADE, cap=False)
 
 
 # ---- resolve anchors -> contiguous shots ----
@@ -194,7 +194,7 @@ music.append({"start": cur[2], "end": DUR, "mood": cur[0], "intensity": cur[1]})
 for k, m in enumerate(music):
     if m["mood"] == "wonder":
         t_end = m["end"]; m["end"] = round(m["start"] + 8, 3); music.insert(k + 1, {"start": m["end"], "end": t_end, "mood": "playful", "intensity": 0.45}); break
-story = {"title": "ماذا لو قدرت تعرف أخطر سر عند كل شخص… حتى أهلك؟", "duration": DUR, "shots": shots, "music": music, "sfx": []}
+story = {"title": "ماذا لو قدرت تسمع أكبر سر عند كل شخص… دون أن يتكلم؟", "duration": DUR, "shots": shots, "music": music, "sfx": []}
 json.dump(story, open(f"{PROJ}/story/shots.json", "w"), ensure_ascii=False, indent=1)
 d = [s["end"] - s["start"] for s in shots]; d.sort()
 print(len(shots), "shots; median", round(d[len(d) // 2], 2), "min", round(d[0], 2), "max", round(d[-1], 2))
