@@ -1,0 +1,5719 @@
+{
+ "title": "ماذا لو انولدت من جديد في جسد حفيدك… بكل ذكرياتك؟",
+ "duration": 524.759,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.665,
+   "line": "ماذا لو انولدت من جديد في جسد حفيدك…",
+   "scene": "insert reborn",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "reborn",
+    "ttl": {
+     "lines": [
+      "ماذا لو انولدت من جديد في جسد حفيدك…",
+      "بكل ذكرياتك؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.665,
+   "end": 5.33,
+   "line": "ماذا لو انولدت من جديد في جسد حفيدك…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو انولدت من جديد في جسد حفيدك…",
+      "بكل ذكرياتك؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 5.33,
+   "end": 8.61,
+   "line": "بكل ذكرياتك؟ وفي آخر الحلقة ستعرف:",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو انولدت من جديد في جسد حفيدك… بكل ذكرياتك؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 8.61,
+   "end": 10.62,
+   "line": "هل ذكرياتك ملك لك… أم يعيد غيرك كتابتها؟",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": 1,
+      "s": 0.9
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "في آخر الحلقة: هل ذكرياتك ملك لك؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 10.62,
+   "end": 12.55,
+   "line": "هل ذكرياتك ملك لك… أم يعيد غيرك كتابتها؟",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": 1,
+      "s": 0.9
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "في آخر الحلقة: هل ذكرياتك ملك لك؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 12.55,
+   "end": 14.75,
+   "line": "بالأمس كنت جدا في الثامنة والسبعين،",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "GRANDPA",
+      0.3,
+      "smile",
+      1.3
+     ]
+    ],
+    "label": "سيدي بوسعيد — تونس"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 14.75,
+   "end": 16.36,
+   "line": "تنام في بيتك بسيدي بوسعيد في تونس.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "GRANDPA",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "78 عامًا",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 16.36,
+   "end": 17.97,
+   "line": "تنام في بيتك بسيدي بوسعيد في تونس.",
+   "scene": "face",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "bedroom",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 17.97,
+   "end": 19.93,
+   "line": "واليوم تتذكر كل شيء…",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 19.93,
+   "end": 22.19,
+   "line": "وأنت لا تستطيع أن ترفع رأسك.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.45,
+      "pose": "holdFront",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.58,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 22.19,
+   "end": 26.27,
+   "line": "هذا خيال. لكن أطفالا حقيقيين قالوا كلاما يشبهه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن أطفالًا حقيقيين قالوا كلامًا يشبهه",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 26.27,
+   "end": 28.325,
+   "line": "في عام ألف وتسعمئة وسبعة وخمسين، صار الطبيب النفسي إيان ستيفنسون رئيسا لقسم الطب النفسي في جامعة فرجينيا الأمريكية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "STEVENSON",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "إيان ستيفنسون — جامعة فرجينيا 1957",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 28.325,
+   "end": 30.38,
+   "line": "في عام ألف وتسعمئة وسبعة وخمسين، صار الطبيب النفسي إيان ستيفنسون رئيسا لقسم الطب النفسي في جامعة فرجينيا الأمريكية.",
+   "scene": "face",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "studio",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 30.38,
+   "end": 34.55,
+   "line": "في عام ألف وتسعمئة وسبعة وخمسين، صار الطبيب النفسي إيان ستيفنسون رئيسا لقسم الطب النفسي في جامعة فرجينيا الأمريكية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "STEVENSON",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "إيان ستيفنسون — جامعة فرجينيا 1957",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 34.55,
+   "end": 38.04,
+   "line": "وبعد سنوات، بدأ يجمع قصص أطفال من بلدان كثيرة، يقولون إنهم يتذكرون حياة سابقة.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "STEVENSON",
+    "pose": "explain",
+    "expr": "thinking",
+    "n": 40,
+    "cards": [
+     "الهند",
+     "لبنان",
+     "سريلانكا",
+     "أمريكا"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 38.04,
+   "end": 41.25,
+   "line": "وبعد سنوات، بدأ يجمع قصص أطفال من بلدان كثيرة، يقولون إنهم يتذكرون حياة سابقة.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "STEVENSON",
+    "pose": "explain",
+    "expr": "thinking",
+    "n": 40,
+    "cards": [
+     "الهند",
+     "لبنان",
+     "سريلانكا",
+     "أمريكا"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 41.25,
+   "end": 44.72,
+   "line": "ونشر عن هذه الحالات سلسلة من أربعة مجلدات، بدأت عام ألف وتسعمئة وخمسة وسبعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "4 مجلدات",
+    "label": "بدأت عام 1975",
+    "size": 180
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 44.72,
+   "end": 48.03,
+   "line": "ونشر عن هذه الحالات سلسلة من أربعة مجلدات، بدأت عام ألف وتسعمئة وخمسة وسبعين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "4 مجلدات",
+    "label": "بدأت عام 1975",
+    "size": 180,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 48.03,
+   "end": 52.08,
+   "line": "ولاحظ الباحثون في قسمه نمطا غريبا. فالأطفال يبدؤون الكلام عن تلك الحياة في الثانية أو الثالثة من عمرهم…",
+   "scene": "insert agebar",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agebar"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 52.08,
+   "end": 55.57,
+   "line": "ولاحظ الباحثون في قسمه نمطا غريبا. فالأطفال يبدؤون الكلام عن تلك الحياة في الثانية أو الثالثة من عمرهم…",
+   "scene": "insert agebar",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agebar",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 55.57,
+   "end": 57.88,
+   "line": "ثم تخفت هذه الذكريات غالبا حول السابعة، حين يدخلون المدرسة.",
+   "scene": "insert agebar",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agebar",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 57.88,
+   "end": 60.27,
+   "line": "ثم تخفت هذه الذكريات غالبا حول السابعة، حين يدخلون المدرسة.",
+   "scene": "insert agebar",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "agebar",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 60.27,
+   "end": 63.83,
+   "line": "لكن المنتقدين يقولون إن هذه القصص ليست دليلا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ليست دليلًا",
+    "label": "قصص تناقلتها العائلات سنين",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 63.83,
+   "end": 66.56,
+   "line": "فكثير منها جمع بعد أن تناقلته العائلات سنين، وفي بيئات تؤمن بالتقمص أصلا.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "تناقلتها العائلات",
+     "سنين قبل التوثيق",
+     "بيئات تؤمن بالتقمص"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 66.56,
+   "end": 69.69,
+   "line": "فكثير منها جمع بعد أن تناقلته العائلات سنين، وفي بيئات تؤمن بالتقمص أصلا.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "تناقلتها العائلات",
+     "سنين قبل التوثيق",
+     "بيئات تؤمن بالتقمص"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 69.69,
+   "end": 72.02,
+   "line": "ولم يثبت العلم حتى اليوم أن إنسانا تذكر حياة سابقة حقا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لا إثبات علمي",
+    "label": "حتى اليوم",
+    "size": 160,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 72.02,
+   "end": 74.23,
+   "line": "ولم يثبت العلم حتى اليوم أن إنسانا تذكر حياة سابقة حقا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لا إثبات علمي",
+    "label": "حتى اليوم",
+    "size": 160,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 74.23,
+   "end": 76.5,
+   "line": "والغريب أن أغلبنا لا يتذكر شيئا تقريبا من سنواته الثلاث الأولى.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "السنوات الثلاث الأولى؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 76.5,
+   "end": 78.87,
+   "line": "والغريب أن أغلبنا لا يتذكر شيئا تقريبا من سنواته الثلاث الأولى.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "السنوات الثلاث الأولى؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 78.87,
+   "end": 82.37,
+   "line": "ويسمي العلماء هذا: فقدان ذاكرة الطفولة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "فقدان ذاكرة الطفولة",
+    "label": "",
+    "size": 120
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 82.37,
+   "end": 85.03,
+   "line": "لكنك في قصتنا تتذكر كل شيء.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 85.03,
+   "end": 88.52,
+   "line": "وفي الثالثة من عمرك، تشد ابنك من يده إلى الحديقة، وتشير إلى البلاطة الثالثة. فيحفر تحتها ضاحكا…",
+   "scene": "insert keydig",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "keydig"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 88.52,
+   "end": 92.73,
+   "line": "وفي الثالثة من عمرك، تشد ابنك من يده إلى الحديقة، وتشير إلى البلاطة الثالثة. فيحفر تحتها ضاحكا…",
+   "scene": "insert keydig",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "keydig",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 92.73,
+   "end": 94.68,
+   "line": "فيجد مفتاح الصندوق القديم الذي خبأته قبل أربعين عاما.",
+   "scene": "insert keydig",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "keydig",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 94.68,
+   "end": 96.75,
+   "line": "فيجد مفتاح الصندوق القديم الذي خبأته قبل أربعين عاما.",
+   "scene": "insert keydig",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "keydig",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 96.75,
+   "end": 99.85,
+   "line": "وتعرف أسماء جيران رحلوا قبل أن تولد.",
+   "scene": "insert album",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "album",
+    "caps": [
+     "الجار حمّادي",
+     "الحاجّة زينب",
+     "الحلاق علي",
+     "بائع الياسمين"
+    ],
+    "label": "جيران رحلوا قبل أن تولد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 99.85,
+   "end": 101.9,
+   "line": "وتكمل لجدتك أغنية قديمة، كنت تغنيها لها يوم عرسكما.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.4,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "♪ أغنية العرس ♪",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.4
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 101.9,
+   "end": 104.39,
+   "line": "وتكمل لجدتك أغنية قديمة، كنت تغنيها لها يوم عرسكما.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.4,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "♪ أغنية العرس ♪",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 104.39,
+   "end": 107.05,
+   "line": "فتصمت، وتنظر إليك طويلا.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "GRANNY",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 107.05,
+   "end": 108.88,
+   "line": "وصارت العائلة كلها تجتمع حولك، تسألك عن الماضي.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.25,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "MOM",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.55,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     },
+     {
+      "c": "GRANNY",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 108.88,
+   "end": 110.93,
+   "line": "وصارت العائلة كلها تجتمع حولك، تسألك عن الماضي.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.25,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "MOM",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.55,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     },
+     {
+      "c": "GRANNY",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 110.93,
+   "end": 114.8,
+   "line": "وحين يختلف أعمامك على حدود أرض قديمة قرب قرطاج، تقول لهم أين تقف الشجرة التي كانت علامة الحد.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.3,
+      "pose": "talk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "ADAM",
+      "x": 0.55,
+      "pose": "talk",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.75,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "أرض قرب قرطاج",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 114.8,
+   "end": 118.31,
+   "line": "وحين يختلف أعمامك على حدود أرض قديمة قرب قرطاج، تقول لهم أين تقف الشجرة التي كانت علامة الحد.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.3,
+      "pose": "talk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "ADAM",
+      "x": 0.55,
+      "pose": "talk",
+      "expr": "worried",
+      "f": -1,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.75,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "أرض قرب قرطاج",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 118.31,
+   "end": 120.0,
+   "line": "فيذهبون… فيجدون جذعها اليابس في المكان نفسه.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "walk",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.55,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    },
+    "labels": [
+     {
+      "s": "جذع الشجرة… في المكان نفسه",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.8
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 120.0,
+   "end": 122.03,
+   "line": "فيذهبون… فيجدون جذعها اليابس في المكان نفسه.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "walk",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.55,
+      "pose": "walk",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "جذع الشجرة… في المكان نفسه",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 122.03,
+   "end": 125.52,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 125.52,
+   "end": 128.41,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 128.41,
+   "end": 130.19,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا تبدأ المشكلة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 130.19,
+   "end": 133.09,
+   "line": "ابنك صار أباك. يأمرك أن تنام مبكرا،",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "talk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "sad",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "ابنك… صار أباك",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 133.09,
+   "end": 135.59,
+   "line": "ويعاقبك حين تكسر كوبا…",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 135.59,
+   "end": 139.11,
+   "line": "وأنت تتذكر يوم علمته ركوب الدراجة على كورنيش المرسى.",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "GRANDPA",
+      0.55,
+      "smile",
+      1.3
+     ],
+     [
+      "YOUKID",
+      0.7,
+      "smile",
+      1.0
+     ]
+    ],
+    "label": "كورنيش المرسى — قبل 40 عامًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 139.11,
+   "end": 141.7,
+   "line": "تريد أن تنصحه في عمله، فيضحك ويقول: أنت طفل في الخامسة.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    },
+    "labels": [
+     {
+      "s": "«أنت طفل في الخامسة»",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.8
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 141.7,
+   "end": 144.19,
+   "line": "تريد أن تنصحه في عمله، فيضحك ويقول: أنت طفل في الخامسة.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.4,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.5
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«أنت طفل في الخامسة»",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 144.19,
+   "end": 147.46,
+   "line": "وحين يزوركم صديقك العجوز، الذي لعبت معه الشطرنج خمسين عاما، تركض إليه وتناديه باسمه.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "OLDMAN",
+      "x": 0.35,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "walk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "50 عامًا من الشطرنج",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 147.46,
+   "end": 150.91,
+   "line": "وحين يزوركم صديقك العجوز، الذي لعبت معه الشطرنج خمسين عاما، تركض إليه وتناديه باسمه.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "OLDMAN",
+      "x": 0.35,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "walk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "50 عامًا من الشطرنج",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 150.91,
+   "end": 153.41,
+   "line": "فيضحك الجميع من هذا الطفل الجريء…",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "OLDMAN",
+      "x": 0.3,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "DAD",
+      "x": 0.5,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.68,
+      "pose": "stand",
+      "expr": "sad",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 153.41,
+   "end": 155.69,
+   "line": "ولا أحد يفهم لماذا تبكي.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 155.69,
+   "end": 157.81,
+   "line": "ثم تأتي المشكلة الثانية.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم تأتي المشكلة الثانية",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s059",
+   "start": 157.81,
+   "end": 160.16,
+   "line": "زوجتك صارت جدتك. تمسح على رأسك كما تمسح على رأس أي حفيد،",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.42,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.58,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "زوجتك… صارت جدتك",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 160.16,
+   "end": 162.45,
+   "line": "زوجتك صارت جدتك. تمسح على رأسك كما تمسح على رأس أي حفيد،",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.42,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.58,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "زوجتك… صارت جدتك",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 162.45,
+   "end": 165.41,
+   "line": "وأنت تريد أن تقول لها: ما زلت هنا.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "thinking",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 165.41,
+   "end": 167.78,
+   "line": "وفي يوم تتجرأ، فتناديها باسم الدلع الذي لم يعرفه أحد غيركما.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.42,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.58,
+      "pose": "talk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "اسم الدلع…",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.6
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 167.78,
+   "end": 170.23,
+   "line": "وفي يوم تتجرأ، فتناديها باسم الدلع الذي لم يعرفه أحد غيركما.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.42,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.58,
+      "pose": "talk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "اسم الدلع…",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 170.23,
+   "end": 173.75,
+   "line": "فتشحب، وتسألك بصوت خائف: من علمك هذا؟",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "GRANNY",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 173.75,
+   "end": 175.66,
+   "line": "فتسكت، لأنك لا تريد أن تخيفها مرة أخرى.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "sad",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    },
+    "labels": [
+     {
+      "s": "«من علّمك هذا؟»",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 175.66,
+   "end": 177.75,
+   "line": "فتسكت، لأنك لا تريد أن تخيفها مرة أخرى.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "stand",
+      "expr": "sad",
+      "f": -1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«من علّمك هذا؟»",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 177.75,
+   "end": 181.25,
+   "line": "وفي ليلة، تبكي أمام صورتك القديمة على الجدار…",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.45,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "chair": true,
+      "s": 1.4
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "صورتك القديمة",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 181.25,
+   "end": 183.38,
+   "line": "وأنت تجلس بجانبها، بقدمين صغيرتين لا تصلان إلى الأرض.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "chair": true,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "chair": true,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 183.38,
+   "end": 185.45,
+   "line": "وأنت تجلس بجانبها، بقدمين صغيرتين لا تصلان إلى الأرض.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "GRANNY",
+      "x": 0.42,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "chair": true,
+      "s": 1.4
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "chair": true,
+      "s": 1.0
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 185.45,
+   "end": 188.59,
+   "line": "ثم تأتي المشكلة الثالثة، وهي أخطرها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم تأتي المشكلة الثالثة… وهي أخطرها",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s071",
+   "start": 188.59,
+   "end": 190.98,
+   "line": "في السابعة تدخل المدرسة، فتبدأ ذكرياتك القديمة تتشوش.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "7 سنوات",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 190.98,
+   "end": 193.31,
+   "line": "في السابعة تدخل المدرسة، فتبدأ ذكرياتك القديمة تتشوش.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "7 سنوات",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 193.31,
+   "end": 196.5,
+   "line": "والعائلة تحكي عن جدك كل يوم: قصصا تعرفها، وقصصا لا تعرفها. وبعد شهور…",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.3,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.35
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "thinking",
+      "f": -1,
+      "chair": true,
+      "s": 1.0
+     },
+     {
+      "c": "GRANNY",
+      "x": 0.7,
+      "pose": "sit",
+      "expr": "smile",
+      "f": -1,
+      "chair": true,
+      "s": 1.35
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    },
+    "labels": [
+     {
+      "s": "«جدك كان…»",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 196.5,
+   "end": 199.33,
+   "line": "والعائلة تحكي عن جدك كل يوم: قصصا تعرفها، وقصصا لا تعرفها. وبعد شهور…",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "DAD",
+      "x": 0.3,
+      "pose": "sit",
+      "expr": "smile",
+      "f": 1,
+      "chair": true,
+      "s": 1.35
+     },
+     {
+      "c": "YOUKID",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "thinking",
+      "f": -1,
+      "chair": true,
+      "s": 1.0
+     },
+     {
+      "c": "GRANNY",
+      "x": 0.7,
+      "pose": "sit",
+      "expr": "smile",
+      "f": -1,
+      "chair": true,
+      "s": 1.35
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "«جدك كان…»",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 199.33,
+   "end": 201.62,
+   "line": "لا تعود تعرف أيها ذكرياتك أنت، وأيها سمعتها منهم.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "YOUKID",
+    "pose": "think",
+    "expr": "thinking",
+    "n": 40,
+    "cards": [
+     "ذكرياتي؟",
+     "حكاياتهم؟",
+     "ذكرياتي؟",
+     "حكاياتهم؟"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 201.62,
+   "end": 203.83,
+   "line": "لا تعود تعرف أيها ذكرياتك أنت، وأيها سمعتها منهم.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "YOUKID",
+    "pose": "think",
+    "expr": "thinking",
+    "n": 40,
+    "cards": [
+     "ذكرياتي؟",
+     "حكاياتهم؟",
+     "ذكرياتي؟",
+     "حكاياتهم؟"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 203.83,
+   "end": 207.12,
+   "line": "فتبدأ تكتب ما تتذكره في دفتر صغير تخبئه تحت سريرك. وبعد عام تفتحه…",
+   "scene": "insert notebook",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "notebook",
+    "head": "ذكرياتي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 207.12,
+   "end": 209.85,
+   "line": "فتبدأ تكتب ما تتذكره في دفتر صغير تخبئه تحت سريرك. وبعد عام تفتحه…",
+   "scene": "insert notebook",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "notebook",
+    "head": "ذكرياتي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 209.85,
+   "end": 214.87,
+   "line": "فتجد فيه قصة كتبتها بيدك، تتذكرها اليوم بطريقة أخرى تماما.",
+   "scene": "face bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "bedroom",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 214.87,
+   "end": 218.13,
+   "line": "وهذا ما درسته عالمة النفس الأمريكية إليزابيث لوفتس.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "LOFTUS",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "إليزابيث لوفتس",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 218.13,
+   "end": 221.26,
+   "line": "في عام ألف وتسعمئة وخمسة وتسعين، نشرت مع زميلتها جاكلين بيكرل تجربة شهيرة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1995",
+    "label": "لوفتس وبيكرل",
+    "size": 200
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 221.26,
+   "end": 224.39,
+   "line": "في عام ألف وتسعمئة وخمسة وتسعين، نشرت مع زميلتها جاكلين بيكرل تجربة شهيرة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1995",
+    "label": "لوفتس وبيكرل",
+    "size": 200,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 224.39,
+   "end": 228.84,
+   "line": "أعطت المشاركين قصصا من طفولتهم جمعتها من أقاربهم، وأضافت بينها قصة لم تحدث قط: أنهم تاهوا في مركز تجاري وهم صغار.",
+   "scene": "insert fourstories",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fourstories"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 228.84,
+   "end": 233.25,
+   "line": "أعطت المشاركين قصصا من طفولتهم جمعتها من أقاربهم، وأضافت بينها قصة لم تحدث قط: أنهم تاهوا في مركز تجاري وهم صغار.",
+   "scene": "insert fourstories",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fourstories",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 233.25,
+   "end": 235.7,
+   "line": "فقال نحو ربعهم إنهم يتذكرون ذلك، وأضاف بعضهم تفاصيل لم يذكرها أحد.",
+   "scene": "insert fourstories",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fourstories",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 235.7,
+   "end": 238.77,
+   "line": "فقال نحو ربعهم إنهم يتذكرون ذلك، وأضاف بعضهم تفاصيل لم يذكرها أحد.",
+   "scene": "insert fourstories",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fourstories",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 238.77,
+   "end": 241.12,
+   "line": "لكن الدراسة كانت صغيرة: أربعة وعشرين مشاركا فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "24 مشاركًا فقط",
+    "label": "",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 241.12,
+   "end": 242.87,
+   "line": "لكن الدراسة كانت صغيرة: أربعة وعشرين مشاركا فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "24 مشاركًا فقط",
+    "label": "",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 242.87,
+   "end": 247.68,
+   "line": "وفي عام ألفين وثلاثة وعشرين، كررها فريق في أيرلندا على مئة وثلاثة وعشرين شخصا، فوجدوا ذكرى زائفة عند نحو خمسة وثلاثين في المئة.",
+   "scene": "insert bars2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bars2",
+    "bars": [
+     [
+      "1995 (24)",
+      25,
+      "#ffd27a"
+     ],
+     [
+      "2023 أيرلندا (123)",
+      35,
+      "#ff8a6a"
+     ]
+    ],
+    "label": "ذكرى زائفة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 247.68,
+   "end": 252.35,
+   "line": "وفي عام ألفين وثلاثة وعشرين، كررها فريق في أيرلندا على مئة وثلاثة وعشرين شخصا، فوجدوا ذكرى زائفة عند نحو خمسة وثلاثين في المئة.",
+   "scene": "insert bars2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bars2",
+    "bars": [
+     [
+      "1995 (24)",
+      25,
+      "#ffd27a"
+     ],
+     [
+      "2023 أيرلندا (123)",
+      35,
+      "#ff8a6a"
+     ]
+    ],
+    "label": "ذكرى زائفة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 252.35,
+   "end": 256.54,
+   "line": "وما زال العلماء يختلفون: كم من هذه ذكريات كاملة حقا، وكم منها مجرد تخمين؟ بل ذهبت دراسة أخرى أبعد.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ذكرى كاملة؟",
+    "label": "أم مجرد تخمين؟",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 256.54,
+   "end": 260.81,
+   "line": "وما زال العلماء يختلفون: كم من هذه ذكريات كاملة حقا، وكم منها مجرد تخمين؟ بل ذهبت دراسة أخرى أبعد.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ذكرى كاملة؟",
+    "label": "أم مجرد تخمين؟",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 260.81,
+   "end": 263.1,
+   "line": "ففي عام ألفين وخمسة عشر، نشرت عالمة النفس جوليا شو وزميلها ستيفن بورتر",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "SHAW",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "جوليا شو وستيفن بورتر — 2015",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 263.1,
+   "end": 265.61,
+   "line": "ففي عام ألفين وخمسة عشر، نشرت عالمة النفس جوليا شو وزميلها ستيفن بورتر",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "SHAW",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "جوليا شو وستيفن بورتر — 2015",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 265.61,
+   "end": 269.62,
+   "line": "دراسة قالت إن سبعين في المئة من المشاركين صاروا يتذكرون جريمة لم يرتكبوها قط في مراهقتهم، بعد ثلاث مقابلات فقط.",
+   "scene": "insert bars2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bars2",
+    "bars": [
+     [
+      "2015",
+      70,
+      "#ff6a6a"
+     ]
+    ],
+    "label": "«تذكّروا» جريمة لم يرتكبوها"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 269.62,
+   "end": 273.67,
+   "line": "دراسة قالت إن سبعين في المئة من المشاركين صاروا يتذكرون جريمة لم يرتكبوها قط في مراهقتهم، بعد ثلاث مقابلات فقط.",
+   "scene": "insert bars2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bars2",
+    "bars": [
+     [
+      "2015",
+      70,
+      "#ff6a6a"
+     ]
+    ],
+    "label": "«تذكّروا» جريمة لم يرتكبوها",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 273.67,
+   "end": 277.54,
+   "line": "لكن فريقا آخر أعاد تحليل بياناتها عام ألفين وثمانية عشر بمعايير أشد، فنزلت النسبة إلى نحو ثلاثين في المئة.",
+   "scene": "insert bars2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bars2",
+    "bars": [
+     [
+      "2015",
+      70,
+      "#ff6a6a"
+     ],
+     [
+      "إعادة التحليل 2018",
+      30,
+      "#ffd27a"
+     ]
+    ],
+    "label": "معايير أشد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 277.54,
+   "end": 281.67,
+   "line": "لكن فريقا آخر أعاد تحليل بياناتها عام ألفين وثمانية عشر بمعايير أشد، فنزلت النسبة إلى نحو ثلاثين في المئة.",
+   "scene": "insert bars2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bars2",
+    "bars": [
+     [
+      "2015",
+      70,
+      "#ff6a6a"
+     ],
+     [
+      "إعادة التحليل 2018",
+      30,
+      "#ffd27a"
+     ]
+    ],
+    "label": "معايير أشد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 281.67,
+   "end": 284.67,
+   "line": "وحتى هذا الرقم… ليس صغيرا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "30%",
+    "label": "ليس صغيرًا",
+    "size": 220,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 284.67,
+   "end": 289.64,
+   "line": "وقبل ذلك بعقود، في عام ألف وتسعمئة واثنين وخمسين، نوم رجل أمريكي اسمه موري برنشتاين امرأة اسمها فرجينيا تاي تنويما مغناطيسيا.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "BERNSTEIN",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.55
+     },
+     {
+      "c": "VIRGINIA",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": -1,
+      "chair": true,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "التنويم المغناطيسي — 1952",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 289.64,
+   "end": 294.51,
+   "line": "وقبل ذلك بعقود، في عام ألف وتسعمئة واثنين وخمسين، نوم رجل أمريكي اسمه موري برنشتاين امرأة اسمها فرجينيا تاي تنويما مغناطيسيا.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "BERNSTEIN",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.55
+     },
+     {
+      "c": "VIRGINIA",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "neutral",
+      "f": -1,
+      "chair": true,
+      "s": 1.5
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "التنويم المغناطيسي — 1952",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 294.51,
+   "end": 297.48,
+   "line": "فتكلمت عن حياة سابقة: امرأة أيرلندية اسمها برايدي ميرفي، عاشت في القرن التاسع عشر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "برايدي ميرفي",
+    "label": "أيرلندا — القرن التاسع عشر",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 297.48,
+   "end": 300.97,
+   "line": "فتكلمت عن حياة سابقة: امرأة أيرلندية اسمها برايدي ميرفي، عاشت في القرن التاسع عشر.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "برايدي ميرفي",
+    "label": "أيرلندا — القرن التاسع عشر",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 300.97,
+   "end": 304.25,
+   "line": "وصارت القصة كتابا مشهورا جدا في أمريكا.",
+   "scene": "face studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "VIRGINIA",
+    "set": "studio",
+    "expr": "smile",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 304.25,
+   "end": 308.48,
+   "line": "لكن صحفيين بحثوا في طفولتها، فوجدوا أنها عاشت وهي صغيرة في شيكاغو، قرب امرأة أيرلندية اسمها برايدي ميرفي كوركل.",
+   "scene": "insert chicago",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "chicago"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 308.48,
+   "end": 312.91,
+   "line": "لكن صحفيين بحثوا في طفولتها، فوجدوا أنها عاشت وهي صغيرة في شيكاغو، قرب امرأة أيرلندية اسمها برايدي ميرفي كوركل.",
+   "scene": "insert chicago",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "chicago",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 312.91,
+   "end": 315.62,
+   "line": "ويرى كثير من الباحثين أن ذكريات طفولتها المنسية عادت إليها في صورة حياة أخرى،",
+   "scene": "insert chicago",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "chicago",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "ذكريات طفولة منسية؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 315.62,
+   "end": 318.33,
+   "line": "ويرى كثير من الباحثين أن ذكريات طفولتها المنسية عادت إليها في صورة حياة أخرى،",
+   "scene": "insert chicago",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "chicago",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "ذكريات طفولة منسية؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 318.33,
+   "end": 321.32,
+   "line": "ويسمون هذا: الذاكرة الخفية. وإن كان بعضهم يرى أن بعض هذا النقد مبالغ فيه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الذاكرة الخفية",
+    "label": "وبعضهم يرى النقد مبالغًا فيه",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 321.32,
+   "end": 324.47,
+   "line": "ويسمون هذا: الذاكرة الخفية. وإن كان بعضهم يرى أن بعض هذا النقد مبالغ فيه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الذاكرة الخفية",
+    "label": "وبعضهم يرى النقد مبالغًا فيه",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 324.47,
+   "end": 326.23,
+   "line": "والآن إلى المفاجأة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "المفاجأة: ماذا لو كانت ذاكرتك كاملة؟",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s112",
+   "start": 326.23,
+   "end": 332.19,
+   "line": "ربما تقول: المشكلة أن ذاكرتي ضعيفة، ولو كانت كاملة لما تغير منها شيء.",
+   "scene": "face classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "classroom",
+    "expr": "thinking",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 332.19,
+   "end": 335.66,
+   "line": "في عام ألفين وستة، وصف فريق من جامعة كاليفورنيا في إرفاين، بينهم جيمس ماكغو، امرأة اسمها جيل برايس.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "MCGAUGH",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.55
+     },
+     {
+      "c": "PRICE",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.55
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "جامعة كاليفورنيا إرفاين — 2006",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 335.66,
+   "end": 339.41,
+   "line": "في عام ألفين وستة، وصف فريق من جامعة كاليفورنيا في إرفاين، بينهم جيمس ماكغو، امرأة اسمها جيل برايس.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "MCGAUGH",
+      "x": 0.38,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.55
+     },
+     {
+      "c": "PRICE",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.55
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "جامعة كاليفورنيا إرفاين — 2006",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 339.41,
+   "end": 342.12,
+   "line": "تعطيها تاريخا من حياتها، فتخبرك أي يوم كان، وماذا فعلت فيه.",
+   "scene": "insert diary",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "diary"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 342.12,
+   "end": 344.69,
+   "line": "تعطيها تاريخا من حياتها، فتخبرك أي يوم كان، وماذا فعلت فيه.",
+   "scene": "insert diary",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "diary",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 344.69,
+   "end": 348.24,
+   "line": "وكانت قد راسلت ماكغو أول مرة عام ألفين، لا لتصير مشهورة، بل لتطلب مساعدة على احتمال ذاكرتها.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "PRICE",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "chair": true,
+      "s": 1.5
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "طلبًا للمساعدة — 2000",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 348.24,
+   "end": 351.63,
+   "line": "وكانت قد راسلت ماكغو أول مرة عام ألفين، لا لتصير مشهورة، بل لتطلب مساعدة على احتمال ذاكرتها.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "PRICE",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "chair": true,
+      "s": 1.5
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "طلبًا للمساعدة — 2000",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 351.63,
+   "end": 353.36,
+   "line": "وكانت تكتب مذكرات، فتحقق العلماء من ذكرياتها.",
+   "scene": "insert diary",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "diary",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 353.36,
+   "end": 355.59,
+   "line": "وكانت تكتب مذكرات، فتحقق العلماء من ذكرياتها.",
+   "scene": "insert diary",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "diary",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 355.59,
+   "end": 358.38,
+   "line": "ووصفت ذاكرتها بأنها لا تتوقف، ولا تستطيع التحكم فيها، وأنها متعبة جدا.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "PRICE",
+    "pose": "stand",
+    "expr": "sad",
+    "n": 40,
+    "cards": [
+     "لا تتوقف",
+     "لا تتحكم بها",
+     "متعبة جدًا"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 358.38,
+   "end": 361.51,
+   "line": "ووصفت ذاكرتها بأنها لا تتوقف، ولا تستطيع التحكم فيها، وأنها متعبة جدا.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "PRICE",
+    "pose": "stand",
+    "expr": "sad",
+    "n": 40,
+    "cards": [
+     "لا تتوقف",
+     "لا تتحكم بها",
+     "متعبة جدًا"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 361.51,
+   "end": 363.4,
+   "line": "وسميت حالتها: الذاكرة الذاتية الفائقة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الذاكرة الذاتية الفائقة",
+    "label": "",
+    "size": 110
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 363.4,
+   "end": 366.17,
+   "line": "وسميت حالتها: الذاكرة الذاتية الفائقة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الذاكرة الذاتية الفائقة",
+    "label": "",
+    "size": 110,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 366.17,
+   "end": 369.78,
+   "line": "لكن في عام ألفين وثلاثة عشر، اختبر فريق، بينهم إليزابيث لوفتس نفسها، عشرين شخصا لهم هذه الذاكرة الفائقة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "LOFTUS",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "2013 — 20 صاحب ذاكرة فائقة",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 369.78,
+   "end": 373.71,
+   "line": "لكن في عام ألفين وثلاثة عشر، اختبر فريق، بينهم إليزابيث لوفتس نفسها، عشرين شخصا لهم هذه الذاكرة الفائقة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "LOFTUS",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "2013 — 20 صاحب ذاكرة فائقة",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 373.71,
+   "end": 376.84,
+   "line": "فوجدوا أنهم يقعون في الذكريات الزائفة مثل غيرهم تقريبا، بل أكثر في إحدى التجارب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "ذكريات زائفة",
+    "label": "مثل غيرهم تقريبًا… بل أكثر في إحدى التجارب",
+    "size": 140,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 376.84,
+   "end": 379.85,
+   "line": "فوجدوا أنهم يقعون في الذكريات الزائفة مثل غيرهم تقريبا، بل أكثر في إحدى التجارب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ذكريات زائفة",
+    "label": "مثل غيرهم تقريبًا… بل أكثر في إحدى التجارب",
+    "size": 140,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 379.85,
+   "end": 384.13,
+   "line": "حتى أقوى ذاكرة عرفها العلم… يمكن أن تكتب من جديد.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "حتى أقوى ذاكرة… يمكن أن تُكتب من جديد",
+    "set": "archive",
+    "coral": true,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s130",
+   "start": 384.13,
+   "end": 389.08,
+   "line": "وهناك سبب لذلك. في عام ألفين، نشر الباحث كريم نادر وزملاؤه في جامعة نيويورك تجربة على فئران تعلمت أن تخاف من صوت معين.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "NADER",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "كريم نادر — جامعة نيويورك 2000",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 389.08,
+   "end": 393.55,
+   "line": "وهناك سبب لذلك. في عام ألفين، نشر الباحث كريم نادر وزملاؤه في جامعة نيويورك تجربة على فئران تعلمت أن تخاف من صوت معين.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "NADER",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "كريم نادر — جامعة نيويورك 2000",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 393.55,
+   "end": 396.44,
+   "line": "وحين ذكروها بالصوت، أعطوها مادة تمنع بناء البروتينات في جزء من الدماغ اسمه اللوزة.",
+   "scene": "insert amygdala",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "amygdala",
+    "cap": "اللوزة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 396.44,
+   "end": 399.57,
+   "line": "وحين ذكروها بالصوت، أعطوها مادة تمنع بناء البروتينات في جزء من الدماغ اسمه اللوزة.",
+   "scene": "insert amygdala",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "amygdala",
+    "cap": "اللوزة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 399.57,
+   "end": 401.29,
+   "line": "فضعف الخوف القديم.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "خوف أضعف",
+    "label": "بعد التذكير + المادة",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 401.29,
+   "end": 404.87,
+   "line": "أما الفئران التي لم تذكر بالصوت، فبقي خوفها كما هو.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "خوف كما هو",
+    "label": "دون تذكير",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 404.87,
+   "end": 407.46,
+   "line": "فالذكرى حين نستدعيها تصير لينة من جديد، ثم تحفظ مرة أخرى.",
+   "scene": "insert clay",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "clay"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 407.46,
+   "end": 410.05,
+   "line": "فالذكرى حين نستدعيها تصير لينة من جديد، ثم تحفظ مرة أخرى.",
+   "scene": "insert clay",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "clay",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 410.05,
+   "end": 412.16,
+   "line": "وكل مرة تتذكر فيها… قد تغير فيها شيئا.",
+   "scene": "insert clay",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "clay",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 412.16,
+   "end": 414.11,
+   "line": "وكل مرة تتذكر فيها… قد تغير فيها شيئا.",
+   "scene": "insert clay",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "clay",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 414.11,
+   "end": 420.6,
+   "line": "أما الثمن غير المتوقع لقدرتك، فهو هذا: كلما حاولت أن تحفظ حياتك القديمة بأن تتذكرها…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الثمن: كلما تذكرت حياتك القديمة… أعدت كتابتها",
+    "set": "archive",
+    "coral": true,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s141",
+   "start": 420.6,
+   "end": 422.91,
+   "line": "أعدت كتابتها قليلا.",
+   "scene": "insert clay",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "clay",
+    "steps": [
+     "حياتك القديمة",
+     "تتذكرها… فتلين",
+     "تعود… مختلفة قليلًا"
+    ],
+    "label": "كل تذكّر = إعادة كتابة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 422.91,
+   "end": 426.42,
+   "line": "وكلما حكت عائلتك عن جدك، صار جدك في ذاكرتك أقرب إلى حكاياتهم… وأبعد عنك أنت.",
+   "scene": "insert reborn",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "reborn",
+    "a": "جدك الحقيقي",
+    "b": "جدك في حكاياتهم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 426.42,
+   "end": 429.81,
+   "line": "وكلما حكت عائلتك عن جدك، صار جدك في ذاكرتك أقرب إلى حكاياتهم… وأبعد عنك أنت.",
+   "scene": "insert reborn",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "reborn",
+    "a": "جدك الحقيقي",
+    "b": "جدك في حكاياتهم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 429.81,
+   "end": 431.65,
+   "line": "والآن إلى ما وعدتك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s145",
+   "start": 431.65,
+   "end": 433.26,
+   "line": "هل ذكرياتك ملك لك؟ الجواب: ليس تماما.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ليس تمامًا",
+    "label": "",
+    "size": 200
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 433.26,
+   "end": 435.37,
+   "line": "هل ذكرياتك ملك لك؟ الجواب: ليس تماما.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ليس تمامًا",
+    "label": "",
+    "size": 200,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 435.37,
+   "end": 439.88,
+   "line": "فالذاكرة ليست تسجيلا نعيد تشغيله، بل قصة يعيد الدماغ بناءها كل مرة، من بقايا ما حدث، ومما سمعناه، ومما نتمناه.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "ما حدث",
+     "ما سمعناه",
+     "ما نتمناه"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 439.88,
+   "end": 444.47,
+   "line": "فالذاكرة ليست تسجيلا نعيد تشغيله، بل قصة يعيد الدماغ بناءها كل مرة، من بقايا ما حدث، ومما سمعناه، ومما نتمناه.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "ما حدث",
+     "ما سمعناه",
+     "ما نتمناه"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 444.47,
+   "end": 447.04,
+   "line": "ولهذا يقول العلماء إن ثقتك الكبيرة في ذكرى لا تعني أنها صحيحة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الثقة ≠ الصحة",
+    "label": "",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 447.04,
+   "end": 449.23,
+   "line": "ولهذا يقول العلماء إن ثقتك الكبيرة في ذكرى لا تعني أنها صحيحة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الثقة ≠ الصحة",
+    "label": "",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 449.23,
+   "end": 451.83,
+   "line": "لكن هذا ليس خبرا حزينا كله.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 451.83,
+   "end": 455.2,
+   "line": "فالذاكرة التي تتغير، هي نفسها التي تسمح لنا أن نتعلم، وأن نشفى من ألم قديم، وأن نبدأ من جديد.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "YOUKID",
+    "pose": "stand",
+    "expr": "smile",
+    "n": 40,
+    "cards": [
+     "نتعلم",
+     "نُشفى",
+     "نبدأ من جديد"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 455.2,
+   "end": 459.07,
+   "line": "فالذاكرة التي تتغير، هي نفسها التي تسمح لنا أن نتعلم، وأن نشفى من ألم قديم، وأن نبدأ من جديد.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": true,
+    "heroC": "YOUKID",
+    "pose": "stand",
+    "expr": "smile",
+    "n": 40,
+    "cards": [
+     "نتعلم",
+     "نُشفى",
+     "نبدأ من جديد"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 459.07,
+   "end": 463.3,
+   "line": "وفي عام ألفين وثمانية عشر، جرب فريق الطبيب النفسي الكندي ألان برونيه هذه الفكرة على ستين مريضا يعانون من صدمات قديمة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BRUNET",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "آلان برونيه — كندا 2018",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 463.3,
+   "end": 467.23,
+   "line": "وفي عام ألفين وثمانية عشر، جرب فريق الطبيب النفسي الكندي ألان برونيه هذه الفكرة على ستين مريضا يعانون من صدمات قديمة.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BRUNET",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "آلان برونيه — كندا 2018",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 467.23,
+   "end": 471.06,
+   "line": "فكانوا يتذكرون الصدمة بعد دواء يهدئ القلب، فتحسنت أعراض كثير منهم أكثر ممن أخذوا دواء وهميا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "60 مريضًا",
+    "label": "تحسّن أكبر من الدواء الوهمي",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 471.06,
+   "end": 474.41,
+   "line": "فكانوا يتذكرون الصدمة بعد دواء يهدئ القلب، فتحسنت أعراض كثير منهم أكثر ممن أخذوا دواء وهميا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "60 مريضًا",
+    "label": "تحسّن أكبر من الدواء الوهمي",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 474.41,
+   "end": 476.6,
+   "line": "لكن تجارب أخرى لم تجد النتيجة نفسها، فما زال الأمر قيد البحث.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قيد البحث",
+    "label": "تجارب أخرى لم تكرر النتيجة",
+    "size": 160,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 476.6,
+   "end": 479.17,
+   "line": "لكن تجارب أخرى لم تجد النتيجة نفسها، فما زال الأمر قيد البحث.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "قيد البحث",
+    "label": "تجارب أخرى لم تكرر النتيجة",
+    "size": 160,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 479.17,
+   "end": 482.4,
+   "line": "وفي آخر قصتنا، تجلس مع جدتك على درج سيدي بوسعيد الأبيض والأزرق، والبحر أمامكما.",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "GRANNY",
+      0.32,
+      "smile",
+      1.2
+     ],
+     [
+      "YOUKID",
+      0.44,
+      "smile",
+      1.0
+     ]
+    ],
+    "sit": true,
+    "label": "درج سيدي بوسعيد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 482.4,
+   "end": 485.43,
+   "line": "وفي آخر قصتنا، تجلس مع جدتك على درج سيدي بوسعيد الأبيض والأزرق، والبحر أمامكما.",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "GRANNY",
+      0.32,
+      "smile",
+      1.2
+     ],
+     [
+      "YOUKID",
+      0.44,
+      "smile",
+      1.0
+     ]
+    ],
+    "sit": true,
+    "label": "درج سيدي بوسعيد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 485.43,
+   "end": 487.19,
+   "line": "لا تقول لها من أنت.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUKID",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 487.19,
+   "end": 488.71,
+   "line": "تغني لها الأغنية القديمة فقط…",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "GRANNY",
+      0.32,
+      "smile",
+      1.2
+     ],
+     [
+      "YOUKID",
+      0.44,
+      "smile",
+      1.0
+     ]
+    ],
+    "sit": true,
+    "label": "♪ … ♪",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 488.71,
+   "end": 491.59,
+   "line": "فتبتسم، وتكملها معك.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "GRANNY",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 491.59,
+   "end": 494.5,
+   "line": "وتقرر أن تعيش هذه الحياة الجديدة، وأن تترك القديمة تصير حكاية جميلة…",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "YOUKID",
+      0.5,
+      "smile",
+      1.0
+     ]
+    ],
+    "night": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 494.5,
+   "end": 497.11,
+   "line": "وتقرر أن تعيش هذه الحياة الجديدة، وأن تترك القديمة تصير حكاية جميلة…",
+   "scene": "insert sidibou",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "sidibou",
+    "ppl": [
+     [
+      "YOUKID",
+      0.5,
+      "smile",
+      1.0
+     ]
+    ],
+    "night": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 497.11,
+   "end": 499.26,
+   "line": "حتى لو لم تعد متأكدا أنها حدثت كما تتذكرها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "حكاية جميلة",
+    "label": "حتى لو لم تحدث كما تتذكرها",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 499.26,
+   "end": 501.37,
+   "line": "حتى لو لم تعد متأكدا أنها حدثت كما تتذكرها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "حكاية جميلة",
+    "label": "حتى لو لم تحدث كما تتذكرها",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 501.37,
+   "end": 505.5,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع جدك أو جدتك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع جدك أو جدتك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 505.5,
+   "end": 509.65,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع جدك أو جدتك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع جدك أو جدتك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 509.65,
+   "end": 513.79,
+   "line": "وفي الحلقة القادمة: ماذا لو فهمت كل ما تقوله الحيوانات؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو فهمت كل ما تقوله الحيوانات؟",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s172",
+   "start": 513.79,
+   "end": 524.759,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تولد من جديد بكل ذكرياتك… حتى لو صار أحبتك لا يعرفونك؟ أخبرنا في التعليقات.",
+   "scene": "endscreen ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "endscreen",
+    "q": "لو خُيّرت: تولد من جديد بكل ذكرياتك… حتى لو صار أحبتك لا يعرفونك؟",
+    "cast": [
+     "YOUKID",
+     "GRANNY",
+     "DAD",
+     "STEVENSON",
+     "LOFTUS",
+     "PRICE"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 26.27,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 26.27,
+   "end": 128.41,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 128.41,
+   "end": 214.87,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 214.87,
+   "end": 324.47,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 324.47,
+   "end": 414.11,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 414.11,
+   "end": 429.81,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 429.81,
+   "end": 524.759,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}

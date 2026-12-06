@@ -190,3 +190,14 @@ export const KNUD = { top: 'suit', color: '#4a4a4a', head: 'none', face: 'glasse
 export const GAUCK = { top: 'suit', color: '#1a1a2a', head: 'none' };
 export const STASI = { top: 'suit', color: '#3a3a30', head: 'fedora', headColor: '#2a2a22' };
 Object.assign(CAST, { SLEPIAN, WARREN, PENNEBAKER, LENGSFELD, KNUD, GAUCK, STASI });
+// ep24 — grandson body
+export const STEVENSON = { top: 'suit', color: '#4a4a5a', head: 'none' };
+export const LOFTUS = { top: 'dress', color: '#7a3a4a', head: 'bun', headColor: '#d8c8a8' };
+export const SHAW = { top: 'dress', color: '#2a5a6a', head: 'bun', headColor: '#e8d8a8' };
+export const BERNSTEIN = { top: 'suit', color: '#3a3a4a', head: 'fedora', headColor: '#2a2a2a' };
+export const VIRGINIA = { top: 'dress', color: '#8a6a3a', head: 'bun', headColor: '#4a2a1a' };
+export const PRICE = { top: 'dress', color: '#5a3a7a', head: 'bun', headColor: '#3a2a1a' };
+export const MCGAUGH = { top: 'suit', color: '#2a4a3a', head: 'none' };
+export const NADER = { top: 'shirt', color: '#3a5a8a', head: 'none' };
+export const BRUNET = { top: 'suit', color: '#5a4a3a', head: 'none' };
+Object.assign(CAST, { STEVENSON, LOFTUS, SHAW, BERNSTEIN, VIRGINIA, PRICE, MCGAUGH, NADER, BRUNET });
