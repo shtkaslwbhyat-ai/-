@@ -1,0 +1,6079 @@
+{
+ "title": "ماذا لو صار كل حيوان حولك يكلّمك… وأنت وحدك تفهمه؟",
+ "duration": 535.573,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.625,
+   "line": "وتقول لك بصوت واضح: تأخرت على فطوري.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "roof",
+    "tod": "morning",
+    "a": "cat",
+    "ax": 0.62,
+    "as_": 1.1,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "surprised",
+      1.35,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "تأخرت على فطوري!",
+    "sx": 0.66,
+    "sy": 0.36,
+    "ttl": {
+     "lines": [
+      "ماذا لو صار كل حيوان حولك يكلّمك…",
+      "وأنت وحدك تفهمه؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.625,
+   "end": 5.25,
+   "line": "وتقول لك بصوت واضح: تأخرت على فطوري.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو صار كل حيوان حولك يكلّمك…",
+      "وأنت وحدك تفهمه؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 5.25,
+   "end": 9.79,
+   "line": "ماذا لو صار كل حيوان حولك يكلمك… وأنت وحدك تفهمه؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو صار كل حيوان حولك يكلّمك… وأنت وحدك تفهمه؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 9.79,
+   "end": 12.16,
+   "line": "وفي آخر الحلقة ستعرف: لماذا قد يكون أصعب صوت تسمعه…",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.45
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "في آخر الحلقة: أصعب صوت تسمعه؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 12.16,
+   "end": 14.21,
+   "line": "وفي آخر الحلقة ستعرف: لماذا قد يكون أصعب صوت تسمعه…",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.45
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "في آخر الحلقة: أصعب صوت تسمعه؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 14.21,
+   "end": 15.49,
+   "line": "هو صوتك أنت.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 15.49,
+   "end": 17.88,
+   "line": "أنت تسكن في المدينة القديمة بمراكش، قرب ساحة جامع الفنا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "beasts": [],
+    "ppl": [
+     [
+      "YOU",
+      0.35,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "مراكش — قرب ساحة جامع الفنا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 17.88,
+   "end": 19.93,
+   "line": "أنت تسكن في المدينة القديمة بمراكش، قرب ساحة جامع الفنا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "beasts": [],
+    "ppl": [
+     [
+      "YOU",
+      0.35,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "مراكش — قرب ساحة جامع الفنا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 19.93,
+   "end": 22.5,
+   "line": "وهذا الصباح، صار كل مواء ونباح وزقزقة… كلاما في أذنيك.",
+   "scene": "insert noise",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "noise",
+    "bg": "roof",
+    "tod": "morning",
+    "words": [
+     "مياو!",
+     "هاو!",
+     "تويت!",
+     "كوكو!",
+     "هيي!",
+     "زززز!"
+    ],
+    "rate": 0.3,
+    "expr": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 22.5,
+   "end": 25.01,
+   "line": "وهذا الصباح، صار كل مواء ونباح وزقزقة… كلاما في أذنيك.",
+   "scene": "insert noise",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "noise",
+    "bg": "roof",
+    "tod": "morning",
+    "words": [
+     "مياو!",
+     "هاو!",
+     "تويت!",
+     "كوكو!",
+     "هيي!",
+     "زززز!"
+    ],
+    "rate": 0.3,
+    "expr": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 25.01,
+   "end": 29.77,
+   "line": "هذا خيال. لكن علماء حقيقيين يحاولون اليوم شيئا يشبهه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن علماء حقيقيين يحاولون شيئًا يشبهه",
+    "set": "archive",
+    "coral": true,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 29.77,
+   "end": 32.84,
+   "line": "قرب جزيرة دومينيكا في البحر الكاريبي، يسجل الباحثون منذ سنوات أصوات حيتان العنبر.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "label": "دومينيكا — البحر الكاريبي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 32.84,
+   "end": 35.75,
+   "line": "قرب جزيرة دومينيكا في البحر الكاريبي، يسجل الباحثون منذ سنوات أصوات حيتان العنبر.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "label": "دومينيكا — البحر الكاريبي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 35.75,
+   "end": 38.0,
+   "line": "وهذه الحيتان تتكلم بطقطقات قصيرة متتابعة، كأنها شفرة.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "حيتان العنبر: طقطقات متتابعة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 38.0,
+   "end": 40.59,
+   "line": "وهذه الحيتان تتكلم بطقطقات قصيرة متتابعة، كأنها شفرة.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "حيتان العنبر: طقطقات متتابعة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 40.59,
+   "end": 44.4,
+   "line": "وفي عام ألفين وأربعة وعشرين، حلل فريق مشروع سيتي بالذكاء الاصطناعي أكثر من ثمانية آلاف وسبعمئة مقطع منها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "+8700 مقطع",
+    "label": "مشروع سيتي — 2024",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 44.4,
+   "end": 48.19,
+   "line": "وفي عام ألفين وأربعة وعشرين، حلل فريق مشروع سيتي بالذكاء الاصطناعي أكثر من ثمانية آلاف وسبعمئة مقطع منها.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "+8700 مقطع",
+    "label": "مشروع سيتي — 2024",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 48.19,
+   "end": 50.64,
+   "line": "فوجدوا أنها تبنى من أجزاء صغيرة تتركب، كما تتركب الأصوات في كلامنا.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "alpha": true,
+    "label": "أجزاء صغيرة تتركب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 50.64,
+   "end": 53.87,
+   "line": "فوجدوا أنها تبنى من أجزاء صغيرة تتركب، كما تتركب الأصوات في كلامنا.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "alpha": true,
+    "label": "أجزاء صغيرة تتركب",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 53.87,
+   "end": 56.71,
+   "line": "لكنهم لا يعرفون حتى اليوم ماذا تعني.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "المعنى؟",
+    "label": "ما زال مجهولًا",
+    "size": 200,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 56.71,
+   "end": 60.16,
+   "line": "ويعرفون أيضا أن لكل مجموعة من عائلات هذه الحيتان طريقتها الخاصة في الطقطقة… كأنها لهجات.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "codes": [
+     "عائلة أ: • • • —",
+     "عائلة ب: — • • •"
+    ],
+    "label": "كأنها لهجات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 60.16,
+   "end": 63.51,
+   "line": "ويعرفون أيضا أن لكل مجموعة من عائلات هذه الحيتان طريقتها الخاصة في الطقطقة… كأنها لهجات.",
+   "scene": "insert whale2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "whale2",
+    "codes": [
+     "عائلة أ: • • • —",
+     "عائلة ب: — • • •"
+    ],
+    "label": "كأنها لهجات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 63.51,
+   "end": 66.41,
+   "line": "أما أنت في قصتنا… فتعرف.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 66.41,
+   "end": 69.02,
+   "line": "تنزل إلى الزقاق، فيتنهد حمار بائع الخبز ويقول: الحمل ثقيل اليوم.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "door": "#2a6ab0",
+    "a": "donkey",
+    "ax": 0.62,
+    "as_": 0.9,
+    "load": true,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "الحمل ثقيل اليوم…",
+    "sx": 0.68,
+    "sy": 0.25,
+    "sayAt": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 69.02,
+   "end": 71.81,
+   "line": "تنزل إلى الزقاق، فيتنهد حمار بائع الخبز ويقول: الحمل ثقيل اليوم.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "door": "#2a6ab0",
+    "a": "donkey",
+    "ax": 0.62,
+    "as_": 0.9,
+    "load": true,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "الحمل ثقيل اليوم…",
+    "sx": 0.68,
+    "sy": 0.25,
+    "sayAt": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 71.81,
+   "end": 75.12,
+   "line": "وتمر بقط نائم على باب دكان، فيفتح عينا واحدة ويقول: لا تقترب، هذا مكاني.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "door": "#8a3a2a",
+    "a": "cat",
+    "ax": 0.55,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "لا تقترب… هذا مكاني",
+    "sx": 0.58,
+    "sy": 0.4,
+    "sayAt": 0.9
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 75.12,
+   "end": 78.41,
+   "line": "وتمر بقط نائم على باب دكان، فيفتح عينا واحدة ويقول: لا تقترب، هذا مكاني.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "door": "#8a3a2a",
+    "a": "cat",
+    "ax": 0.55,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "لا تقترب… هذا مكاني",
+    "sx": 0.58,
+    "sy": 0.4,
+    "sayAt": 0.9,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 78.41,
+   "end": 80.24,
+   "line": "فتضحك وحدك في الزقاق، وينظر إليك الناس باستغراب.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.45,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "ADAM",
+      "x": 0.75,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 80.24,
+   "end": 82.31,
+   "line": "فتضحك وحدك في الزقاق، وينظر إليك الناس باستغراب.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.45,
+      "pose": "laugh",
+      "expr": "laugh",
+      "f": 1,
+      "s": 1.45
+     },
+     {
+      "c": "ADAM",
+      "x": 0.75,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": -1,
+      "s": 1.35
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 82.31,
+   "end": 84.94,
+   "line": "ثم تصعد إلى أسوار قصر البديع، حيث تبني طيور اللقلق أعشاشها الضخمة.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "beasts": [
+     [
+      "nest",
+      0.4,
+      1.0,
+      1,
+      0.3
+     ],
+     [
+      "stork",
+      0.6,
+      1.0,
+      -1,
+      0.3
+     ]
+    ],
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "smile",
+      1.2,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "قصر البديع — مراكش"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 84.94,
+   "end": 87.31,
+   "line": "ثم تصعد إلى أسوار قصر البديع، حيث تبني طيور اللقلق أعشاشها الضخمة.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "beasts": [
+     [
+      "nest",
+      0.4,
+      1.0,
+      1,
+      0.3
+     ],
+     [
+      "stork",
+      0.6,
+      1.0,
+      -1,
+      0.3
+     ]
+    ],
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "smile",
+      1.2,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "قصر البديع — مراكش",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 87.31,
+   "end": 89.88,
+   "line": "فتسمع لقلقا يقول لصغاره: ابقوا في العش، الريح قادمة من الأطلس.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "beasts": [
+     [
+      "nest",
+      0.42,
+      1.3,
+      1,
+      0.42
+     ],
+     [
+      "stork",
+      0.6,
+      1.3,
+      -1,
+      0.42
+     ]
+    ],
+    "say": "ابقوا في العش… الريح قادمة من الأطلس",
+    "sx": 0.5,
+    "sy": 0.18,
+    "sayAt": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 89.88,
+   "end": 92.45,
+   "line": "فتسمع لقلقا يقول لصغاره: ابقوا في العش، الريح قادمة من الأطلس.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "beasts": [
+     [
+      "nest",
+      0.42,
+      1.3,
+      1,
+      0.42
+     ],
+     [
+      "stork",
+      0.6,
+      1.3,
+      -1,
+      0.42
+     ]
+    ],
+    "say": "ابقوا في العش… الريح قادمة من الأطلس",
+    "sx": 0.5,
+    "sy": 0.18,
+    "sayAt": 0.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 92.45,
+   "end": 95.13,
+   "line": "وبعد ساعة، تهب الريح فعلا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "wind": true,
+    "beasts": [
+     [
+      "nest",
+      0.42,
+      1.3,
+      1,
+      0.42
+     ],
+     [
+      "stork",
+      0.6,
+      1.3,
+      -1,
+      0.42
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 95.13,
+   "end": 100.73,
+   "line": "فتقف على السور مذهولا، وتشعر أن المدينة كلها صارت كتابا مفتوحا أمامك.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "surprised",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 100.73,
+   "end": 103.18,
+   "line": "وفي المساء، تجد كلبا صغيرا يبكي قرب باب أغناو. يقول لك:",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "sunset",
+    "door": "#8a3a2a",
+    "a": "dog",
+    "ax": 0.6,
+    "as_": 0.7,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "باب أغناو — مساءً"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 103.18,
+   "end": 105.49,
+   "line": "وفي المساء، تجد كلبا صغيرا يبكي قرب باب أغناو. يقول لك:",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "sunset",
+    "door": "#8a3a2a",
+    "a": "dog",
+    "ax": 0.6,
+    "as_": 0.7,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "باب أغناو — مساءً",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 105.49,
+   "end": 108.51,
+   "line": "بيتي فيه باب أزرق، وشجرة ليمون.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "sunset",
+    "a": "dog",
+    "ax": 0.6,
+    "as_": 0.7,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "thinking",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "باب أزرق… وشجرة ليمون",
+    "sx": 0.6,
+    "sy": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 108.51,
+   "end": 111.79,
+   "line": "فتمشي معه في الأزقة، حتى تجد الباب الأزرق…",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "sunset",
+    "door": "#2a6ab0",
+    "lemon": true,
+    "beasts": [
+     [
+      "dog",
+      0.45,
+      0.7,
+      1
+     ]
+    ],
+    "walk": true,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 111.79,
+   "end": 114.29,
+   "line": "وتصرخ بنت صغيرة من الفرح.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "sunset",
+    "door": "#2a6ab0",
+    "lemon": true,
+    "beasts": [
+     [
+      "dog",
+      0.55,
+      0.7,
+      -1
+     ]
+    ],
+    "ppl": [
+     [
+      "GIRL",
+      0.66,
+      "laugh",
+      1.0,
+      -1
+     ],
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 114.29,
+   "end": 116.73,
+   "line": "وينتشر الخبر في الحي بسرعة.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "ADAM",
+      "x": 0.3,
+      "pose": "talk",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.35
+     },
+     {
+      "c": "MOM",
+      "x": 0.5,
+      "pose": "talk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.35
+     },
+     {
+      "c": "YOU",
+      "x": 0.72,
+      "pose": "stand",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "so": {
+     "mood": "day"
+    },
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 116.73,
+   "end": 121.84,
+   "line": "وبعد أيام، يأتيك فلاح من وادي أوريكا، على بعد ساعة من مراكش. يقول لك: بقرتي لا تأكل منذ ثلاثة أيام، والطبيب البيطري لم يجد شيئا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "farm",
+    "a": "cow",
+    "ax": 0.65,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "FARMER",
+      0.28,
+      "worried",
+      1.3,
+      1
+     ]
+    ],
+    "label": "وادي أوريكا — ساعة من مراكش"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 121.84,
+   "end": 127.37,
+   "line": "وبعد أيام، يأتيك فلاح من وادي أوريكا، على بعد ساعة من مراكش. يقول لك: بقرتي لا تأكل منذ ثلاثة أيام، والطبيب البيطري لم يجد شيئا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "farm",
+    "a": "cow",
+    "ax": 0.65,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "FARMER",
+      0.28,
+      "worried",
+      1.3,
+      1
+     ]
+    ],
+    "label": "وادي أوريكا — ساعة من مراكش",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 127.37,
+   "end": 130.6,
+   "line": "فتذهب معه، وتقف أمام البقرة. فتقول لك بصوت متعب: في حافري الخلفي شوكة.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "farm",
+    "a": "cow",
+    "ax": 0.62,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "YOU",
+      0.32,
+      "thinking",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "في حافري الخلفي شوكة",
+    "sx": 0.66,
+    "sy": 0.3,
+    "sayAt": 1.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 130.6,
+   "end": 133.73,
+   "line": "فتذهب معه، وتقف أمام البقرة. فتقول لك بصوت متعب: في حافري الخلفي شوكة.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "farm",
+    "a": "cow",
+    "ax": 0.62,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "YOU",
+      0.32,
+      "thinking",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "في حافري الخلفي شوكة",
+    "sx": 0.66,
+    "sy": 0.3,
+    "sayAt": 1.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 133.73,
+   "end": 136.5,
+   "line": "فيرفع الفلاح الحافر… فيجد الشوكة.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "farm",
+    "a": "cow",
+    "ax": 0.62,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "FARMER",
+      0.42,
+      "surprised",
+      1.3,
+      1
+     ],
+     [
+      "YOU",
+      0.2,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "الشوكة!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 136.5,
+   "end": 142.32,
+   "line": "وتعود إلى المدينة وفي يدك سلة رمان، وفي قلبك فرح لم تعرفه من قبل.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 142.32,
+   "end": 147.06,
+   "line": "والغريب أن بعض الحيوانات الحقيقية تصف ما تراه بدقة تدهش العلماء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "حيوانات حقيقية تصف ما تراه بدقة",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 147.06,
+   "end": 150.19,
+   "line": "ففي ولاية أريزونا الأمريكية، درس عالم الأحياء كون سلوبودتشيكوف نداءات الإنذار عند كلاب البراري،",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "SLOBO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "كون سلوبودتشيكوف — أريزونا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 150.19,
+   "end": 153.16,
+   "line": "ففي ولاية أريزونا الأمريكية، درس عالم الأحياء كون سلوبودتشيكوف نداءات الإنذار عند كلاب البراري،",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "SLOBO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "كون سلوبودتشيكوف — أريزونا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 153.16,
+   "end": 156.0,
+   "line": "وهي قوارض صغيرة تعيش في جحور.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "prairie",
+    "beasts": [
+     [
+      "prairiedog",
+      0.4,
+      1.2,
+      1
+     ],
+     [
+      "prairiedog",
+      0.6,
+      1.0,
+      -1
+     ]
+    ],
+    "label": "كلاب البراري"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 156.0,
+   "end": 158.97,
+   "line": "وفي تجربة نشرت عام ألفين وتسعة، مشت ثلاث نساء بين الجحور، يلبسن قمصانا ملونة.",
+   "scene": "insert shirts2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "shirts2"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 158.97,
+   "end": 162.16,
+   "line": "وفي تجربة نشرت عام ألفين وتسعة، مشت ثلاث نساء بين الجحور، يلبسن قمصانا ملونة.",
+   "scene": "insert shirts2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "shirts2",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 162.16,
+   "end": 164.41,
+   "line": "فاختلف نداء الإنذار حين كان القميص أزرق… عنه حين كان أصفر.",
+   "scene": "insert shirts2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "shirts2",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 164.41,
+   "end": 166.56,
+   "line": "فاختلف نداء الإنذار حين كان القميص أزرق… عنه حين كان أصفر.",
+   "scene": "insert shirts2",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "shirts2",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 166.56,
+   "end": 168.69,
+   "line": "كأنها لا تقول: إنسان قادم، بل تصف شيئا من لونه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "تصف اللون",
+    "label": "لا مجرد «إنسان قادم»",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 168.69,
+   "end": 171.0,
+   "line": "كأنها لا تقول: إنسان قادم، بل تصف شيئا من لونه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "تصف اللون",
+    "label": "لا مجرد «إنسان قادم»",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 171.0,
+   "end": 173.7,
+   "line": "وفي كينيا، وجد باحثون شيئا أغرب.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "savanna",
+    "beasts": [
+     [
+      "elephant",
+      0.35,
+      0.9,
+      1
+     ],
+     [
+      "elephant",
+      0.7,
+      0.7,
+      -1
+     ]
+    ],
+    "label": "كينيا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 173.7,
+   "end": 175.59,
+   "line": "حللوا أربعمئة وتسعة وستين نداء لفيلة برية،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "469 نداء",
+    "label": "فيلة برية — كينيا",
+    "size": 190
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 175.59,
+   "end": 177.38,
+   "line": "حللوا أربعمئة وتسعة وستين نداء لفيلة برية،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "469 نداء",
+    "label": "فيلة برية — كينيا",
+    "size": 190,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 177.38,
+   "end": 179.61,
+   "line": "فوجدوا أن الفيلة تنادي بعضها بأصوات تشبه الأسماء.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "savanna",
+    "beasts": [
+     [
+      "elephant",
+      0.3,
+      0.8,
+      1
+     ],
+     [
+      "elephant",
+      0.72,
+      0.7,
+      -1
+     ]
+    ],
+    "say": "يا فلانة!",
+    "sx": 0.3,
+    "sy": 0.25,
+    "sayAt": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 179.61,
+   "end": 181.48,
+   "line": "فوجدوا أن الفيلة تنادي بعضها بأصوات تشبه الأسماء.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "savanna",
+    "beasts": [
+     [
+      "elephant",
+      0.3,
+      0.8,
+      1
+     ],
+     [
+      "elephant",
+      0.72,
+      0.7,
+      -1
+     ]
+    ],
+    "say": "يا فلانة!",
+    "sx": 0.3,
+    "sy": 0.25,
+    "sayAt": 0.5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 181.48,
+   "end": 184.33,
+   "line": "وحين أسمعوا الفيل النداء الموجه إليه، استجاب له أكثر من نداء موجه إلى غيره.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "savanna",
+    "beasts": [
+     [
+      "elephant",
+      0.5,
+      1.0,
+      -1
+     ]
+    ],
+    "say": "أنا؟",
+    "sx": 0.55,
+    "sy": 0.25,
+    "sayAt": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 184.33,
+   "end": 186.78,
+   "line": "وحين أسمعوا الفيل النداء الموجه إليه، استجاب له أكثر من نداء موجه إلى غيره.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "savanna",
+    "beasts": [
+     [
+      "elephant",
+      0.5,
+      1.0,
+      -1
+     ]
+    ],
+    "say": "أنا؟",
+    "sx": 0.55,
+    "sy": 0.25,
+    "sayAt": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 186.78,
+   "end": 189.84,
+   "line": "ونشرت الدراسة عام ألفين وأربعة وعشرين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2024",
+    "label": "نداءات تشبه الأسماء",
+    "size": 220
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 189.84,
+   "end": 192.43,
+   "line": "وفي العام نفسه، وجد فريق آخر أن قرود المرموسيت الصغيرة تفعل شيئا قريبا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "forest",
+    "beasts": [
+     [
+      "marmoset",
+      0.3,
+      1.0,
+      1,
+      0.55
+     ],
+     [
+      "marmoset",
+      0.72,
+      1.0,
+      -1,
+      0.58
+     ]
+    ],
+    "label": "قرود المرموسيت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 192.43,
+   "end": 195.04,
+   "line": "وفي العام نفسه، وجد فريق آخر أن قرود المرموسيت الصغيرة تفعل شيئا قريبا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "forest",
+    "beasts": [
+     [
+      "marmoset",
+      0.3,
+      1.0,
+      1,
+      0.55
+     ],
+     [
+      "marmoset",
+      0.72,
+      1.0,
+      -1,
+      0.58
+     ]
+    ],
+    "label": "قرود المرموسيت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 195.04,
+   "end": 197.87,
+   "line": "فهي تطلق نداء طويلا خاصا بقرد معين… فيرد ذلك القرد وحده.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "forest",
+    "beasts": [
+     [
+      "marmoset",
+      0.3,
+      1.0,
+      1,
+      0.55
+     ],
+     [
+      "marmoset",
+      0.72,
+      1.0,
+      -1,
+      0.58
+     ]
+    ],
+    "say": "ردّ أنت فقط",
+    "sx": 0.72,
+    "sy": 0.2,
+    "sayAt": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 197.87,
+   "end": 200.76,
+   "line": "فهي تطلق نداء طويلا خاصا بقرد معين… فيرد ذلك القرد وحده.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "forest",
+    "beasts": [
+     [
+      "marmoset",
+      0.3,
+      1.0,
+      1,
+      0.55
+     ],
+     [
+      "marmoset",
+      0.72,
+      1.0,
+      -1,
+      0.58
+     ]
+    ],
+    "say": "ردّ أنت فقط",
+    "sx": 0.72,
+    "sy": 0.2,
+    "sayAt": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 200.76,
+   "end": 204.03,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 204.03,
+   "end": 207.04,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 207.04,
+   "end": 208.84,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا تبدأ المشكلة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s073",
+   "start": 208.84,
+   "end": 212.33,
+   "line": "فالحيوانات لا تسكت أبدا. الحمام على السطوح، والعصافير في الشجر، والذباب حول أذنيك.",
+   "scene": "insert noise",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "noise",
+    "bg": "roof",
+    "tod": "day"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 212.33,
+   "end": 215.32,
+   "line": "فالحيوانات لا تسكت أبدا. الحمام على السطوح، والعصافير في الشجر، والذباب حول أذنيك.",
+   "scene": "insert noise",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "noise",
+    "bg": "roof",
+    "tod": "day",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 215.32,
+   "end": 217.17,
+   "line": "وفي الليل، تتشاجر قطط الحي تحت نافذتك حتى الفجر.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "night",
+    "beasts": [
+     [
+      "cat",
+      0.4,
+      0.9,
+      1
+     ],
+     [
+      "cat",
+      0.62,
+      0.9,
+      -1,
+      null
+     ]
+    ],
+    "say": "ابتعد عن سطحي!",
+    "sx": 0.5,
+    "sy": 0.3,
+    "coral": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 217.17,
+   "end": 219.34,
+   "line": "وفي الليل، تتشاجر قطط الحي تحت نافذتك حتى الفجر.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "tod": "night",
+    "beasts": [
+     [
+      "cat",
+      0.4,
+      0.9,
+      1
+     ],
+     [
+      "cat",
+      0.62,
+      0.9,
+      -1,
+      null
+     ]
+    ],
+    "say": "ابتعد عن سطحي!",
+    "sx": 0.5,
+    "sy": 0.3,
+    "coral": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 219.34,
+   "end": 221.08,
+   "line": "وحين تغمض عينيك أخيرا،",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "surprised",
+      "f": 1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 221.08,
+   "end": 224.46,
+   "line": "تسمع بعوضة قرب أذنك تقول: وجدته.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "cave",
+    "beasts": [
+     [
+      "mosquito",
+      0.5,
+      2.5,
+      -1,
+      0.45
+     ]
+    ],
+    "say": "وجدته!",
+    "sx": 0.55,
+    "sy": 0.25,
+    "sayAt": 0.4,
+    "coral": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 224.46,
+   "end": 226.61,
+   "line": "فتقوم وتشعل الضوء، وتجلس على سريرك حتى الصباح.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 226.61,
+   "end": 228.52,
+   "line": "فتقوم وتشعل الضوء، وتجلس على سريرك حتى الصباح.",
+   "scene": "stage bedroom",
+   "set": "bedroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "bedroom",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 228.52,
+   "end": 230.37,
+   "line": "وبعد أسبوع، صرت تمشي في الأسواق وفي أذنيك قطن.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "souk",
+    "ppl": [
+     [
+      "YOU",
+      0.5,
+      "thinking",
+      1.4,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "قطن في أذنيك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 230.37,
+   "end": 232.3,
+   "line": "وبعد أسبوع، صرت تمشي في الأسواق وفي أذنيك قطن.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "souk",
+    "ppl": [
+     [
+      "YOU",
+      0.5,
+      "thinking",
+      1.4,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "قطن في أذنيك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 232.3,
+   "end": 237.56,
+   "line": "وتكتشف شيئا لم تتوقعه: أغلب هذا الكلام ليس حكمة… بل شجار.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أغلب هذا الكلام ليس حكمة… بل شجار",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s084",
+   "start": 237.56,
+   "end": 240.53,
+   "line": "وهذا ما وجده العلماء فعلا. ففي عام ألفين وستة عشر، سجل الباحث يوسي يوفيل وفريقه",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "YOVEL",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "يوسي يوفيل وفريقه — 2016",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 240.53,
+   "end": 243.82,
+   "line": "وهذا ما وجده العلماء فعلا. ففي عام ألفين وستة عشر، سجل الباحث يوسي يوفيل وفريقه",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "YOVEL",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "يوسي يوفيل وفريقه — 2016",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 243.82,
+   "end": 245.63,
+   "line": "خفافيش الفاكهة المصرية ليلا ونهارا، بالصوت والصورة، شهورا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "cave",
+    "beasts": [
+     [
+      "bat",
+      0.3,
+      1.5,
+      1,
+      0.2
+     ],
+     [
+      "bat",
+      0.5,
+      1.5,
+      -1,
+      0.2
+     ],
+     [
+      "bat",
+      0.7,
+      1.5,
+      1,
+      0.2
+     ]
+    ],
+    "label": "خفافيش الفاكهة المصرية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 245.63,
+   "end": 247.98,
+   "line": "خفافيش الفاكهة المصرية ليلا ونهارا، بالصوت والصورة، شهورا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "cave",
+    "beasts": [
+     [
+      "bat",
+      0.3,
+      1.5,
+      1,
+      0.2
+     ],
+     [
+      "bat",
+      0.5,
+      1.5,
+      -1,
+      0.2
+     ],
+     [
+      "bat",
+      0.7,
+      1.5,
+      1,
+      0.2
+     ]
+    ],
+    "label": "خفافيش الفاكهة المصرية",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 247.98,
+   "end": 250.07,
+   "line": "وحللوا نحو خمسة عشر ألف نداء ببرنامج للتعرف على الكلام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "~15,000 نداء",
+    "label": "برنامج للتعرف على الكلام",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 250.07,
+   "end": 252.2,
+   "line": "وحللوا نحو خمسة عشر ألف نداء ببرنامج للتعرف على الكلام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "~15,000 نداء",
+    "label": "برنامج للتعرف على الكلام",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 252.2,
+   "end": 255.54,
+   "line": "فوجدوا أن كلها تقريبا… خلافات.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "cave",
+    "beasts": [
+     [
+      "bat",
+      0.35,
+      1.8,
+      1,
+      0.2
+     ],
+     [
+      "bat",
+      0.62,
+      1.8,
+      -1,
+      0.2
+     ]
+    ],
+    "say": "هذا مكاني!",
+    "sx": 0.5,
+    "sy": 0.72,
+    "coral": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 255.54,
+   "end": 259.01,
+   "line": "خلاف على الطعام، وعلى مكان النوم، وعلى موضع التعلق في السقف، أو رفض لمحاولة تزاوج.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "الطعام",
+     "مكان النوم",
+     "موضع التعلق",
+     "رفض التزاوج"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 259.01,
+   "end": 262.22,
+   "line": "خلاف على الطعام، وعلى مكان النوم، وعلى موضع التعلق في السقف، أو رفض لمحاولة تزاوج.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "الطعام",
+     "مكان النوم",
+     "موضع التعلق",
+     "رفض التزاوج"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 262.22,
+   "end": 264.21,
+   "line": "وعرف البرنامج موضوع الشجار في نحو ستين في المئة من النداءات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "~60%",
+    "label": "عرف موضوع الشجار",
+    "size": 220
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 264.21,
+   "end": 266.3,
+   "line": "وعرف البرنامج موضوع الشجار في نحو ستين في المئة من النداءات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "~60%",
+    "label": "عرف موضوع الشجار",
+    "size": 220,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 266.3,
+   "end": 270.21,
+   "line": "بل عرف أيضا أي خفاش يتكلم. ولاحظ الباحثون أن الخفاش يغير صوته قليلا… بحسب من يخاصمه.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "cave",
+    "beasts": [
+     [
+      "bat",
+      0.35,
+      1.8,
+      1,
+      0.2
+     ],
+     [
+      "bat",
+      0.62,
+      1.8,
+      -1,
+      0.2
+     ]
+    ],
+    "say": "…وأنت بالذات!",
+    "sx": 0.5,
+    "sy": 0.72,
+    "coral": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 270.21,
+   "end": 274.14,
+   "line": "بل عرف أيضا أي خفاش يتكلم. ولاحظ الباحثون أن الخفاش يغير صوته قليلا… بحسب من يخاصمه.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "cave",
+    "beasts": [
+     [
+      "bat",
+      0.35,
+      1.8,
+      1,
+      0.2
+     ],
+     [
+      "bat",
+      0.62,
+      1.8,
+      -1,
+      0.2
+     ]
+    ],
+    "say": "…وأنت بالذات!",
+    "sx": 0.5,
+    "sy": 0.72,
+    "coral": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 274.14,
+   "end": 275.8,
+   "line": "ثم يأتي ما هو أصعب.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم يأتي ما هو أصعب",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s098",
+   "start": 275.8,
+   "end": 278.27,
+   "line": "تمر بساحة جامع الفنا عند الظهر، فيقول لك حصان عربة واقف في الشمس:",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.62,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "CARTMAN",
+      0.85,
+      "neutral",
+      1.3,
+      -1
+     ],
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "جامع الفنا — الظهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 278.27,
+   "end": 281.02,
+   "line": "تمر بساحة جامع الفنا عند الظهر، فيقول لك حصان عربة واقف في الشمس:",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.62,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "CARTMAN",
+      0.85,
+      "neutral",
+      1.3,
+      -1
+     ],
+     [
+      "YOU",
+      0.3,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "جامع الفنا — الظهر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 281.02,
+   "end": 283.02,
+   "line": "أنا عطشان منذ الصباح.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.55,
+    "as_": 1.1,
+    "say": "أنا عطشان منذ الصباح",
+    "sx": 0.6,
+    "sy": 0.22,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 283.02,
+   "end": 285.75,
+   "line": "وفي السوق، تسمع الدجاج في الأقفاص يتهامس بكلمة واحدة: خائف… خائف.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "souk",
+    "cages": true,
+    "beasts": [],
+    "ppl": [
+     [
+      "YOU",
+      0.82,
+      "surprised",
+      1.35,
+      -1,
+      "stand"
+     ]
+    ],
+    "say": "خائف… خائف",
+    "sx": 0.36,
+    "sy": 0.3,
+    "coral": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 285.75,
+   "end": 288.54,
+   "line": "وفي السوق، تسمع الدجاج في الأقفاص يتهامس بكلمة واحدة: خائف… خائف.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "souk",
+    "cages": true,
+    "beasts": [],
+    "ppl": [
+     [
+      "YOU",
+      0.82,
+      "surprised",
+      1.35,
+      -1,
+      "stand"
+     ]
+    ],
+    "say": "خائف… خائف",
+    "sx": 0.36,
+    "sy": 0.3,
+    "coral": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 288.54,
+   "end": 290.51,
+   "line": "فتعود إلى البيت، ولا تستطيع أن تأكل غداءك.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "الغداء… كما هو",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 290.51,
+   "end": 292.22,
+   "line": "فتعود إلى البيت، ولا تستطيع أن تأكل غداءك.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.5,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "الغداء… كما هو",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 292.22,
+   "end": 294.67,
+   "line": "وتسألك أمك لماذا لم تلمس الطبق، فلا تعرف كيف تشرح لها.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.35,
+      "pose": "talk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 294.67,
+   "end": 296.72,
+   "line": "وتسألك أمك لماذا لم تلمس الطبق، فلا تعرف كيف تشرح لها.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.35,
+      "pose": "talk",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.6,
+      "pose": "sit",
+      "expr": "sad",
+      "f": -1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 296.72,
+   "end": 300.01,
+   "line": "وفي الأيام التالية، تتجنب السوق، وتمشي في أزقة أطول… حتى لا تمر بالأقفاص.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "ppl": [
+     [
+      "YOU",
+      0.4,
+      "thinking",
+      1.3,
+      -1,
+      "stand"
+     ]
+    ],
+    "beasts": [],
+    "label": "أزقة أطول… بعيدًا عن الأقفاص"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 300.01,
+   "end": 303.3,
+   "line": "وفي الأيام التالية، تتجنب السوق، وتمشي في أزقة أطول… حتى لا تمر بالأقفاص.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "ppl": [
+     [
+      "YOU",
+      0.4,
+      "thinking",
+      1.3,
+      -1,
+      "stand"
+     ]
+    ],
+    "beasts": [],
+    "label": "أزقة أطول… بعيدًا عن الأقفاص",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 303.3,
+   "end": 305.48,
+   "line": "وهذا أيضا ليس خيالا كله.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا أيضًا… ليس خيالًا كله",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s110",
+   "start": 305.48,
+   "end": 308.93,
+   "line": "ففي عام ألفين واثنين وعشرين، جمعت الباحثة إلودي بريفر من جامعة كوبنهاغن، مع فرق من عدة دول أوروبية،",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BRIEFER",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "إلودي بريفر — جامعة كوبنهاغن 2022",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 308.93,
+   "end": 312.6,
+   "line": "ففي عام ألفين واثنين وعشرين، جمعت الباحثة إلودي بريفر من جامعة كوبنهاغن، مع فرق من عدة دول أوروبية،",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "BRIEFER",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "إلودي بريفر — جامعة كوبنهاغن 2022",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 312.6,
+   "end": 315.47,
+   "line": "سبعة آلاف وأربعمئة وأربعة عشر نداء، لأربعمئة وأحد عشر خنزيرا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "7,414 نداء",
+    "label": "411 خنزيرًا",
+    "size": 180
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 315.47,
+   "end": 318.0,
+   "line": "سبعة آلاف وأربعمئة وأربعة عشر نداء، لأربعمئة وأحد عشر خنزيرا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "7,414 نداء",
+    "label": "411 خنزيرًا",
+    "size": 180,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 318.0,
+   "end": 320.31,
+   "line": "سجلت في مواقف كثيرة، من الولادة… إلى الذبح.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "الولادة",
+     "اللعب",
+     "العزل",
+     "الذبح"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 320.31,
+   "end": 322.28,
+   "line": "سجلت في مواقف كثيرة، من الولادة… إلى الذبح.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "الولادة",
+     "اللعب",
+     "العزل",
+     "الذبح"
+    ],
+    "cardsX": [
+     0.15,
+     0.38,
+     0.62,
+     0.85
+    ],
+    "gap": 0.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 322.28,
+   "end": 325.05,
+   "line": "ثم دربوا برنامجا يسمع النداء، ويقول: هل الشعور إيجابي أم سلبي؟",
+   "scene": "insert meter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "meter",
+    "v": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 325.05,
+   "end": 327.52,
+   "line": "ثم دربوا برنامجا يسمع النداء، ويقول: هل الشعور إيجابي أم سلبي؟",
+   "scene": "insert meter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "meter",
+    "v": 0.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 327.52,
+   "end": 330.54,
+   "line": "فأصاب في نحو اثنين وتسعين في المئة من النداءات.",
+   "scene": "insert meter",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "meter",
+    "v": -0.7,
+    "big": "~92%"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 330.54,
+   "end": 332.99,
+   "line": "يعني أن شيئا من شعور الحيوان… مكتوب في صوته فعلا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الشعور… في الصوت",
+    "label": "",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 332.99,
+   "end": 335.18,
+   "line": "يعني أن شيئا من شعور الحيوان… مكتوب في صوته فعلا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الشعور… في الصوت",
+    "label": "",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 335.18,
+   "end": 339.5,
+   "line": "وتحاول أن تخبر الناس. تقول لصاحب العربة إن حصانه عطشان، فيضحك ويقول: ومن أخبرك؟ الحصان؟",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.5,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "talk",
+      1.3,
+      1,
+      "stand"
+     ],
+     [
+      "CARTMAN",
+      0.8,
+      "laugh",
+      1.3,
+      -1,
+      "laugh"
+     ]
+    ],
+    "say": "ومن أخبرك؟ الحصان؟",
+    "sx": 0.75,
+    "sy": 0.25,
+    "sayAt": 1.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 339.5,
+   "end": 343.52,
+   "line": "وتحاول أن تخبر الناس. تقول لصاحب العربة إن حصانه عطشان، فيضحك ويقول: ومن أخبرك؟ الحصان؟",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.5,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "talk",
+      1.3,
+      1,
+      "stand"
+     ],
+     [
+      "CARTMAN",
+      0.8,
+      "laugh",
+      1.3,
+      -1,
+      "laugh"
+     ]
+    ],
+    "say": "ومن أخبرك؟ الحصان؟",
+    "sx": 0.75,
+    "sy": 0.25,
+    "sayAt": 1.0,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 343.52,
+   "end": 346.25,
+   "line": "وتقول لصديقك إن قطته تكره طعامها الجديد، فينظر إليك نظرة قلقة.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "ADAM",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.62,
+      "pose": "talk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 346.25,
+   "end": 348.54,
+   "line": "وتقول لصديقك إن قطته تكره طعامها الجديد، فينظر إليك نظرة قلقة.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "ADAM",
+      "x": 0.4,
+      "pose": "stand",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.62,
+      "pose": "talk",
+      "expr": "smile",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 348.54,
+   "end": 351.28,
+   "line": "وينصحك أخوك بزيارة طبيب.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.45,
+      "pose": "sit",
+      "expr": "sad",
+      "f": 1,
+      "s": 1.4,
+      "chair": true
+     }
+    ],
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 351.28,
+   "end": 354.99,
+   "line": "ويصورك شاب في الساحة وأنت تكلم حمارا، فيضع الفيديو على الإنترنت، ويضحك عليك آلاف الناس.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "a": "donkey",
+    "ax": 0.6,
+    "as_": 0.8,
+    "ppl": [
+     [
+      "YOU",
+      0.4,
+      "talk",
+      1.3,
+      1,
+      "stand"
+     ],
+     [
+      "ADAM",
+      0.85,
+      "laugh",
+      1.25,
+      -1
+     ]
+    ],
+    "label": "📱 فيديو…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 354.99,
+   "end": 358.56,
+   "line": "ويصورك شاب في الساحة وأنت تكلم حمارا، فيضع الفيديو على الإنترنت، ويضحك عليك آلاف الناس.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "a": "donkey",
+    "ax": 0.6,
+    "as_": 0.8,
+    "ppl": [
+     [
+      "YOU",
+      0.4,
+      "talk",
+      1.3,
+      1,
+      "stand"
+     ],
+     [
+      "ADAM",
+      0.85,
+      "laugh",
+      1.25,
+      -1
+     ]
+    ],
+    "label": "📱 فيديو…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 358.56,
+   "end": 360.39,
+   "line": "وفي التعليقات، يسميك أحدهم: صديق الحمير.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "«صديق الحمير»",
+    "label": "آلاف التعليقات",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 360.39,
+   "end": 362.18,
+   "line": "وفي التعليقات، يسميك أحدهم: صديق الحمير.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "«صديق الحمير»",
+    "label": "آلاف التعليقات",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 362.18,
+   "end": 365.9,
+   "line": "وتبدأ أنت نفسك تسأل: هل أنا أفهمهم حقا؟",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "thinking",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 365.9,
+   "end": 368.16,
+   "line": "أم أنني أسمع ما أريد أن أسمعه؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هل أسمعهم… أم أسمع ما أريد أن أسمعه؟",
+    "set": "archive",
+    "coral": true,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s132",
+   "start": 368.16,
+   "end": 372.37,
+   "line": "وهنا تتذكر قصة حقيقية قرأتها يوما. في برلين، قبل أكثر من مئة عام، اشتهر حصان اسمه هانز الذكي.",
+   "scene": "insert hans",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "hans",
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 372.37,
+   "end": 376.24,
+   "line": "وهنا تتذكر قصة حقيقية قرأتها يوما. في برلين، قبل أكثر من مئة عام، اشتهر حصان اسمه هانز الذكي.",
+   "scene": "insert hans",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "hans",
+    "n": 4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 376.24,
+   "end": 379.69,
+   "line": "كان صاحبه يسأله مسألة حساب، فيدق الحصان بحافره على الأرض… حتى يصل إلى الجواب الصحيح.",
+   "scene": "insert hans",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "hans",
+    "n": 4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 379.69,
+   "end": 383.28,
+   "line": "كان صاحبه يسأله مسألة حساب، فيدق الحصان بحافره على الأرض… حتى يصل إلى الجواب الصحيح.",
+   "scene": "insert hans",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "hans",
+    "n": 4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 383.28,
+   "end": 385.46,
+   "line": "وصدقه آلاف الناس.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "حصان يحسب!",
+     "يقرأ؟",
+     "يتهجّى؟"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 385.46,
+   "end": 387.97,
+   "line": "ثم جاء عالم النفس أوسكار بفونغست عام ألف وتسعمئة وسبعة، وأجرى تجارب دقيقة.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PFUNGST",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "أوسكار بفونغست — 1907",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 387.97,
+   "end": 391.04,
+   "line": "ثم جاء عالم النفس أوسكار بفونغست عام ألف وتسعمئة وسبعة، وأجرى تجارب دقيقة.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PFUNGST",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "أوسكار بفونغست — 1907",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 391.04,
+   "end": 394.19,
+   "line": "فوجد أن الحصان يخطئ… حين لا يعرف السائل نفسه الجواب. فهانز لم يكن يحسب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "السائل لا يعرف؟",
+    "label": "الحصان يخطئ",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 394.19,
+   "end": 397.08,
+   "line": "فوجد أن الحصان يخطئ… حين لا يعرف السائل نفسه الجواب. فهانز لم يكن يحسب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "السائل لا يعرف؟",
+    "label": "الحصان يخطئ",
+    "size": 150,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 397.08,
+   "end": 399.83,
+   "line": "كان يقرأ حركات صغيرة جدا في رأس السائل وجسمه، حركات لا يشعر بها السائل نفسه.",
+   "scene": "insert hans",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "hans",
+    "n": 4,
+    "cue": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 399.83,
+   "end": 402.94,
+   "line": "كان يقرأ حركات صغيرة جدا في رأس السائل وجسمه، حركات لا يشعر بها السائل نفسه.",
+   "scene": "insert hans",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "hans",
+    "n": 4,
+    "cue": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 402.94,
+   "end": 406.46,
+   "line": "كان الناس يسمعون في الحصان… جوابهم هم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "كان الناس يسمعون في الحصان… جوابهم هم",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s144",
+   "start": 406.46,
+   "end": 411.29,
+   "line": "ومنذ ذلك اليوم، صار العلماء يسمون هذا الخطأ: أثر هانز الذكي. وصاروا يجرون تجارب الحيوانات، والسائل نفسه لا يعرف الجواب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "أثر هانز الذكي",
+    "label": "السائل لا يعرف الجواب",
+    "size": 140
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 411.29,
+   "end": 416.14,
+   "line": "ومنذ ذلك اليوم، صار العلماء يسمون هذا الخطأ: أثر هانز الذكي. وصاروا يجرون تجارب الحيوانات، والسائل نفسه لا يعرف الجواب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "أثر هانز الذكي",
+    "label": "السائل لا يعرف الجواب",
+    "size": 140,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 416.14,
+   "end": 419.37,
+   "line": "فتجرب نفسك. تطلب من صديقك أن يخبئ قطعة لحم في إحدى غرف البيت، وألا يخبرك أين.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "ADAM",
+      "x": 0.35,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "قطعة لحم مخبأة… أين؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 419.37,
+   "end": 422.62,
+   "line": "فتجرب نفسك. تطلب من صديقك أن يخبئ قطعة لحم في إحدى غرف البيت، وألا يخبرك أين.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "ADAM",
+      "x": 0.35,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.4
+     },
+     {
+      "c": "YOU",
+      "x": 0.62,
+      "pose": "stand",
+      "expr": "thinking",
+      "f": -1,
+      "s": 1.4
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "قطعة لحم مخبأة… أين؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 422.62,
+   "end": 426.69,
+   "line": "ثم تسأل كلبه: أين اللحم؟ فينبح… ولا تسمع إلا كلمات متقطعة: جوع… رائحة… هناك.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "door": "#5a3a2a",
+    "a": "dog",
+    "ax": 0.6,
+    "as_": 0.8,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "thinking",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "جوع… رائحة… هناك",
+    "sx": 0.62,
+    "sy": 0.35
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 426.69,
+   "end": 430.92,
+   "line": "ثم تسأل كلبه: أين اللحم؟ فينبح… ولا تسمع إلا كلمات متقطعة: جوع… رائحة… هناك.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "door": "#5a3a2a",
+    "a": "dog",
+    "ax": 0.6,
+    "as_": 0.8,
+    "ppl": [
+     [
+      "YOU",
+      0.3,
+      "thinking",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "say": "جوع… رائحة… هناك",
+    "sx": 0.62,
+    "sy": 0.35,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 430.92,
+   "end": 433.86,
+   "line": "ويجري الكلب إلى المطبخ، واللحم في غرفة النوم.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "المطبخ ✗",
+    "label": "واللحم في غرفة النوم",
+    "size": 170,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 433.86,
+   "end": 436.49,
+   "line": "وتتذكر أنك رأيت نشرة الطقس في هاتفك، قبل أن تصعد إلى قصر البديع.",
+   "scene": "insert phone",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "phone",
+    "label": "الطقس: رياح قوية بعد الظهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 436.49,
+   "end": 439.3,
+   "line": "وتتذكر أنك رأيت نشرة الطقس في هاتفك، قبل أن تصعد إلى قصر البديع.",
+   "scene": "insert phone",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "phone",
+    "label": "الطقس: رياح قوية بعد الظهر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 439.3,
+   "end": 441.71,
+   "line": "فهل أنذر اللقلق صغاره بالريح… أم أنت الذي كنت تعرف؟",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "beasts": [
+     [
+      "nest",
+      0.42,
+      1.3,
+      1,
+      0.42
+     ],
+     [
+      "stork",
+      0.6,
+      1.3,
+      -1,
+      0.42
+     ]
+    ],
+    "say": "…؟",
+    "sx": 0.6,
+    "sy": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 441.71,
+   "end": 443.54,
+   "line": "فهل أنذر اللقلق صغاره بالريح… أم أنت الذي كنت تعرف؟",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "badi",
+    "beasts": [
+     [
+      "nest",
+      0.42,
+      1.3,
+      1,
+      0.42
+     ],
+     [
+      "stork",
+      0.6,
+      1.3,
+      -1,
+      0.42
+     ]
+    ],
+    "say": "…؟",
+    "sx": 0.6,
+    "sy": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 443.54,
+   "end": 445.99,
+   "line": "وهل قال الحمار إن حمله ثقيل… أم رأيت الحمل بعينيك؟",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "a": "donkey",
+    "ax": 0.55,
+    "as_": 0.9,
+    "load": true,
+    "say": "…؟",
+    "sx": 0.6,
+    "sy": 0.25
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 445.99,
+   "end": 447.64,
+   "line": "وهل قال الحمار إن حمله ثقيل… أم رأيت الحمل بعينيك؟",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "alley",
+    "a": "donkey",
+    "ax": 0.55,
+    "as_": 0.9,
+    "load": true,
+    "say": "…؟",
+    "sx": 0.6,
+    "sy": 0.25,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 447.64,
+   "end": 449.89,
+   "line": "وهذا هو الثمن الذي لم تتوقعه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الثمن: لا تعرف أبدًا… أيها كلامهم، وأيها كلامك",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s158",
+   "start": 449.89,
+   "end": 452.97,
+   "line": "صرت تسمع أصواتا لا تسكت… ولا تعرف أبدا أيها كلامهم، وأيها كلامك أنت.",
+   "scene": "insert noise",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "noise",
+    "bg": "roof",
+    "tod": "sunset",
+    "expr": "thinking",
+    "words": [
+     "كلامهم؟",
+     "كلامي؟",
+     "كلامهم؟",
+     "كلامي؟",
+     "كلامهم؟",
+     "كلامي؟"
+    ],
+    "rate": 0.35
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 452.97,
+   "end": 456.06,
+   "line": "صرت تسمع أصواتا لا تسكت… ولا تعرف أبدا أيها كلامهم، وأيها كلامك أنت.",
+   "scene": "insert noise",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "noise",
+    "bg": "roof",
+    "tod": "sunset",
+    "expr": "thinking",
+    "words": [
+     "كلامهم؟",
+     "كلامي؟",
+     "كلامهم؟",
+     "كلامي؟",
+     "كلامهم؟",
+     "كلامي؟"
+    ],
+    "rate": 0.35,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 456.06,
+   "end": 458.43,
+   "line": "ومع ذلك، هناك أصوات لا تستطيع أن تقنع نفسك بأنك اخترعتها.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.5,
+    "as_": 1.1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 458.43,
+   "end": 460.6,
+   "line": "ومع ذلك، هناك أصوات لا تستطيع أن تقنع نفسك بأنك اخترعتها.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "noon",
+    "a": "horse",
+    "ax": 0.5,
+    "as_": 1.1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 460.6,
+   "end": 463.33,
+   "line": "وفي آخر قصتنا، تحمل دلو ماء إلى ساحة جامع الفنا، وتضعه أمام الحصان.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "a": "horse",
+    "ax": 0.6,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.38,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "دلو ماء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 463.33,
+   "end": 466.26,
+   "line": "وفي آخر قصتنا، تحمل دلو ماء إلى ساحة جامع الفنا، وتضعه أمام الحصان.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "a": "horse",
+    "ax": 0.6,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.38,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ]
+    ],
+    "label": "دلو ماء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 466.26,
+   "end": 469.64,
+   "line": "فيشرب طويلا… ولا يقول شيئا.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "a": "horse",
+    "ax": 0.55,
+    "as_": 1.1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 469.64,
+   "end": 472.93,
+   "line": "وينظر صاحب العربة إلى الدلو الفارغ، ثم إليك، ولا يضحك هذه المرة. ولا تحتاج أن يقول.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "a": "horse",
+    "ax": 0.5,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ],
+     [
+      "CARTMAN",
+      0.82,
+      "neutral",
+      1.3,
+      -1
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 472.93,
+   "end": 476.56,
+   "line": "وينظر صاحب العربة إلى الدلو الفارغ، ثم إليك، ولا يضحك هذه المرة. ولا تحتاج أن يقول.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "square",
+    "tod": "day",
+    "a": "horse",
+    "ax": 0.5,
+    "as_": 0.9,
+    "ppl": [
+     [
+      "YOU",
+      0.25,
+      "smile",
+      1.3,
+      1,
+      "stand"
+     ],
+     [
+      "CARTMAN",
+      0.82,
+      "neutral",
+      1.3,
+      -1
+     ]
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 476.56,
+   "end": 480.47,
+   "line": "ثم تصعد إلى السطح عند الغروب، وصوت الأذان يأتي من صومعة الكتبية. والسماء فوق جبال الأطلس تصير برتقالية.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "roof",
+    "tod": "sunset",
+    "a": "cat",
+    "ax": 0.6,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "YOU",
+      0.42,
+      "smile",
+      1.3,
+      1,
+      "sit"
+     ]
+    ],
+    "label": "صومعة الكتبية — الغروب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 480.47,
+   "end": 484.5,
+   "line": "ثم تصعد إلى السطح عند الغروب، وصوت الأذان يأتي من صومعة الكتبية. والسماء فوق جبال الأطلس تصير برتقالية.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "roof",
+    "tod": "sunset",
+    "a": "cat",
+    "ax": 0.6,
+    "as_": 1.0,
+    "ppl": [
+     [
+      "YOU",
+      0.42,
+      "smile",
+      1.3,
+      1,
+      "sit"
+     ]
+    ],
+    "label": "صومعة الكتبية — الغروب",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 484.5,
+   "end": 487.67,
+   "line": "وتجلس القطة بجانبك. فلا تسألها شيئا، ولا تترجم شيئا. تصغي فقط.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "roof",
+    "tod": "sunset",
+    "a": "cat",
+    "ax": 0.56,
+    "as_": 1.2,
+    "ppl": [
+     [
+      "YOU",
+      0.4,
+      "smile",
+      1.45,
+      1,
+      "sit"
+     ]
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 487.67,
+   "end": 490.6,
+   "line": "وتجلس القطة بجانبك. فلا تسألها شيئا، ولا تترجم شيئا. تصغي فقط.",
+   "scene": "insert talk",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "talk",
+    "bg": "roof",
+    "tod": "sunset",
+    "a": "cat",
+    "ax": 0.56,
+    "as_": 1.2,
+    "ppl": [
+     [
+      "YOU",
+      0.4,
+      "smile",
+      1.45,
+      1,
+      "sit"
+     ]
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 490.6,
+   "end": 498.18,
+   "line": "فتسمع خرخرتها الهادئة، وتفهم منها ما يفهمه أي إنسان يجلس مع قطة: أنها مرتاحة هنا… معك.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 498.18,
+   "end": 500.78,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s173",
+   "start": 500.78,
+   "end": 503.67,
+   "line": "أصعب صوت تسمعه هو صوتك أنت، لأننا كثيرا ما نسمع في الحيوانات ما نتوقعه نحن.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "صوتك أنت",
+    "label": "نسمع في الحيوانات ما نتوقعه",
+    "size": 190
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 503.67,
+   "end": 506.66,
+   "line": "أصعب صوت تسمعه هو صوتك أنت، لأننا كثيرا ما نسمع في الحيوانات ما نتوقعه نحن.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "صوتك أنت",
+    "label": "نسمع في الحيوانات ما نتوقعه",
+    "size": 190,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 506.66,
+   "end": 509.11,
+   "line": "والعلم لا يترجم كلامها بعد… لكنه بدأ يسمع خوفها وراحتها.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "لا ترجمة… بعد",
+     "لكن: الخوف",
+     "والراحة"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 509.11,
+   "end": 511.88,
+   "line": "والعلم لا يترجم كلامها بعد… لكنه بدأ يسمع خوفها وراحتها.",
+   "scene": "archive ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "archive",
+    "hero": false,
+    "n": 40,
+    "cards": [
+     "لا ترجمة… بعد",
+     "لكن: الخوف",
+     "والراحة"
+    ],
+    "cardsX": [
+     0.2,
+     0.5,
+     0.8
+    ],
+    "gap": 0.8,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 511.88,
+   "end": 516.13,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يحب الحيوانات.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع محب للحيوانات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 516.13,
+   "end": 520.62,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يحب الحيوانات.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع محب للحيوانات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 520.62,
+   "end": 525.1,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s180",
+   "start": 525.1,
+   "end": 535.573,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تفهم كل ما تقوله الحيوانات… حتى ما لا تحب سماعه؟ أخبرنا في التعليقات.",
+   "scene": "endscreen ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "endscreen",
+    "q": "لو خُيّرت: تفهم كل ما تقوله الحيوانات… حتى ما لا تحب سماعه؟",
+    "cast": [
+     "YOU",
+     "MOM",
+     "ADAM",
+     "SLOBO",
+     "BRIEFER",
+     "PFUNGST"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 29.77,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 29.77,
+   "end": 66.41,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 66.41,
+   "end": 142.32,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 142.32,
+   "end": 207.04,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 207.04,
+   "end": 274.14,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 274.14,
+   "end": 365.9,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 365.9,
+   "end": 447.64,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 447.64,
+   "end": 460.6,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 460.6,
+   "end": 535.573,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
