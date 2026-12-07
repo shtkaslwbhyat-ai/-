@@ -114,7 +114,7 @@ b("تنظر الي البحر طويلا", st("seacafe", [C("YOU", 0.42, "sit", 
 b("وتعود مع عائلتك الي السياره", st("city", [C("DAD", 0.3, "walk", "smile", 1, s=1.4), C("MOM", 0.45, "walk", "smile", 1, s=1.4), C("YOU", 0.6, "walk", "smile", 1, s=1.3), C("SALMA", 0.72, "walk", "smile", 1, s=1.1)], so=dict(mood="dusk"), cam=DRIFT))
 b("وتقرر ان تتعلم الغوص", fc("YOU", "seacafe", "smile", side=0.0))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع صديق يحب البحر"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو صرت أسرع من البرق… ولا تقدر تتوقف؟", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: خياشيم… حتى لو صار الهواء خطرًا عليك؟", cast=["YOU", "SALMA", "KYLSTRA", "CLARK", "SHAFFER", "MOM"]), in_=FADE, cap=False)
 
 

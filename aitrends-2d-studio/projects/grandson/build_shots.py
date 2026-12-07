@@ -141,7 +141,7 @@ b("فتبتسم وتكملها معك", fc("GRANNY", "home", "smile", side=0.0))
 b("وتقرر ان تعيش هذه", ins("sidibou", ppl=[["YOUKID", 0.5, "smile", 1.0]], night=True))
 b("حتي لو لم تعد متاكدا", da(value="حكاية جميلة", label="حتى لو لم تحدث كما تتذكرها", size=170))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع جدك أو جدتك"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو فهمت كل ما تقوله الحيوانات؟", "archive", str2="الحلقة القادمة", at2=0.8, size=54), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=54), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: تولد من جديد بكل ذكرياتك… حتى لو صار أحبتك لا يعرفونك؟", cast=["YOUKID", "GRANNY", "DAD", "STEVENSON", "LOFTUS", "PRICE"]), in_=FADE, cap=False)
 
 

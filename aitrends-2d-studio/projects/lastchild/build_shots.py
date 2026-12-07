@@ -124,7 +124,7 @@ b("ثم تخرج الي الحديقه", st("city", [C("YOUKID", 0.4, "stand", "
 b("فيضحك ويركض خلفها", st("city", [C("YOUKID", 0.38, "laugh", "laugh", 1, s=1.3), C("OLDNEIGH", 0.62, "walk", "laugh", -1, s=1.5)], so=dict(mood="day"), cam=DRIFT))
 b("وينظر الناس من خلف", fc("YOUKID", "city", "laugh", side=0.0))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع صديق طفولتك"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو قدرت تتنفس تحت الماء… مثل السمك؟", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: مركز العالم كله… حتى لو كنت وحدك؟", cast=["YOUKID", "KRKID", "AYANO", "OLDNEIGH", "MOM", "REPORTER"]), in_=FADE, cap=False)
 
 

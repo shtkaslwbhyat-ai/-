@@ -150,7 +150,7 @@ b("ثم تلتفت الي الاخر", st("bedroom", [C("BRO", 0.32, "sit", "smi
 b("فيبتسم سامي لاول مره", st("bedroom", [C("BRO", 0.32, "sit", "laugh", 1, s=1.4), C("YOU", 0.5, "sit", "laugh", 1, s=1.4), C("SAMI", 0.68, "sit", "laugh", -1, s=1.4)], so=dict(mood="dusk"), cam=PUSH))
 b("فقد كان عندك اخ واحد", da(value="1 ← 2", label="صار عندك أخوان", size=200))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع أخيك"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو بدأت أمك تكبر بالعكس… وأنت تكبر؟", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: تعرف الحقيقة… حتى لو غيّرت عائلتك كلها؟", cast=["JORGE", "WILLIAM", "YOU", "BRO", "SAMI", "MOM"]), in_=FADE, cap=False)
 
 

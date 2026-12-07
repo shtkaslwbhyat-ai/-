@@ -95,7 +95,7 @@ b("فالرقم في الحقيقه ليس", st("home", [C("YOU", 0.5, "phone", 
 b("وفي اخر قصتنا تمسك", st("home", [C("YOU", 0.5, "phone", "smile", 1, s=1.6)], cam=PULL, labels=[L("«سآتي غدًا… وبعد غد»", y=0.18, box=True)]))
 b("فالمهم ليس كم مره", fc("YOU", "home", "smile", side=0.0))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع من تحب"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو أصرّ أهلك أن شخصًا غريبًا هو أخوك الحقيقي؟", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=56), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: ترى الرقم فوق رؤوس من تحب… حتى لو كان صغيرًا؟", cast=["URBAN", "MORRIE", "YOU", "GRANDPA", "MOM", "CARSTENSEN"]), in_=FADE, cap=False)
 
 # ---- resolve anchors -> contiguous shots ----

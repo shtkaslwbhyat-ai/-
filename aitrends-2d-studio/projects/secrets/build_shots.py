@@ -125,7 +125,7 @@ b("وتعرف ما سيقوله قبل", fc("YOU", "city", "smile", side=0.3, ri
 b("لكنك تتركه يحكي", st("city", [C("YOU", 0.42, "sit", "smile", 1, s=1.4), C("ADAM", 0.6, "talk", "smile", -1, s=1.4)], so=dict(mood="dusk"), cam=DRIFT))
 b("بل انه اختار ان يحكيه", da(value="اختار أن يحكيه لك", label="", size=130))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع صديق تثق به"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو انولدت من جديد في جسد حفيدك… بكل ذكرياتك؟", "archive", str2="الحلقة القادمة", at2=0.8, size=52), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=52), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: تسمع أكبر سر عند كل من تحب… حتى لو تغيّرت نظرتك إليهم؟", cast=["YOU", "ADAM", "DAD", "MOM", "SLEPIAN", "LENGSFELD"]), in_=FADE, cap=False)
 
 

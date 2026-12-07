@@ -112,7 +112,7 @@ b("وتقرر ان تمشي بسرعه البشر", fc("YOU", "seacafe", "smile"
 b("ثم تشتري كوب شاي جديد", st("seacafe", [C("YOU", 0.5, "holdFront", "smile", 1, s=1.6)], so=dict(mood="dusk"), cam=PULL))
 b("وتكتشف ان اجمل لحظات", st("seacafe", [C("DAD", 0.25, "sit", "smile", 1, s=1.25), C("YOU", 0.42, "sit", "smile", 1, s=1.25), C("MOM", 0.58, "sit", "smile", -1, s=1.25), C("SALMA", 0.74, "sit", "smile", -1, s=1.05)], so=dict(mood="dusk"), cam=DRIFT))
 b("واذا استمتعت بهذه القصه", ins("likesub", label="إعجاب + اشتراك + شاركها مع أسرع صديق عندك"), sfx=[SFX("pop", 0.3, -10)])
-b("وفي الحلقه القادمه", bl("ماذا لو قدرت تسمع أكبر سر عند كل شخص… دون أن يتكلم؟", "archive", str2="الحلقة القادمة", at2=0.8, size=52), cap=False, sfx=[SFX("riser", 0, -12)])
+b("وفي الحلقه القادمه", bl("قصة جديدة… أغرب مما تتخيل", "archive", str2="الحلقة القادمة", at2=0.8, size=52), cap=False, sfx=[SFX("riser", 0, -12)])
 b("والان سؤال الحلقه", dict(tpl="endscreen", q="لو خُيّرت: أسرع من البرق… حتى لو كان التوقف أخطر من السرعة؟", cast=["YOU", "STAPP", "SULLIVAN", "YEAGER", "MOM", "SALMA"]), in_=FADE, cap=False)
 
 
