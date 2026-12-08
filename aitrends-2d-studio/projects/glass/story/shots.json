@@ -1,0 +1,4553 @@
+{
+ "title": "ماذا لو صار جسمك شفافًا كالزجاج… ولا أحد يراك؟",
+ "duration": 521.415,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.055,
+   "line": "فترى فرشاة أسنان تطفو في الهواء وحدها…",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "mirror",
+    "ttl": {
+     "lines": [
+      "ماذا لو صار جسمك شفافًا كالزجاج…",
+      "ولا أحد يراك؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.055,
+   "end": 4.11,
+   "line": "فترى فرشاة أسنان تطفو في الهواء وحدها…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو صار جسمك شفافًا كالزجاج…",
+      "ولا أحد يراك؟"
+     ],
+     "in": false,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.11,
+   "end": 5.81,
+   "line": "ولا ترى نفسك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "mirror",
+    "q": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "ttl": {
+     "lines": [
+      "ماذا لو صار جسمك شفافًا كالزجاج…",
+      "ولا أحد يراك؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 5.81,
+   "end": 9.87,
+   "line": "ماذا لو صار جسمك شفافا كالزجاج… ولا أحد يراك؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو صار جسمك شفافًا كالزجاج… ولا أحد يراك؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 9.87,
+   "end": 11.62,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الوحيد في جسمك…",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "darkwhite",
+    "labels": [
+     {
+      "s": "في آخر الحلقة: ما الذي لا يختفي أبدًا؟",
+      "x": 0.5,
+      "y": 0.2,
+      "box": true,
+      "at": 0.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 11.62,
+   "end": 13.47,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الوحيد في جسمك…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 13.47,
+   "end": 16.13,
+   "line": "الذي لا يمكن أن يختفي أبدا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "shopwin",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 16.13,
+   "end": 17.99,
+   "line": "أنت تسكن في حي الكرامة بدبي.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 17.99,
+   "end": 20.82,
+   "line": "وهذا الصباح، صار جلدك وعظمك ودمك… شفافا كزجاج النافذة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "hands"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 20.82,
+   "end": 23.53,
+   "line": "وهذا الصباح، صار جلدك وعظمك ودمك… شفافا كزجاج النافذة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "hands",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 23.53,
+   "end": 28.53,
+   "line": "هذا خيال. لكن في الطبيعة حيوانا يفعل شيئا يشبهه كل يوم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن في الطبيعة حيوانًا يفعل شيئًا يشبهه",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 28.53,
+   "end": 31.18,
+   "line": "في غابات أمريكا الوسطى والجنوبية، يعيش ضفدع صغير اسمه ضفدع الزجاج.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "label": "غابات أمريكا الوسطى والجنوبية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 31.18,
+   "end": 33.39,
+   "line": "في غابات أمريكا الوسطى والجنوبية، يعيش ضفدع صغير اسمه ضفدع الزجاج.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "label": "غابات أمريكا الوسطى والجنوبية",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 33.39,
+   "end": 36.75,
+   "line": "بطنه شفاف، حتى إنك ترى قلبه ينبض.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "s": 1.6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "ضفدع الزجاج: ترى قلبه ينبض"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 36.75,
+   "end": 39.3,
+   "line": "وفي عام ألفين واثنين وعشرين، نشر باحثون في مجلة ساينس سره الغريب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "Science 2022",
+    "label": "سرّ ضفدع الزجاج",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 39.3,
+   "end": 41.87,
+   "line": "وفي عام ألفين واثنين وعشرين، نشر باحثون في مجلة ساينس سره الغريب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "Science 2022",
+    "label": "سرّ ضفدع الزجاج",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 41.87,
+   "end": 45.78,
+   "line": "حين ينام هذا الضفدع في النهار، يسحب نحو تسعة وثمانين في المئة من كريات دمه الحمراء… ويخبئها في كبده.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "hide": "anim",
+    "pct": true,
+    "label": "يخبّئ دمه في كبده"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 45.78,
+   "end": 49.63,
+   "line": "حين ينام هذا الضفدع في النهار، يسحب نحو تسعة وثمانين في المئة من كريات دمه الحمراء… ويخبئها في كبده.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "hide": "anim",
+    "pct": true,
+    "label": "يخبّئ دمه في كبده",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 49.63,
+   "end": 52.35,
+   "line": "فيصير أشف مرتين إلى ثلاث مرات.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "×2–3",
+    "label": "أشفّ وهو نائم",
+    "size": 220
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 52.35,
+   "end": 54.3,
+   "line": "وحين يستيقظ ويتحرك، يعود الدم إلى عروقه.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "hide": 0,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "يستيقظ… فيعود الدم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 54.3,
+   "end": 56.29,
+   "line": "وحين يستيقظ ويتحرك، يعود الدم إلى عروقه.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "frog",
+    "hide": 0,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "يستيقظ… فيعود الدم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 56.29,
+   "end": 58.54,
+   "line": "والعلماء لا يعرفون حتى اليوم كيف لا يتجلط دمه وهو مكدس هناك.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لماذا لا يتجلط؟",
+    "label": "سؤال بلا جواب",
+    "size": 130,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 58.54,
+   "end": 60.73,
+   "line": "والعلماء لا يعرفون حتى اليوم كيف لا يتجلط دمه وهو مكدس هناك.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لماذا لا يتجلط؟",
+    "label": "سؤال بلا جواب",
+    "size": 130,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 60.73,
+   "end": 63.96,
+   "line": "أما أنت في قصتنا… فقد اختفيت كلك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "darkwhite"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 63.96,
+   "end": 65.94,
+   "line": "تخرج من البيت، وتركب المترو إلى دبي مول.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "door",
+    "label": "مترو دبي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 65.94,
+   "end": 67.65,
+   "line": "تخرج من البيت، وتركب المترو إلى دبي مول.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "door",
+    "label": "مترو دبي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 67.65,
+   "end": 70.67,
+   "line": "آلاف الناس حولك، ولا ينظر إليك أحد.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "mall",
+    "label": "دبي مول"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 70.67,
+   "end": 73.54,
+   "line": "تقف أمام الحوض الكبير، ويمر قرش ضخم أمام وجهك… ولا يراك هو أيضا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "mall",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 73.54,
+   "end": 76.45,
+   "line": "تقف أمام الحوض الكبير، ويمر قرش ضخم أمام وجهك… ولا يراك هو أيضا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "mall",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 76.45,
+   "end": 80.24,
+   "line": "ثم تصعد إلى الطابق المئة والرابع والعشرين في برج خليفة. وتقف قرب الزجاج، والمدينة كلها تحت قدميك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "burj"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 80.24,
+   "end": 83.83,
+   "line": "ثم تصعد إلى الطابق المئة والرابع والعشرين في برج خليفة. وتقف قرب الزجاج، والمدينة كلها تحت قدميك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "burj",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 83.83,
+   "end": 85.78,
+   "line": "الأبراج، وشارع الشيخ زايد، والبحر البعيد.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "burj",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "شارع الشيخ زايد… والبحر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 85.78,
+   "end": 87.69,
+   "line": "الأبراج، وشارع الشيخ زايد، والبحر البعيد.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "burj",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "شارع الشيخ زايد… والبحر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 87.69,
+   "end": 90.22,
+   "line": "ويلتقط السياح الصور من خلفك… وكأنك جزء من الزجاج.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "burj",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    },
+    "label": "كأنك جزء من الزجاج"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 90.22,
+   "end": 92.25,
+   "line": "ويلتقط السياح الصور من خلفك… وكأنك جزء من الزجاج.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "burj",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "كأنك جزء من الزجاج"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 92.25,
+   "end": 94.38,
+   "line": "وفي المساء، تركب العبرة في خور دبي، من بر دبي إلى ديرة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "abra",
+    "tod": "sunset",
+    "label": "العبرة — خور دبي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 94.38,
+   "end": 96.73,
+   "line": "وفي المساء، تركب العبرة في خور دبي، من بر دبي إلى ديرة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "abra",
+    "tod": "sunset",
+    "label": "العبرة — خور دبي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 96.73,
+   "end": 99.96,
+   "line": "وتضع أجرتك في يد الملاح. فيرى العملة تطير نحوه وحدها، فيفرك عينيه ويضحك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "abra",
+    "tod": "sunset",
+    "coin": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 99.96,
+   "end": 102.77,
+   "line": "وتضع أجرتك في يد الملاح. فيرى العملة تطير نحوه وحدها، فيفرك عينيه ويضحك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "abra",
+    "tod": "sunset",
+    "coin": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 102.77,
+   "end": 104.96,
+   "line": "وتضحك أنت أيضا، ولا يسمع ضحكتك أحد مع صوت المحرك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "abra",
+    "tod": "dusk",
+    "coin": false
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 104.96,
+   "end": 106.95,
+   "line": "وتضحك أنت أيضا، ولا يسمع ضحكتك أحد مع صوت المحرك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "abra",
+    "tod": "dusk",
+    "coin": false,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 106.95,
+   "end": 110.24,
+   "line": "وفي الليل، تجلس على سور الخور، وتنظر إلى يديك… فلا ترى إلا أضواء ديرة تلمع من خلالهما.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "hands",
+    "label": "أضواء ديرة… من خلال يديك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 110.24,
+   "end": 113.79,
+   "line": "وفي الليل، تجلس على سور الخور، وتنظر إلى يديك… فلا ترى إلا أضواء ديرة تلمع من خلالهما.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "hands",
+    "label": "أضواء ديرة… من خلال يديك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 113.79,
+   "end": 115.76,
+   "line": "وتشعر بشيء لم تشعر به منذ زمن طويل: الخفة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "gface",
+    "bg": "creek",
+    "tod": "dusk",
+    "expr": "happy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 115.76,
+   "end": 117.69,
+   "line": "وتشعر بشيء لم تشعر به منذ زمن طويل: الخفة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "gface",
+    "bg": "creek",
+    "tod": "dusk",
+    "expr": "happy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 117.69,
+   "end": 122.25,
+   "line": "لا أحد ينظر إلى ثيابك، ولا إلى وجهك، ولا يحكم عليك أحد.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لا أحد ينظر… ولا أحد يحكم عليك",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s047",
+   "start": 122.25,
+   "end": 124.78,
+   "line": "فتغني بصوت عال في سوق الذهب… وترقص على الرصيف… ولا تخجل.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "dance",
+    "label": "سوق الذهب — ديرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 124.78,
+   "end": 127.87,
+   "line": "فتغني بصوت عال في سوق الذهب… وترقص على الرصيف… ولا تخجل.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "dance",
+    "label": "سوق الذهب — ديرة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 127.87,
+   "end": 131.74,
+   "line": "وهذا الشعور درسه العلماء فعلا. في عام ألفين وخمسة عشر، في معهد كارولينسكا بالسويد، جعل الباحث أرفيد غوترستام وزملاؤه أشخاصا يشعرون… بأن أجسادهم خفية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "GUTERSTAM",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "أرفيد غوترستام — كارولينسكا 2015",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 131.74,
+   "end": 135.513,
+   "line": "وهذا الشعور درسه العلماء فعلا. في عام ألفين وخمسة عشر، في معهد كارولينسكا بالسويد، جعل الباحث أرفيد غوترستام وزملاؤه أشخاصا يشعرون… بأن أجسادهم خفية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "GUTERSTAM",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "أرفيد غوترستام — كارولينسكا 2015",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 135.513,
+   "end": 139.47,
+   "line": "وهذا الشعور درسه العلماء فعلا. في عام ألفين وخمسة عشر، في معهد كارولينسكا بالسويد، جعل الباحث أرفيد غوترستام وزملاؤه أشخاصا يشعرون… بأن أجسادهم خفية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "GUTERSTAM",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "أرفيد غوترستام — كارولينسكا 2015",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 139.47,
+   "end": 144.72,
+   "line": "يلبس المشارك نظارة عرض تريه مكان جسمه فارغا. ثم يمرر الباحث فرشاة على جسمه، وفرشاة أخرى في الهواء الفارغ أمام عينيه، في اللحظة نفسها.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "vr",
+    "label": "وهم الجسد الخفي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 144.72,
+   "end": 149.69,
+   "line": "يلبس المشارك نظارة عرض تريه مكان جسمه فارغا. ثم يمرر الباحث فرشاة على جسمه، وفرشاة أخرى في الهواء الفارغ أمام عينيه، في اللحظة نفسها.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "vr",
+    "label": "وهم الجسد الخفي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 149.69,
+   "end": 153.01,
+   "line": "فيشعر كثير منهم أن الفراغ… هو جسمه.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "vr",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "الفراغ… هو جسمي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 153.01,
+   "end": 154.98,
+   "line": "وجرب هذا الوهم على مئة وخمسة وعشرين مشاركا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "125",
+    "label": "مشاركًا",
+    "size": 240
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 154.98,
+   "end": 156.91,
+   "line": "وجرب هذا الوهم على مئة وخمسة وعشرين مشاركا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "125",
+    "label": "مشاركًا",
+    "size": 240,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 156.91,
+   "end": 159.12,
+   "line": "ثم وقف بعضهم أمام جمهور طلب منه أن ينظر إليهم بوجوه جادة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "audience",
+    "label": "جمهور بوجوه جادة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 159.12,
+   "end": 161.41,
+   "line": "ثم وقف بعضهم أمام جمهور طلب منه أن ينظر إليهم بوجوه جادة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "audience",
+    "label": "جمهور بوجوه جادة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 161.41,
+   "end": 163.98,
+   "line": "فكان نبض قلوبهم وتوترهم أقل… حين شعروا بأنهم خفيون.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "audience",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "نبض أقل… وتوتر أقل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 163.98,
+   "end": 166.25,
+   "line": "فكان نبض قلوبهم وتوترهم أقل… حين شعروا بأنهم خفيون.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "audience",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "نبض أقل… وتوتر أقل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 166.25,
+   "end": 168.66,
+   "line": "ليس فرقا كبيرا، كما قال الباحث نفسه، لكنه فرق لا تصنعه الصدفة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "فرق صغير",
+    "label": "لكنه ليس صدفة",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 168.66,
+   "end": 171.53,
+   "line": "ليس فرقا كبيرا، كما قال الباحث نفسه، لكنه فرق لا تصنعه الصدفة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "فرق صغير",
+    "label": "لكنه ليس صدفة",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 171.53,
+   "end": 174.82,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 174.82,
+   "end": 177.85,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 177.85,
+   "end": 179.69,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا تبدأ المشكلة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s066",
+   "start": 179.69,
+   "end": 181.98,
+   "line": "في اليوم الثاني، يصطدم بك الناس في محطة المترو، واحدا بعد الآخر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bump",
+    "label": "محطة المترو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 181.98,
+   "end": 184.53,
+   "line": "في اليوم الثاني، يصطدم بك الناس في محطة المترو، واحدا بعد الآخر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bump",
+    "label": "محطة المترو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 184.53,
+   "end": 187.85,
+   "line": "يلتفتون بغضب… فلا يجدون أحدا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bump",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 187.85,
+   "end": 189.82,
+   "line": "ويغلق باب القطار على كتفك، لأن الحساس لا يراك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "door"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 189.82,
+   "end": 191.65,
+   "line": "ويغلق باب القطار على كتفك، لأن الحساس لا يراك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "door",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 191.65,
+   "end": 195.06,
+   "line": "وفي المصعد، يدخل رجل يحمل صناديق، فيقف على قدمك… ولا تستطيع أن تصرخ، حتى لا يفزع.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "elevator",
+    "label": "المصعد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 195.06,
+   "end": 198.65,
+   "line": "وفي المصعد، يدخل رجل يحمل صناديق، فيقف على قدمك… ولا تستطيع أن تصرخ، حتى لا يفزع.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "elevator",
+    "label": "المصعد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 198.65,
+   "end": 201.5,
+   "line": "وتجلس في المقهى، فتأتي سيدة وتجلس فوقك تقريبا، لأن الكرسي يبدو لها فارغا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cafe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 201.5,
+   "end": 204.45,
+   "line": "وتجلس في المقهى، فتأتي سيدة وتجلس فوقك تقريبا، لأن الكرسي يبدو لها فارغا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cafe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 204.45,
+   "end": 206.16,
+   "line": "وعند ممر المشاة، تمشي والإشارة خضراء لك…",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bike",
+    "label": "الإشارة خضراء لك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 206.16,
+   "end": 208.27,
+   "line": "وعند ممر المشاة، تمشي والإشارة خضراء لك…",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bike",
+    "label": "الإشارة خضراء لك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 208.27,
+   "end": 210.56,
+   "line": "فتندفع نحوك دراجة توصيل مسرعة، لأن صاحبها لا يرى أحدا يعبر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bike",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 210.56,
+   "end": 213.13,
+   "line": "فتندفع نحوك دراجة توصيل مسرعة، لأن صاحبها لا يرى أحدا يعبر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bike",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 213.13,
+   "end": 215.32,
+   "line": "فتقفز إلى الرصيف في آخر لحظة، وقلبك يدق بقوة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "gface",
+    "bg": "street",
+    "expr": "scared",
+    "cam": {
+     "z0": 1.05,
+     "z1": 1.1,
+     "shake": 5
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 215.32,
+   "end": 216.97,
+   "line": "فتقفز إلى الرصيف في آخر لحظة، وقلبك يدق بقوة.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "gface",
+    "bg": "street",
+    "expr": "scared",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 216.97,
+   "end": 221.47,
+   "line": "وتفهم أن أعين الناس لم تكن تحكم عليك فقط. كانت تحميك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أعين الناس لم تكن تحكم عليك فقط… كانت تحميك",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s082",
+   "start": 221.47,
+   "end": 224.07,
+   "line": "كل سائق يراك… يتوقف لك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "bike",
+    "red": true,
+    "label": "من يراك… يتوقف لك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 224.07,
+   "end": 226.91,
+   "line": "ثم تأتي مشكلة أصعب: الإغراء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم تأتي مشكلة أصعب: الإغراء",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s084",
+   "start": 226.91,
+   "end": 230.43,
+   "line": "تمر بدكان ذهب في ديرة، وصاحبه يدير ظهره.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "goldshop",
+    "label": "دكان ذهب — ديرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 230.43,
+   "end": 233.29,
+   "line": "وتعرف أن لا أحد في العالم سيعرف.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "goldshop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 233.29,
+   "end": 238.225,
+   "line": "وهذا السؤال قديم جدا. فقبل أكثر من ألفين وثلاثمئة عام، روى الفيلسوف اليوناني أفلاطون في كتاب الجمهورية قصة راع اسمه جيجس.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PLATO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "أفلاطون — كتاب الجمهورية",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 238.225,
+   "end": 242.83,
+   "line": "وهذا السؤال قديم جدا. فقبل أكثر من ألفين وثلاثمئة عام، روى الفيلسوف اليوناني أفلاطون في كتاب الجمهورية قصة راع اسمه جيجس.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PLATO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "أفلاطون — كتاب الجمهورية",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 242.83,
+   "end": 245.52,
+   "line": "وجد الراعي خاتما ذهبيا، إذا أداره في إصبعه… صار خفيا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "ring"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 245.52,
+   "end": 247.87,
+   "line": "وجد الراعي خاتما ذهبيا، إذا أداره في إصبعه… صار خفيا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "ring",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 247.87,
+   "end": 249.64,
+   "line": "فاستعمله ليأخذ ما ليس له، حتى استولى على عرش الملك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "ring",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "حتى استولى على العرش"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 249.64,
+   "end": 251.61,
+   "line": "فاستعمله ليأخذ ما ليس له، حتى استولى على عرش الملك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "ring",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "حتى استولى على العرش"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 251.61,
+   "end": 258.15,
+   "line": "وسأل أفلاطون على لسان أحد شخصيات الكتاب: هل يبقى أحد عادلا… حين لا يراه أحد؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هل يبقى أحد عادلًا… حين لا يراه أحد؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s093",
+   "start": 258.15,
+   "end": 260.36,
+   "line": "فتبتعد عن الدكان. لكنك تعرف أن السؤال سيعود إليك غدا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "goldshop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 260.36,
+   "end": 262.93,
+   "line": "فتبتعد عن الدكان. لكنك تعرف أن السؤال سيعود إليك غدا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "goldshop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 262.93,
+   "end": 266.45,
+   "line": "والغريب أن العلماء يحاولون صنع خاتم جيجس اليوم.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "عباءة إخفاء؟",
+    "label": "العلم يحاول",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 266.45,
+   "end": 270.54,
+   "line": "في عام ألفين وستة، صنع فريق من جامعة ديوك الأمريكية، مع الفيزيائي جون بندري من لندن، أول عباءة إخفاء حقيقية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PENDRY",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "جامعة ديوك + جون بندري — 2006",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 270.54,
+   "end": 274.59,
+   "line": "في عام ألفين وستة، صنع فريق من جامعة ديوك الأمريكية، مع الفيزيائي جون بندري من لندن، أول عباءة إخفاء حقيقية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PENDRY",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "جامعة ديوك + جون بندري — 2006",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 274.59,
+   "end": 278.42,
+   "line": "حلقات من النحاس، قطرها اثنا عشر سنتيمترا، تدير الموجات حول أسطوانة صغيرة… فتختفي.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cloak"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 278.42,
+   "end": 281.65,
+   "line": "حلقات من النحاس، قطرها اثنا عشر سنتيمترا، تدير الموجات حول أسطوانة صغيرة… فتختفي.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cloak",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 281.65,
+   "end": 284.18,
+   "line": "لكنها كانت تخفيها عن موجات الميكروويف فقط، لا عن عين الإنسان.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cloak",
+    "hidden": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "عن الميكروويف فقط… لا عن العين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 284.18,
+   "end": 286.55,
+   "line": "لكنها كانت تخفيها عن موجات الميكروويف فقط، لا عن عين الإنسان.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cloak",
+    "hidden": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "عن الميكروويف فقط… لا عن العين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 286.55,
+   "end": 291.14,
+   "line": "وفي عام ألفين وأربعة عشر، صنع باحثان من جامعة روتشستر عباءة من أربع عدسات عادية، تخفي شيئا صغيرا… لكن من زوايا محدودة فقط.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "lenses"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 291.14,
+   "end": 296.13,
+   "line": "وفي عام ألفين وأربعة عشر، صنع باحثان من جامعة روتشستر عباءة من أربع عدسات عادية، تخفي شيئا صغيرا… لكن من زوايا محدودة فقط.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "lenses",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 296.13,
+   "end": 298.38,
+   "line": "وكل إخفاء يصنعه العلم حتى اليوم يعمل بلون أو نوع واحد من الأشعة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لون واحد",
+    "label": "نوع واحد من الأشعة",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 298.38,
+   "end": 300.95,
+   "line": "وكل إخفاء يصنعه العلم حتى اليوم يعمل بلون أو نوع واحد من الأشعة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لون واحد",
+    "label": "نوع واحد من الأشعة",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 300.95,
+   "end": 302.86,
+   "line": "فما يختفي عن عينك… قد تراه كاميرا الحرارة بوضوح.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "thermal"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 302.86,
+   "end": 305.03,
+   "line": "فما يختفي عن عينك… قد تراه كاميرا الحرارة بوضوح.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "thermal",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 305.03,
+   "end": 308.02,
+   "line": "وجسمك أنت دافئ… فلو نظرت إليك كاميرا حرارية، لرأتك شبحا متوهجا يمشي في الشارع.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "thermal",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "شبح متوهج يمشي في الشارع"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 308.02,
+   "end": 311.43,
+   "line": "وجسمك أنت دافئ… فلو نظرت إليك كاميرا حرارية، لرأتك شبحا متوهجا يمشي في الشارع.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "thermal",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "شبح متوهج يمشي في الشارع"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 311.43,
+   "end": 315.99,
+   "line": "وفي اليوم الثالث، تأتي المشكلة التي لم تتوقعها: الوحدة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "اليوم الثالث: الوحدة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s111",
+   "start": 315.99,
+   "end": 318.92,
+   "line": "تجلس على مائدة الغداء في بيت أهلك، فتضع أمك الصحون… وتنسى صحنك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "table",
+    "label": "الغداء في بيت أهلك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 318.92,
+   "end": 321.49,
+   "line": "تجلس على مائدة الغداء في بيت أهلك، فتضع أمك الصحون… وتنسى صحنك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "table",
+    "label": "الغداء في بيت أهلك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 321.49,
+   "end": 324.45,
+   "line": "ويتكلم إخوتك عنك، كأنك مسافر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "table",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 324.45,
+   "end": 329.79,
+   "line": "وتنادي أمك، فتلتفت إلى المكان الخطأ، وتبحث عيناها عنك في الفراغ.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "MOM",
+    "set": "home",
+    "expr": "worried",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 329.79,
+   "end": 332.34,
+   "line": "ويلتقط أخوك صورة للعائلة، فيظهر مكانك فيها… كرسيا فارغا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "photo"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 332.34,
+   "end": 335.15,
+   "line": "ويلتقط أخوك صورة للعائلة، فيظهر مكانك فيها… كرسيا فارغا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "photo",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 335.15,
+   "end": 341.15,
+   "line": "وتفهم أن الناس لا يحبونك بآذانهم فقط. يحبونك حين تلتقي أعينهم بعينيك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "يحبونك حين تلتقي أعينهم بعينيك",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s118",
+   "start": 341.15,
+   "end": 345.12,
+   "line": "وفي الليل، تحاول أن تخبر أمك بما حدث. تقف خلفها في المطبخ وتقول بهدوء: أمي… أنا هنا.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.4,
+      "pose": "holdFront",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.45
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 345.12,
+   "end": 348.65,
+   "line": "وفي الليل، تحاول أن تخبر أمك بما حدث. تقف خلفها في المطبخ وتقول بهدوء: أمي… أنا هنا.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.4,
+      "pose": "holdFront",
+      "expr": "neutral",
+      "f": 1,
+      "s": 1.45
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 348.65,
+   "end": 351.33,
+   "line": "فتصرخ، ويسقط الكوب من يدها.",
+   "scene": "stage home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "stage",
+    "set": "home",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.4,
+      "pose": "handsOnHead",
+      "expr": "scared",
+      "f": 1,
+      "s": 1.45
+     }
+    ],
+    "so": {
+     "mood": "night"
+    },
+    "cam": {
+     "z0": 1.1,
+     "z1": 1.14,
+     "shake": 6
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 351.33,
+   "end": 353.36,
+   "line": "فتكتب اسمك بإصبعك على زجاج النافذة المغطى بالبخار.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "steam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 353.36,
+   "end": 355.19,
+   "line": "فتكتب اسمك بإصبعك على زجاج النافذة المغطى بالبخار.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "steam",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 355.19,
+   "end": 358.38,
+   "line": "وتقرأ أمك الاسم، وتمد يدها في الهواء… حتى تلمس وجهك. وتبكي وتضحك معا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "momtouch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 358.38,
+   "end": 361.71,
+   "line": "وتقرأ أمك الاسم، وتمد يدها في الهواء… حتى تلمس وجهك. وتبكي وتضحك معا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "momtouch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 361.71,
+   "end": 364.12,
+   "line": "لكنها في الصباح، تمر بجانبك في الممر… ولا تعرف أين تقف.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "table",
+    "plate": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    },
+    "label": "الصباح… لا تعرف أين تقف"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 364.12,
+   "end": 366.49,
+   "line": "لكنها في الصباح، تمر بجانبك في الممر… ولا تعرف أين تقف.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "table",
+    "plate": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "الصباح… لا تعرف أين تقف"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 366.49,
+   "end": 368.53,
+   "line": "ثم يحدث شيء أخطر.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم يحدث شيء أخطر",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s128",
+   "start": 368.53,
+   "end": 371.58,
+   "line": "في صباح اليوم الرابع، تفتح عينيك… فترى الغرفة مشوشة، كأنها خلف زجاج مبلل.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "blur",
+    "k0": 0.0,
+    "white": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 371.58,
+   "end": 374.75,
+   "line": "في صباح اليوم الرابع، تفتح عينيك… فترى الغرفة مشوشة، كأنها خلف زجاج مبلل.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "blur",
+    "k0": 0.0,
+    "white": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 374.75,
+   "end": 377.53,
+   "line": "وفي الظهر، تصير الشمس ضبابا أبيض.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "blur",
+    "k0": 0.5,
+    "white": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 377.53,
+   "end": 379.74,
+   "line": "وفي المساء، لا ترى يدك… ولا ترى أي شيء آخر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "darkwhite"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 379.74,
+   "end": 381.69,
+   "line": "وفي المساء، لا ترى يدك… ولا ترى أي شيء آخر.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "darkwhite",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 381.69,
+   "end": 384.45,
+   "line": "وهذا ليس خيالا كله، بل هو فيزياء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا ليس خيالًا… بل فيزياء",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s134",
+   "start": 384.45,
+   "end": 386.93,
+   "line": "فالعين لا ترى لأن الضوء يمر منها.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "clear"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 386.93,
+   "end": 389.47,
+   "line": "العين ترى لأن الضوء يتوقف فيها.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "normal"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 389.47,
+   "end": 392.46,
+   "line": "في آخر العين طبقة اسمها الشبكية، تمتص الضوء، وتحوله إلى إشارات يفهمها الدماغ.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "normal",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 392.46,
+   "end": 395.75,
+   "line": "في آخر العين طبقة اسمها الشبكية، تمتص الضوء، وتحوله إلى إشارات يفهمها الدماغ.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "normal",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 395.75,
+   "end": 398.88,
+   "line": "فإذا صارت الشبكية شفافة، عبرها الضوء كما يعبر النافذة… ولم يبق منه شيء تراه.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "clear",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 398.88,
+   "end": 402.07,
+   "line": "فإذا صارت الشبكية شفافة، عبرها الضوء كما يعبر النافذة… ولم يبق منه شيء تراه.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "clear",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 402.07,
+   "end": 405.02,
+   "line": "وقد انتبه إلى هذا قبل أكثر من مئة عام كاتب روسي يحب العلوم، اسمه ياكوف بيرلمان.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PERELMAN",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "ياكوف بيرلمان — كاتب علوم روسي",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 405.02,
+   "end": 408.19,
+   "line": "وقد انتبه إلى هذا قبل أكثر من مئة عام كاتب روسي يحب العلوم، اسمه ياكوف بيرلمان.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "PERELMAN",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "ياكوف بيرلمان — كاتب علوم روسي",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 408.19,
+   "end": 411.04,
+   "line": "فقد كتب الروائي الإنجليزي هربرت ويلز عام ألف وثمانمئة وسبعة وتسعين رواية الرجل الخفي.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "book"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 411.04,
+   "end": 414.29,
+   "line": "فقد كتب الروائي الإنجليزي هربرت ويلز عام ألف وثمانمئة وسبعة وتسعين رواية الرجل الخفي.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "book",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 414.29,
+   "end": 417.1,
+   "line": "فكتب بيرلمان أن رجلا شفافا تماما… كان يجب أن يكون أعمى.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "book",
+    "blind": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 417.1,
+   "end": 419.25,
+   "line": "فكتب بيرلمان أن رجلا شفافا تماما… كان يجب أن يكون أعمى.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "book",
+    "blind": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 419.25,
+   "end": 422.74,
+   "line": "والأغرب أن ويلز نفسه، في الفصل العشرين من روايته، جعل قطة تختفي كلها… إلا شيئا من عينيها.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cat"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 422.74,
+   "end": 426.17,
+   "line": "والأغرب أن ويلز نفسه، في الفصل العشرين من روايته، جعل قطة تختفي كلها… إلا شيئا من عينيها.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "cat",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 426.17,
+   "end": 433.17,
+   "line": "وهذا هو الثمن الذي لم يخبرك به أحد. لكي ترى العالم… لا بد أن يبقى منك شيء يراه العالم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الثمن: لكي ترى العالم… لا بد أن يبقى منك شيء يراه العالم",
+    "set": "archive",
+    "coral": true,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s149",
+   "start": 433.17,
+   "end": 436.47,
+   "line": "فتجلس في ظلامك الأبيض، وتفكر طويلا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "darkwhite",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 436.47,
+   "end": 439.99,
+   "line": "ثم تتمنى أمنية صغيرة: أن تعود عيناك فقط.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "gface",
+    "bg": "karama",
+    "expr": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 439.99,
+   "end": 443.08,
+   "line": "وفي الصباح، ترى من جديد. لكنك حين تمشي في الشارع، يصرخ الناس ويهربون.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "eyes"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 443.08,
+   "end": 446.07,
+   "line": "وفي الصباح، ترى من جديد. لكنك حين تمشي في الشارع، يصرخ الناس ويهربون.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "eyes",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 446.07,
+   "end": 447.86,
+   "line": "فهم يرون عينين تطفوان في الهواء… وتنظران إليهم.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "eyes",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 447.86,
+   "end": 450.27,
+   "line": "فهم يرون عينين تطفوان في الهواء… وتنظران إليهم.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "eyes",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 450.27,
+   "end": 453.7,
+   "line": "وتقف أمام واجهة دكان، فترى عينيك وحدهما في الزجاج. وتعرف أنك لا تريد أن تعيش هكذا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "shopwin"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 453.7,
+   "end": 457.23,
+   "line": "وتقف أمام واجهة دكان، فترى عينيك وحدهما في الزجاج. وتعرف أنك لا تريد أن تعيش هكذا.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "shopwin",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 457.23,
+   "end": 460.01,
+   "line": "فتتمنى الأمنية الأخيرة: أن تعود كلك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أن تعود… كلك",
+    "set": "archive",
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s158",
+   "start": 460.01,
+   "end": 463.24,
+   "line": "وفي آخر قصتنا، تمشي مع أمك في حي الفهيدي القديم عند الغروب، بين البيوت الطينية وأبراج الهواء.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "fahidi",
+    "label": "حي الفهيدي — الغروب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 463.24,
+   "end": 466.57,
+   "line": "وفي آخر قصتنا، تمشي مع أمك في حي الفهيدي القديم عند الغروب، بين البيوت الطينية وأبراج الهواء.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "fahidi",
+    "label": "حي الفهيدي — الغروب",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 466.57,
+   "end": 468.9,
+   "line": "ويصطدم بك ولد صغير يجري، فيعتذر… وينظر في وجهك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "fahidi",
+    "kid": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 468.9,
+   "end": 471.51,
+   "line": "ويصطدم بك ولد صغير يجري، فيعتذر… وينظر في وجهك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "fahidi",
+    "kid": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 471.51,
+   "end": 473.01,
+   "line": "وتبتسم له.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 473.01,
+   "end": 475.74,
+   "line": "وتضع أمك يدها في يدك، وتنظر إليك وتقول: لماذا تنظر إلي هكذا؟",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "fahidi",
+    "hands": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 475.74,
+   "end": 478.37,
+   "line": "وتضع أمك يدها في يدك، وتنظر إليك وتقول: لماذا تنظر إلي هكذا؟",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "fahidi",
+    "hands": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 478.37,
+   "end": 482.19,
+   "line": "فلا تجيب. فأنت تعرف الآن قيمة أن يراك أحد.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "happy",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 482.19,
+   "end": 485.15,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s167",
+   "start": 485.15,
+   "end": 487.26,
+   "line": "الشيء الوحيد الذي لا يمكن أن يختفي من جسمك… هو عيناك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "shopwin",
+    "label": "عيناك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 487.26,
+   "end": 489.25,
+   "line": "الشيء الوحيد الذي لا يمكن أن يختفي من جسمك… هو عيناك.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "shopwin",
+    "label": "عيناك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 489.25,
+   "end": 491.98,
+   "line": "لأن الرؤية امتصاص للضوء. وكل شيء يمتص الضوء… يمكن أن يرى.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "normal",
+    "label": "الرؤية = امتصاص الضوء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 491.98,
+   "end": 494.47,
+   "line": "لأن الرؤية امتصاص للضوء. وكل شيء يمتص الضوء… يمكن أن يرى.",
+   "scene": "insert glass",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "glass",
+    "sc": "retina",
+    "mode": "normal",
+    "label": "الرؤية = امتصاص الضوء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 494.47,
+   "end": 496.45,
+   "line": "فمن يرى، لا بد أن يرى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "من يَرى… يُرى",
+    "label": "",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 496.45,
+   "end": 500.72,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق تمنى يوما أن يختفي.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع صديق تمنّى أن يختفي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 500.72,
+   "end": 505.23,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق تمنى يوما أن يختفي.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع صديق تمنّى أن يختفي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 505.23,
+   "end": 510.05,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s175",
+   "start": 510.05,
+   "end": 521.415,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تختفي عن كل العيون يوما واحدا… وأنت تعرف أنك قد لا ترى شيئا؟ أخبرنا في التعليقات.",
+   "scene": "endscreen ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "endscreen",
+    "q": "لو خُيّرت: تختفي عن كل العيون يومًا… وقد لا ترى شيئًا؟",
+    "cast": [
+     "YOU",
+     "MOM",
+     "ADAM",
+     "GUTERSTAM",
+     "PLATO",
+     "PERELMAN"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 28.53,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 28.53,
+   "end": 63.96,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 63.96,
+   "end": 127.87,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 127.87,
+   "end": 177.85,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 177.85,
+   "end": 224.07,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 224.07,
+   "end": 311.43,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 311.43,
+   "end": 366.49,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 366.49,
+   "end": 439.99,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 439.99,
+   "end": 521.415,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
