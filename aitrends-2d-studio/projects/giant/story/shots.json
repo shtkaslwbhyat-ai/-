@@ -1,0 +1,5107 @@
+{
+ "title": "ماذا لو ظللت تطول كل يوم… ولا تتوقف أبدًا؟",
+ "duration": 527.737,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.39,
+   "line": "فتجد قدميك خارج السرير…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "bed",
+    "ttl": {
+     "lines": [
+      "ماذا لو ظللت تطول كل يوم…",
+      "ولا تتوقف أبدًا؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.39,
+   "end": 5.55,
+   "line": "وتقوم، فيصطدم رأسك بالباب.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "door",
+    "ttl": {
+     "lines": [
+      "ماذا لو ظللت تطول كل يوم…",
+      "ولا تتوقف أبدًا؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 5.55,
+   "end": 9.45,
+   "line": "ماذا لو ظللت تطول كل يوم… ولا تتوقف أبدا؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو ظللت تطول كل يوم… ولا تتوقف أبدًا؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 9.45,
+   "end": 11.22,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الصغير جدا…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "label": "في آخر الحلقة: ما الشيء الصغير الذي يهزم عملاقًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 11.22,
+   "end": 12.99,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الصغير جدا…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 12.99,
+   "end": 15.49,
+   "line": "الذي يستطيع أن يهزم عملاقا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "giants",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 15.49,
+   "end": 17.23,
+   "line": "أنت تسكن في الدوحة.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 17.23,
+   "end": 19.36,
+   "line": "ومنذ أسبوع، صرت تستيقظ كل صباح أطول بسنتيمترين.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "chart"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 19.36,
+   "end": 21.49,
+   "line": "ومنذ أسبوع، صرت تستيقظ كل صباح أطول بسنتيمترين.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "chart",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 21.49,
+   "end": 25.47,
+   "line": "هذا خيال. لكن رجلا حقيقيا عاش شيئا يشبهه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن رجلًا حقيقيًا عاش شيئًا يشبهه",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s011",
+   "start": 25.47,
+   "end": 28.42,
+   "line": "اسمه روبرت وادلو، وولد عام ألف وتسعمئة وثمانية عشر في بلدة ألتون الأمريكية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 2.0
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "روبرت وادلو — ألتون، أمريكا 1918",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 28.42,
+   "end": 31.09,
+   "line": "اسمه روبرت وادلو، وولد عام ألف وتسعمئة وثمانية عشر في بلدة ألتون الأمريكية.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 2.0
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "روبرت وادلو — ألتون، أمريكا 1918",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 31.09,
+   "end": 32.91,
+   "line": "ولد طفلا عاديا…",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "طفل عادي…",
+      "x": 0.5,
+      "y": 0.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 32.91,
+   "end": 35.01,
+   "line": "ثم لم يتوقف عن الطول.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "surprised",
+      "f": 1,
+      "s": 2.3
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 35.01,
+   "end": 37.48,
+   "line": "فالغدة النخامية في رأسه، وهي غدة صغيرة بحجم حبة الحمص تقريبا،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الغدة النخامية",
+    "label": "بحجم حبة الحمص تقريبًا",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 37.48,
+   "end": 39.67,
+   "line": "فالغدة النخامية في رأسه، وهي غدة صغيرة بحجم حبة الحمص تقريبا،",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الغدة النخامية",
+    "label": "بحجم حبة الحمص تقريبًا",
+    "size": 130,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 39.67,
+   "end": 43.07,
+   "line": "كانت تفرز هرمون النمو بكميات كبيرة جدا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "هرمون النمو ↑↑",
+    "label": "بكميات كبيرة جدًا",
+    "size": 150,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 43.07,
+   "end": 45.85,
+   "line": "ولم يكن في زمنه علاج يوقفها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ولم يكن في زمنه علاج يوقفها",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s019",
+   "start": 45.85,
+   "end": 48.62,
+   "line": "وكان يحتاج إلى أحذية تصنع له خصيصا، وإلى ثياب تفصل على مقاسه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "tailor",
+    "shoe": true,
+    "label": "أحذية تُصنع له خصيصًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 48.62,
+   "end": 51.13,
+   "line": "وكان يحتاج إلى أحذية تصنع له خصيصا، وإلى ثياب تفصل على مقاسه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "tailor",
+    "shoe": true,
+    "label": "أحذية تُصنع له خصيصًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 51.13,
+   "end": 53.3,
+   "line": "فصار أطول إنسان عرفه التاريخ: مترين واثنين وسبعين سنتيمترا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2.72 م",
+    "label": "أطول إنسان عرفه التاريخ",
+    "size": 240
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 53.3,
+   "end": 55.87,
+   "line": "فصار أطول إنسان عرفه التاريخ: مترين واثنين وسبعين سنتيمترا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2.72 م",
+    "label": "أطول إنسان عرفه التاريخ",
+    "size": 240,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 55.87,
+   "end": 59.21,
+   "line": "أما أنت في قصتنا… فما زلت في البداية.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "chart",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 59.21,
+   "end": 61.99,
+   "line": "في الأيام الأولى، يبدو الأمر رائعا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "في الأيام الأولى… يبدو الأمر رائعًا",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s025",
+   "start": 61.99,
+   "end": 64.14,
+   "line": "تمشي في سوق واقف مساء الجمعة، والزحام حولك شديد…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "label": "سوق واقف — مساء الجمعة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 64.14,
+   "end": 65.99,
+   "line": "تمشي في سوق واقف مساء الجمعة، والزحام حولك شديد…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "label": "سوق واقف — مساء الجمعة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 65.99,
+   "end": 68.31,
+   "line": "لكنك ترى فوق رؤوس الناس كلهم.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 68.31,
+   "end": 71.433,
+   "line": "ترى بائع البهارات في آخر الزقاق، وترى صديقك التائه قرب محل الصقور، فتلوح له.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "spice": true,
+    "wave": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 71.433,
+   "end": 74.79,
+   "line": "ترى بائع البهارات في آخر الزقاق، وترى صديقك التائه قرب محل الصقور، فتلوح له.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "spice": true,
+    "wave": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 74.79,
+   "end": 76.84,
+   "line": "ويراك هو من بعيد، فيشق الزحام نحوك ضاحكا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "friend": true,
+    "wave": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 76.84,
+   "end": 78.61,
+   "line": "ويراك هو من بعيد، فيشق الزحام نحوك ضاحكا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "souq",
+    "friend": true,
+    "wave": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 78.61,
+   "end": 83.69,
+   "line": "ويقول لك: لم أعد أحتاج إلى هاتف لأجدك… يكفي أن أرفع رأسي.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "ADAM",
+    "set": "city",
+    "expr": "joy",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 83.69,
+   "end": 85.78,
+   "line": "وتمد يدك إلى النخلة في حديقة البيت، فتقطف التمر بلا سلم.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "palm",
+    "label": "تقطف التمر بلا سلّم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 85.78,
+   "end": 88.35,
+   "line": "وتمد يدك إلى النخلة في حديقة البيت، فتقطف التمر بلا سلم.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "palm",
+    "label": "تقطف التمر بلا سلّم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 88.35,
+   "end": 90.76,
+   "line": "وتضع لأمك الصحون في الرف العالي، الذي لم يصل إليه أحد منذ سنوات.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "shelf"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 90.76,
+   "end": 93.25,
+   "line": "وتضع لأمك الصحون في الرف العالي، الذي لم يصل إليه أحد منذ سنوات.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "shelf",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 93.25,
+   "end": 95.32,
+   "line": "وفي نهاية الأسبوع، يراك مدرب كرة السلة في أسباير.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court",
+    "coach": true,
+    "label": "أسباير — الدوحة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 95.32,
+   "end": 97.47,
+   "line": "وفي نهاية الأسبوع، يراك مدرب كرة السلة في أسباير.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court",
+    "coach": true,
+    "label": "أسباير — الدوحة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 97.47,
+   "end": 101.61,
+   "line": "فيفتح فمه دهشة، ويقول لك: تعال غدا إلى التدريب.",
+   "scene": "face stadium",
+   "set": "stadium",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "COACH",
+    "set": "stadium",
+    "expr": "shocked",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 101.61,
+   "end": 103.7,
+   "line": "وفي أول مباراة، تضع الكرة في السلة وقدماك على الأرض…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 103.7,
+   "end": 105.81,
+   "line": "وفي أول مباراة، تضع الكرة في السلة وقدماك على الأرض…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 105.81,
+   "end": 107.55,
+   "line": "ويقف الجمهور كله.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court",
+    "cheer": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 107.55,
+   "end": 110.83,
+   "line": "ويطلب الأطفال في الكورنيش أن يلتقطوا الصور معك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "kids": true,
+    "label": "كورنيش الدوحة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 110.83,
+   "end": 113.3,
+   "line": "وفي المساء، تقف على سور الكورنيش، فترى الأبراج البعيدة والقوارب في الخليج…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "tod": "sunset"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 113.3,
+   "end": 116.13,
+   "line": "وفي المساء، تقف على سور الكورنيش، فترى الأبراج البعيدة والقوارب في الخليج…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "tod": "sunset",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 116.13,
+   "end": 117.81,
+   "line": "كأنك تقف على شرفة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "tod": "sunset",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 117.81,
+   "end": 121.91,
+   "line": "وتشعر لأول مرة… أن المدينة كلها تنظر إليك.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "joy",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 121.91,
+   "end": 126.11,
+   "line": "والناس ينظرون أيضا إلى عمالقة حقيقيين يعيشون بيننا اليوم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهناك عمالقة حقيقيون يعيشون بيننا اليوم",
+    "set": "archive",
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 126.11,
+   "end": 129.69,
+   "line": "ففي تركيا، يعيش رجل اسمه سلطان كوسن.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "KOSEN",
+      "x": 0.5,
+      "pose": "wave",
+      "expr": "smile",
+      "f": 1,
+      "s": 2.1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "سلطان كوسن — تركيا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 129.69,
+   "end": 133.59,
+   "line": "وهو بحسب موسوعة غينيس للأرقام القياسية… أطول رجل حي في العالم: متران وواحد وخمسون سنتيمترا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2.51 م",
+    "label": "أطول رجل حي — غينيس",
+    "size": 240
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 133.59,
+   "end": 137.49,
+   "line": "وهو بحسب موسوعة غينيس للأرقام القياسية… أطول رجل حي في العالم: متران وواحد وخمسون سنتيمترا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2.51 م",
+    "label": "أطول رجل حي — غينيس",
+    "size": 240,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 137.49,
+   "end": 141.12,
+   "line": "وسبب طوله قريب من سبب طول وادلو: ورم في الغدة النخامية، يجعلها تفرز هرمون النمو بلا توقف.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ورم في الغدة النخامية",
+    "label": "هرمون نمو بلا توقف",
+    "size": 110,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 141.12,
+   "end": 144.69,
+   "line": "وسبب طوله قريب من سبب طول وادلو: ورم في الغدة النخامية، يجعلها تفرز هرمون النمو بلا توقف.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ورم في الغدة النخامية",
+    "label": "هرمون نمو بلا توقف",
+    "size": 110,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 144.69,
+   "end": 147.9,
+   "line": "ويسافر كوسن إلى بلدان كثيرة، ويقف الناس في الطوابير… ليلتقطوا الصور معه.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "KOSEN",
+      "x": 0.6,
+      "pose": "wave",
+      "expr": "joy",
+      "f": -1,
+      "s": 2.1
+     },
+     {
+      "c": "TOURIST",
+      "x": 0.3,
+      "pose": "phone",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.1
+     },
+     {
+      "c": "LADY",
+      "x": 0.18,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 147.9,
+   "end": 150.75,
+   "line": "ويسافر كوسن إلى بلدان كثيرة، ويقف الناس في الطوابير… ليلتقطوا الصور معه.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "KOSEN",
+      "x": 0.6,
+      "pose": "wave",
+      "expr": "joy",
+      "f": -1,
+      "s": 2.1
+     },
+     {
+      "c": "TOURIST",
+      "x": 0.3,
+      "pose": "phone",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.1
+     },
+     {
+      "c": "LADY",
+      "x": 0.18,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 150.75,
+   "end": 154.02,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 154.02,
+   "end": 157.09,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب، واشترك في القناة، فما سيأتي أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "أعجبتك القصة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 157.09,
+   "end": 158.81,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا تبدأ المشكلة",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s059",
+   "start": 158.81,
+   "end": 160.43,
+   "line": "فأنت لا تتوقف.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "chart",
+    "label": "لا تتوقف…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 160.43,
+   "end": 162.64,
+   "line": "بعد شهر، صرت أطول من كل أبواب البيت، فتدخل كل غرفة منحنيا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "door",
+    "bent": true,
+    "label": "بعد شهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 162.64,
+   "end": 164.95,
+   "line": "بعد شهر، صرت أطول من كل أبواب البيت، فتدخل كل غرفة منحنيا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "door",
+    "bent": true,
+    "label": "بعد شهر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 164.95,
+   "end": 168.4,
+   "line": "ولم تعد تدخل سيارة أبيك، فتركب مترو الدوحة… وتقف في العربة ورأسك منحن على صدرك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "metro",
+    "label": "مترو الدوحة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 168.4,
+   "end": 171.93,
+   "line": "ولم تعد تدخل سيارة أبيك، فتركب مترو الدوحة… وتقف في العربة ورأسك منحن على صدرك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "metro",
+    "label": "مترو الدوحة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 171.93,
+   "end": 174.68,
+   "line": "ولا تجد في المحلات ثوبا على مقاسك، فتفصل ثيابك عند الخياط.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "tailor",
+    "label": "عند الخياط"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 174.68,
+   "end": 176.77,
+   "line": "ولا تجد في المحلات ثوبا على مقاسك، فتفصل ثيابك عند الخياط.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "tailor",
+    "label": "عند الخياط",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 176.77,
+   "end": 179.12,
+   "line": "ولا تجد حذاء على مقاس قدميك، فيصنعه لك إسكافي في السوق خصيصا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "tailor",
+    "shoe": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "إسكافي السوق"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 179.12,
+   "end": 182.09,
+   "line": "ولا تجد حذاء على مقاس قدميك، فيصنعه لك إسكافي في السوق خصيصا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "tailor",
+    "shoe": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "إسكافي السوق"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 182.09,
+   "end": 184.68,
+   "line": "وحين تريد أن تسافر إلى عرس ابن عمك في مسقط، تقف في مطار حمد أمام باب الطائرة…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "plane",
+    "label": "مطار حمد الدولي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 184.68,
+   "end": 187.77,
+   "line": "وحين تريد أن تسافر إلى عرس ابن عمك في مسقط، تقف في مطار حمد أمام باب الطائرة…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "plane",
+    "label": "مطار حمد الدولي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 187.77,
+   "end": 190.75,
+   "line": "وتعرف أنك لن تجلس في أي مقعد فيها.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "plane",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 190.75,
+   "end": 194.16,
+   "line": "فتعود إلى البيت، وتشاهد العرس على الهاتف.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "phone",
+    "label": "عرس ابن عمك… على الهاتف"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 194.16,
+   "end": 196.69,
+   "line": "ويصنع لك أبوك سريرا من سريرين، ومع ذلك تخرج قدماك منه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "bed",
+    "two": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 196.69,
+   "end": 198.8,
+   "line": "ويصنع لك أبوك سريرا من سريرين، ومع ذلك تخرج قدماك منه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "bed",
+    "two": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 198.8,
+   "end": 203.82,
+   "line": "وتكتشف أن العالم كله مصنوع على مقاس الآخرين… لا على مقاسك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "العالم كله مصنوع على مقاس الآخرين… لا على مقاسك",
+    "set": "archive",
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s075",
+   "start": 203.82,
+   "end": 206.31,
+   "line": "وحتى النظرات تتغير. الأطفال الذين كانوا يلتقطون الصور معك…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hide",
+    "label": "وحتى النظرات تتغير"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 206.31,
+   "end": 208.6,
+   "line": "وحتى النظرات تتغير. الأطفال الذين كانوا يلتقطون الصور معك…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hide",
+    "label": "وحتى النظرات تتغير",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 208.6,
+   "end": 211.52,
+   "line": "صار بعضهم يختبئ خلف أمه حين تمر.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hide",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 211.52,
+   "end": 214.35,
+   "line": "وأختك الصغيرة لم تعد تقفز إلى حضنك… لأن حضنك صار بعيدا جدا عن الأرض.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "sister"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 214.35,
+   "end": 216.96,
+   "line": "وأختك الصغيرة لم تعد تقفز إلى حضنك… لأن حضنك صار بعيدا جدا عن الأرض.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "sister",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 216.96,
+   "end": 218.5,
+   "line": "ثم يبدأ الألم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم يبدأ الألم",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s081",
+   "start": 218.5,
+   "end": 221.96,
+   "line": "في التدريب، تشعر بركبتيك تؤلمانك مع كل قفزة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "knee"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 221.96,
+   "end": 225.18,
+   "line": "وبعد أيام، صرت تتعب من صعود الدرج.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "knee",
+    "stairs": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 225.18,
+   "end": 227.37,
+   "line": "ويقول لك الطبيب كلاما لم تتوقعه: المشكلة ليست في عظامك…",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "TEACHER",
+      "x": 0.35,
+      "pose": "explain",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.3
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    },
+    "labels": [
+     {
+      "s": "الطبيب",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 227.37,
+   "end": 229.32,
+   "line": "ويقول لك الطبيب كلاما لم تتوقعه: المشكلة ليست في عظامك…",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "TEACHER",
+      "x": 0.35,
+      "pose": "explain",
+      "expr": "worried",
+      "f": 1,
+      "s": 1.3
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "labels": [
+     {
+      "s": "الطبيب",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 229.32,
+   "end": 231.34,
+   "line": "المشكلة في الرياضيات.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "المشكلة… في الرياضيات",
+    "set": "archive",
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s086",
+   "start": 231.34,
+   "end": 233.91,
+   "line": "وهذه الرياضيات اكتشفها العالم الإيطالي غاليليو غاليلي قبل نحو أربعمئة عام.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "GALILEO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "غاليليو غاليلي — إيطاليا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 233.91,
+   "end": 236.42,
+   "line": "وهذه الرياضيات اكتشفها العالم الإيطالي غاليليو غاليلي قبل نحو أربعمئة عام.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "GALILEO",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "thinking",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "غاليليو غاليلي — إيطاليا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 236.42,
+   "end": 240.13,
+   "line": "ففي كتاب نشره عام ألف وستمئة وثمانية وثلاثين، لاحظ أن الحيوان إذا كبر، يجب أن تصير عظامه أغلظ…",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1638",
+    "label": "كتاب «علمان جديدان»",
+    "size": 220
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 240.13,
+   "end": 244.4,
+   "line": "ففي كتاب نشره عام ألف وستمئة وثمانية وثلاثين، لاحظ أن الحيوان إذا كبر، يجب أن تصير عظامه أغلظ…",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1638",
+    "label": "كتاب «علمان جديدان»",
+    "size": 220,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 244.4,
+   "end": 246.18,
+   "line": "بنسبة أكبر من حجمه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cube",
+    "mode": "bone"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 246.18,
+   "end": 247.6,
+   "line": "والسبب بسيط.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والسبب بسيط",
+    "set": "archive",
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s092",
+   "start": 247.6,
+   "end": 249.75,
+   "line": "إذا صار طولك ضعف ما هو، صار وزنك ثمانية أضعاف.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cube",
+    "mode": "weight"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 249.75,
+   "end": 251.34,
+   "line": "إذا صار طولك ضعف ما هو، صار وزنك ثمانية أضعاف.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cube",
+    "mode": "weight",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 251.34,
+   "end": 254.2,
+   "line": "لأنك تكبر في الطول والعرض والعمق معا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cube",
+    "mode": "weight",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 254.2,
+   "end": 257.07,
+   "line": "لكن قوة عظمك تأتي من سمكه فقط… فلا تزيد إلا أربعة أضعاف.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cube",
+    "mode": "bone"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 257.07,
+   "end": 259.42,
+   "line": "لكن قوة عظمك تأتي من سمكه فقط… فلا تزيد إلا أربعة أضعاف.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cube",
+    "mode": "bone",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 259.42,
+   "end": 264.16,
+   "line": "يعني أن كل سنتيمتر تطوله، يحمل عظامك ثقلا أكبر مما تحتمل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "كل سنتيمتر تطوله… يحمّل عظامك أكثر مما تحتمل",
+    "set": "archive",
+    "coral": true,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s098",
+   "start": 264.16,
+   "end": 267.51,
+   "line": "وبعد ثلاثمئة عام تقريبا، شرح عالم الأحياء البريطاني جون هالدين الفكرة نفسها في مقال شهير، عنوانه:",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "HALDANE",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "جون هالدين — بريطانيا 1926",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 267.51,
+   "end": 271.0,
+   "line": "وبعد ثلاثمئة عام تقريبا، شرح عالم الأحياء البريطاني جون هالدين الفكرة نفسها في مقال شهير، عنوانه:",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "HALDANE",
+      "x": 0.5,
+      "pose": "explain",
+      "expr": "smile",
+      "f": 1,
+      "s": 1.6
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "جون هالدين — بريطانيا 1926",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 271.0,
+   "end": 273.3,
+   "line": "عن أن تكون بالحجم المناسب.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "«عن أن تكون بالحجم المناسب»",
+    "label": "مقال شهير",
+    "size": 80
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 273.3,
+   "end": 276.01,
+   "line": "فتخيل عملاقين من قصة قديمة، طول كل منهما عشرة أضعاف طول الإنسان.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "giants"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 276.01,
+   "end": 278.5,
+   "line": "فتخيل عملاقين من قصة قديمة، طول كل منهما عشرة أضعاف طول الإنسان.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "giants",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 278.5,
+   "end": 280.65,
+   "line": "وحسب أن أحدهما كان سيكسر فخذه… مع كل خطوة يمشيها.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "giants",
+    "crack": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 280.65,
+   "end": 283.22,
+   "line": "وحسب أن أحدهما كان سيكسر فخذه… مع كل خطوة يمشيها.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "giants",
+    "crack": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 283.22,
+   "end": 286.47,
+   "line": "وكتب هالدين أيضا أنك لو ألقيت فأرا في بئر منجم عمقها نحو ألف ياردة، لوصل إلى القاع مصدوما…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "mine"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 286.47,
+   "end": 289.76,
+   "line": "وكتب هالدين أيضا أنك لو ألقيت فأرا في بئر منجم عمقها نحو ألف ياردة، لوصل إلى القاع مصدوما…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "mine",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 289.76,
+   "end": 291.08,
+   "line": "ثم مشى.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "mine",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 291.08,
+   "end": 295.08,
+   "line": "أما الجرذ فيقتل، والإنسان يتحطم، والحصان يتناثر.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "كلما كبر الجسم… صار السقوط أقسى",
+    "set": "archive",
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s109",
+   "start": 295.08,
+   "end": 296.83,
+   "line": "فالحجم الكبير ليس قوة دائما… أحيانا يكون هشاشة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الحجم ≠ القوة",
+    "label": "أحيانًا يكون هشاشة",
+    "size": 170,
+    "color": "coral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 296.83,
+   "end": 299.32,
+   "line": "فالحجم الكبير ليس قوة دائما… أحيانا يكون هشاشة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الحجم ≠ القوة",
+    "label": "أحيانًا يكون هشاشة",
+    "size": 170,
+    "color": "coral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 299.32,
+   "end": 302.16,
+   "line": "وهذا ما يعيشه سلطان كوسن نفسه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "crutch",
+    "label": "سلطان كوسن"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 302.16,
+   "end": 304.77,
+   "line": "فقد أصيب قبل سنوات بكسور في الفخذ والورك، وصار يمشي على عكازين.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "crutch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "كسور في الفخذ والورك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 304.77,
+   "end": 307.48,
+   "line": "فقد أصيب قبل سنوات بكسور في الفخذ والورك، وصار يمشي على عكازين.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "crutch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "كسور في الفخذ والورك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 307.48,
+   "end": 310.07,
+   "line": "فالعملاق الذي يراه الناس قويا… يمشي في الحقيقة بحذر شديد.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "crutch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 310.07,
+   "end": 312.42,
+   "line": "فالعملاق الذي يراه الناس قويا… يمشي في الحقيقة بحذر شديد.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "crutch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 312.42,
+   "end": 315.432,
+   "line": "وفي الشهر الثالث، لم تعد تلعب كرة السلة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cane",
+    "label": "الشهر الثالث"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 315.432,
+   "end": 317.99,
+   "line": "صرت تمشي ببطء، وبعصا، وبدعامتين من الحديد حول ساقيك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cane",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 317.99,
+   "end": 320.34,
+   "line": "صرت تمشي ببطء، وبعصا، وبدعامتين من الحديد حول ساقيك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cane",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 320.34,
+   "end": 322.43,
+   "line": "ويتعب قلبك من أقصر مشي، فتجلس على كل مقعد تجده في الطريق.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cane",
+    "bench": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 322.43,
+   "end": 325.0,
+   "line": "ويتعب قلبك من أقصر مشي، فتجلس على كل مقعد تجده في الطريق.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "cane",
+    "bench": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 325.0,
+   "end": 327.17,
+   "line": "وتشعر بشيء غريب: قدماك صارتا بعيدتين جدا عنك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "far"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 327.17,
+   "end": 328.92,
+   "line": "وتشعر بشيء غريب: قدماك صارتا بعيدتين جدا عنك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "far",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 328.92,
+   "end": 332.32,
+   "line": "تدوس على حجر في الطريق… فلا تشعر به.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "stone"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 332.32,
+   "end": 334.63,
+   "line": "وتضع قدمك في ماء بارد… فلا تعرف هل هو بارد أم دافئ.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "water"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 334.63,
+   "end": 337.1,
+   "line": "وتضع قدمك في ماء بارد… فلا تعرف هل هو بارد أم دافئ.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "water",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 337.1,
+   "end": 339.59,
+   "line": "وتمشي على رمل الشاطئ الحار في الظهر… ولا تشعر بحرارته أبدا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "sand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 339.59,
+   "end": 341.68,
+   "line": "وتمشي على رمل الشاطئ الحار في الظهر… ولا تشعر بحرارته أبدا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "sand",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 341.68,
+   "end": 344.36,
+   "line": "وتضحك في البداية، ثم تخاف.",
+   "scene": "face city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "city",
+    "expr": "scared",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 344.36,
+   "end": 347.23,
+   "line": "وهذا أيضا عاشه روبرت وادلو. فقد كان يمشي بدعامات حول ساقيه، وبعصا.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1,
+      "s": 2.3
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "روبرت وادلو: دعامات وعصا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 347.23,
+   "end": 350.18,
+   "line": "وهذا أيضا عاشه روبرت وادلو. فقد كان يمشي بدعامات حول ساقيه، وبعصا.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1,
+      "s": 2.3
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "روبرت وادلو: دعامات وعصا",
+      "x": 0.5,
+      "y": 0.18,
+      "box": true,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 350.18,
+   "end": 352.37,
+   "line": "وتقول المصادر إنه كان يشعر قليلا جدا بقدميه وساقيه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "إحساس قليل جدًا",
+    "label": "في القدمين والساقين",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 352.37,
+   "end": 354.68,
+   "line": "وتقول المصادر إنه كان يشعر قليلا جدا بقدميه وساقيه.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "إحساس قليل جدًا",
+    "label": "في القدمين والساقين",
+    "size": 130,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 354.68,
+   "end": 356.61,
+   "line": "ولذلك أصيبت قدماه بجروح وفقاقيع كثيرة… دون أن ينتبه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "hot": false,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 356.61,
+   "end": 359.28,
+   "line": "ولذلك أصيبت قدماه بجروح وفقاقيع كثيرة… دون أن ينتبه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "hot": false,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 359.28,
+   "end": 361.66,
+   "line": "ثم يأتي اليوم الذي لم تتوقعه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم يأتي اليوم الذي لم تتوقعه",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s136",
+   "start": 361.66,
+   "end": 365.04,
+   "line": "تعود إلى البيت بعد يوم طويل، وتخلع الدعامة…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "brace": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 365.04,
+   "end": 367.98,
+   "line": "فترى على كاحلك فقاعة حمراء صغيرة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 367.98,
+   "end": 370.03,
+   "line": "صغيرة جدا. لم تشعر بها طوال اليوم.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "cam": {
+     "z0": 1.3,
+     "z1": 1.45,
+     "x0": 0,
+     "x1": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 370.03,
+   "end": 371.78,
+   "line": "صغيرة جدا. لم تشعر بها طوال اليوم.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 371.78,
+   "end": 374.4,
+   "line": "فتضع عليها لاصقا، وتنام.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "plaster": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 374.4,
+   "end": 377.74,
+   "line": "وفي الصباح، تستيقظ وجسمك يحترق من الحمى.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "fever"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 377.74,
+   "end": 380.38,
+   "line": "وهذا بالضبط ما حدث لروبرت وادلو.",
+   "scene": "stage studio",
+   "set": "studio",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "studio",
+    "chars": [
+     {
+      "c": "WADLOW",
+      "x": 0.5,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1,
+      "s": 2.3
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 380.38,
+   "end": 382.79,
+   "line": "في صيف عام ألف وتسعمئة وأربعين، كان في زيارة إلى ولاية ميشيغان.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1940",
+    "label": "ولاية ميشيغان",
+    "size": 240
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 382.79,
+   "end": 385.41,
+   "line": "في صيف عام ألف وتسعمئة وأربعين، كان في زيارة إلى ولاية ميشيغان.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1940",
+    "label": "ولاية ميشيغان",
+    "size": 240,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 385.41,
+   "end": 387.61,
+   "line": "فاحتكت دعامة ساقه بكاحله، وسببت فقاعة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "brace": true,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 387.61,
+   "end": 389.26,
+   "line": "فاحتكت دعامة ساقه بكاحله، وسببت فقاعة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "brace": true,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 389.26,
+   "end": 391.31,
+   "line": "ولأنه لا يشعر بقدميه جيدا، لم ينتبه لها في البداية.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 391.31,
+   "end": 393.34,
+   "line": "ولأنه لا يشعر بقدميه جيدا، لم ينتبه لها في البداية.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 393.34,
+   "end": 395.08,
+   "line": "ثم التهبت الفقاعة.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "fever",
+    "label": "التهاب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 395.08,
+   "end": 398.54,
+   "line": "وحاول الأطباء إنقاذه بالجراحة وبنقل الدم.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hospital",
+    "blood": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 398.54,
+   "end": 400.91,
+   "line": "لكن روبرت وادلو مات في الخامس عشر من يوليو… وعمره اثنان وعشرون عاما فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "15 يوليو 1940",
+    "label": "عمره 22 عامًا فقط",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 400.91,
+   "end": 404.0,
+   "line": "لكن روبرت وادلو مات في الخامس عشر من يوليو… وعمره اثنان وعشرون عاما فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "15 يوليو 1940",
+    "label": "عمره 22 عامًا فقط",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 404.0,
+   "end": 408.6,
+   "line": "أطول إنسان في التاريخ… هزمته فقاعة صغيرة في كاحله.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أطول إنسان في التاريخ… هزمته فقاعة صغيرة",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s154",
+   "start": 408.6,
+   "end": 413.15,
+   "line": "وهذا هو الثمن الذي لم يخبرك به أحد. كلما طلت… ابتعدت عنك قدماك، حتى لا تعود تشعر بما يحدث فيهما.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "far",
+    "label": "كلما طلت… ابتعدت عنك قدماك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 413.15,
+   "end": 416.88,
+   "line": "وهذا هو الثمن الذي لم يخبرك به أحد. كلما طلت… ابتعدت عنك قدماك، حتى لا تعود تشعر بما يحدث فيهما.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "feet",
+    "mode": "far",
+    "label": "كلما طلت… ابتعدت عنك قدماك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 416.88,
+   "end": 419.18,
+   "line": "لكن قصتك لا تنتهي هنا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن قصتك لا تنتهي هنا",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s157",
+   "start": 419.18,
+   "end": 421.19,
+   "line": "ففي المستشفى، يعالج الأطباء التهاب كاحلك في الوقت المناسب.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hospital",
+    "good": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 421.19,
+   "end": 423.4,
+   "line": "ففي المستشفى، يعالج الأطباء التهاب كاحلك في الوقت المناسب.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hospital",
+    "good": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 423.4,
+   "end": 425.21,
+   "line": "ثم يخبرونك بقصة أخرى حقيقية… قصة أمل.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hospital",
+    "good": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "قصة أمل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 425.21,
+   "end": 427.42,
+   "line": "ثم يخبرونك بقصة أخرى حقيقية… قصة أمل.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "hospital",
+    "good": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "قصة أمل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 427.42,
+   "end": 429.55,
+   "line": "فسلطان كوسن ذهب عام ألفين وعشرة إلى جامعة فرجينيا الأمريكية.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "uva",
+    "label": "جامعة فرجينيا — 2010"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 429.55,
+   "end": 431.28,
+   "line": "فسلطان كوسن ذهب عام ألفين وعشرة إلى جامعة فرجينيا الأمريكية.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "uva",
+    "label": "جامعة فرجينيا — 2010",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 431.28,
+   "end": 435.29,
+   "line": "هناك، وجه الأطباء أشعة دقيقة جدا إلى الورم في غدته النخامية، وأعطوه دواء يخفف هرمون النمو.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "uva",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 435.29,
+   "end": 439.2,
+   "line": "هناك، وجه الأطباء أشعة دقيقة جدا إلى الورم في غدته النخامية، وأعطوه دواء يخفف هرمون النمو.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "uva",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 439.2,
+   "end": 442.05,
+   "line": "وبعد نحو سنتين، أعلن أطباؤه الخبر: سلطان كوسن… توقف عن الطول.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "توقف عن الطول",
+    "label": "سلطان كوسن — 2012",
+    "size": 140
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 442.05,
+   "end": 445.12,
+   "line": "وبعد نحو سنتين، أعلن أطباؤه الخبر: سلطان كوسن… توقف عن الطول.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "توقف عن الطول",
+    "label": "سلطان كوسن — 2012",
+    "size": 140,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 445.12,
+   "end": 446.74,
+   "line": "فتفكر طويلا.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "think"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 446.74,
+   "end": 448.89,
+   "line": "وتتذكر المباراة، والجمهور الواقف، والأطفال في الكورنيش.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court",
+    "cheer": true,
+    "cam": {
+     "z0": 1.04,
+     "z1": 1.06,
+     "x0": 40,
+     "x1": -60
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 448.89,
+   "end": 451.24,
+   "line": "وتتذكر المباراة، والجمهور الواقف، والأطفال في الكورنيش.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "court",
+    "cheer": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 451.24,
+   "end": 454.1,
+   "line": "ثم تنظر إلى الدعامتين بجانب سريرك…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "think",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 454.1,
+   "end": 455.88,
+   "line": "وتقرر أن تتعالج.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "think",
+    "decide": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 455.88,
+   "end": 458.79,
+   "line": "وفي آخر قصتنا، تمشي على كورنيش الدوحة عند الغروب، ومتحف الفن الإسلامي أمامك على الماء.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "walk": true,
+    "label": "كورنيش الدوحة — متحف الفن الإسلامي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 458.79,
+   "end": 462.18,
+   "line": "وفي آخر قصتنا، تمشي على كورنيش الدوحة عند الغروب، ومتحف الفن الإسلامي أمامك على الماء.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "walk": true,
+    "label": "كورنيش الدوحة — متحف الفن الإسلامي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 462.18,
+   "end": 464.22,
+   "line": "لقد توقفت عن الطول.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "chart",
+    "stop": true,
+    "label": "توقفتَ عن الطول"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 464.22,
+   "end": 466.71,
+   "line": "ما زلت أطول من كل من حولك، وما زلت تمشي بعصا… لكنك تمشي.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 466.71,
+   "end": 469.48,
+   "line": "ما زلت أطول من كل من حولك، وما زلت تمشي بعصا… لكنك تمشي.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 469.48,
+   "end": 471.33,
+   "line": "وتشد أختك الصغيرة ثوبك، وتقول شيئا لا تسمعه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "sister": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 471.33,
+   "end": 473.1,
+   "line": "وتشد أختك الصغيرة ثوبك، وتقول شيئا لا تسمعه.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "sister": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 473.1,
+   "end": 475.65,
+   "line": "فتنحني إليها ببطء… حتى يصير وجهك أمام وجهها. وتضحك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "sister": true,
+    "bend": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 475.65,
+   "end": 478.3,
+   "line": "فتنحني إليها ببطء… حتى يصير وجهك أمام وجهها. وتضحك.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "corniche",
+    "mia": true,
+    "tod": "sunset",
+    "sister": true,
+    "bend": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 478.3,
+   "end": 483.62,
+   "line": "وفي المساء، يتصل بك مدرب أسباير. لا يريدك لاعبا هذه المرة…",
+   "scene": "face stadium",
+   "set": "stadium",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "COACH",
+    "set": "stadium",
+    "expr": "smile",
+    "side": 0.0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 483.62,
+   "end": 486.71,
+   "line": "بل يريدك أن تدرب معه الأطفال الصغار. فأنت الآن تعرف عن الجسم ما لا يعرفه أحد منهم.",
+   "scene": "stage stadium",
+   "set": "stadium",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "stadium",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.6,
+      "pose": "explain",
+      "expr": "happy",
+      "f": -1,
+      "s": 1.9
+     },
+     {
+      "c": "KID",
+      "x": 0.3,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.0
+     },
+     {
+      "c": "SALMA",
+      "x": 0.42,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.08,
+     "x0": 0,
+     "x1": -40
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 486.71,
+   "end": 489.64,
+   "line": "بل يريدك أن تدرب معه الأطفال الصغار. فأنت الآن تعرف عن الجسم ما لا يعرفه أحد منهم.",
+   "scene": "stage stadium",
+   "set": "stadium",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "stadium",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.6,
+      "pose": "explain",
+      "expr": "happy",
+      "f": -1,
+      "s": 1.9
+     },
+     {
+      "c": "KID",
+      "x": 0.3,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.0
+     },
+     {
+      "c": "SALMA",
+      "x": 0.42,
+      "pose": "cheer",
+      "expr": "joy",
+      "f": 1,
+      "s": 1.0
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 489.64,
+   "end": 492.38,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s185",
+   "start": 492.38,
+   "end": 495.3,
+   "line": "الشيء الصغير جدا الذي يستطيع أن يهزم عملاقا…",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "giants"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 495.3,
+   "end": 498.62,
+   "line": "جرح صغير في قدمه، لا يشعر به.",
+   "scene": "insert giant",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "giant",
+    "sc": "blister",
+    "label": "جرح صغير… لا يشعر به"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 498.62,
+   "end": 500.97,
+   "line": "فالجسم الكبير لا يحتاج إلى قوة أكبر فقط… بل إلى انتباه أكبر أيضا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "انتباه أكبر",
+    "label": "لا قوة أكبر فقط",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 500.97,
+   "end": 503.88,
+   "line": "فالجسم الكبير لا يحتاج إلى قوة أكبر فقط… بل إلى انتباه أكبر أيضا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "انتباه أكبر",
+    "label": "لا قوة أكبر فقط",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 503.88,
+   "end": 508.83,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق تمنى يوما أن يكون أطول.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع صديق تمنّى أن يكون أطول"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 508.83,
+   "end": 513.1,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق تمنى يوما أن يكون أطول.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + شاركها مع صديق تمنّى أن يكون أطول",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 513.1,
+   "end": 517.58,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s192",
+   "start": 517.58,
+   "end": 527.737,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تصير أطول إنسان في التاريخ… وأنت تعرف الثمن؟ أخبرنا في التعليقات.",
+   "scene": "endscreen ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "endscreen",
+    "q": "لو خُيّرت: هل تريد أن تصير أطول إنسان في التاريخ… وأنت تعرف الثمن؟",
+    "cast": [
+     "YOU",
+     "WADLOW",
+     "KOSEN",
+     "GALILEO",
+     "HALDANE",
+     "SISTER"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 25.47,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 25.47,
+   "end": 59.21,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 59.21,
+   "end": 121.91,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 121.91,
+   "end": 157.09,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 157.09,
+   "end": 190.75,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 190.75,
+   "end": 216.96,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 216.96,
+   "end": 231.34,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 231.34,
+   "end": 312.42,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 312.42,
+   "end": 359.28,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 359.28,
+   "end": 398.54,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 398.54,
+   "end": 416.88,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 416.88,
+   "end": 527.737,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
