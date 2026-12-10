@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-myostatin-boy.mp4 | DUR1 |
-| 02-brain-brake.mp4 | DUR2 |
-| 03-polar-bear-mom.mp4 | DUR3 |
-| 04-muscles-break-bones.mp4 | DUR4 |
+| 01-myostatin-boy.mp4 | 0:34 |
+| 02-brain-brake.mp4 | 0:31 |
+| 03-polar-bear-mom.mp4 | 0:30 |
+| 04-muscles-break-bones.mp4 | 0:32 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
