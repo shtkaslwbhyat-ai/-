@@ -1,0 +1,4 @@
+file '/home/user/-/deliverables/29-no-heat-no-cold/voice/c1.wav'
+file '/home/user/-/deliverables/29-no-heat-no-cold/voice/c2.wav'
+file '/home/user/-/deliverables/29-no-heat-no-cold/voice/c3.wav'
+file '/home/user/-/deliverables/29-no-heat-no-cold/voice/c4.wav'

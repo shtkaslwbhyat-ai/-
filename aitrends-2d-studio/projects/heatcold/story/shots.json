@@ -1,0 +1,4575 @@
+{
+ "title": "ماذا لو لم تعد تشعر بالحر ولا بالبرد أبدًا؟",
+ "duration": 552.266,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.83,
+   "line": "مقود السيارة في ظهر آب…",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "wheel",
+    "ttl": {
+     "lines": [
+      "ماذا لو لم تعد تشعر",
+      "بالحر ولا بالبرد أبدًا؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.83,
+   "end": 3.71,
+   "line": "ولا تشعر بشيء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "wheel",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "ttl": {
+     "lines": [
+      "ماذا لو لم تعد تشعر",
+      "بالحر ولا بالبرد أبدًا؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.71,
+   "end": 6.79,
+   "line": "ماذا لو لم تعد تشعر بالحر ولا بالبرد أبدا؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو لم تعد تشعر بالحر ولا بالبرد أبدًا؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 6.79,
+   "end": 9.26,
+   "line": "وفي آخر الحلقة ستعرف: لماذا قد يكون هذا الإحساس المزعج…",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "label": "في آخر الحلقة: لماذا هو أهم جرس إنذار؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 9.26,
+   "end": 11.53,
+   "line": "وفي آخر الحلقة ستعرف: لماذا قد يكون هذا الإحساس المزعج…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 11.53,
+   "end": 13.55,
+   "line": "أهم جرس إنذار في جسمك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 13.55,
+   "end": 15.17,
+   "line": "أنت تسكن في الكويت.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.17,
+   "end": 17.24,
+   "line": "وأبوك لمس المقود نفسه قبلك… فسحب يده وصرخ.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "wheel",
+    "dad": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 17.24,
+   "end": 19.17,
+   "line": "وأبوك لمس المقود نفسه قبلك… فسحب يده وصرخ.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "wheel",
+    "dad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 19.17,
+   "end": 23.53,
+   "line": "هذا خيال. لكن عالمين حقيقيين فازا بجائزة نوبل…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن عالمين حقيقيين فازا بنوبل بسببه",
+    "set": "archive",
+    "coral": true,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s011",
+   "start": 23.53,
+   "end": 25.58,
+   "line": "لأنهما وجدا المكان الذي يصنع فيه جسمك هذا الإحساس.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doors"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 25.58,
+   "end": 27.39,
+   "line": "لأنهما وجدا المكان الذي يصنع فيه جسمك هذا الإحساس.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 27.39,
+   "end": 29.205,
+   "line": "في عام ألفين وواحد وعشرين، فاز الأمريكي ديفيد جوليوس وزميله أردم باتابوتيان بجائزة نوبل في الطب.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "nobel",
+    "label": "نوبل الطب — 2021"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 29.205,
+   "end": 31.02,
+   "line": "في عام ألفين وواحد وعشرين، فاز الأمريكي ديفيد جوليوس وزميله أردم باتابوتيان بجائزة نوبل في الطب.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 31.02,
+   "end": 34.51,
+   "line": "في عام ألفين وواحد وعشرين، فاز الأمريكي ديفيد جوليوس وزميله أردم باتابوتيان بجائزة نوبل في الطب.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "nobel",
+    "label": "نوبل الطب — 2021",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 34.51,
+   "end": 37.42,
+   "line": "والقصة بدأت بسؤال بسيط: لماذا يحرق الفلفل الحار فمك… وهو ليس ساخنا؟",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لماذا يحرق الفلفل؟",
+    "label": "وهو ليس ساخنًا",
+    "size": 110
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 37.42,
+   "end": 40.19,
+   "line": "والقصة بدأت بسؤال بسيط: لماذا يحرق الفلفل الحار فمك… وهو ليس ساخنا؟",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لماذا يحرق الفلفل؟",
+    "label": "وهو ليس ساخنًا",
+    "size": 110,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 40.19,
+   "end": 42.48,
+   "line": "استعمل جوليوس المادة التي تجعل الفلفل حارا، واسمها الكابسيسين.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chili",
+    "label": "الكابسيسين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 42.48,
+   "end": 45.21,
+   "line": "استعمل جوليوس المادة التي تجعل الفلفل حارا، واسمها الكابسيسين.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chili",
+    "label": "الكابسيسين",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 45.21,
+   "end": 47.88,
+   "line": "فوجد في أعصاب الجلد بابا صغيرا جدا… يفتح حين تلمس شيئا ساخنا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doors",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "باب صغير للحرارة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 47.88,
+   "end": 50.55,
+   "line": "فوجد في أعصاب الجلد بابا صغيرا جدا… يفتح حين تلمس شيئا ساخنا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doors",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "باب صغير للحرارة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 50.55,
+   "end": 52.74,
+   "line": "والفلفل يفتح الباب نفسه… فيصدق دماغك أن فمك يحترق.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chili",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 52.74,
+   "end": 55.13,
+   "line": "والفلفل يفتح الباب نفسه… فيصدق دماغك أن فمك يحترق.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chili",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 55.13,
+   "end": 58.26,
+   "line": "ثم وجد العالمان، كل منهما وحده، بابا آخر للبرد… يفتحه النعناع.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mint",
+    "label": "باب آخر للبرد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 58.26,
+   "end": 61.09,
+   "line": "ثم وجد العالمان، كل منهما وحده، بابا آخر للبرد… يفتحه النعناع.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mint",
+    "label": "باب آخر للبرد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 61.09,
+   "end": 63.42,
+   "line": "ولهذا تشعر بالبرودة حين تمضغ علكة النعناع… مع أن فمك لم يبرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mint",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 63.42,
+   "end": 66.19,
+   "line": "ولهذا تشعر بالبرودة حين تمضغ علكة النعناع… مع أن فمك لم يبرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mint",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 66.19,
+   "end": 68.26,
+   "line": "أما أنت، فهذه الأبواب كلها أغلقت في ليلة واحدة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doors",
+    "closed": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 68.26,
+   "end": 70.07,
+   "line": "أما أنت، فهذه الأبواب كلها أغلقت في ليلة واحدة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doors",
+    "closed": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 70.07,
+   "end": 73.24,
+   "line": "وإذا كنت تريد أن تعرف ما الذي سيحدث لك بسببها، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 73.24,
+   "end": 76.11,
+   "line": "وإذا كنت تريد أن تعرف ما الذي سيحدث لك بسببها، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 76.11,
+   "end": 78.79,
+   "line": "في البداية… يبدو الأمر رائعا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "في البداية… يبدو الأمر رائعًا",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s033",
+   "start": 78.79,
+   "end": 82.15,
+   "line": "تذهب مع أمك وأختك سلمى إلى سوق المباركية.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "souq",
+    "label": "سوق المباركية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 82.15,
+   "end": 84.05,
+   "line": "الحرارة فوق الخمسين.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "souq",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 84.05,
+   "end": 87.61,
+   "line": "الناس يمشون تحت السقوف، ويبحثون عن كل ظل.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shade"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 87.61,
+   "end": 89.8,
+   "line": "وأنت تمشي في وسط الشمس… مرتاحا كأنك في الربيع.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "souq",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 89.8,
+   "end": 91.91,
+   "line": "وأنت تمشي في وسط الشمس… مرتاحا كأنك في الربيع.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "souq",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 91.91,
+   "end": 94.77,
+   "line": "وفي المطعم، تطلب أحر فلفل عندهم.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chilieat"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 94.77,
+   "end": 98.07,
+   "line": "تأكله كله، والنادل ينظر إليك مندهشا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chilieat",
+    "shock": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 98.07,
+   "end": 101.51,
+   "line": "وحين تشرب الشاي، لا تنتظره حتى يبرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "tea"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 101.51,
+   "end": 104.17,
+   "line": "وفي الليل، تنام والمكيف مطفأ.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "ac"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 104.17,
+   "end": 106.56,
+   "line": "وأبوك يضحك ويقول: أخيرا… فاتورة كهرباء أقل!",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "ac",
+    "dad": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 106.56,
+   "end": 108.47,
+   "line": "وأبوك يضحك ويقول: أخيرا… فاتورة كهرباء أقل!",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "ac",
+    "dad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 108.47,
+   "end": 112.68,
+   "line": "وسلمى تنظر إليك وتقول: أنت بطل خارق. وأنت تصدقها… وتقول لنفسك: هذه أجمل قدرة في العالم.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "hero"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 112.68,
+   "end": 117.17,
+   "line": "وسلمى تنظر إليك وتقول: أنت بطل خارق. وأنت تصدقها… وتقول لنفسك: هذه أجمل قدرة في العالم.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "hero",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 117.17,
+   "end": 119.97,
+   "line": "لا صيف يتعبك، ولا شتاء يخيفك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "towers",
+    "ex": "happy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 119.97,
+   "end": 123.36,
+   "line": "وفي العصر، يتصل صديقك آدم. مباراة كرة في ساحة قرب أبراج الكويت، على شارع الخليج.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "label": "أبراج الكويت — شارع الخليج"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 123.36,
+   "end": 126.92,
+   "line": "وفي العصر، يتصل صديقك آدم. مباراة كرة في ساحة قرب أبراج الكويت، على شارع الخليج.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "label": "أبراج الكويت — شارع الخليج",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 126.92,
+   "end": 130.38,
+   "line": "اللاعبون يخرجون كل عشر دقائق… يشربون، ويجلسون في الظل. أما أنت، فلا تحتاج إلى ذلك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "solo": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 130.38,
+   "end": 134.31,
+   "line": "اللاعبون يخرجون كل عشر دقائق… يشربون، ويجلسون في الظل. أما أنت، فلا تحتاج إلى ذلك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "solo": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 134.31,
+   "end": 136.21,
+   "line": "تلعب وحدك تقريبا… وتسجل ثلاثة أهداف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "solo": true,
+    "goals": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 136.21,
+   "end": 138.11,
+   "line": "تلعب وحدك تقريبا… وتسجل ثلاثة أهداف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "solo": true,
+    "goals": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 138.11,
+   "end": 140.67,
+   "line": "وآدم يصرخ: كيف لا تتعب؟!",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "adam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 140.67,
+   "end": 143.03,
+   "line": "لكن جسمك لم يتوقف عن العمل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن جسمك لم يتوقف عن العمل…",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s055",
+   "start": 143.03,
+   "end": 145.79,
+   "line": "لقد توقف فقط… عن إخبارك.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "توقف عن إخبارك",
+    "label": "",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 145.79,
+   "end": 148.18,
+   "line": "فحرارة جسمك من الداخل يجب أن تبقى قريبة من سبع وثلاثين درجة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "core",
+    "v0": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 148.18,
+   "end": 150.37,
+   "line": "فحرارة جسمك من الداخل يجب أن تبقى قريبة من سبع وثلاثين درجة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "core",
+    "v0": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 150.37,
+   "end": 152.93,
+   "line": "وحين تلعب في الشمس، ترتفع.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "core",
+    "v0": 0.3,
+    "v1": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 152.93,
+   "end": 155.22,
+   "line": "فيبدأ جسمك بالتعرق، وقد يخسر أكثر من لتر من الماء في الساعة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "sweat"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 155.22,
+   "end": 157.35,
+   "line": "فيبدأ جسمك بالتعرق، وقد يخسر أكثر من لتر من الماء في الساعة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "sweat",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 157.35,
+   "end": 159.26,
+   "line": "وأنت لا تشرب… لأنك لا تشعر أنك تحتاج.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "sweat",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 159.26,
+   "end": 160.99,
+   "line": "وأنت لا تشرب… لأنك لا تشعر أنك تحتاج.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "sweat",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 160.99,
+   "end": 163.62,
+   "line": "بعد ساعة، يبدأ صداع خفيف. ثم ترى الملعب يدور قليلا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "dizzy": true,
+    "solo": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 163.62,
+   "end": 165.63,
+   "line": "بعد ساعة، يبدأ صداع خفيف. ثم ترى الملعب يدور قليلا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "dizzy": true,
+    "solo": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 165.63,
+   "end": 168.29,
+   "line": "فتقول لنفسك: إنه التعب فقط.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "pitch",
+    "dizzy": true,
+    "solo": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 168.29,
+   "end": 171.14,
+   "line": "وحين ترجع إلى البيت، تنظر إليك أمك وتقول: لماذا وجهك أحمر هكذا؟",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mom"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 171.14,
+   "end": 173.77,
+   "line": "وحين ترجع إلى البيت، تنظر إليك أمك وتقول: لماذا وجهك أحمر هكذا؟",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mom",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 173.77,
+   "end": 176.95,
+   "line": "تضع يدها على جبينك… فتخاف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mom",
+    "touch": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 176.95,
+   "end": 179.38,
+   "line": "وتدخلك تحت الماء البارد، وتعطيك الماء كوبا بعد كوب.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shower"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 179.38,
+   "end": 181.03,
+   "line": "وتدخلك تحت الماء البارد، وتعطيك الماء كوبا بعد كوب.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shower",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 181.03,
+   "end": 183.04,
+   "line": "ويقول الطبيب في المساء: كنت قريبا من ضربة الشمس.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doctor"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 183.04,
+   "end": 184.69,
+   "line": "ويقول الطبيب في المساء: كنت قريبا من ضربة الشمس.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "doctor",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 184.69,
+   "end": 187.74,
+   "line": "وضربة الشمس تبدأ حين تتجاوز حرارة الجسم أربعين درجة، ويبدأ الدماغ بالارتباك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "stroke",
+    "label": "ضربة الشمس"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 187.74,
+   "end": 190.59,
+   "line": "وضربة الشمس تبدأ حين تتجاوز حرارة الجسم أربعين درجة، ويبدأ الدماغ بالارتباك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "stroke",
+    "label": "ضربة الشمس",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 190.59,
+   "end": 193.49,
+   "line": "وهي حالة طارئة… قد تقتل.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "core",
+    "v0": 0.62,
+    "v1": 0.68,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 193.49,
+   "end": 196.65,
+   "line": "والكويت تعرف الحر أكثر من أي مكان تقريبا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "towers",
+    "ex": "worried",
+    "label": "الكويت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 196.65,
+   "end": 201.12,
+   "line": "ففي الحادي والعشرين من يوليو، عام ألفين وستة عشر، سجلت محطة المطربة في شمال الكويت: ثلاثا وخمسين درجة وتسعة أعشار.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mitribah",
+    "label": "المطربة — شمال الكويت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 201.12,
+   "end": 205.45,
+   "line": "ففي الحادي والعشرين من يوليو، عام ألفين وستة عشر، سجلت محطة المطربة في شمال الكويت: ثلاثا وخمسين درجة وتسعة أعشار.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "mitribah",
+    "label": "المطربة — شمال الكويت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 205.45,
+   "end": 210.14,
+   "line": "وبعد تحقيق طويل شارك فيه خبراء من دول كثيرة، اعتمدتها المنظمة العالمية للأرصاد الجوية… أعلى حرارة سجلت في قارة آسيا كلها.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "wmo",
+    "label": "المنظمة العالمية للأرصاد — 2019"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 210.14,
+   "end": 214.81,
+   "line": "وبعد تحقيق طويل شارك فيه خبراء من دول كثيرة، اعتمدتها المنظمة العالمية للأرصاد الجوية… أعلى حرارة سجلت في قارة آسيا كلها.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "wmo",
+    "label": "المنظمة العالمية للأرصاد — 2019",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 214.81,
+   "end": 218.36,
+   "line": "وفي حر كهذا، لا يحمي الناس العرق وحده.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shade"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 218.36,
+   "end": 221.1,
+   "line": "يحميهم ذلك الإحساس المزعج… الذي يدفعهم إلى الظل والماء قبل أن يصل الجسم إلى الخطر.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shade",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 221.1,
+   "end": 224.31,
+   "line": "يحميهم ذلك الإحساس المزعج… الذي يدفعهم إلى الظل والماء قبل أن يصل الجسم إلى الخطر.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shade",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 224.31,
+   "end": 227.85,
+   "line": "فماذا يحدث لمن يولد بلا هذا الإحساس فعلا؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "فماذا يحدث لمن يولد بلا هذا الإحساس فعلًا؟",
+    "set": "archive",
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s085",
+   "start": 227.85,
+   "end": 229.96,
+   "line": "هناك مرض وراثي نادر جدا، اختصاره: سيبا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "nerve"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 229.96,
+   "end": 231.67,
+   "line": "هناك مرض وراثي نادر جدا، اختصاره: سيبا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "nerve",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 231.67,
+   "end": 234.28,
+   "line": "الطفل المصاب به لا تنمو عنده الأعصاب التي تحمل الألم والحرارة إلى الدماغ.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "nerve",
+    "gone": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 234.28,
+   "end": 236.69,
+   "line": "الطفل المصاب به لا تنمو عنده الأعصاب التي تحمل الألم والحرارة إلى الدماغ.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "nerve",
+    "gone": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 236.69,
+   "end": 238.8,
+   "line": "ولا يتعرق أيضا… فلا يستطيع جسمه أن يبرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "crib"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 238.8,
+   "end": 240.65,
+   "line": "ولا يتعرق أيضا… فلا يستطيع جسمه أن يبرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "crib",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 240.65,
+   "end": 245.38,
+   "line": "وفي مراجعة طبية قديمة لحالات واحد وثلاثين مريضا، مات واحد من كل خمسة تقريبا بسبب الحمى الشديدة… وأغلبهم قبل سن الثالثة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1 من كل 5",
+    "label": "31 مريضًا — مراجعة طبية قديمة",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 245.38,
+   "end": 250.17,
+   "line": "وفي مراجعة طبية قديمة لحالات واحد وثلاثين مريضا، مات واحد من كل خمسة تقريبا بسبب الحمى الشديدة… وأغلبهم قبل سن الثالثة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1 من كل 5",
+    "label": "31 مريضًا — مراجعة طبية قديمة",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 250.17,
+   "end": 252.36,
+   "line": "ولهذا ينصح الأطباء عائلاتهم بمراقبة حرارة أطفالهم باستمرار.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "crib",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 252.36,
+   "end": 254.79,
+   "line": "ولهذا ينصح الأطباء عائلاتهم بمراقبة حرارة أطفالهم باستمرار.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "crib",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 254.79,
+   "end": 257.99,
+   "line": "لأن الطفل نفسه… لن يشكو أبدا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "silent": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 257.99,
+   "end": 259.8,
+   "line": "وأنت لست مثلهم تماما… فجسمك ما زال يتعرق.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "sweat"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 259.8,
+   "end": 261.87,
+   "line": "وأنت لست مثلهم تماما… فجسمك ما زال يتعرق.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "sweat",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 261.87,
+   "end": 265.03,
+   "line": "لكن الجرس الذي كان ينبهك… صامت.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "silent": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 265.03,
+   "end": 269.18,
+   "line": "ويمر الصيف، وأنت تعيش على المنبهات. منبه يقول: اشرب. ومنبه يقول: ادخل إلى الظل.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "alarms"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 269.18,
+   "end": 273.11,
+   "line": "ويمر الصيف، وأنت تعيش على المنبهات. منبه يقول: اشرب. ومنبه يقول: ادخل إلى الظل.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "alarms",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 273.11,
+   "end": 275.31,
+   "line": "لكن المشكلة لا تتوقف عندك أنت.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن المشكلة لا تتوقف عندك أنت",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s102",
+   "start": 275.31,
+   "end": 280.28,
+   "line": "في إحدى الليالي، تطلب منك أمك أن تجهز الحمام لسلمى. تفتح الماء، وتضع يدك فيه كما كنت تفعل دائما. وتقول: جاهز.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bathwater"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 280.28,
+   "end": 285.35,
+   "line": "في إحدى الليالي، تطلب منك أمك أن تجهز الحمام لسلمى. تفتح الماء، وتضع يدك فيه كما كنت تفعل دائما. وتقول: جاهز.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bathwater",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 285.35,
+   "end": 287.46,
+   "line": "وسلمى تضع قدمها… فتصرخ وتقفز إلى الخلف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bathwater",
+    "jump": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 287.46,
+   "end": 289.67,
+   "line": "وسلمى تضع قدمها… فتصرخ وتقفز إلى الخلف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bathwater",
+    "jump": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 289.67,
+   "end": 293.15,
+   "line": "كان الماء يغلي تقريبا. وأنت لم تعرف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bathwater",
+    "jump": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 293.15,
+   "end": 297.34,
+   "line": "وفي يوم آخر، يطلب منك أبوك أن تنتظر في السيارة دقائق. النوافذ مغلقة، والمكيف مطفأ، والشمس فوق السقف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "carwait"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 297.34,
+   "end": 301.47,
+   "line": "وفي يوم آخر، يطلب منك أبوك أن تنتظر في السيارة دقائق. النوافذ مغلقة، والمكيف مطفأ، والشمس فوق السقف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "carwait",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 301.47,
+   "end": 304.82,
+   "line": "وحين يعود أبوك، يجد وجهك مبتلا بالعرق… وأنت تلعب بهاتفك كأن شيئا لم يحدث.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "carwait",
+    "dad": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 304.82,
+   "end": 307.79,
+   "line": "وحين يعود أبوك، يجد وجهك مبتلا بالعرق… وأنت تلعب بهاتفك كأن شيئا لم يحدث.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "carwait",
+    "dad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 307.79,
+   "end": 311.34,
+   "line": "فيفتح الباب بسرعة، ويقول: من اليوم… لن تبقى وحدك في سيارة مغلقة أبدا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "carwait",
+    "dad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 311.34,
+   "end": 314.11,
+   "line": "فيفتح الباب بسرعة، ويقول: من اليوم… لن تبقى وحدك في سيارة مغلقة أبدا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "carwait",
+    "dad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 314.11,
+   "end": 316.59,
+   "line": "ثم يأتي الشتاء… ومعه رحلة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ثم يأتي الشتاء… ومعه رحلة",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s114",
+   "start": 316.59,
+   "end": 320.12,
+   "line": "في يناير، تسافر عائلتك إلى لبنان. ومن بيروت، تصعدون بالسيارة نحو ساعة إلى فاريا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "road"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 320.12,
+   "end": 323.51,
+   "line": "في يناير، تسافر عائلتك إلى لبنان. ومن بيروت، تصعدون بالسيارة نحو ساعة إلى فاريا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "road",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 323.51,
+   "end": 326.86,
+   "line": "وفوقها جبال المزار في كفردبيان، التي يصل أعلاها إلى نحو ألفين وأربعمئة وخمسة وستين مترا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "chalet": false,
+    "label": "المزار — كفردبيان ~2465 م"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 326.86,
+   "end": 330.45,
+   "line": "وفوقها جبال المزار في كفردبيان، التي يصل أعلاها إلى نحو ألفين وأربعمئة وخمسة وستين مترا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "chalet": false,
+    "label": "المزار — كفردبيان ~2465 م",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 330.45,
+   "end": 333.3,
+   "line": "والثلج يغطي كل شيء. سلمى تلبس ثلاث طبقات، ومع ذلك ترتجف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "family": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 333.3,
+   "end": 336.35,
+   "line": "والثلج يغطي كل شيء. سلمى تلبس ثلاث طبقات، ومع ذلك ترتجف.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "family": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 336.35,
+   "end": 339.7,
+   "line": "أما أنت، فتخرج بقميص خفيف. والناس على المنحدر ينظرون إليك… كأنك جئت من كوكب آخر.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "people": true,
+    "ex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 339.7,
+   "end": 343.39,
+   "line": "أما أنت، فتخرج بقميص خفيف. والناس على المنحدر ينظرون إليك… كأنك جئت من كوكب آخر.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "people": true,
+    "ex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 343.39,
+   "end": 346.81,
+   "line": "تبني رجل ثلج، ثم آخر، ثم ثالثا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "men": 3,
+    "pose": "crouch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 346.81,
+   "end": 350.19,
+   "line": "وتغرب الشمس، وتدخل عائلتك إلى الشاليه.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "tod": "dusk",
+    "men": 3,
+    "ex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 350.19,
+   "end": 351.98,
+   "line": "وأنت تقول: دقائق فقط… وألحق بكم.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "tod": "dusk",
+    "men": 3,
+    "ex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 351.98,
+   "end": 354.03,
+   "line": "وأنت تقول: دقائق فقط… وألحق بكم.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "tod": "dusk",
+    "men": 3,
+    "ex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 354.03,
+   "end": 356.01,
+   "line": "وهنا يبدأ شيء غريب.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا يبدأ شيء غريب",
+    "set": "archive",
+    "coral": true
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s127",
+   "start": 356.01,
+   "end": 358.28,
+   "line": "تحاول أن تغلق سحاب سترتك… فلا تطيعك أصابعك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "zip"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 358.28,
+   "end": 359.81,
+   "line": "تحاول أن تغلق سحاب سترتك… فلا تطيعك أصابعك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "zip",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 359.81,
+   "end": 361.63,
+   "line": "تحاول أن تمسك هاتفك… فيسقط في الثلج.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "zip",
+    "phone": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 361.63,
+   "end": 363.45,
+   "line": "تحاول أن تمسك هاتفك… فيسقط في الثلج.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "zip",
+    "phone": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 363.45,
+   "end": 366.36,
+   "line": "تنظر إلى أطراف أصابعك… فتراها بيضاء شاحبة. وأنت لا تفهم ما الذي يحدث.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "zip",
+    "white": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 366.36,
+   "end": 369.59,
+   "line": "تنظر إلى أطراف أصابعك… فتراها بيضاء شاحبة. وأنت لا تفهم ما الذي يحدث.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "zip",
+    "white": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 369.59,
+   "end": 374.673,
+   "line": "والعلم يعرف هذه اللحظة جيدا. فعالم وظائف الأعضاء الكندي غوردن غيسبرخت قضى سنوات يدرس البرد، وكثيرا ما جربه على نفسه في الماء المتجمد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "giesb"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 374.673,
+   "end": 379.43,
+   "line": "والعلم يعرف هذه اللحظة جيدا. فعالم وظائف الأعضاء الكندي غوردن غيسبرخت قضى سنوات يدرس البرد، وكثيرا ما جربه على نفسه في الماء المتجمد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "giesb",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 379.43,
+   "end": 382.28,
+   "line": "وصاغ قاعدة بسيطة لمن يسقط في ماء متجمد: واحد، عشرة، واحد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 99,
+    "label": "قاعدة 1-10-1"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 382.28,
+   "end": 385.49,
+   "line": "وصاغ قاعدة بسيطة لمن يسقط في ماء متجمد: واحد، عشرة، واحد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 99,
+    "label": "قاعدة 1-10-1",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 385.49,
+   "end": 387.4,
+   "line": "دقيقة واحدة من الصدمة، يشهق فيها الجسم رغما عنك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 99
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 387.4,
+   "end": 389.41,
+   "line": "دقيقة واحدة من الصدمة، يشهق فيها الجسم رغما عنك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 99,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 389.41,
+   "end": 393.48,
+   "line": "ثم نحو عشر دقائق… تستطيع فيها أن تحرك يديك وقدميك حركة مفيدة. ثم تبدأ الأصابع والذراعان بالعصيان.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 393.48,
+   "end": 397.67,
+   "line": "ثم نحو عشر دقائق… تستطيع فيها أن تحرك يديك وقدميك حركة مفيدة. ثم تبدأ الأصابع والذراعان بالعصيان.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 397.67,
+   "end": 401.05,
+   "line": "وبعد نحو ساعة… قد يفقد الإنسان وعيه.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "rule",
+    "step": 0.05
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 401.05,
+   "end": 404.32,
+   "line": "ويقول غيسبرخت إن أكثر من يموتون في الماء البارد… لا يموتون من البرد نفسه، بل في الدقائق الأولى.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "giesb",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 404.32,
+   "end": 407.97,
+   "line": "ويقول غيسبرخت إن أكثر من يموتون في الماء البارد… لا يموتون من البرد نفسه، بل في الدقائق الأولى.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "giesb",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 407.97,
+   "end": 410.3,
+   "line": "وأنت لست في الماء… لكن الهواء في الليل يسحب حرارتك ببطء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shiver"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 410.3,
+   "end": 412.35,
+   "line": "وأنت لست في الماء… لكن الهواء في الليل يسحب حرارتك ببطء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shiver",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 412.35,
+   "end": 415.5,
+   "line": "وأسنانك تصطك… وأنت تظنها تعبا. ويداك ترتجفان… وأنت لا تعرف لماذا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shiver",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 415.5,
+   "end": 419.13,
+   "line": "وأسنانك تصطك… وأنت تظنها تعبا. ويداك ترتجفان… وأنت لا تعرف لماذا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shiver",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 419.13,
+   "end": 421.23,
+   "line": "جسمك يصرخ بكل ما عنده.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 421.23,
+   "end": 424.09,
+   "line": "وأنت الوحيد… الذي لا يسمعه.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shiver",
+    "lips": true,
+    "ex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 424.09,
+   "end": 426.55,
+   "line": "وهنا المفاجأة التي لم تتوقعها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا المفاجأة التي لم تتوقعها",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s151",
+   "start": 426.55,
+   "end": 429.75,
+   "line": "فأنت لست الوحيد الذي يخونه هذا الإحساس.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "undress"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 429.75,
+   "end": 432.92,
+   "line": "في عام ألف وتسعمئة وخمسة وتسعين، درس باحثان ألمانيان تسعا وستين حالة وفاة بسبب البرد.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "69 حالة",
+    "label": "باحثان ألمانيان — 1995",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 432.92,
+   "end": 436.53,
+   "line": "في عام ألف وتسعمئة وخمسة وتسعين، درس باحثان ألمانيان تسعا وستين حالة وفاة بسبب البرد.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "69 حالة",
+    "label": "باحثان ألمانيان — 1995",
+    "size": 170,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 436.53,
+   "end": 438.66,
+   "line": "فوجدا أن ربع هؤلاء تقريبا… خلعوا ملابسهم قبل أن يموتوا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الربع تقريبًا",
+    "label": "خلعوا ملابسهم قبل الموت",
+    "size": 140
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 438.66,
+   "end": 441.39,
+   "line": "فوجدا أن ربع هؤلاء تقريبا… خلعوا ملابسهم قبل أن يموتوا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الربع تقريبًا",
+    "label": "خلعوا ملابسهم قبل الموت",
+    "size": 140,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 441.39,
+   "end": 442.45,
+   "line": "في البرد القارس!",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "undress",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 442.45,
+   "end": 444.46,
+   "line": "ويسمي العلماء ذلك: التعري المتناقض.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "التعرّي المتناقض",
+    "label": "",
+    "size": 120
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 444.46,
+   "end": 446.13,
+   "line": "ويسمي العلماء ذلك: التعري المتناقض.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "التعرّي المتناقض",
+    "label": "",
+    "size": 120,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 446.13,
+   "end": 449.38,
+   "line": "وأحد التفسيرات: أن الأوعية الدموية تتعب في النهاية، فيندفع الدم الدافئ فجأة إلى الجلد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "undress"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 449.38,
+   "end": 452.55,
+   "line": "وأحد التفسيرات: أن الأوعية الدموية تتعب في النهاية، فيندفع الدم الدافئ فجأة إلى الجلد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "undress",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 452.55,
+   "end": 455.95,
+   "line": "فيشعر الإنسان الذي يتجمد… أنه يحترق.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "undress",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 455.95,
+   "end": 458.34,
+   "line": "وكثير منهم وجدوا مختبئين في أماكن ضيقة… تحت سرير أو خلف خزانة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "hide"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 458.34,
+   "end": 461.17,
+   "line": "وكثير منهم وجدوا مختبئين في أماكن ضيقة… تحت سرير أو خلف خزانة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "hide",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 461.17,
+   "end": 464.57,
+   "line": "أي أن هذا الإحساس يخون الجميع في آخر لحظة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "silent": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 464.57,
+   "end": 467.91,
+   "line": "الفرق الوحيد… أنه خانك أنت من البداية.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shiver",
+    "lips": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 467.91,
+   "end": 471.51,
+   "line": "فجأة، يفتح باب الشاليه. إنها سلمى.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chaletdoor"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 471.51,
+   "end": 474.77,
+   "line": "تنظر إلى وجهك وتصرخ: شفتاك زرقاوان!",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "chaletdoor",
+    "shout": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 474.77,
+   "end": 476.84,
+   "line": "تسحبك إلى الداخل، ويلفك أبوك بالبطانيات قرب المدفأة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "fire"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 476.84,
+   "end": 479.05,
+   "line": "تسحبك إلى الداخل، ويلفك أبوك بالبطانيات قرب المدفأة.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "fire",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 479.05,
+   "end": 482.19,
+   "line": "وبعد ساعة، تعود أصابعك إلى طاعتك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "fire",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 482.19,
+   "end": 485.47,
+   "line": "وتقول سلمى: كنت أعرف أنك لن تدخل وحدك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "fire",
+    "smile": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 485.47,
+   "end": 488.72,
+   "line": "في تلك الليلة، تتخذ قرارا. تلبس ساعة تقيس حرارة جسمك، وتنبهك قبل الخطر.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "watch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 488.72,
+   "end": 491.83,
+   "line": "في تلك الليلة، تتخذ قرارا. تلبس ساعة تقيس حرارة جسمك، وتنبهك قبل الخطر.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "watch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 491.83,
+   "end": 494.46,
+   "line": "وتتعلم أن تقرأ جسمك كما يقرأ الطيار عداداته. الارتجاف: ادخل إلى الدفء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "gauges"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 494.46,
+   "end": 497.65,
+   "line": "وتتعلم أن تقرأ جسمك كما يقرأ الطيار عداداته. الارتجاف: ادخل إلى الدفء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "gauges",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 497.65,
+   "end": 500.74,
+   "line": "الوجه الأحمر والصداع: اشرب، وادخل إلى الظل. القشعريرة: البس شيئا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "watch",
+    "alert": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 500.74,
+   "end": 503.67,
+   "line": "الوجه الأحمر والصداع: اشرب، وادخل إلى الظل. القشعريرة: البس شيئا.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "watch",
+    "alert": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 503.67,
+   "end": 506.187,
+   "line": "وتعلم سلمى أيضا أن تنظر إلى شفتيك… كلما خرجتما في الشتاء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "fire",
+    "smile": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 506.187,
+   "end": 508.23,
+   "line": "وتعلم سلمى أيضا أن تنظر إلى شفتيك… كلما خرجتما في الشتاء.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "fire",
+    "smile": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 508.23,
+   "end": 510.99,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن تعرف الجواب",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s181",
+   "start": 510.99,
+   "end": 513.32,
+   "line": "الإحساس بالحر والبرد ليس عدوك. إنه جرس الإنذار الأول في جسمك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 513.32,
+   "end": 515.61,
+   "line": "الإحساس بالحر والبرد ليس عدوك. إنه جرس الإنذار الأول في جسمك.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 515.61,
+   "end": 518.58,
+   "line": "يدفعك إلى الظل، أو إلى النار… قبل أن يصل جسمك إلى الخطر بوقت طويل.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shade"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 518.58,
+   "end": 521.09,
+   "line": "يدفعك إلى الظل، أو إلى النار… قبل أن يصل جسمك إلى الخطر بوقت طويل.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "shade",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 521.09,
+   "end": 522.78,
+   "line": "وحين يصمت هذا الجرس، لا يختفي الحر ولا البرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "silent": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 522.78,
+   "end": 524.73,
+   "line": "وحين يصمت هذا الجرس، لا يختفي الحر ولا البرد.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "bell",
+    "silent": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 524.73,
+   "end": 527.19,
+   "line": "يختفي فقط… التحذير.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "يختفي فقط… التحذير",
+    "label": "",
+    "size": 120
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 527.19,
+   "end": 531.44,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يشتكي من الحر كل صيف.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنس الإعجاب والاشتراك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 531.44,
+   "end": 536.41,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يشتكي من الحر كل صيف.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنس الإعجاب والاشتراك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 536.41,
+   "end": 540.43,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s191",
+   "start": 540.43,
+   "end": 544.4,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد ألا تشعر بالحر ولا بالبرد أبدا… وأنت تعرف أن جرس الإنذار سيصمت؟ أخبرنا في التعليقات.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "tod": "dusk",
+    "men": 3,
+    "ex": "thinking",
+    "label": "لو خُيّرت… هل تريد؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 544.4,
+   "end": 547.92,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد ألا تشعر بالحر ولا بالبرد أبدا… وأنت تعرف أن جرس الإنذار سيصمت؟ أخبرنا في التعليقات.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "tod": "dusk",
+    "men": 3,
+    "ex": "thinking",
+    "label": "لو خُيّرت… هل تريد؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 547.92,
+   "end": 552.266,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد ألا تشعر بالحر ولا بالبرد أبدا… وأنت تعرف أن جرس الإنذار سيصمت؟ أخبرنا في التعليقات.",
+   "scene": "insert thermo",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "thermo",
+    "sc": "snow",
+    "tod": "dusk",
+    "men": 3,
+    "ex": "thinking",
+    "label": "لو خُيّرت… هل تريد؟",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 23.53,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 23.53,
+   "end": 76.11,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 76.11,
+   "end": 140.67,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 140.67,
+   "end": 193.49,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 193.49,
+   "end": 224.31,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 224.31,
+   "end": 273.11,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 273.11,
+   "end": 314.11,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 314.11,
+   "end": 354.03,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 354.03,
+   "end": 369.59,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 369.59,
+   "end": 407.97,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 407.97,
+   "end": 467.91,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 467.91,
+   "end": 485.47,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 485.47,
+   "end": 508.23,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 508.23,
+   "end": 552.266,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
