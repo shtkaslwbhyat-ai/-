@@ -1,0 +1,4924 @@
+{
+ "title": "ماذا لو لم تعد تحتاج إلى الأكل أبدًا… إلا شيئًا واحدًا؟",
+ "duration": 545.84,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.2,
+   "line": "مدفع الإفطار…",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cannon",
+    "ttl": {
+     "lines": [
+      "ماذا لو لم تعد تحتاج إلى الأكل",
+      "أبدًا… إلا شيئًا واحدًا؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.2,
+   "end": 3.75,
+   "line": "وأنت لم تأكل منذ ثلاثين يوما.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cannon",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "ex": "neutral",
+    "ttl": {
+     "lines": [
+      "ماذا لو لم تعد تحتاج إلى الأكل",
+      "أبدًا… إلا شيئًا واحدًا؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.75,
+   "end": 8.49,
+   "line": "ماذا لو لم تعد تحتاج إلى الأكل أبدا… إلا شيئا واحدا؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو لم تعد تحتاج إلى الأكل أبدًا… إلا شيئًا واحدًا؟",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 8.49,
+   "end": 10.23,
+   "line": "وفي آخر الحلقة ستعرف: ما هو هذا الشيء…",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "label": "في آخر الحلقة: ما هذا الشيء؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 10.23,
+   "end": 11.97,
+   "line": "وفي آخر الحلقة ستعرف: ما هو هذا الشيء…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 11.97,
+   "end": 13.69,
+   "line": "ولماذا قد تكون أول لقمة أخطر لحظة في حياتك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "ex": "worried",
+    "label": "لماذا قد تكون أول لقمة… الأخطر؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 13.69,
+   "end": 15.41,
+   "line": "ولماذا قد تكون أول لقمة أخطر لحظة في حياتك.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.41,
+   "end": 18.45,
+   "line": "أنت تسكن في القاهرة، قرب مسجد الحسين.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "dusk",
+    "label": "القاهرة — الحسين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 18.45,
+   "end": 20.68,
+   "line": "وعائلتك كلها تمد أيديها إلى التمر… وأنت لا تشعر بأي جوع.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 20.68,
+   "end": 23.37,
+   "line": "وعائلتك كلها تمد أيديها إلى التمر… وأنت لا تشعر بأي جوع.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "ex": "neutral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 23.37,
+   "end": 26.85,
+   "line": "هذا خيال. لكن رجلا حقيقيا عاش بلا طعام…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن رجلًا حقيقيًا عاش بلا طعام",
+    "set": "archive",
+    "coral": true,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 26.85,
+   "end": 29.65,
+   "line": "ثلاثمئة واثنين وثمانين يوما.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "382 يومًا",
+    "label": "بلا طعام",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 29.65,
+   "end": 31.34,
+   "line": "اسمه أنغس باربييري، وكان شابا من اسكتلندا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "label": "أنغس باربييري — اسكتلندا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 31.34,
+   "end": 33.43,
+   "line": "اسمه أنغس باربييري، وكان شابا من اسكتلندا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "label": "أنغس باربييري — اسكتلندا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 33.43,
+   "end": 35.96,
+   "line": "في عام ألف وتسعمئة وخمسة وستين، دخل مستشفى في مدينة دندي…",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 35.96,
+   "end": 38.43,
+   "line": "في عام ألف وتسعمئة وخمسة وستين، دخل مستشفى في مدينة دندي…",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 38.43,
+   "end": 41.07,
+   "line": "وكان وزنه أكثر من مئتي كيلوغرام.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "scale",
+    "v0": 150,
+    "v1": 207,
+    "days": "1965"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 41.07,
+   "end": 44.61,
+   "line": "وقرر مع أطبائه أن يصوم عن الطعام صياما علاجيا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "doc": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 44.61,
+   "end": 46.96,
+   "line": "كانت الخطة أياما قليلة… لكنه أراد أن يكمل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "clock"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 46.96,
+   "end": 48.89,
+   "line": "كانت الخطة أياما قليلة… لكنه أراد أن يكمل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "clock",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 48.89,
+   "end": 50.99,
+   "line": "فاستمر أكثر من سنة كاملة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "أكثر من سنة",
+    "label": "بلا طعام",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 50.99,
+   "end": 53.26,
+   "line": "يشرب الماء والشاي والقهوة… ولا يأكل شيئا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "drinks"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 53.26,
+   "end": 54.89,
+   "line": "يشرب الماء والشاي والقهوة… ولا يأكل شيئا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "drinks",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 54.89,
+   "end": 57.61,
+   "line": "وكان الأطباء يفحصون دمه بانتظام.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 57.61,
+   "end": 59.56,
+   "line": "وحين انتهى، كان وزنه نحو اثنين وثمانين كيلوغراما.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "scale",
+    "v0": 207,
+    "v1": 82,
+    "days": "بعد 382 يومًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 59.56,
+   "end": 61.41,
+   "line": "وحين انتهى، كان وزنه نحو اثنين وثمانين كيلوغراما.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "scale",
+    "v0": 207,
+    "v1": 82,
+    "days": "بعد 382 يومًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 61.41,
+   "end": 63.98,
+   "line": "ونشر أطباؤه قصته في مجلة طبية عام ألف وتسعمئة وثلاثة وسبعين.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "thin": true,
+    "doc": true,
+    "label": "مجلة طبية — 1973"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 63.98,
+   "end": 66.73,
+   "line": "ونشر أطباؤه قصته في مجلة طبية عام ألف وتسعمئة وثلاثة وسبعين.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "barb",
+    "thin": true,
+    "doc": true,
+    "label": "مجلة طبية — 1973",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 66.73,
+   "end": 69.48,
+   "line": "وما زالت موسوعة غينيس تذكر صيامه… أطول مدة عاش فيها إنسان بلا طعام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الرقم القياسي",
+    "label": "أطول مدة بلا طعام",
+    "size": 110
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 69.48,
+   "end": 72.33,
+   "line": "وما زالت موسوعة غينيس تذكر صيامه… أطول مدة عاش فيها إنسان بلا طعام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "الرقم القياسي",
+    "label": "أطول مدة بلا طعام",
+    "size": 110,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 72.33,
+   "end": 73.92,
+   "line": "لكن تذكر هذا التفصيل الصغير… لأننا سنعود إليه:",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "drinks",
+    "label": "تذكّر هذا التفصيل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 73.92,
+   "end": 76.21,
+   "line": "لكن تذكر هذا التفصيل الصغير… لأننا سنعود إليه:",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "drinks",
+    "label": "تذكّر هذا التفصيل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 76.21,
+   "end": 78.99,
+   "line": "باربييري لم يكن يشرب الماء فقط.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills",
+    "label": "لم يكن الماء فقط…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 78.99,
+   "end": 81.54,
+   "line": "وإذا كنت تريد أن تعرف ماذا كان يأخذ، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 81.54,
+   "end": 84.45,
+   "line": "وإذا كنت تريد أن تعرف ماذا كان يأخذ، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 84.45,
+   "end": 86.28,
+   "line": "أما أنت… فجسمك لا يحتاج إلى الطعام أصلا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "night",
+    "ex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 86.28,
+   "end": 88.09,
+   "line": "أما أنت… فجسمك لا يحتاج إلى الطعام أصلا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "night",
+    "ex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 88.09,
+   "end": 90.91,
+   "line": "لا تخسر وزنا، ولا تشعر بتعب.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "night",
+    "pose": "cheer",
+    "ex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 90.91,
+   "end": 93.75,
+   "line": "وفي البداية… يبدو الأمر رائعا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وفي البداية… يبدو الأمر رائعًا",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s040",
+   "start": 93.75,
+   "end": 96.67,
+   "line": "لا فطور، ولا غداء، ولا عشاء.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "لا فطور • لا غداء • لا عشاء",
+    "label": "",
+    "size": 80
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 96.67,
+   "end": 99.55,
+   "line": "كل يوم يزيد في يدك ساعتان كاملتان.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "clock"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 99.55,
+   "end": 101.13,
+   "line": "تذاكر الليل كله،",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "night"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 101.13,
+   "end": 104.41,
+   "line": "وتنجح في امتحان الفيزياء بأعلى درجة في فصلك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "exam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 104.41,
+   "end": 105.93,
+   "line": "وتتجول في خان الخليلي",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "khan",
+    "tod": "dusk",
+    "label": "خان الخليلي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 105.93,
+   "end": 108.79,
+   "line": "من العصر إلى منتصف الليل… بلا توقف.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "khan",
+    "tod": "night",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 108.79,
+   "end": 111.44,
+   "line": "وفي يوم الجمعة، تعبر النيل إلى الزمالك، وتصعد إلى برج القاهرة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tower",
+    "tod": "day",
+    "friends": true,
+    "label": "الزمالك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 111.44,
+   "end": 113.87,
+   "line": "وفي يوم الجمعة، تعبر النيل إلى الزمالك، وتصعد إلى برج القاهرة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tower",
+    "tod": "day",
+    "friends": true,
+    "label": "الزمالك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 113.87,
+   "end": 117.11,
+   "line": "أصحابك ينزلون ليأكلوا… وأنت تبقى فوق،",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tower",
+    "tod": "dusk",
+    "friends": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 117.11,
+   "end": 120.11,
+   "line": "تنظر إلى المدينة كلها حتى تغرب الشمس.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tower",
+    "tod": "dusk",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 120.11,
+   "end": 123.55,
+   "line": "لا جوع يقاطعك، ولا موعد طعام ينتظرك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tower",
+    "tod": "night",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 123.55,
+   "end": 125.83,
+   "line": "ومصروفك كله يبقى في جيبك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "give"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 125.83,
+   "end": 127.68,
+   "line": "فتشتري به وجبات… وتعطيها للناس في الشارع.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "give",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 127.68,
+   "end": 129.73,
+   "line": "فتشتري به وجبات… وتعطيها للناس في الشارع.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "give",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 129.73,
+   "end": 133.29,
+   "line": "وتقول لنفسك: هذه أجمل قدرة في العالم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«هذه أجمل قدرة في العالم»",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s055",
+   "start": 133.29,
+   "end": 136.49,
+   "line": "لكن المشكلة الأولى… تظهر على المائدة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "ex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 136.49,
+   "end": 138.36,
+   "line": "في رمضان، الإفطار هو أهم لحظة في يوم عائلتك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "tag": "رمضان"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 138.36,
+   "end": 140.25,
+   "line": "في رمضان، الإفطار هو أهم لحظة في يوم عائلتك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "tag": "رمضان",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 140.25,
+   "end": 142.69,
+   "line": "أمك تقضي العصر كله في المطبخ.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "momPose": "holdFront",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 142.69,
+   "end": 144.58,
+   "line": "وأبوك ينتظر المدفع، وأختك سلمى تعد الثواني.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cannon",
+    "ex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 144.58,
+   "end": 146.39,
+   "line": "وأبوك ينتظر المدفع، وأختك سلمى تعد الثواني.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cannon",
+    "ex": "neutral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 146.39,
+   "end": 149.69,
+   "line": "وأنت تجلس معهم… وطبقك فارغ.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "ex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "طبقك فارغ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 149.69,
+   "end": 151.87,
+   "line": "في اليوم الأول، تضحك أمك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "momEx": "joy",
+    "tag": "اليوم 1"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 151.87,
+   "end": 153.7,
+   "line": "في اليوم الخامس، تسألك: هل طبخي لم يعد يعجبك؟",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "momPose": "explain",
+    "momEx": "sad",
+    "tag": "اليوم 5"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 153.7,
+   "end": 155.61,
+   "line": "في اليوم الخامس، تسألك: هل طبخي لم يعد يعجبك؟",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "momPose": "explain",
+    "momEx": "sad",
+    "tag": "اليوم 5",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 155.61,
+   "end": 159.05,
+   "line": "وفي اليوم العاشر… تتوقف عن وضع طبق لك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "noplate": true,
+    "momEx": "sad",
+    "ex": "sad",
+    "tag": "اليوم 10"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 159.05,
+   "end": 162.3,
+   "line": "وفي السحور، تسألك سلمى بصوت خافت: لماذا لا تأكل معنا؟ هل أنت غاضب منا؟",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "suhoor"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 162.3,
+   "end": 165.03,
+   "line": "وفي السحور، تسألك سلمى بصوت خافت: لماذا لا تأكل معنا؟ هل أنت غاضب منا؟",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "suhoor",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 165.03,
+   "end": 167.28,
+   "line": "وحين تدعوكم جدتك إلى الإفطار في بيتها، تطبخ لك أكلتك المفضلة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandma"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 167.28,
+   "end": 169.91,
+   "line": "وحين تدعوكم جدتك إلى الإفطار في بيتها، تطبخ لك أكلتك المفضلة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandma",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 169.91,
+   "end": 172.32,
+   "line": "وتنظر إليك وأنت لا تلمسها… فتسكت طوال السهرة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandma",
+    "sad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 172.32,
+   "end": 173.95,
+   "line": "وتنظر إليك وأنت لا تلمسها… فتسكت طوال السهرة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandma",
+    "sad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 173.95,
+   "end": 177.51,
+   "line": "ثم يدعوك أصحابك إلى مطعم كشري في وسط البلد.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 177.51,
+   "end": 179.83,
+   "line": "وتجلس أمامهم تشرب الماء فقط.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 179.83,
+   "end": 182.42,
+   "line": "وهم يضحكون، ويتبادلون الصحون، ويتخاصمون على آخر قطعة خبز.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 182.42,
+   "end": 185.09,
+   "line": "وهم يضحكون، ويتبادلون الصحون، ويتخاصمون على آخر قطعة خبز.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 185.09,
+   "end": 188.43,
+   "line": "وأنت تشعر كأنك تنظر إليهم من خلف زجاج.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary",
+    "glass": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 188.43,
+   "end": 191.18,
+   "line": "فينظر إليك صديقك آدم ويقول: أنت مريض… وتخفي عنا شيئا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary",
+    "adam": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 191.18,
+   "end": 193.65,
+   "line": "فينظر إليك صديقك آدم ويقول: أنت مريض… وتخفي عنا شيئا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "koshary",
+    "adam": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 193.65,
+   "end": 196.61,
+   "line": "وبعد أسبوعين، يتوقفون عن دعوتك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tower",
+    "tod": "night"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 196.61,
+   "end": 200.03,
+   "line": "والأغرب… أن أحدا لا يصدق أنك لست جائعا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والأغرب… لا أحد يصدق أنك لست جائعًا",
+    "set": "archive",
+    "coral": true,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s081",
+   "start": 200.03,
+   "end": 202.14,
+   "line": "فالعلم يعرف جيدا ماذا يفعل الجوع الحقيقي بالإنسان.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 202.14,
+   "end": 203.97,
+   "line": "فالعلم يعرف جيدا ماذا يفعل الجوع الحقيقي بالإنسان.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 203.97,
+   "end": 207.26,
+   "line": "في عام ألف وتسعمئة وأربعة وأربعين، بدأ العالم الأمريكي أنسل كيز تجربة في جامعة مينيسوتا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys",
+    "label": "أنسل كيز — جامعة مينيسوتا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 207.26,
+   "end": 210.67,
+   "line": "في عام ألف وتسعمئة وأربعة وأربعين، بدأ العالم الأمريكي أنسل كيز تجربة في جامعة مينيسوتا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys",
+    "label": "أنسل كيز — جامعة مينيسوتا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 210.67,
+   "end": 213.9,
+   "line": "تطوع فيها ستة وثلاثون رجلا، وأكلوا أقل بكثير مما تحتاجه أجسامهم… شهورا طويلة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 213.9,
+   "end": 217.27,
+   "line": "تطوع فيها ستة وثلاثون رجلا، وأكلوا أقل بكثير مما تحتاجه أجسامهم… شهورا طويلة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 217.27,
+   "end": 219.66,
+   "line": "وكان الهدف أن يعرف العلماء كيف ينقذون الجائعين بعد الحرب العالمية الثانية.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 219.66,
+   "end": 222.51,
+   "line": "وكان الهدف أن يعرف العلماء كيف ينقذون الجائعين بعد الحرب العالمية الثانية.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "keys",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 222.51,
+   "end": 224.41,
+   "line": "فماذا حدث لهؤلاء الرجال؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "فماذا حدث لهؤلاء الرجال؟",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s090",
+   "start": 224.41,
+   "end": 227.11,
+   "line": "صار الطعام يملأ عقولهم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "dream"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 227.11,
+   "end": 230.71,
+   "line": "يحلمون به، ويتكلمون عنه، ويقرؤون عنه.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "dream",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 230.71,
+   "end": 233.52,
+   "line": "وبدأ كثير منهم يجمع وصفات الطبخ… وبعضهم جمع عشرات الكتب عن الطبخ.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "books"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 233.52,
+   "end": 235.99,
+   "line": "وبدأ كثير منهم يجمع وصفات الطبخ… وبعضهم جمع عشرات الكتب عن الطبخ.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "books",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 235.99,
+   "end": 239.17,
+   "line": "مع أن أكثرهم لم يكن يهتم بالطبخ قبل التجربة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "books",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 239.17,
+   "end": 242.41,
+   "line": "أما أنت… فلا تفكر في الطعام أبدا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "night",
+    "ex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 242.41,
+   "end": 244.67,
+   "line": "وهذا بالضبط ما يخيف أمك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "iftar",
+    "momEx": "worried",
+    "momPose": "facepalm",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 244.67,
+   "end": 247.747,
+   "line": "ثم تبدأ أشياء صغيرة لا تنتبه لها.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tingle"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 247.747,
+   "end": 249.595,
+   "line": "أصابعك تنمل في الصباح.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "tingle",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 249.595,
+   "end": 253.19,
+   "line": "وفي المدرسة، تشعر بتعب غريب في ذراعيك وأنت تكتب.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "exam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 253.19,
+   "end": 256.45,
+   "line": "فتقول لنفسك: لا بد أنه قلة النوم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "night"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 256.45,
+   "end": 258.76,
+   "line": "وفي ليلة، وأنت تصعد درج حديقة الأزهر، تشعر بشيء غريب.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "stairs",
+    "label": "حديقة الأزهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 258.76,
+   "end": 260.83,
+   "line": "وفي ليلة، وأنت تصعد درج حديقة الأزهر، تشعر بشيء غريب.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "stairs",
+    "label": "حديقة الأزهر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 260.83,
+   "end": 262.79,
+   "line": "ساقاك تتشنجان.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "stairs",
+    "cramp": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 262.79,
+   "end": 265.16,
+   "line": "وقلبك… يدق دقة، ثم يتوقف لحظة، ثم يعود.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "stairs",
+    "cramp": true,
+    "heart": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 265.16,
+   "end": 267.35,
+   "line": "وقلبك… يدق دقة، ثم يتوقف لحظة، ثم يعود.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "stairs",
+    "cramp": true,
+    "heart": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 267.35,
+   "end": 270.07,
+   "line": "يأخذك أبوك إلى مستشفى القصر العيني.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "er",
+    "label": "مستشفى القصر العيني"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 270.07,
+   "end": 271.94,
+   "line": "وفي غرفة الطوارئ، يلصقون أسلاكا صغيرة على صدرك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "er",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 271.94,
+   "end": 273.81,
+   "line": "وفي غرفة الطوارئ، يلصقون أسلاكا صغيرة على صدرك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "er",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 273.81,
+   "end": 275.82,
+   "line": "وعلى الشاشة، ترى خط نبضك يقفز… ثم يتعثر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "er",
+    "skip": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 275.82,
+   "end": 278.11,
+   "line": "وعلى الشاشة، ترى خط نبضك يقفز… ثم يتعثر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "er",
+    "skip": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 278.11,
+   "end": 281.19,
+   "line": "وأبوك يمسك يدك، ولا يقول شيئا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "er",
+    "skip": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 281.19,
+   "end": 284.77,
+   "line": "ويفحص الطبيب دمك… ثم ينظر إليك طويلا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 284.77,
+   "end": 287.24,
+   "line": "ويقول: جسمك لا يحتاج إلى الطاقة من الطعام… هذا صحيح.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 287.24,
+   "end": 289.73,
+   "line": "ويقول: جسمك لا يحتاج إلى الطاقة من الطعام… هذا صحيح.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 289.73,
+   "end": 292.35,
+   "line": "لكن الطعام لم يكن طاقة فقط.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن الطعام… لم يكن طاقة فقط",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s116",
+   "start": 292.35,
+   "end": 294.94,
+   "line": "فيه أملاح صغيرة جدا… لا يصنعها أي جسم وحده.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 294.94,
+   "end": 297.017,
+   "line": "فيه أملاح صغيرة جدا… لا يصنعها أي جسم وحده.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 297.017,
+   "end": 300.49,
+   "line": "البوتاسيوم… والصوديوم… وغيرهما.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "بوتاسيوم • صوديوم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 300.49,
+   "end": 302.74,
+   "line": "وعليها تقوم الكهرباء التي تحرك عضلاتك… وتنظم نبض قلبك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "zap": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 302.74,
+   "end": 305.47,
+   "line": "وعليها تقوم الكهرباء التي تحرك عضلاتك… وتنظم نبض قلبك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "zap": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 305.47,
+   "end": 308.14,
+   "line": "والآن، تذكر التفصيل الذي وعدناك به. باربييري لم يكن يشرب الماء فقط.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "drinks",
+    "label": "تذكّر التفصيل…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 308.14,
+   "end": 310.95,
+   "line": "والآن، تذكر التفصيل الذي وعدناك به. باربييري لم يكن يشرب الماء فقط.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "drinks",
+    "label": "تذكّر التفصيل…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 310.95,
+   "end": 314.08,
+   "line": "كان أطباؤه يعطونه الفيتامينات والخميرة… وفي بعض الأوقات: البوتاسيوم والصوديوم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills",
+    "label": "فيتامينات • خميرة • بوتاسيوم • صوديوم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 314.08,
+   "end": 317.21,
+   "line": "كان أطباؤه يعطونه الفيتامينات والخميرة… وفي بعض الأوقات: البوتاسيوم والصوديوم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills",
+    "label": "فيتامينات • خميرة • بوتاسيوم • صوديوم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 317.21,
+   "end": 318.86,
+   "line": "ولم يكن كل من صام صياما علاجيا طويلا محظوظا مثله.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood",
+    "k": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 318.86,
+   "end": 320.83,
+   "line": "ولم يكن كل من صام صياما علاجيا طويلا محظوظا مثله.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood",
+    "k": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 320.83,
+   "end": 324.42,
+   "line": "ففي أواخر الستينيات، نشر أطباء في مجلة لانست الطبية تقارير عن مرضى ماتوا أثناء صيام علاجي طويل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "lancet"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 324.42,
+   "end": 328.01,
+   "line": "ففي أواخر الستينيات، نشر أطباء في مجلة لانست الطبية تقارير عن مرضى ماتوا أثناء صيام علاجي طويل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "lancet",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 328.01,
+   "end": 331.41,
+   "line": "وفي إحداها، وجد الأطباء ألياف القلب ممزقة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "lancet",
+    "fiber": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 331.41,
+   "end": 335.24,
+   "line": "وفي عام ألف وتسعمئة وسبعين، كتب أطباء تابعوا ثمانية عشر مريضا صاموا ستين يوما: إن الصيام كان آمنا في الغالب… لكن أكبر خطر فيه هو اضطراب أملاح الجسم.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "18 مريضًا • 60 يومًا",
+    "label": "أكبر خطر: اضطراب الأملاح",
+    "size": 90
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 335.24,
+   "end": 339.22,
+   "line": "وفي عام ألف وتسعمئة وسبعين، كتب أطباء تابعوا ثمانية عشر مريضا صاموا ستين يوما: إن الصيام كان آمنا في الغالب… لكن أكبر خطر فيه هو اضطراب أملاح الجسم.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "18 مريضًا • 60 يومًا",
+    "label": "أكبر خطر: اضطراب الأملاح",
+    "size": 90,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 339.22,
+   "end": 343.23,
+   "line": "وفي عام ألف وتسعمئة وسبعين، كتب أطباء تابعوا ثمانية عشر مريضا صاموا ستين يوما: إن الصيام كان آمنا في الغالب… لكن أكبر خطر فيه هو اضطراب أملاح الجسم.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "18 مريضًا • 60 يومًا",
+    "label": "أكبر خطر: اضطراب الأملاح",
+    "size": 90,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 343.23,
+   "end": 345.65,
+   "line": "ويخبرك الطبيب بشيء آخر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 345.65,
+   "end": 350.08,
+   "line": "في تجربة صغيرة عام ألف وتسعمئة وخمسة وتسعين، تغذى ثمانية متطوعين أصحاء عن طريق الوريد فقط، بلا طعام في أمعائهم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "gut",
+    "label": "1995 — 8 متطوعين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 350.08,
+   "end": 354.51,
+   "line": "في تجربة صغيرة عام ألف وتسعمئة وخمسة وتسعين، تغذى ثمانية متطوعين أصحاء عن طريق الوريد فقط، بلا طعام في أمعائهم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "gut",
+    "label": "1995 — 8 متطوعين",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 354.51,
+   "end": 356.88,
+   "line": "فرقت بطانة أمعائهم… ثم عادت تقترب من حالها حين رجعوا إلى الأكل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "gut",
+    "thin": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 356.88,
+   "end": 359.43,
+   "line": "فرقت بطانة أمعائهم… ثم عادت تقترب من حالها حين رجعوا إلى الأكل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "gut",
+    "thin": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 359.43,
+   "end": 361.18,
+   "line": "فالأمعاء التي لا يمر بها طعام… تبدأ بالضمور.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "gut",
+    "thin": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 361.18,
+   "end": 363.35,
+   "line": "فالأمعاء التي لا يمر بها طعام… تبدأ بالضمور.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "gut",
+    "thin": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 363.35,
+   "end": 366.53,
+   "line": "ويكتب لك الطبيب أقراص أملاح وفيتامينات.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 366.53,
+   "end": 369.22,
+   "line": "ويقول: سنفحص دمك كل أسبوع… مثلما فعل أطباء باربييري.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 369.22,
+   "end": 371.69,
+   "line": "ويقول: سنفحص دمك كل أسبوع… مثلما فعل أطباء باربييري.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 371.69,
+   "end": 373.48,
+   "line": "وتخرج من المستشفى، وأنت تفهم لأول مرة:",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "night",
+    "ex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 373.48,
+   "end": 375.41,
+   "line": "وتخرج من المستشفى، وأنت تفهم لأول مرة:",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "hussein",
+    "tod": "night",
+    "ex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 375.41,
+   "end": 379.47,
+   "line": "قدرتك لم تحررك من الطعام كله… بل من جزء منه فقط.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "قدرتك لم تحررك من الطعام كله… بل من جزء منه فقط",
+    "set": "archive",
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s146",
+   "start": 379.47,
+   "end": 381.85,
+   "line": "ويمر الشهر، ويأتي صباح العيد.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "eidprayer",
+    "label": "صباح العيد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 381.85,
+   "end": 384.46,
+   "line": "تخرج مع أبيك إلى صلاة العيد، والشوارع حول الحسين ممتلئة بالناس والبالونات.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "eidprayer",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 384.46,
+   "end": 387.57,
+   "line": "تخرج مع أبيك إلى صلاة العيد، والشوارع حول الحسين ممتلئة بالناس والبالونات.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "eidprayer",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 387.57,
+   "end": 390.71,
+   "line": "وحين ترجعون، يكون البيت قد تغير.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 390.71,
+   "end": 393.07,
+   "line": "رائحة الكعك تملأ كل غرفة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "كعك العيد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 393.07,
+   "end": 395.05,
+   "line": "وأمك تضع الصواني على الطاولة، وسلمى تركض بثيابها الجديدة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "run": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 395.05,
+   "end": 397.35,
+   "line": "وأمك تضع الصواني على الطاولة، وسلمى تركض بثيابها الجديدة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "run": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 397.35,
+   "end": 399.48,
+   "line": "وتنظر إليهم… وتقول: اليوم سآكل معكم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "pose": "cheer",
+    "ex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 399.48,
+   "end": 401.53,
+   "line": "وتنظر إليهم… وتقول: اليوم سآكل معكم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "pose": "cheer",
+    "ex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 401.53,
+   "end": 403.07,
+   "line": "فتبكي أمك من الفرح.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "cry": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 403.07,
+   "end": 405.72,
+   "line": "وسلمى تقفز وتصفق، وتركض لتحضر لك أكبر قطعة كعك في الصينية.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "run": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 405.72,
+   "end": 408.39,
+   "line": "وسلمى تقفز وتصفق، وتركض لتحضر لك أكبر قطعة كعك في الصينية.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "run": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 408.39,
+   "end": 411.03,
+   "line": "لكن أباك يتصل بالطبيب أولا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "dad": true,
+    "ex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 411.03,
+   "end": 416.45,
+   "line": "ويأتي الجواب الذي لم يتوقعه أحد: انتظروا… لا تعطوه طبقا كاملا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "انتظروا… لا تعطوه طبقًا كاملًا",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s160",
+   "start": 416.45,
+   "end": 419.3,
+   "line": "فأول لقمة بعد غياب طويل عن الطعام… قد تكون أخطر من الغياب نفسه.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "dad": true,
+    "ex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 419.3,
+   "end": 421.81,
+   "line": "فأول لقمة بعد غياب طويل عن الطعام… قد تكون أخطر من الغياب نفسه.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "dad": true,
+    "ex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 421.81,
+   "end": 423.49,
+   "line": "وهذا ليس خيالا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pow"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 423.49,
+   "end": 427.1,
+   "line": "في عام ألف وتسعمئة وواحد وخمسين، نشر أطباء أمريكيون دراسة عن أسرى يابانيين وصلوا إليهم جوعى بعد الحرب.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pow",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 427.1,
+   "end": 431.15,
+   "line": "في عام ألف وتسعمئة وواحد وخمسين، نشر أطباء أمريكيون دراسة عن أسرى يابانيين وصلوا إليهم جوعى بعد الحرب.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pow",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 431.15,
+   "end": 433.4,
+   "line": "وحين بدأ الأسرى يأكلون من جديد… مات نحو خمسهم فجأة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pow",
+    "fifth": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 433.4,
+   "end": 435.79,
+   "line": "وحين بدأ الأسرى يأكلون من جديد… مات نحو خمسهم فجأة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pow",
+    "fifth": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 435.79,
+   "end": 439.19,
+   "line": "لم يموتوا من الجوع… بل بعد أن رجع الطعام.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pow",
+    "fifth": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 439.19,
+   "end": 440.72,
+   "line": "ويسمي الأطباء ذلك: متلازمة إعادة التغذية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "متلازمة إعادة التغذية",
+    "label": "",
+    "size": 100
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 440.72,
+   "end": 443.03,
+   "line": "ويسمي الأطباء ذلك: متلازمة إعادة التغذية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "متلازمة إعادة التغذية",
+    "label": "",
+    "size": 100,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 443.03,
+   "end": 445.75,
+   "line": "فحين يعود الطعام فجأة، يسحب الجسم ما بقي من الأملاح من الدم إلى داخل الخلايا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cells"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 445.75,
+   "end": 448.45,
+   "line": "فحين يعود الطعام فجأة، يسحب الجسم ما بقي من الأملاح من الدم إلى داخل الخلايا.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cells",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 448.45,
+   "end": 451.25,
+   "line": "فيبقى القلب… بلا ما يحتاجه ليدق.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cells",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 451.25,
+   "end": 453.1,
+   "line": "وكلما طال الغياب عن الطعام، صار الخطر أكبر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood",
+    "k": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 453.1,
+   "end": 455.29,
+   "line": "وكلما طال الغياب عن الطعام، صار الخطر أكبر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood",
+    "k": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 455.29,
+   "end": 458.1,
+   "line": "ولهذا يعيد الأطباء الطعام إلى الجائعين ببطء شديد، ويراقبون أملاحهم يوما بعد يوم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "step": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 458.1,
+   "end": 461.47,
+   "line": "ولهذا يعيد الأطباء الطعام إلى الجائعين ببطء شديد، ويراقبون أملاحهم يوما بعد يوم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "step": 0.4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 461.47,
+   "end": 463.99,
+   "line": "وهكذا تبدأ رحلتك إلى المائدة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "step": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 463.99,
+   "end": 466.54,
+   "line": "في اليوم الأول: ثلاث تمرات… وطبق شوربة صغير.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "items": [
+     [
+      "1",
+      "3 تمرات + شوربة"
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 466.54,
+   "end": 468.37,
+   "line": "في اليوم الأول: ثلاث تمرات… وطبق شوربة صغير.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "items": [
+     [
+      "1",
+      "3 تمرات + شوربة"
+     ]
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 468.37,
+   "end": 470.85,
+   "line": "والطبيب يفحص دمك كل صباح.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "blood"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 470.85,
+   "end": 473.51,
+   "line": "وفي اليوم الثالث: أرز قليل.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "items": [
+     [
+      "1",
+      "3 تمرات + شوربة"
+     ],
+     [
+      "3",
+      "أرز قليل"
+     ]
+    ],
+    "step": 0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 473.51,
+   "end": 475.28,
+   "line": "وفي اليوم الخامس: قطعة خبز وطبق فول صغير.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "step": 0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 475.28,
+   "end": 477.27,
+   "line": "وفي اليوم الخامس: قطعة خبز وطبق فول صغير.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "slow",
+    "step": 0,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 477.27,
+   "end": 479.88,
+   "line": "وكل صباح يقول لك الطبيب: أملاحك مستقرة… استمر ببطء.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 479.88,
+   "end": 482.13,
+   "line": "وكل صباح يقول لك الطبيب: أملاحك مستقرة… استمر ببطء.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "pills",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 482.13,
+   "end": 484.26,
+   "line": "وفي آخر أيام العيد، تجلس مع عائلتك في بيت جدتك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "pose": "stand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 484.26,
+   "end": 486.09,
+   "line": "وفي آخر أيام العيد، تجلس مع عائلتك في بيت جدتك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "pose": "stand",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 486.09,
+   "end": 488.49,
+   "line": "وتمد يدك إلى قطعة كعك صغيرة.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 488.49,
+   "end": 491.09,
+   "line": "وسلمى تصرخ: أخيرا!",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 491.09,
+   "end": 493.5,
+   "line": "وأبوك يضحك، وأمك تضع أمامك طبقا… لأول مرة منذ شهر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 493.5,
+   "end": 496.13,
+   "line": "وأبوك يضحك، وأمك تضع أمامك طبقا… لأول مرة منذ شهر.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 496.13,
+   "end": 498.7,
+   "line": "وجدتك تمسح دمعة صغيرة، وتقول: الآن رجع البيت كما كان.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandma"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 498.7,
+   "end": 500.93,
+   "line": "وجدتك تمسح دمعة صغيرة، وتقول: الآن رجع البيت كما كان.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandma",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 500.93,
+   "end": 503.73,
+   "line": "وتشعر أن المائدة لم تكن طعاما فقط.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "pose": "stand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s195",
+   "start": 503.73,
+   "end": 507.05,
+   "line": "كانت المكان الذي تجتمع فيه عائلتك كل يوم.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "grandmaeid",
+    "pose": "stand",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 507.05,
+   "end": 509.73,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن تعرف الجواب",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s197",
+   "start": 509.73,
+   "end": 512.68,
+   "line": "الشيء الواحد الذي ما زلت تحتاجه… هو تلك الأملاح الصغيرة التي يقوم عليها نبض قلبك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "zap": true,
+    "label": "الأملاح… التي يقوم عليها نبض قلبك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 512.68,
+   "end": 515.65,
+   "line": "الشيء الواحد الذي ما زلت تحتاجه… هو تلك الأملاح الصغيرة التي يقوم عليها نبض قلبك.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "salts",
+    "zap": true,
+    "label": "الأملاح… التي يقوم عليها نبض قلبك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 515.65,
+   "end": 518.22,
+   "line": "وأول لقمة كانت خطيرة… لأن جسمك نسي كيف يستقبل الطعام.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cells"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s200",
+   "start": 518.22,
+   "end": 520.65,
+   "line": "وأول لقمة كانت خطيرة… لأن جسمك نسي كيف يستقبل الطعام.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "cells",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 520.65,
+   "end": 524.9,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق لا يتوقف عن الأكل.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنس الإعجاب والاشتراك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 524.9,
+   "end": 529.59,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق لا يتوقف عن الأكل.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنس الإعجاب والاشتراك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s203",
+   "start": 529.59,
+   "end": 534.11,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s204",
+   "start": 534.11,
+   "end": 538.1,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد ألا تحتاج إلى الأكل أبدا… وأنت تعرف أن أول لقمة بعدها قد تكون الأخطر؟ أخبرنا في التعليقات.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "ex": "thinking",
+    "label": "لو خُيّرت… هل تريد؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s205",
+   "start": 538.1,
+   "end": 542.1,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد ألا تحتاج إلى الأكل أبدا… وأنت تعرف أن أول لقمة بعدها قد تكون الأخطر؟ أخبرنا في التعليقات.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "ex": "thinking",
+    "label": "لو خُيّرت… هل تريد؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s206",
+   "start": 542.1,
+   "end": 545.84,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد ألا تحتاج إلى الأكل أبدا… وأنت تعرف أن أول لقمة بعدها قد تكون الأخطر؟ أخبرنا في التعليقات.",
+   "scene": "insert food",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "food",
+    "sc": "kahk",
+    "ex": "thinking",
+    "label": "لو خُيّرت… هل تريد؟",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 26.85,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 26.85,
+   "end": 84.45,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 84.45,
+   "end": 133.29,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 133.29,
+   "end": 200.03,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 200.03,
+   "end": 244.67,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 244.67,
+   "end": 284.77,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 284.77,
+   "end": 379.47,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 379.47,
+   "end": 408.39,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 408.39,
+   "end": 421.81,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 421.81,
+   "end": 461.47,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 461.47,
+   "end": 545.84,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
