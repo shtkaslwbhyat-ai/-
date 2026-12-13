@@ -1,0 +1,5021 @@
+{
+ "title": "ماذا لو فهمت كل لغات العالم… من أول جملة؟",
+ "duration": 562.166,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.685,
+   "line": "وفجأة تفهم كل كلمة حولك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "metro",
+    "flip": 0.6,
+    "ttl": {
+     "lines": [
+      "ماذا لو فهمت كل لغات العالم",
+      "… من أول جملة؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.685,
+   "end": 3.37,
+   "line": "وفجأة تفهم كل كلمة حولك.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو فهمت كل لغات العالم",
+      "… من أول جملة؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.37,
+   "end": 7.43,
+   "line": "ماذا لو فهمت كل لغات العالم… من أول جملة؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو فهمت كل لغات العالم… من أول جملة؟",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 7.43,
+   "end": 9.86,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الوحيد الذي لن تستطيعه بعد اليوم…",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch",
+    "label": "في آخر الحلقة: ما الشيء الوحيد الذي لن تستطيعه؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 9.86,
+   "end": 12.33,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الوحيد الذي لن تستطيعه بعد اليوم…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 12.33,
+   "end": 13.96,
+   "line": "ولماذا قد يصير أصغر همس أثقل شيء تسمعه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "call",
+    "flip": 0.2,
+    "label": "لماذا يصير أصغر همس… أثقل شيء؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 13.96,
+   "end": 15.59,
+   "line": "ولماذا قد يصير أصغر همس أثقل شيء تسمعه.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.59,
+   "end": 17.15,
+   "line": "أنت طالب في دبي.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "metro",
+    "quiet": true,
+    "ex": "smile",
+    "label": "دبي — المترو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 17.15,
+   "end": 20.24,
+   "line": "حولك في العربة: رجل من الهند، وسيدة روسية، وشاب من الفلبين…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 20.24,
+   "end": 22.73,
+   "line": "حولك في العربة: رجل من الهند، وسيدة روسية، وشاب من الفلبين…",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "metro",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 22.73,
+   "end": 24.59,
+   "line": "وأنت تفهمهم جميعا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "metro",
+    "flip": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 24.59,
+   "end": 29.59,
+   "line": "هذا خيال. لكن رجلا حقيقيا قال إنه يتكلم نحو ستين لغة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن رجلًا حقيقيًا قال إنه يتكلم نحو ستين لغة",
+    "set": "archive",
+    "coral": true,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s013",
+   "start": 29.59,
+   "end": 31.28,
+   "line": "اسمه زياد فاضح، لبناني ولد في ليبيريا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "label": "زياد فاضح — لبناني وُلد في ليبيريا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 31.28,
+   "end": 32.97,
+   "line": "اسمه زياد فاضح، لبناني ولد في ليبيريا.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 32.97,
+   "end": 35.02,
+   "line": "وذكرته موسوعة غينيس للأرقام القياسية سنوات طويلة…",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "guinness"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 35.02,
+   "end": 36.99,
+   "line": "وذكرته موسوعة غينيس للأرقام القياسية سنوات طويلة…",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "guinness",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 36.99,
+   "end": 40.29,
+   "line": "بأنه الرجل الذي يتكلم أكثر اللغات في العالم.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "n": "≈ 60"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 40.29,
+   "end": 43.34,
+   "line": "وكان الناس يتخيلونه كما تتخيل نفسك الآن: يدخل أي بلد… ويفهم كل شيء.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "cheer",
+    "ex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 43.34,
+   "end": 46.51,
+   "line": "وكان الناس يتخيلونه كما تتخيل نفسك الآن: يدخل أي بلد… ويفهم كل شيء.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "cheer",
+    "ex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 46.51,
+   "end": 48.34,
+   "line": "لكن قصة زياد لم تنته هنا… وسنعود إليها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "think",
+    "ex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 48.34,
+   "end": 50.53,
+   "line": "لكن قصة زياد لم تنته هنا… وسنعود إليها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "think",
+    "ex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 50.53,
+   "end": 52.92,
+   "line": "وإذا كنت تريد أن تعرف ماذا حدث له، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 52.92,
+   "end": 55.69,
+   "line": "وإذا كنت تريد أن تعرف ماذا حدث له، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 55.69,
+   "end": 58.75,
+   "line": "أما أنت، فالمترو يقف في محطة دبي مول.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "label": "محطة دبي مول"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 58.75,
+   "end": 62.42,
+   "line": "وترى جدة صينية تبكي قرب البوابة. الناس يمرون بها… ولا أحد يفهم ما تقول.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 62.42,
+   "end": 65.65,
+   "line": "وترى جدة صينية تبكي قرب البوابة. الناس يمرون بها… ولا أحد يفهم ما تقول.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 65.65,
+   "end": 67.7,
+   "line": "وأنت تسمعها بوضوح: «أضعت ابني… وهاتفي معه».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "you": true,
+    "flip": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 67.7,
+   "end": 69.81,
+   "line": "وأنت تسمعها بوضوح: «أضعت ابني… وهاتفي معه».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "you": true,
+    "flip": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 69.81,
+   "end": 72.91,
+   "line": "فتجلس بجانبها، وتكلمها بلغتها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "you": true,
+    "sit": true,
+    "flip": 0.01,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 72.91,
+   "end": 76.33,
+   "line": "وتنظر إليك كأنها وجدت بيتها في بلد غريب.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "you": true,
+    "sit": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 76.33,
+   "end": 78.74,
+   "line": "وبعد عشرين دقيقة، يركض ابنها نحوها… ويشكرك بثلاث لغات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "you": true,
+    "son": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 78.74,
+   "end": 81.67,
+   "line": "وبعد عشرين دقيقة، يركض ابنها نحوها… ويشكرك بثلاث لغات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "lostgran",
+    "you": true,
+    "son": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 81.67,
+   "end": 84.35,
+   "line": "وفي المساء تذهب إلى سوق الذهب في ديرة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "gold",
+    "label": "سوق الذهب — ديرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 84.35,
+   "end": 87.76,
+   "line": "سائحة روسية تريد سوارا لابنتها، والبائع لا يفهمها. فتقف بينهما… وتترجم.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "gold",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 87.76,
+   "end": 91.27,
+   "line": "سائحة روسية تريد سوارا لابنتها، والبائع لا يفهمها. فتقف بينهما… وتترجم.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "gold",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 91.27,
+   "end": 93.96,
+   "line": "وتخرج السائحة سعيدة، والبائع يعطيك كأس شاي ويقول: تعال كل يوم!",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "gold",
+    "tea": true,
+    "happy": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 93.96,
+   "end": 97.01,
+   "line": "وتخرج السائحة سعيدة، والبائع يعطيك كأس شاي ويقول: تعال كل يوم!",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "gold",
+    "tea": true,
+    "happy": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 97.01,
+   "end": 99.34,
+   "line": "ثم تساعد عاملا من نيبال على قراءة عقد عمله… سطرا سطرا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "contract"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 99.34,
+   "end": 101.65,
+   "line": "ثم تساعد عاملا من نيبال على قراءة عقد عمله… سطرا سطرا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "contract",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 101.65,
+   "end": 105.38,
+   "line": "وفي الجامعة، امتحان اللغة الفرنسية الذي كنت تخافه. تقرأ الأسئلة… كأنها مكتوبة بالعربية.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "exam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 105.38,
+   "end": 109.05,
+   "line": "وفي الجامعة، امتحان اللغة الفرنسية الذي كنت تخافه. تقرأ الأسئلة… كأنها مكتوبة بالعربية.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "exam",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 109.05,
+   "end": 110.6,
+   "line": "وتحصل على الدرجة الكاملة، والأستاذة تنظر إليك بدهشة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "exam",
+    "score": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 110.6,
+   "end": 112.89,
+   "line": "وتحصل على الدرجة الكاملة، والأستاذة تنظر إليك بدهشة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "exam",
+    "score": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 112.89,
+   "end": 116.66,
+   "line": "وفي طريق العودة، تشاهد فيلما يابانيا بلا ترجمة… وتضحك على نكتة لا يفهمها أحد حولك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "film"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 116.66,
+   "end": 119.61,
+   "line": "وفي طريق العودة، تشاهد فيلما يابانيا بلا ترجمة… وتضحك على نكتة لا يفهمها أحد حولك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "film",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 119.61,
+   "end": 123.17,
+   "line": "وتفكر: كم سنة كان سيأخذ تعلم كل هذا؟",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "years"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 123.17,
+   "end": 125.45,
+   "line": "وأنت أخذته في ليلة واحدة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "years",
+    "night": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 125.45,
+   "end": 128.43,
+   "line": "لكن لماذا يبدو هذا سهلا إلى هذا الحد؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن… لماذا يبدو هذا سهلًا إلى هذا الحد؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 128.43,
+   "end": 132.413,
+   "line": "في عام ألفين وأربعة وعشرين، درس علماء في معهد ماساتشوستس للتكنولوجيا أدمغة أربعة وثلاثين شخصا يتكلمون لغات كثيرة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "intro"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 132.413,
+   "end": 136.85,
+   "line": "في عام ألفين وأربعة وعشرين، درس علماء في معهد ماساتشوستس للتكنولوجيا أدمغة أربعة وثلاثين شخصا يتكلمون لغات كثيرة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "intro",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 136.85,
+   "end": 139.41,
+   "line": "بعضهم يتكلم أكثر من عشر لغات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "intro",
+    "ten": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 139.41,
+   "end": 143.92,
+   "line": "ووجدوا شيئا غريبا: حين سمعوا لغتهم الأم… عمل الجزء المسؤول عن اللغة في الدماغ أقل مما عمل مع لغات أخرى يتقنونها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "native"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 143.92,
+   "end": 148.39,
+   "line": "ووجدوا شيئا غريبا: حين سمعوا لغتهم الأم… عمل الجزء المسؤول عن اللغة في الدماغ أقل مما عمل مع لغات أخرى يتقنونها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "native",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 148.39,
+   "end": 151.45,
+   "line": "كأن لغتك الأم لا تكلف دماغك أي جهد.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "native",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 151.45,
+   "end": 155.18,
+   "line": "وحين سمعوا لغة لا يعرفونها، لكنها قريبة من لغة يعرفونها… عمل الدماغ أكثر، كأنه يحاول أن يلتقط المعنى.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "near"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 155.18,
+   "end": 159.95,
+   "line": "وحين سمعوا لغة لا يعرفونها، لكنها قريبة من لغة يعرفونها… عمل الدماغ أكثر، كأنه يحاول أن يلتقط المعنى.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mit",
+    "mode": "near",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 159.95,
+   "end": 162.41,
+   "line": "تفهمها… دون أن تحاول.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "بلا جهد",
+    "label": "هكذا تفهم لغتك الأم",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 162.41,
+   "end": 166.17,
+   "line": "والآن… كل لغة في العالم صارت لغتك الأم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن… كل لغة في العالم صارت لغتك الأم",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s059",
+   "start": 166.17,
+   "end": 167.29,
+   "line": "وهنا تبدأ المشكلة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 167.29,
+   "end": 170.0,
+   "line": "فالفهم الذي لا يحتاج إلى جهد… لا تستطيع أيضا أن توقفه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 170.0,
+   "end": 172.31,
+   "line": "فالفهم الذي لا يحتاج إلى جهد… لا تستطيع أيضا أن توقفه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 172.31,
+   "end": 175.24,
+   "line": "في عام ألف وتسعمئة وخمسة وثلاثين، أجرى عالم أمريكي اسمه جون ستروب تجربة بسيطة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop",
+    "stroop": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 175.24,
+   "end": 178.15,
+   "line": "في عام ألف وتسعمئة وخمسة وثلاثين، أجرى عالم أمريكي اسمه جون ستروب تجربة بسيطة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop",
+    "stroop": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 178.15,
+   "end": 180.7,
+   "line": "كتب أسماء ألوان بحبر من لون آخر: كلمة «أحمر» مكتوبة بالأزرق مثلا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 180.7,
+   "end": 183.91,
+   "line": "كتب أسماء ألوان بحبر من لون آخر: كلمة «أحمر» مكتوبة بالأزرق مثلا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 183.91,
+   "end": 186.08,
+   "line": "وطلب من الناس أن يقولوا لون الحبر فقط… وأن يتجاهلوا الكلمة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 186.08,
+   "end": 188.45,
+   "line": "وطلب من الناس أن يقولوا لون الحبر فقط… وأن يتجاهلوا الكلمة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 188.45,
+   "end": 189.89,
+   "line": "فتأخروا وأخطؤوا.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "أبطأ • أخطاء أكثر",
+    "label": "القراءة تحدث رغمًا عنك",
+    "size": 100
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 189.89,
+   "end": 192.81,
+   "line": "لأن الدماغ يقرأ الكلمة رغما عنه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "stroop",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 192.81,
+   "end": 196.02,
+   "line": "وكذلك السمع: جرب أن تسمع جملة بلغتك… ولا تفهمها. لن تستطيع.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "noise"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 196.02,
+   "end": 198.75,
+   "line": "وكذلك السمع: جرب أن تسمع جملة بلغتك… ولا تفهمها. لن تستطيع.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "noise",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 198.75,
+   "end": 201.92,
+   "line": "وفي دبي يعيش ناس من أكثر من مئتي جنسية… وأغلب سكانها جاؤوا من خارجها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "dubai"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 201.92,
+   "end": 204.29,
+   "line": "وفي دبي يعيش ناس من أكثر من مئتي جنسية… وأغلب سكانها جاؤوا من خارجها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "dubai",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 204.29,
+   "end": 206.39,
+   "line": "تركب العبرة لتعبر الخور.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 0,
+    "ex": "smile",
+    "label": "العبرة — خور دبي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 206.39,
+   "end": 209.83,
+   "line": "وزوجان خلفك يتشاجران بالتاغالوغية عن دين قديم.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 209.83,
+   "end": 212.6,
+   "line": "ورجل أمامك يخبر صديقه بالأردية أنه خسر عمله… ولم يخبر زوجته.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 212.6,
+   "end": 215.21,
+   "line": "ورجل أمامك يخبر صديقه بالأردية أنه خسر عمله… ولم يخبر زوجته.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 215.21,
+   "end": 217.94,
+   "line": "وامرأة تهمس في الهاتف بالفارسية… بسر لم تقله لأحد.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 217.94,
+   "end": 220.11,
+   "line": "وامرأة تهمس في الهاتف بالفارسية… بسر لم تقله لأحد.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 220.11,
+   "end": 222.5,
+   "line": "قبل أسبوع، كان كل هذا ضجيجا… كصوت الماء والمحرك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "noise"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 222.5,
+   "end": 224.39,
+   "line": "قبل أسبوع، كان كل هذا ضجيجا… كصوت الماء والمحرك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "noise",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 224.39,
+   "end": 226.73,
+   "line": "واليوم، كل صوت قصة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4,
+    "tod": "dusk",
+    "ex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 226.73,
+   "end": 228.53,
+   "line": "وكل قصة تدخل رأسك… دون أن تستأذن.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4,
+    "tod": "dusk",
+    "pose": "handsOnHead",
+    "ex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 228.53,
+   "end": 230.33,
+   "line": "وكل قصة تدخل رأسك… دون أن تستأذن.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4,
+    "tod": "dusk",
+    "pose": "handsOnHead",
+    "ex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 230.33,
+   "end": 232.96,
+   "line": "تريد أن تصرخ: توقفوا!… لكن أحدا منهم لا يكلمك أصلا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4,
+    "tod": "dusk",
+    "pose": "handsOnHead",
+    "ex": "shocked",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 232.96,
+   "end": 235.21,
+   "line": "تريد أن تصرخ: توقفوا!… لكن أحدا منهم لا يكلمك أصلا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "abra",
+    "n": 4,
+    "tod": "dusk",
+    "pose": "handsOnHead",
+    "ex": "shocked",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 235.21,
+   "end": 239.26,
+   "line": "وحتى في غرفتك لا ترتاح. جيرانك خلف الجدار يتكلمون بالبنغالية عن فاتورة الكهرباء… وعن أخ مريض.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "pillow"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 239.26,
+   "end": 243.05,
+   "line": "وحتى في غرفتك لا ترتاح. جيرانك خلف الجدار يتكلمون بالبنغالية عن فاتورة الكهرباء… وعن أخ مريض.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "pillow",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 243.05,
+   "end": 246.63,
+   "line": "والتلفاز في الشقة العلوية يعرض مسلسلا تركيا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "pillow"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 246.63,
+   "end": 250.03,
+   "line": "تضع الوسادة على أذنيك… وما زلت تفهم.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "pillow",
+    "pillow": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 250.03,
+   "end": 253.07,
+   "line": "وفي الليل تذهب إلى مكتبة الجامعة لتذاكر.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "ex": "neutral",
+    "label": "مكتبة الجامعة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 253.07,
+   "end": 255.06,
+   "line": "وعلى الطاولة المجاورة طالبتان تتهامسان بالبرتغالية.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 255.06,
+   "end": 256.91,
+   "line": "وعلى الطاولة المجاورة طالبتان تتهامسان بالبرتغالية.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 256.91,
+   "end": 259.4,
+   "line": "تقرأ السطر نفسه… مرة، ومرتين، وخمس مرات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "reread": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 259.4,
+   "end": 261.61,
+   "line": "تقرأ السطر نفسه… مرة، ومرتين، وخمس مرات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "reread": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 261.61,
+   "end": 262.79,
+   "line": "ولا يدخل رأسك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "reread": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 262.79,
+   "end": 265.48,
+   "line": "فتغلق الكتاب، وتخرج… قبل أن تكمل صفحة واحدة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "leave": true,
+    "ex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 265.48,
+   "end": 267.47,
+   "line": "فتغلق الكتاب، وتخرج… قبل أن تكمل صفحة واحدة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "leave": true,
+    "ex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 267.47,
+   "end": 269.25,
+   "line": "وهذا ليس خيالا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا… ليس خيالًا",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s100",
+   "start": 269.25,
+   "end": 272.56,
+   "line": "في عام ألف وتسعمئة وثمانية وثمانين، نشر باحثون أمريكيون دراسة عن القراءة وسط الكلام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "study88"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 272.56,
+   "end": 275.59,
+   "line": "في عام ألف وتسعمئة وثمانية وثمانين، نشر باحثون أمريكيون دراسة عن القراءة وسط الكلام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "study88",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 275.59,
+   "end": 278.96,
+   "line": "طلبوا من طلاب أن يقرؤوا، وفي الخلفية كلام بلغتهم… أو كلام بلغة لا يفهمونها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "study88",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 278.96,
+   "end": 282.25,
+   "line": "طلبوا من طلاب أن يقرؤوا، وفي الخلفية كلام بلغتهم… أو كلام بلغة لا يفهمونها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "study88",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 282.25,
+   "end": 285.17,
+   "line": "فكان الكلام المفهوم أشد تشتيتا بكثير.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "study88",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 285.17,
+   "end": 288.65,
+   "line": "لأن الكلام الذي لا تفهمه… يبقى صوتا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "noise"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 288.65,
+   "end": 290.47,
+   "line": "أما الذي تفهمه… فينافس الكتاب على عقلك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "reread": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 290.47,
+   "end": 292.29,
+   "line": "أما الذي تفهمه… فينافس الكتاب على عقلك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "library",
+    "reread": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 292.29,
+   "end": 295.71,
+   "line": "وأنت الآن… لم يعد حولك كلام لا تفهمه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وأنت الآن… لم يعد حولك كلام لا تفهمه",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s109",
+   "start": 295.71,
+   "end": 297.27,
+   "line": "ثم يحدث شيء أسوأ.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mallname"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 297.27,
+   "end": 300.81,
+   "line": "في دبي مول، وسط آلاف الأصوات… تسمع اسمك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mallname",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 300.81,
+   "end": 304.86,
+   "line": "عام ألف وتسعمئة وثلاثة وخمسين، درس عالم بريطاني اسمه كولن شيري كيف نسمع صوتا واحدا وسط الزحام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "label": "كولن شيري — تأثير حفلة الكوكتيل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 304.86,
+   "end": 308.97,
+   "line": "عام ألف وتسعمئة وثلاثة وخمسين، درس عالم بريطاني اسمه كولن شيري كيف نسمع صوتا واحدا وسط الزحام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "label": "كولن شيري — تأثير حفلة الكوكتيل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 308.97,
+   "end": 312.78,
+   "line": "وبعده بست سنوات، أسمع باحث آخر الناس كلامين: واحدا في كل أذن، وطلب منهم أن يتجاهلوا أحدهما.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "year": "1959",
+    "dich": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 312.78,
+   "end": 316.83,
+   "line": "وبعده بست سنوات، أسمع باحث آخر الناس كلامين: واحدا في كل أذن، وطلب منهم أن يتجاهلوا أحدهما.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "year": "1959",
+    "dich": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 316.83,
+   "end": 319.38,
+   "line": "لكن حين ظهر اسم الشخص في الأذن المنسية… انتبه له نحو الثلث.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "year": "1959",
+    "dich": true,
+    "name": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 319.38,
+   "end": 321.73,
+   "line": "لكن حين ظهر اسم الشخص في الأذن المنسية… انتبه له نحو الثلث.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "year": "1959",
+    "dich": true,
+    "name": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 321.73,
+   "end": 324.92,
+   "line": "وحين أعاد باحثان آخران التجربة عام ألف وتسعمئة وخمسة وتسعين… جاءت النتيجة قريبة جدا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "year": "1995",
+    "dich": true,
+    "name": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 324.92,
+   "end": 328.47,
+   "line": "وحين أعاد باحثان آخران التجربة عام ألف وتسعمئة وخمسة وتسعين… جاءت النتيجة قريبة جدا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "ears",
+    "year": "1995",
+    "dich": true,
+    "name": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 328.47,
+   "end": 330.92,
+   "line": "الدماغ يراقب اسمك دائما… حتى حين لا تنتبه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mallname"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 330.92,
+   "end": 332.59,
+   "line": "الدماغ يراقب اسمك دائما… حتى حين لا تنتبه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mallname",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 332.59,
+   "end": 335.46,
+   "line": "وأنت الآن تلتقط اسمك بكل لغات الأرض.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "mallname",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 335.46,
+   "end": 337.82,
+   "line": "زملاؤك الكوريون يضحكون: «هو الذي يصحح للأستاذة!».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "campus"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 337.82,
+   "end": 339.67,
+   "line": "زملاؤك الكوريون يضحكون: «هو الذي يصحح للأستاذة!».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "campus",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 339.67,
+   "end": 342.62,
+   "line": "وبائع السوق يقول لصاحبه بالهندية: «هذا الولد يترجم مجانا… استغله».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "seller"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 342.62,
+   "end": 345.23,
+   "line": "وبائع السوق يقول لصاحبه بالهندية: «هذا الولد يترجم مجانا… استغله».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "seller",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 345.23,
+   "end": 348.35,
+   "line": "كلام كان سيمر دون أن تعرفه أبدا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "seller",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 348.35,
+   "end": 350.07,
+   "line": "والآن لا شيء يمر.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن… لا شيء يمرّ",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s128",
+   "start": 350.07,
+   "end": 352.71,
+   "line": "وفي ليلة، تنزل إلى باب العمارة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "sit",
+    "you": true,
+    "youEx": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 352.71,
+   "end": 355.4,
+   "line": "أنيل، سائق التوصيل الذي يحضر لك الطعام كل أسبوع، جالس على دراجته.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "sit",
+    "label": "أنيل — سائق توصيل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 355.4,
+   "end": 357.79,
+   "line": "أنيل، سائق التوصيل الذي يحضر لك الطعام كل أسبوع، جالس على دراجته.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "sit",
+    "label": "أنيل — سائق توصيل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 357.79,
+   "end": 360.47,
+   "line": "يكلم أمه في الهند بلغة المليالام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "call",
+    "flip": 9
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 360.47,
+   "end": 362.7,
+   "line": "«أنا بخير يا أمي… آكل جيدا… العمل سهل».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "call",
+    "flip": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 362.7,
+   "end": 364.87,
+   "line": "«أنا بخير يا أمي… آكل جيدا… العمل سهل».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "call",
+    "flip": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 364.87,
+   "end": 367.22,
+   "line": "ثم يغلق الهاتف… ويمسح عينيه. كل من يمر يرى رجلا متعبا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 367.22,
+   "end": 370.23,
+   "line": "ثم يغلق الهاتف… ويمسح عينيه. كل من يمر يرى رجلا متعبا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "cry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 370.23,
+   "end": 372.36,
+   "line": "وأنت وحدك… تعرف الكذبة التي قالها ليطمئن أمه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "cry",
+    "you": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 372.36,
+   "end": 374.29,
+   "line": "وأنت وحدك… تعرف الكذبة التي قالها ليطمئن أمه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "cry",
+    "you": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 374.29,
+   "end": 377.31,
+   "line": "سر ليس لك… ولا تستطيع أن تنساه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "سرٌّ ليس لك… ولا تستطيع أن تنساه",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s139",
+   "start": 377.31,
+   "end": 379.22,
+   "line": "وتصعد إلى غرفتك… وصوته لا يخرج من رأسك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "pillow"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 379.22,
+   "end": 381.13,
+   "line": "وتصعد إلى غرفتك… وصوته لا يخرج من رأسك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "pillow",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 381.13,
+   "end": 383.38,
+   "line": "لكن ألم يفعلها أحد قبلك؟ ألم يفهم أحد كل هذه اللغات؟",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "think",
+    "ex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 383.38,
+   "end": 385.21,
+   "line": "لكن ألم يفعلها أحد قبلك؟ ألم يفهم أحد كل هذه اللغات؟",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "think",
+    "ex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 385.21,
+   "end": 387.31,
+   "line": "نعود إلى زياد فاضح.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "label": "زياد فاضح"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 387.31,
+   "end": 389.86,
+   "line": "عام ألف وتسعمئة وسبعة وتسعين، استضافه برنامج تلفزيوني في تشيلي.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 389.86,
+   "end": 392.71,
+   "line": "عام ألف وتسعمئة وسبعة وتسعين، استضافه برنامج تلفزيوني في تشيلي.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 392.71,
+   "end": 394.86,
+   "line": "وجاء البرنامج بناس يتكلمون لغات قال إنه يعرفها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "q": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 394.86,
+   "end": 396.63,
+   "line": "وجاء البرنامج بناس يتكلمون لغات قال إنه يعرفها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "q": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 396.63,
+   "end": 399.16,
+   "line": "سألوه أسئلة بسيطة بالفنلندية، والروسية، والصينية، والفارسية…",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "q": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 399.16,
+   "end": 402.13,
+   "line": "سألوه أسئلة بسيطة بالفنلندية، والروسية، والصينية، والفارسية…",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "q": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 402.13,
+   "end": 404.65,
+   "line": "ولم يستطع أن يجيب عن كثير منها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "fail": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 404.65,
+   "end": 407.24,
+   "line": "وقال زياد بعدها إنهم أخبروه أنها مقابلة عادية… لا اختبار.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "explain",
+    "ex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 407.24,
+   "end": 409.81,
+   "line": "وقال زياد بعدها إنهم أخبروه أنها مقابلة عادية… لا اختبار.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "fazah",
+    "pose": "explain",
+    "ex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 409.81,
+   "end": 412.41,
+   "line": "لكن اللحظة بقيت تروى حتى اليوم.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "tv",
+    "fail": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 412.41,
+   "end": 418.05,
+   "line": "والدرس ليس هل صدق أم لا… بل أن إتقان عشرات اللغات أصعب بكثير مما نتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الدرس: إتقان عشرات اللغات أصعب بكثير مما نتخيل",
+    "set": "archive",
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s155",
+   "start": 418.05,
+   "end": 420.62,
+   "line": "وهناك رجل آخر: إميل كريبس، دبلوماسي ألماني عاش قبل مئة عام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 420.62,
+   "end": 423.29,
+   "line": "وهناك رجل آخر: إميل كريبس، دبلوماسي ألماني عاش قبل مئة عام.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 423.29,
+   "end": 425.46,
+   "line": "يقال إنه أتقن ثمانيا وستين لغة، كلاما وكتابة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "n": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 425.46,
+   "end": 427.37,
+   "line": "يقال إنه أتقن ثمانيا وستين لغة، كلاما وكتابة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "n": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 427.37,
+   "end": 430.27,
+   "line": "وبعد موته، حفظ دماغه للدراسة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "brain": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 430.27,
+   "end": 433.9,
+   "line": "وبعد عقود، وجد العلماء أن منطقة بروكا، وهي منطقة مهمة للغة، كانت مختلفة عنده عن غيره.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "brain": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 433.9,
+   "end": 437.49,
+   "line": "وبعد عقود، وجد العلماء أن منطقة بروكا، وهي منطقة مهمة للغة، كانت مختلفة عنده عن غيره.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "brain": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 437.49,
+   "end": 439.36,
+   "line": "ولم يعرفوا: هل ولد هكذا… أم صنعتها اللغات؟",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "brain": true,
+    "q": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 439.36,
+   "end": 441.47,
+   "line": "ولم يعرفوا: هل ولد هكذا… أم صنعتها اللغات؟",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "brain": true,
+    "q": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 441.47,
+   "end": 443.6,
+   "line": "لكن كريبس تعلم لغاته واحدة واحدة، على مدى سنين.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "books": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 443.6,
+   "end": 445.35,
+   "line": "لكن كريبس تعلم لغاته واحدة واحدة، على مدى سنين.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "books": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 445.35,
+   "end": 447.2,
+   "line": "وكان يختار متى يستمع… ومتى يرتاح.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "pose": "think"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 447.2,
+   "end": 449.05,
+   "line": "وكان يختار متى يستمع… ومتى يرتاح.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "krebs",
+    "pose": "think",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 449.05,
+   "end": 452.01,
+   "line": "أما أنت، فأخذتها كلها دفعة واحدة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "metro",
+    "flip": 0.1,
+    "ex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 452.01,
+   "end": 454.99,
+   "line": "بلا تدريب… وبلا زر للإطفاء.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 454.99,
+   "end": 460.33,
+   "line": "وهذا هو الثمن الحقيقي: أن يصير العالم كله مفهوما… في كل لحظة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الثمن: أن يصير العالم كله مفهومًا… في كل لحظة",
+    "set": "archive",
+    "coral": true,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s171",
+   "start": 460.33,
+   "end": 463.55,
+   "line": "الناس يظنون أن أصعب شيء في اللغات أن تفهمها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "noise"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 463.55,
+   "end": 465.56,
+   "line": "لكن ربما كان الأصعب… ألا تستطيع أن تتوقف عن فهمها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 465.56,
+   "end": 467.85,
+   "line": "لكن ربما كان الأصعب… ألا تستطيع أن تتوقف عن فهمها.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "switch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 467.85,
+   "end": 470.91,
+   "line": "في نهاية الأسبوع، تهرب إلى صحراء القدرة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "car": true,
+    "label": "صحراء القدرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 470.91,
+   "end": 472.98,
+   "line": "تطفئ السيارة، وتمشي بعيدا عن الطريق. لا أحد.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "walk": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 472.98,
+   "end": 475.37,
+   "line": "تطفئ السيارة، وتمشي بعيدا عن الطريق. لا أحد.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 475.37,
+   "end": 476.9,
+   "line": "فقط ريح تمر على الرمل… صوت بلا كلمات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 476.9,
+   "end": 479.01,
+   "line": "فقط ريح تمر على الرمل… صوت بلا كلمات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 479.01,
+   "end": 482.05,
+   "line": "ولأول مرة منذ أسبوع، يسكت رأسك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "ex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 482.05,
+   "end": 483.92,
+   "line": "تسمع طائرا بعيدا… وتبتسم لأن صوته مجرد صوت.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "bird": true,
+    "ex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 483.92,
+   "end": 486.37,
+   "line": "تسمع طائرا بعيدا… وتبتسم لأن صوته مجرد صوت.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "bird": true,
+    "ex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 486.37,
+   "end": 489.83,
+   "line": "تستلقي، وتنظر إلى النجوم، وتتنفس.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "lie": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 489.83,
+   "end": 491.65,
+   "line": "وتفكر في أنيل.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "desert",
+    "pose": "think",
+    "ex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 491.65,
+   "end": 495.23,
+   "line": "فتعود تلك الليلة، وتجده على دراجته كعادته.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "sit",
+    "you": true,
+    "youEx": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 495.23,
+   "end": 498.39,
+   "line": "وتقول له بلغته: «أمك محظوظة بك».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "sit",
+    "you": true,
+    "youPose": "explain",
+    "youEx": "smile",
+    "bubble": "«أمك محظوظة بك»"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 498.39,
+   "end": 500.06,
+   "line": "فينظر إليك طويلا… ثم يبتسم لأول مرة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "smile",
+    "you": true,
+    "youEx": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 500.06,
+   "end": 502.15,
+   "line": "فينظر إليك طويلا… ثم يبتسم لأول مرة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "smile",
+    "you": true,
+    "youEx": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 502.15,
+   "end": 504.0,
+   "line": "ويقول: «منذ سنتين لم يكلمني أحد هنا بلغتي».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "smile",
+    "you": true,
+    "youEx": "smile",
+    "bubble": "«منذ سنتين لم يكلمني أحد بلغتي»",
+    "bx": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 504.0,
+   "end": 505.93,
+   "line": "ويقول: «منذ سنتين لم يكلمني أحد هنا بلغتي».",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "smile",
+    "you": true,
+    "youEx": "smile",
+    "bubble": "«منذ سنتين لم يكلمني أحد بلغتي»",
+    "bx": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 505.93,
+   "end": 508.06,
+   "line": "وتجلسان معا… ويريك صورة أمه على هاتفه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "photo",
+    "you": true,
+    "youEx": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 508.06,
+   "end": 509.81,
+   "line": "وتجلسان معا… ويريك صورة أمه على هاتفه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "photo",
+    "you": true,
+    "youEx": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 509.81,
+   "end": 513.0,
+   "line": "ويخبرك أنها مريضة، وأنه يرسل لها كل شهر ثمن دوائها… ولا يريدها أن تقلق عليه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "photo",
+    "you": true,
+    "youEx": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 513.0,
+   "end": 516.35,
+   "line": "ويخبرك أنها مريضة، وأنه يرسل لها كل شهر ثمن دوائها… ولا يريدها أن تقلق عليه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "photo",
+    "you": true,
+    "youEx": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 516.35,
+   "end": 519.07,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن تعرف الجواب الذي وعدناك به",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s195",
+   "start": 519.07,
+   "end": 522.04,
+   "line": "الشيء الوحيد الذي لن تستطيعه بعد اليوم… هو أن تسمع كلاما ولا تفهمه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 522.04,
+   "end": 524.17,
+   "line": "الشيء الوحيد الذي لن تستطيعه بعد اليوم… هو أن تسمع كلاما ولا تفهمه.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 524.17,
+   "end": 526.75,
+   "line": "لن يبقى حولك ضجيج بريء أبدا.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "big": "لا ضجيج بريء بعد اليوم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 526.75,
+   "end": 529.34,
+   "line": "وأصغر همس صار أثقل شيء تسمعه… لأن كل همسة صارت سرا تحمله معك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "big": "كل همسة… سرٌّ تحمله"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 529.34,
+   "end": 531.99,
+   "line": "وأصغر همس صار أثقل شيء تسمعه… لأن كل همسة صارت سرا تحمله معك.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "big": "كل همسة… سرٌّ تحمله",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s200",
+   "start": 531.99,
+   "end": 534.44,
+   "line": "لكن هذا الثقل نفسه… هو الذي جعل رجلا غريبا يبتسم الليلة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "smile",
+    "you": true,
+    "youPose": "sit",
+    "youEx": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 534.44,
+   "end": 537.11,
+   "line": "لكن هذا الثقل نفسه… هو الذي جعل رجلا غريبا يبتسم الليلة.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "anil",
+    "m": "smile",
+    "you": true,
+    "youPose": "sit",
+    "youEx": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 537.11,
+   "end": 541.36,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يتكلم أكثر من لغة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنس الإعجاب والاشتراك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s203",
+   "start": 541.36,
+   "end": 545.77,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يتكلم أكثر من لغة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنس الإعجاب والاشتراك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s204",
+   "start": 545.77,
+   "end": 550.69,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s205",
+   "start": 550.69,
+   "end": 554.5,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تفهم كل لغات العالم… وأنت تعرف أنك لن تسمع ضجيجا بريئا بعد اليوم؟ أخبرنا في التعليقات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "big": "لو خُيّرت… هل تريد أن تفهم كل اللغات؟",
+    "small": "أخبرنا في التعليقات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s206",
+   "start": 554.5,
+   "end": 558.76,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تفهم كل لغات العالم… وأنت تعرف أنك لن تسمع ضجيجا بريئا بعد اليوم؟ أخبرنا في التعليقات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "big": "لو خُيّرت… هل تريد أن تفهم كل اللغات؟",
+    "small": "أخبرنا في التعليقات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s207",
+   "start": 558.76,
+   "end": 562.166,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن تفهم كل لغات العالم… وأنت تعرف أنك لن تسمع ضجيجا بريئا بعد اليوم؟ أخبرنا في التعليقات.",
+   "scene": "insert lang",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "lang",
+    "sc": "answer",
+    "big": "لو خُيّرت… هل تريد أن تفهم كل اللغات؟",
+    "small": "أخبرنا في التعليقات",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 29.59,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 29.59,
+   "end": 55.69,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 55.69,
+   "end": 128.43,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 128.43,
+   "end": 166.17,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 166.17,
+   "end": 269.25,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 269.25,
+   "end": 295.71,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 295.71,
+   "end": 300.81,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 300.81,
+   "end": 332.59,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 332.59,
+   "end": 350.07,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 350.07,
+   "end": 381.13,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 381.13,
+   "end": 418.05,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 418.05,
+   "end": 467.85,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 467.85,
+   "end": 491.65,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 491.65,
+   "end": 562.166,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
