@@ -6,3 +6,4 @@ __pycache__/
 aitrends-2d-studio/vo_single/
 voice-samples/
 deliverables/**/*.mp4
+deliverables/**/*_overlay.png
