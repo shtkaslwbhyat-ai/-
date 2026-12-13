@@ -38,10 +38,20 @@ ov = a.out.rsplit(".", 1)[0] + "_overlay.png"
 env = dict(os.environ, CHROME_PATH=os.environ.get("CHROME_PATH", "/opt/pw-browsers/chromium"))
 subprocess.run(["node", os.path.join(root, "tools/short_overlay.mjs"), a.hook, a.cta, ov], check=True, env=env, cwd=root)
 fade = max(0.0, dur - 0.4)
-fc = ("[0:v]split[a][b];"
+# wide text cards (title / bigline) would lose their edges in the 4:3 crop: show them full-width instead
+wide = []
+try:
+    S = json.load(open(os.path.join(a.project, "story/shots.json"))); S = S.get("shots", S)
+    for s in S:
+        if s.get("params", {}).get("tpl") in ("title", "bigline") and s["end"] > t0 and s["start"] < t1:
+            wide.append((max(0.0, s["start"] - t0), min(dur, s["end"] - t0)))
+except Exception as e:
+    print("note: no shot list for wide cards:", e)
+W_ = "+".join(f"between(t,{x:.2f},{y:.2f})" for x, y in wide) or "0"
+fc = ("[0:v]split=3[a][b][c];"
       "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.12[bg];"
-      "[b]crop=1200:1080:360:0,scale=1080:972[fg];"
-      "[bg][fg]overlay=0:474[v1];[v1][1:v]overlay=0:0,"
+      "[b]crop=1200:1080:360:0,scale=1080:972[fg];[c]scale=1080:608[fw];"
+      f"[bg][fg]overlay=0:474:enable='not({W_})'[v0];[v0][fw]overlay=0:656:enable='{W_}'[v1];[v1][1:v]overlay=0:0,"
       f"fade=t=in:st=0:d=0.25,fade=t=out:st={fade:.2f}:d=0.4[v]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", a.video, "-i", ov,
                 "-filter_complex", fc, "-map", "[v]", "-map", "0:a:0",
