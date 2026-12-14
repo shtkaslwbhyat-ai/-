@@ -21,7 +21,7 @@ ap.add_argument("--engine", choices=["files", "eleven", "edge"], default="files"
 ap.add_argument("--split-only", action="store_true")
 a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
 t = open(a.script).read().strip()
-sents = re.findall(r".+?(?:\.\.\.|[.؟?:!])(?:\s+|$)", t, flags=re.S) or [t]
+sents = [l + "\n" for l in t.split("\n") if l.strip()] if t.count("\n") > 5 else (re.findall(r".+?(?:\.\.\.|[.؟?!])(?:\s+|$)", t, flags=re.S) or [t])
 if "".join(sents).replace(" ", "").replace("\n", "") != t.replace(" ", "").replace("\n", ""): sents.append(t[len("".join(sents)):])
 chunks, cur = [], ""
 for s in sents:
