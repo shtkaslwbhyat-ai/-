@@ -911,7 +911,8 @@ export function title(g, t, info) {
   layer(g, cam, 0.5, (g) => FX.skyline(g, { x: -200, y: E.H * 0.76, w: E.W + 400, maxH: 320, color: '#2a1f36', windowColor: alpha(M.practical, 0.8), seed: 21 }));
   layer(g, cam, 0.8, (g) => { g.fillStyle = '#16111e'; g.fillRect(-E.W, E.H * 0.76, E.W * 3, E.H); });
   P.archive(g, t, { z: 1, x: 0 }, { count: 14, speed: 0.6 }); veil(g, '#120a14', 0.25);
-  UI.titleCard(g, t, { lines: info.lines || ['ماذا لو', 'تذكرت كل ثانية من حياتك؟'], dur: info.dur, y: E.H * 0.4 });
+  if (info.white ?? true) veil(g, '#05030a', 0.35);
+  UI.titleCard(g, t, { lines: info.lines || ['ماذا لو', 'تذكرت كل ثانية من حياتك؟'], dur: info.dur, y: E.H * 0.4, white: info.white ?? true });
 }
 export function bigline(g, t, info) {
   const cam = camOf(t, info); blurLayer(g, 10, (g) => drawSet(g, t, info, cam)); veil(g, '#0c0810', 0.5);

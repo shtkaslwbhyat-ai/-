@@ -14,7 +14,7 @@ export function titleCard(g, t, o = {}) {
   const sizes = lines.map((ln, i) => fit(ln, i === lines.length - 1 ? big : small));
   const gaps = sizes.slice(1).map((s2, i) => (sizes[i] + s2) * 0.62), totalH = gaps.reduce((a, b) => a + b, 0);
   let yy = -totalH / 2 - (sub ? big * 0.45 : 0);
-  lines.forEach((ln, i) => { const isBig = i === lines.length - 1; text(g, ln, 0, yy, { size: sizes[i], color: isBig ? ui.gold : ui.cream, glow: 30, glowColor: 'rgba(255,120,40,.85)', spacing: isBig ? 3 : 4 }); yy += gaps[i] ?? sizes[i] * 0.9; });
+  lines.forEach((ln, i) => { const isBig = i === lines.length - 1; text(g, ln, 0, yy, o.white ? { size: sizes[i] * 1.08, color: '#ffffff', weight: 900, stroke: 12, strokeColor: 'rgba(8,6,14,.92)', glow: 26, glowColor: 'rgba(0,0,0,.75)', spacing: 2 } : { size: sizes[i], color: isBig ? ui.gold : ui.cream, glow: 30, glowColor: 'rgba(255,120,40,.85)', spacing: isBig ? 3 : 4 }); yy += gaps[i] ?? sizes[i] * 0.9; });
   if (sub) { g.fillStyle = alpha(ui.cream, 0.55); g.fillRect(-E.W * 0.22, yy - big * 0.32, E.W * 0.44, 3); text(g, sub, 0, yy + big * 0.32, { size: small * 1.05, color: ui.accent, glow: 24, glowColor: 'rgba(255,80,60,.7)', spacing: 3 }); }
   g.restore();
 }
