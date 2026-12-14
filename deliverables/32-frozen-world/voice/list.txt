@@ -1,0 +1,4 @@
+file '/home/user/-/deliverables/32-frozen-world/voice/c1.wav'
+file '/home/user/-/deliverables/32-frozen-world/voice/c2.wav'
+file '/home/user/-/deliverables/32-frozen-world/voice/c3.wav'
+file '/home/user/-/deliverables/32-frozen-world/voice/c4.wav'

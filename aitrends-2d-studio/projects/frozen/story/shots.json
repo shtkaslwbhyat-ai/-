@@ -1,0 +1,4852 @@
+{
+ "title": "ماذا لو تجمّد العالم كله… وبقيت وحدك تتحرك؟",
+ "duration": 550.724,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.995,
+   "line": "وتتوقف في الهواء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.5,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "ball",
+    "fz": 0.5,
+    "you": true,
+    "ttl": {
+     "lines": [
+      "ماذا لو تجمّد العالم كله",
+      "… وبقيت وحدك تتحرك؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.995,
+   "end": 3.99,
+   "line": "وتتوقف في الهواء.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو تجمّد العالم كله",
+      "… وبقيت وحدك تتحرك؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.99,
+   "end": 7.95,
+   "line": "ماذا لو تجمد العالم كله… وبقيت وحدك تتحرك؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا لو تجمّد العالم كله… وبقيت وحدك تتحرك؟",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 7.95,
+   "end": 10.38,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الوحيد في العالم الذي لا يتجمد…",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand",
+    "label": "في آخر الحلقة: ما الشيء الوحيد الذي لا يتجمّد؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 10.38,
+   "end": 12.67,
+   "line": "وفي آخر الحلقة ستعرف: ما الشيء الوحيد في العالم الذي لا يتجمد…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 12.67,
+   "end": 14.39,
+   "line": "ولماذا هو الثمن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror",
+    "long": true,
+    "close": true,
+    "label": "ولماذا هو الثمن؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 14.39,
+   "end": 16.61,
+   "line": "أنت تقف قرب المدرج الروماني.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 16.61,
+   "end": 19.0,
+   "line": "الحمام معلق فوق رأسك، والناس صاروا تماثيل… وأنت وحدك تتحرك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "ball",
+    "hold": 0.5,
+    "frozen": true,
+    "you": true,
+    "ex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 19.0,
+   "end": 22.01,
+   "line": "الحمام معلق فوق رأسك، والناس صاروا تماثيل… وأنت وحدك تتحرك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "ball",
+    "hold": 0.5,
+    "frozen": true,
+    "you": true,
+    "ex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 22.01,
+   "end": 27.11,
+   "line": "هذا خيال. لكن رجلا حقيقيا عاش شهرين بعيدا عن زمن العالم كله.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن رجلًا حقيقيًا عاش شهرين خارج زمن العالم",
+    "set": "archive",
+    "coral": true,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s011",
+   "start": 27.11,
+   "end": 29.48,
+   "line": "اسمه ميشيل سيفر، شاب فرنسي يدرس الصخور والكهوف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "name": "ميشيل سيفر — فرنسي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 29.48,
+   "end": 31.47,
+   "line": "اسمه ميشيل سيفر، شاب فرنسي يدرس الصخور والكهوف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "name": "ميشيل سيفر — فرنسي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 31.47,
+   "end": 35.08,
+   "line": "في صيف عام ألف وتسعمئة واثنين وستين، نزل إلى كهف جليدي في جبال الألب… على عمق يزيد على مئة متر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "year": "1962",
+    "depth": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 35.08,
+   "end": 38.93,
+   "line": "في صيف عام ألف وتسعمئة واثنين وستين، نزل إلى كهف جليدي في جبال الألب… على عمق يزيد على مئة متر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "year": "1962",
+    "depth": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 38.93,
+   "end": 41.83,
+   "line": "لا ساعة، ولا شمس، ولا تقويم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "no": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 41.83,
+   "end": 45.68,
+   "line": "كان ينام حين يتعب، ويأكل حين يجوع… ويتصل بفريقه في الأعلى، وهم لا يخبرونه بالوقت أبدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "phone": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 45.68,
+   "end": 49.23,
+   "line": "كان ينام حين يتعب، ويأكل حين يجوع… ويتصل بفريقه في الأعلى، وهم لا يخبرونه بالوقت أبدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "phone": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 49.23,
+   "end": 50.98,
+   "line": "وما حدث لعقله في ذلك الكهف… سنعود إليه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "pose": "think",
+    "ex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 50.98,
+   "end": 53.23,
+   "line": "وما حدث لعقله في ذلك الكهف… سنعود إليه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "pose": "think",
+    "ex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 53.23,
+   "end": 55.54,
+   "line": "وإذا كنت تريد أن تعرف ماذا حدث له، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 55.54,
+   "end": 58.33,
+   "line": "وإذا كنت تريد أن تعرف ماذا حدث له، فاضغط زر الإعجاب، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 58.33,
+   "end": 61.28,
+   "line": "أما أنت، فتمشي بين الناس المتجمدين. بائع الكعك رافع يده في الهواء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "crowd"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 61.28,
+   "end": 63.85,
+   "line": "أما أنت، فتمشي بين الناس المتجمدين. بائع الكعك رافع يده في الهواء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "crowd",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 63.85,
+   "end": 65.92,
+   "line": "وشاب يضحك… وضحكته متوقفة في منتصفها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "crowd",
+    "focus": "laugh"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 65.92,
+   "end": 67.85,
+   "line": "وشاب يضحك… وضحكته متوقفة في منتصفها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "crowd",
+    "focus": "laugh",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 67.85,
+   "end": 71.19,
+   "line": "تلمس الكرة في الهواء… فتتحرك بين يديك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "balltouch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 71.19,
+   "end": 74.23,
+   "line": "تعيدها إلى قدم الطفل… وتضحك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "balltouch",
+    "back": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 74.23,
+   "end": 78.0,
+   "line": "ويبدأ المطر فوق وسط البلد… لكنه لا يسقط. آلاف القطرات معلقة حولك كحبات زجاج صغيرة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rain",
+    "label": "وسط البلد — مطر لا يسقط"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 78.0,
+   "end": 81.53,
+   "line": "ويبدأ المطر فوق وسط البلد… لكنه لا يسقط. آلاف القطرات معلقة حولك كحبات زجاج صغيرة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rain",
+    "label": "وسط البلد — مطر لا يسقط",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 81.53,
+   "end": 84.7,
+   "line": "تمشي بينها… وتلمس واحدة بإصبعك، فتتحرك قليلا وتقف من جديد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rain",
+    "touch": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 84.7,
+   "end": 87.05,
+   "line": "تمشي بينها… وتلمس واحدة بإصبعك، فتتحرك قليلا وتقف من جديد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rain",
+    "touch": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 87.05,
+   "end": 90.52,
+   "line": "ثم تنتبه إلى شيء مخيف. في الشارع المنحدر سيارة… وأمامها طفل صغير يعبر دون أن ينظر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "slope",
+    "m": "danger"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 90.52,
+   "end": 94.41,
+   "line": "ثم تنتبه إلى شيء مخيف. في الشارع المنحدر سيارة… وأمامها طفل صغير يعبر دون أن ينظر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "slope",
+    "m": "danger",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 94.41,
+   "end": 97.11,
+   "line": "لو عاد الزمن الآن… لصدمته.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "ثانية واحدة",
+    "label": "وتصدمه السيارة",
+    "size": 120
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 97.11,
+   "end": 99.1,
+   "line": "فتحمله بهدوء، وتضعه على الرصيف بجانب أمه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "slope",
+    "m": "carry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 99.1,
+   "end": 100.85,
+   "line": "فتحمله بهدوء، وتضعه على الرصيف بجانب أمه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "slope",
+    "m": "carry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 100.85,
+   "end": 103.7,
+   "line": "وحين تعيد الزمن… تمر السيارة، والأم لا تعرف أبدا ما حدث.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "slope",
+    "m": "pass"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 103.7,
+   "end": 105.81,
+   "line": "وحين تعيد الزمن… تمر السيارة، والأم لا تعرف أبدا ما حدث.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "slope",
+    "m": "pass",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 105.81,
+   "end": 107.64,
+   "line": "وتكتشف القاعدة: تطبق يدك… فيتجمد العالم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand",
+    "rule": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 107.64,
+   "end": 109.97,
+   "line": "وتكتشف القاعدة: تطبق يدك… فيتجمد العالم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand",
+    "rule": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 109.97,
+   "end": 112.19,
+   "line": "تفتحها… فيعود.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand",
+    "open": true,
+    "rule": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 112.19,
+   "end": 114.6,
+   "line": "وبعد يومين امتحان الرياضيات في الجامعة الأردنية… وأنت لم تذاكر شيئا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "ex": "worried",
+    "label": "امتحان الرياضيات — بعد يومين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 114.6,
+   "end": 116.97,
+   "line": "وبعد يومين امتحان الرياضيات في الجامعة الأردنية… وأنت لم تذاكر شيئا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "ex": "worried",
+    "label": "امتحان الرياضيات — بعد يومين",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 116.97,
+   "end": 118.77,
+   "line": "فتطبق يدك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 118.77,
+   "end": 119.83,
+   "line": "وتذاكر…",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 119.83,
+   "end": 121.75,
+   "line": "وتنام… وتذاكر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "sleep": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 121.75,
+   "end": 124.18,
+   "line": "أسبوع كامل من المذاكرة… في دقيقة واحدة من زمن العالم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "cmp": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 124.18,
+   "end": 126.73,
+   "line": "أسبوع كامل من المذاكرة… في دقيقة واحدة من زمن العالم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "cmp": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 126.73,
+   "end": 129.11,
+   "line": "وتحصل على أعلى درجة في القاعة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "exam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 129.11,
+   "end": 132.32,
+   "line": "وآدم يسألك: متى ذاكرت؟ كنت معي طول اليوم! فتبتسم… ولا تجيب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "exam",
+    "adam": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 132.32,
+   "end": 135.47,
+   "line": "وآدم يسألك: متى ذاكرت؟ كنت معي طول اليوم! فتبتسم… ولا تجيب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "exam",
+    "adam": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 135.47,
+   "end": 137.38,
+   "line": "وفي الطريق إلى البيت، تقف أمام محل كنافة في وسط البلد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "knafeh",
+    "m": "none",
+    "label": "وسط البلد — طابور الكنافة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 137.38,
+   "end": 139.37,
+   "line": "وفي الطريق إلى البيت، تقف أمام محل كنافة في وسط البلد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "knafeh",
+    "m": "none",
+    "label": "وسط البلد — طابور الكنافة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 139.37,
+   "end": 141.74,
+   "line": "الطابور طويل… فتطبق يدك، وتمشي إلى أوله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "knafeh",
+    "m": "front"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 141.74,
+   "end": 143.75,
+   "line": "الطابور طويل… فتطبق يدك، وتمشي إلى أوله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "knafeh",
+    "m": "front",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 143.75,
+   "end": 146.28,
+   "line": "ثم تتراجع، وتعود إلى مكانك في آخر الطابور… فهذا ليس عدلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "knafeh",
+    "m": "back"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 146.28,
+   "end": 148.95,
+   "line": "ثم تتراجع، وتعود إلى مكانك في آخر الطابور… فهذا ليس عدلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "knafeh",
+    "m": "back",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 148.95,
+   "end": 151.37,
+   "line": "وفي المساء تصعد إلى جبل القلعة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel",
+    "walk": true,
+    "label": "جبل القلعة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 151.37,
+   "end": 154.1,
+   "line": "تمر بين أعمدة معبد هرقل القديمة… وتجلس على حجر عمره أكثر من ألف سنة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "label": "معبد هرقل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 154.1,
+   "end": 156.87,
+   "line": "تمر بين أعمدة معبد هرقل القديمة… وتجلس على حجر عمره أكثر من ألف سنة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    },
+    "label": "معبد هرقل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 156.87,
+   "end": 160.42,
+   "line": "المدينة كلها تحتك لوحة ساكنة: الأضواء، والسيارات، والطيور. ولا أحد في العالم يرى هذا غيرك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 160.42,
+   "end": 164.55,
+   "line": "المدينة كلها تحتك لوحة ساكنة: الأضواء، والسيارات، والطيور. ولا أحد في العالم يرى هذا غيرك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 164.55,
+   "end": 166.93,
+   "line": "وفي اليوم التالي تمشي في شارع الرينبو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rainbow",
+    "label": "شارع الرينبو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 166.93,
+   "end": 170.88,
+   "line": "تدخل المقاهي، وتقرأ الكتب على الرفوف، وتجلس في أجمل مقعد… ولا أحد يطلب منك أن تقوم. تشعر أنك أغنى إنسان على الأرض… فأنت تملك الوقت كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rainbow",
+    "read": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 170.88,
+   "end": 174.86,
+   "line": "تدخل المقاهي، وتقرأ الكتب على الرفوف، وتجلس في أجمل مقعد… ولا أحد يطلب منك أن تقوم. تشعر أنك أغنى إنسان على الأرض… فأنت تملك الوقت كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rainbow",
+    "read": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 174.86,
+   "end": 178.57,
+   "line": "تدخل المقاهي، وتقرأ الكتب على الرفوف، وتجلس في أجمل مقعد… ولا أحد يطلب منك أن تقوم. تشعر أنك أغنى إنسان على الأرض… فأنت تملك الوقت كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "rainbow",
+    "read": true,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 178.57,
+   "end": 180.4,
+   "line": "والعلماء يقولون إن توقف الزمن مستحيل في الفيزياء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "physics"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 180.4,
+   "end": 182.29,
+   "line": "والعلماء يقولون إن توقف الزمن مستحيل في الفيزياء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "physics",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 182.29,
+   "end": 186.48,
+   "line": "فلو توقف حقا، لتوقف الهواء حولك، وتوقف الضوء، وتوقفت خلايا دماغك أيضا… ولما عرفت أنه توقف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "physics",
+    "brain": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 186.48,
+   "end": 190.95,
+   "line": "فلو توقف حقا، لتوقف الهواء حولك، وتوقف الضوء، وتوقفت خلايا دماغك أيضا… ولما عرفت أنه توقف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "physics",
+    "brain": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 190.95,
+   "end": 196.95,
+   "line": "لكن قصتنا تسأل سؤالا آخر: ماذا يحدث لإنسان… يعيش خارج زمن الناس؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا يحدث لإنسان… يعيش خارج زمن الناس؟",
+    "set": "archive",
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s072",
+   "start": 196.95,
+   "end": 199.81,
+   "line": "وتبدأ المشكلة الأولى: الصمت.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "المشكلة الأولى: الصمت",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 199.81,
+   "end": 201.7,
+   "line": "لا سيارات، ولا أذان، ولا صوت أمك من المطبخ.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 201.7,
+   "end": 203.59,
+   "line": "لا سيارات، ولا أذان، ولا صوت أمك من المطبخ.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 203.59,
+   "end": 206.56,
+   "line": "تتكلم مع صديقك آدم… وهو ينظر إلى هاتفه، لا يرد، ولا يرمش.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "silence"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 206.56,
+   "end": 209.37,
+   "line": "تتكلم مع صديقك آدم… وهو ينظر إلى هاتفه، لا يرد، ولا يرمش.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "silence",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 209.37,
+   "end": 211.12,
+   "line": "تضحك من نكتة تتذكرها… ولا أحد يضحك معك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "silence",
+    "m": "laugh"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 211.12,
+   "end": 213.03,
+   "line": "تضحك من نكتة تتذكرها… ولا أحد يضحك معك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "silence",
+    "m": "laugh",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 213.03,
+   "end": 215.16,
+   "line": "تهز كتفه… فتشعر كأنك تدفع تمثالا من حجر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "silence",
+    "m": "push"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 215.16,
+   "end": 217.17,
+   "line": "تهز كتفه… فتشعر كأنك تدفع تمثالا من حجر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "silence",
+    "m": "push",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 217.17,
+   "end": 219.76,
+   "line": "وحتى صوتك يبدو غريبا… كأنك تتكلم في غرفة فارغة بحجم المدينة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur",
+    "walk": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 219.76,
+   "end": 222.45,
+   "line": "وحتى صوتك يبدو غريبا… كأنك تتكلم في غرفة فارغة بحجم المدينة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 222.45,
+   "end": 225.33,
+   "line": "فتطبق يدك أطول… وأطول.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 225.33,
+   "end": 228.14,
+   "line": "ساعة، ثم يوما، ثم أسبوعا… والعالم لم يتحرك ثانية واحدة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "longer"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 228.14,
+   "end": 230.61,
+   "line": "ساعة، ثم يوما، ثم أسبوعا… والعالم لم يتحرك ثانية واحدة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "longer",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 230.61,
+   "end": 232.5,
+   "line": "لأن المذاكرة لا تنتهي، والمدينة الساكنة جميلة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel",
+    "tod": "night"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 232.5,
+   "end": 234.47,
+   "line": "لأن المذاكرة لا تنتهي، والمدينة الساكنة جميلة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "citadel",
+    "tod": "night",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 234.47,
+   "end": 236.18,
+   "line": "وهنا تبدأ المشكلة الثانية: لم تعد تعرف كم مر من الوقت.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "2",
+    "label": "المشكلة الثانية: كم مرّ من الوقت؟",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 236.18,
+   "end": 238.27,
+   "line": "وهنا تبدأ المشكلة الثانية: لم تعد تعرف كم مر من الوقت.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "2",
+    "label": "المشكلة الثانية: كم مرّ من الوقت؟",
+    "size": 160,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 238.27,
+   "end": 240.37,
+   "line": "نعود إلى ميشيل سيفر في كهفه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "year": "1962"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 240.37,
+   "end": 242.99,
+   "line": "بقي تحت الأرض نحو شهرين.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "phone": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 242.99,
+   "end": 244.96,
+   "line": "وحين أخبره فريقه أن التجربة انتهت… لم يصدق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "ex": "shocked",
+    "pose": "handsOnHead"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 244.96,
+   "end": 246.91,
+   "line": "وحين أخبره فريقه أن التجربة انتهت… لم يصدق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "ex": "shocked",
+    "pose": "handsOnHead",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 246.91,
+   "end": 249.51,
+   "line": "كان يظن أن أمامه شهرا آخر تقريبا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "ex": "thinking",
+    "pose": "think",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 249.51,
+   "end": 251.22,
+   "line": "لقد ضاع من حسابه نحو خمسة وعشرين يوما كاملة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "guess",
+    "title": "سيفر — 1962",
+    "real": 63,
+    "thought": 38
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 251.22,
+   "end": 253.17,
+   "line": "لقد ضاع من حسابه نحو خمسة وعشرين يوما كاملة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "guess",
+    "title": "سيفر — 1962",
+    "real": 63,
+    "thought": 38,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 253.17,
+   "end": 257.13,
+   "line": "وفي عام ألف وتسعمئة وتسعة وثمانين، عاشت الإيطالية ستيفانيا فوليني وحدها في كهف بولاية نيو مكسيكو الأمريكية.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FOLLINI",
+    "year": "1989",
+    "name": "ستيفانيا فوليني"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 257.13,
+   "end": 260.81,
+   "line": "وفي عام ألف وتسعمئة وتسعة وثمانين، عاشت الإيطالية ستيفانيا فوليني وحدها في كهف بولاية نيو مكسيكو الأمريكية.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FOLLINI",
+    "year": "1989",
+    "name": "ستيفانيا فوليني",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 260.81,
+   "end": 263.74,
+   "line": "بقيت نحو مئة وثلاثين يوما… وحين خرجت ظنت أنها قضت شهرين فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "guess",
+    "title": "فوليني — 1989",
+    "real": 130,
+    "thought": 60
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 263.74,
+   "end": 266.39,
+   "line": "بقيت نحو مئة وثلاثين يوما… وحين خرجت ظنت أنها قضت شهرين فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "guess",
+    "title": "فوليني — 1989",
+    "real": 130,
+    "thought": 60,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 266.39,
+   "end": 269.38,
+   "line": "وكان العلماء يريدون أن يفهموا: كيف سيعيش رواد الفضاء الوحدة في رحلات طويلة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FOLLINI",
+    "pose": "think",
+    "ex": "thinking",
+    "label": "من أجل رحلات الفضاء الطويلة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 269.38,
+   "end": 271.95,
+   "line": "وكان العلماء يريدون أن يفهموا: كيف سيعيش رواد الفضاء الوحدة في رحلات طويلة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FOLLINI",
+    "pose": "think",
+    "ex": "thinking",
+    "label": "من أجل رحلات الفضاء الطويلة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 271.95,
+   "end": 275.26,
+   "line": "وفي إسبانيا، نزلت الرياضية بياتريث فلاميني إلى كهف قرب غرناطة… وبقيت خمسمئة يوم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FLAMINI",
+    "name": "بياتريث فلاميني",
+    "year": "غرناطة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 275.26,
+   "end": 278.51,
+   "line": "وفي إسبانيا، نزلت الرياضية بياتريث فلاميني إلى كهف قرب غرناطة… وبقيت خمسمئة يوم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FLAMINI",
+    "name": "بياتريث فلاميني",
+    "year": "غرناطة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 278.51,
+   "end": 281.78,
+   "line": "دخلته في نوفمبر عام ألفين وواحد وعشرين… وخرجت في أبريل عام ألفين وثلاثة وعشرين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "500 يوم",
+    "label": "نوفمبر 2021 ← أبريل 2023",
+    "size": 130
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 281.78,
+   "end": 284.91,
+   "line": "دخلته في نوفمبر عام ألفين وواحد وعشرين… وخرجت في أبريل عام ألفين وثلاثة وعشرين.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "500 يوم",
+    "label": "نوفمبر 2021 ← أبريل 2023",
+    "size": 130,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 284.91,
+   "end": 286.76,
+   "line": "قالت إنها توقفت عن عد الأيام في اليوم الخامس والستين.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FLAMINI",
+    "pose": "think",
+    "ex": "thinking",
+    "label": "توقفت عن العدّ في اليوم 65"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 286.76,
+   "end": 288.81,
+   "line": "قالت إنها توقفت عن عد الأيام في اليوم الخامس والستين.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FLAMINI",
+    "pose": "think",
+    "ex": "thinking",
+    "label": "توقفت عن العدّ في اليوم 65",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 288.81,
+   "end": 291.04,
+   "line": "وحين جاؤوا لإخراجها، ظنت أنه مر نحو مئة وستين يوما فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "guess",
+    "title": "فلاميني — 500 يوم",
+    "real": 500,
+    "thought": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 291.04,
+   "end": 292.99,
+   "line": "وحين جاؤوا لإخراجها، ظنت أنه مر نحو مئة وستين يوما فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "guess",
+    "title": "فلاميني — 500 يوم",
+    "real": 500,
+    "thought": 160,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 292.99,
+   "end": 295.46,
+   "line": "بلا ناس، وبلا شمس… ينهار حساب الأيام في رأسك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FLAMINI",
+    "ex": "sad",
+    "pose": "sit",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 295.46,
+   "end": 297.81,
+   "line": "بلا ناس، وبلا شمس… ينهار حساب الأيام في رأسك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "FLAMINI",
+    "ex": "sad",
+    "pose": "sit",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 297.81,
+   "end": 299.79,
+   "line": "وأنت الآن تعيش هكذا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 299.79,
+   "end": 301.94,
+   "line": "بل أسوأ… فهم كانوا يعرفون أن أحدا ينتظرهم فوق الأرض.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "rope": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 301.94,
+   "end": 304.13,
+   "line": "بل أسوأ… فهم كانوا يعرفون أن أحدا ينتظرهم فوق الأرض.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "rope": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 304.13,
+   "end": 306.66,
+   "line": "الشمس في السماء لا تتحرك. وساعة هاتفك واقفة على الرابعة وسبع دقائق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "phone"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 306.66,
+   "end": 309.45,
+   "line": "الشمس في السماء لا تتحرك. وساعة هاتفك واقفة على الرابعة وسبع دقائق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "phone",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 309.45,
+   "end": 311.78,
+   "line": "تنام… وتستيقظ… وهي ما زالت الرابعة وسبع دقائق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "phone",
+    "cycle": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 311.78,
+   "end": 314.29,
+   "line": "تنام… وتستيقظ… وهي ما زالت الرابعة وسبع دقائق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "phone",
+    "cycle": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 314.29,
+   "end": 316.58,
+   "line": "فكم يوما عشت؟ عشرة؟ ثلاثين؟ لا تعرف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "phone",
+    "q": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 316.58,
+   "end": 318.87,
+   "line": "فكم يوما عشت؟ عشرة؟ ثلاثين؟ لا تعرف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "phone",
+    "q": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 318.87,
+   "end": 321.43,
+   "line": "تبدأ برسم خط على الجدار بعد كل نومة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "tally"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 321.43,
+   "end": 323.02,
+   "line": "خط… ثم خط… ثم عشرات الخطوط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "tally",
+    "fast": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 323.02,
+   "end": 325.47,
+   "line": "خط… ثم خط… ثم عشرات الخطوط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "tally",
+    "fast": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 325.47,
+   "end": 328.45,
+   "line": "ثم تنسى… هل رسمت خط اليوم أم لا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "tally",
+    "forget": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 328.45,
+   "end": 330.28,
+   "line": "ثم تأتي المشكلة الثالثة: جسمك نفسه يضيع.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "3",
+    "label": "المشكلة الثالثة: جسمك يضيع",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 330.28,
+   "end": 332.11,
+   "line": "ثم تأتي المشكلة الثالثة: جسمك نفسه يضيع.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "3",
+    "label": "المشكلة الثالثة: جسمك يضيع",
+    "size": 160,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 332.11,
+   "end": 335.44,
+   "line": "في عام ألف وتسعمئة واثنين وسبعين، عاد سيفر إلى الظلام… هذه المرة في كهف بتكساس.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "year": "1972 — تكساس"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 335.44,
+   "end": 338.85,
+   "line": "في عام ألف وتسعمئة واثنين وسبعين، عاد سيفر إلى الظلام… هذه المرة في كهف بتكساس.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "year": "1972 — تكساس",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 338.85,
+   "end": 341.23,
+   "line": "وبقي مئتين وخمسة أيام.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "205",
+    "label": "أيام في الظلام",
+    "size": 170
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 341.23,
+   "end": 345.613,
+   "line": "في البداية كان يومه أطول قليلا من يومنا. ثم صار أحيانا يسهر نحو ست وثلاثين ساعة متواصلة… ثم ينام اثنتي عشرة ساعة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cycle"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 345.613,
+   "end": 350.17,
+   "line": "في البداية كان يومه أطول قليلا من يومنا. ثم صار أحيانا يسهر نحو ست وثلاثين ساعة متواصلة… ثم ينام اثنتي عشرة ساعة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cycle",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 350.17,
+   "end": 353.0,
+   "line": "وتقلبت دورات نومه بين ثماني عشرة ساعة… واثنتين وخمسين.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cycle",
+    "range": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 353.0,
+   "end": 355.41,
+   "line": "وتقلبت دورات نومه بين ثماني عشرة ساعة… واثنتين وخمسين.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cycle",
+    "range": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 355.41,
+   "end": 358.3,
+   "line": "وخرج من الكهف متعبا حزينا… وقال إن الاكتئاب بقي معه بعد ذلك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "sad": true,
+    "ex": "sad",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 358.3,
+   "end": 360.65,
+   "line": "وخرج من الكهف متعبا حزينا… وقال إن الاكتئاب بقي معه بعد ذلك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "sad": true,
+    "ex": "sad",
+    "pose": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 360.65,
+   "end": 364.96,
+   "line": "ومن تجاربه وتجارب غيره، فهم العلماء شيئا مهما. في جسمك ساعة داخلية… لكنها لا تبقى مضبوطة وحدها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "bodyclock"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 364.96,
+   "end": 369.17,
+   "line": "ومن تجاربه وتجارب غيره، فهم العلماء شيئا مهما. في جسمك ساعة داخلية… لكنها لا تبقى مضبوطة وحدها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "bodyclock",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 369.17,
+   "end": 371.9,
+   "line": "إنها تحتاج إلى ضوء الشمس، وإلى مواعيد الحياة… لتعود كل يوم إلى زمن العالم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "bodyclock",
+    "sync": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 371.9,
+   "end": 375.19,
+   "line": "إنها تحتاج إلى ضوء الشمس، وإلى مواعيد الحياة… لتعود كل يوم إلى زمن العالم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "bodyclock",
+    "sync": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 375.19,
+   "end": 377.42,
+   "line": "وأنت أيضا لم تعد تعرف: هل هذا نوم ليل… أم غفوة نهار؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "sleep": true,
+    "ex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 377.42,
+   "end": 379.83,
+   "line": "وأنت أيضا لم تعد تعرف: هل هذا نوم ليل… أم غفوة نهار؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "study",
+    "sleep": true,
+    "ex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 379.83,
+   "end": 382.87,
+   "line": "تأكل حين تتذكر، وتنام حين تسقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur",
+    "walk": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 382.87,
+   "end": 385.66,
+   "line": "وتمشي في شوارع لا يتغير فيها شيء… حتى صرت تحفظ وجه كل تمثال فيها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "crowd",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 385.66,
+   "end": 388.35,
+   "line": "وتمشي في شوارع لا يتغير فيها شيء… حتى صرت تحفظ وجه كل تمثال فيها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "crowd",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 388.35,
+   "end": 390.66,
+   "line": "وفي لحظة، تحاول أن تتذكر صوت أمك… فلا تسمعه في رأسك بوضوح.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur",
+    "mom": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 390.66,
+   "end": 393.63,
+   "line": "وفي لحظة، تحاول أن تتذكر صوت أمك… فلا تسمعه في رأسك بوضوح.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "blur",
+    "mom": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 393.63,
+   "end": 395.93,
+   "line": "ثم تدخل بيتكم في جبل عمان.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "you": true,
+    "ex": "neutral",
+    "label": "البيت — جبل عمّان"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 395.93,
+   "end": 398.19,
+   "line": "اليوم عيد ميلاد أختك سلمى.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 398.19,
+   "end": 400.48,
+   "line": "الشمعة على الكعكة مشتعلة… والنار واقفة لا ترتجف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 400.48,
+   "end": 402.23,
+   "line": "الشمعة على الكعكة مشتعلة… والنار واقفة لا ترتجف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 402.23,
+   "end": 404.48,
+   "line": "وسلمى تنفخ… وخداها منتفخان، وعيناها مغمضتان.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.0,
+     "x0": -30,
+     "x1": 20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 404.48,
+   "end": 406.85,
+   "line": "وسلمى تنفخ… وخداها منتفخان، وعيناها مغمضتان.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 406.85,
+   "end": 408.62,
+   "line": "وأمك تصفق… ويداها لا تلتقيان أبدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "you": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 408.62,
+   "end": 410.75,
+   "line": "وأمك تصفق… ويداها لا تلتقيان أبدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "you": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 410.75,
+   "end": 413.99,
+   "line": "تمر بالمرآة في الممر… وتتوقف.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 413.99,
+   "end": 415.01,
+   "line": "من هذا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror",
+    "long": true,
+    "q": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 415.01,
+   "end": 418.46,
+   "line": "شعرك طال على جبهتك، وأظافرك طويلة، ووجهك متعب… كأنه وجه شخص أكبر منك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror",
+    "long": true,
+    "close": true,
+    "list": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 418.46,
+   "end": 421.39,
+   "line": "شعرك طال على جبهتك، وأظافرك طويلة، ووجهك متعب… كأنه وجه شخص أكبر منك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror",
+    "long": true,
+    "close": true,
+    "list": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 421.39,
+   "end": 422.77,
+   "line": "وهنا تفهم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 422.77,
+   "end": 426.03,
+   "line": "أنت لم توقف الزمن… أنت خرجت منه وحدك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أنت لم توقف الزمن… أنت خرجت منه وحدك",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s162",
+   "start": 426.03,
+   "end": 429.45,
+   "line": "العالم كله تجمد… إلا شيئا واحدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "العالم كله تجمّد… إلا شيئًا واحدًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 429.45,
+   "end": 430.33,
+   "line": "أنت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "أنت.",
+    "who": "YOULONG",
+    "ex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 430.33,
+   "end": 432.34,
+   "line": "قلبك ظل ينبض، وشعرك ظل يطول، وجسمك ظل يكبر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror",
+    "long": true,
+    "close": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 432.34,
+   "end": 434.61,
+   "line": "قلبك ظل ينبض، وشعرك ظل يطول، وجسمك ظل يكبر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "mirror",
+    "long": true,
+    "close": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 434.61,
+   "end": 436.76,
+   "line": "أختك كبرت ثانية واحدة… وأنت كبرت شهورا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "age"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 436.76,
+   "end": 438.45,
+   "line": "أختك كبرت ثانية واحدة… وأنت كبرت شهورا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "age",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 438.45,
+   "end": 442.68,
+   "line": "وكل مرة تطبق فيها يدك، تبتعد عنهم قليلا. تسبق أصحابك في العمر… ولا أحد منهم كان معك في تلك الشهور.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "gap"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 442.68,
+   "end": 446.79,
+   "line": "وكل مرة تطبق فيها يدك، تبتعد عنهم قليلا. تسبق أصحابك في العمر… ولا أحد منهم كان معك في تلك الشهور.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "gap",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 446.79,
+   "end": 448.8,
+   "line": "لا أحد يتذكر ما عشته… لأنه لم يعشه أحد غيرك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "gap",
+    "txt": "لم يعشه أحد غيرك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 448.8,
+   "end": 450.61,
+   "line": "لا أحد يتذكر ما عشته… لأنه لم يعشه أحد غيرك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "gap",
+    "txt": "لم يعشه أحد غيرك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 450.61,
+   "end": 454.18,
+   "line": "حتى امتحان الرياضيات… ذاكرته قبل شهور من عمرك، وآدم ذاكره أمس. وأحلام سلمى، ونكات أبيك، وأخبار الحي… كلها صارت بعيدة عنك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "exam",
+    "adam": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 454.18,
+   "end": 458.22,
+   "line": "حتى امتحان الرياضيات… ذاكرته قبل شهور من عمرك، وآدم ذاكره أمس. وأحلام سلمى، ونكات أبيك، وأخبار الحي… كلها صارت بعيدة عنك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "exam",
+    "adam": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 458.22,
+   "end": 461.71,
+   "line": "حتى امتحان الرياضيات… ذاكرته قبل شهور من عمرك، وآدم ذاكره أمس. وأحلام سلمى، ونكات أبيك، وأخبار الحي… كلها صارت بعيدة عنك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "exam",
+    "adam": true,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 461.71,
+   "end": 464.18,
+   "line": "كأنك سافرت سنة كاملة… ثم عدت إلى بيت لم يشعر بغيابك.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "سنة",
+    "label": "سفر… إلى بيت لم يشعر بغيابك",
+    "size": 150
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 464.18,
+   "end": 466.56,
+   "line": "كأنك سافرت سنة كاملة… ثم عدت إلى بيت لم يشعر بغيابك.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "سنة",
+    "label": "سفر… إلى بيت لم يشعر بغيابك",
+    "size": 150,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 466.56,
+   "end": 471.38,
+   "line": "وتتذكر ميشيل سيفر. هو نزل إلى الكهف ليجرب… وكان يعرف أن هناك من ينتظره في الأعلى. أما أنت… فالكهف هو العالم كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "rope": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 471.38,
+   "end": 476.33,
+   "line": "وتتذكر ميشيل سيفر. هو نزل إلى الكهف ليجرب… وكان يعرف أن هناك من ينتظره في الأعلى. أما أنت… فالكهف هو العالم كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "cave",
+    "who": "SIFFRE",
+    "rope": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 476.33,
+   "end": 479.91,
+   "line": "فتقف أمام الكعكة، وتنظر إلى سلمى طويلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "you": true,
+    "ex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 479.91,
+   "end": 481.03,
+   "line": "وتفتح يدك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "hand",
+    "open": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 481.03,
+   "end": 484.26,
+   "line": "فتنطفئ الشمعة. وتصرخ سلمى من الفرح، وتلتقي يدا أمك في تصفيقة عالية.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "yay": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 484.26,
+   "end": 487.15,
+   "line": "فتنطفئ الشمعة. وتصرخ سلمى من الفرح، وتلتقي يدا أمك في تصفيقة عالية.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "yay": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 487.15,
+   "end": 489.6,
+   "line": "ثم تنظر أمك إليك وتقول: ما بك؟ كأنك لم ترنا منذ زمن!",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "you": true,
+    "say": "كأنك لم ترنا منذ زمن!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 489.6,
+   "end": 492.11,
+   "line": "ثم تنظر أمك إليك وتقول: ما بك؟ كأنك لم ترنا منذ زمن!",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "you": true,
+    "say": "كأنك لم ترنا منذ زمن!",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 492.11,
+   "end": 494.18,
+   "line": "وتمد يدها إلى شعرك وتقول: ومتى طال شعرك هكذا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "you": true,
+    "say": "ومتى طال شعرك هكذا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 494.18,
+   "end": 496.35,
+   "line": "وتمد يدها إلى شعرك وتقول: ومتى طال شعرك هكذا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "you": true,
+    "say": "ومتى طال شعرك هكذا؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 496.35,
+   "end": 499.13,
+   "line": "فتضمها… ولا تقول شيئا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "home",
+    "go": true,
+    "you": true,
+    "hug": true,
+    "ex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 499.13,
+   "end": 502.6,
+   "line": "وفي الليل تسمع صوت المطر على النافذة… يسقط هذه المرة. وتشعر أنه أجمل صوت سمعته في حياتك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "window"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 502.6,
+   "end": 506.51,
+   "line": "وفي الليل تسمع صوت المطر على النافذة… يسقط هذه المرة. وتشعر أنه أجمل صوت سمعته في حياتك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "window",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 506.51,
+   "end": 508.48,
+   "line": "وتقرر: لن تطبق يدك بعد اليوم… إلا لتنقذ أحدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "window",
+    "decide": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 508.48,
+   "end": 510.99,
+   "line": "وتقرر: لن تطبق يدك بعد اليوم… إلا لتنقذ أحدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "window",
+    "decide": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 510.99,
+   "end": 513.75,
+   "line": "والآن تعرف الجواب الذي وعدناك به.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "ما الشيء الوحيد الذي لا يتجمّد؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 513.75,
+   "end": 517.29,
+   "line": "الشيء الوحيد الذي لا يتجمد… هو عمرك أنت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "عمرك أنت",
+    "small": "الشيء الوحيد الذي لا يتجمّد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 517.29,
+   "end": 519.68,
+   "line": "وهذا هو الثمن: أن تكبر وحدك… في زمن لا يشاركك فيه أحد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "age"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s195",
+   "start": 519.68,
+   "end": 522.21,
+   "line": "وهذا هو الثمن: أن تكبر وحدك… في زمن لا يشاركك فيه أحد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "age",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 522.21,
+   "end": 526.85,
+   "line": "فالوقت ليس دقائق فقط… الوقت هو الناس الذين يعيشونه معك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الوقت ليس دقائق فقط… الوقت هو الناس الذين يعيشونه معك",
+    "set": "archive",
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s197",
+   "start": 526.85,
+   "end": 531.2,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يتمنى لو يتوقف الوقت.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 531.2,
+   "end": 536.01,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس، وشاركها مع صديق يتمنى لو يتوقف الوقت.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 536.01,
+   "end": 540.51,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s200",
+   "start": 540.51,
+   "end": 545.74,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن توقف العالم متى شئت… وأنت تعرف أنك ستكبر وحدك؟ أخبرنا في التعليقات.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لو خُيّرت… هل توقف العالم؟",
+    "small": "وأنت تعرف أنك ستكبر وحدك — أخبرنا في التعليقات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 545.74,
+   "end": 550.724,
+   "line": "والآن سؤال الحلقة: لو خيرت، هل تريد أن توقف العالم متى شئت… وأنت تعرف أنك ستكبر وحدك؟ أخبرنا في التعليقات.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لو خُيّرت… هل توقف العالم؟",
+    "small": "وأنت تعرف أنك ستكبر وحدك — أخبرنا في التعليقات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 27.11,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 27.11,
+   "end": 58.33,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 58.33,
+   "end": 87.05,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 87.05,
+   "end": 112.19,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 112.19,
+   "end": 178.57,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 178.57,
+   "end": 196.95,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 196.95,
+   "end": 297.81,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 297.81,
+   "end": 388.35,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 388.35,
+   "end": 393.63,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 393.63,
+   "end": 410.75,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 410.75,
+   "end": 421.39,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 421.39,
+   "end": 476.33,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 476.33,
+   "end": 499.13,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 499.13,
+   "end": 550.724,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
