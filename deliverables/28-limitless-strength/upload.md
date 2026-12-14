@@ -1,9 +1,12 @@
 # حلقة «ماذا لو صارت قوتك بلا حدود… إلا حدًّا واحدًا؟» — حزمة الرفع (القوس القصصي + الافتتاحية + بوابة تحقق: factcheck.md و arc.md)
 
-## العنوان
-ماذا لو صارت قوتك بلا حدود… إلا حدًّا واحدًا؟ 😱
+## العنوان (حُدّث 2026-12-14 بطلب المالك — نمط «100» الأعلى مشاهدة)
+ماذا لو صارت قوتك 100 ضعف… إلا شيئًا واحدًا؟ 😱
 
-بديلان:
+بدائل:
+- ماذا لو استيقظت أقوى من 100 رجل… وأول ما كسرته كان أنت؟ 😱
+- قوتك صارت ×100… فلماذا تخاف أن تحضن أختك؟ 😱
+- ماذا لو صارت قوتك بلا حدود… إلا حدًّا واحدًا؟ 😱 (العنوان السابق)
 - استيقظت أقوى إنسان في الرياض… وأول ما كسرته كان أنت 😱
 - ترفع سيارة بيد واحدة… لكن لا تستطيع أن تحضن أختك 😱
 
@@ -11,7 +14,7 @@
 
 ## الوصف (قالب الـ 100)
 ```
-ماذا لو صارت قوتك بلا حدود… إلا حدًّا واحدًا؟ تضغط أنبوب المعجون في الرياض فينفجر في وجهك، ويبقى مقبض الباب في يدك. في البداية تعيش أجمل أيامك: تحمل ثلاجة جدتك وحدك في الدرعية، وترفع سيارة بيد واحدة في بوليفارد سيتي، وتفتح الطريق لسيارة إسعاف في شارع العليا… ثم ينكسر كل ما تلمسه، وينثني عمود المترو في يدك، ولا تستطيع أن تصافح جدك أو تحضن أختك. ثم يأتي يوم في وادي حنيفة يكشف الثمن الحقيقي.
+ماذا لو صارت قوتك 100 ضعف… إلا شيئًا واحدًا؟ تضغط أنبوب المعجون في الرياض فينفجر في وجهك، ويبقى مقبض الباب في يدك. في البداية تعيش أجمل أيامك: تحمل ثلاجة جدتك وحدك في الدرعية، وترفع سيارة بيد واحدة في بوليفارد سيتي، وتفتح الطريق لسيارة إسعاف في شارع العليا… ثم ينكسر كل ما تلمسه، وينثني عمود المترو في يدك، ولا تستطيع أن تصافح جدك أو تحضن أختك. ثم يأتي يوم في وادي حنيفة يكشف الثمن الحقيقي.
 فما هو الحدّ الوحيد الذي لا تستطيع قوتك أن تتجاوزه؟
 
 في هذه الحلقة من "ماذا لو" نحكي قصة بالحقائق: الطفل الألماني الذي وُلد بلا ميوستاتين (NEJM 2004)، وأبقار البلجيكي الأزرق وكلاب الويبت، وتجربة إيكاي وشتاينهاوس عن «مكبح» القوة في الدماغ (1961)، ودراسة موريتاني ودي فريس (1979)، والأم ليديا أنغيو في مواجهة دبّ قطبي (2006)، ولماذا قد تكسر عضلات الإنسان عظامه في نوبات الصرع والصعق الكهربائي.
@@ -68,6 +71,6 @@ YouTube thumbnail, flat 2D vector cartoon, bold vibrant style, 16:9, 1280x720, r
 
 ## برومبت (ب) "مرتاح في المستحيل" — أقترح البدء بها
 ```
-YouTube thumbnail, flat 2D vector cartoon, bold vibrant style, 16:9, 1280x720, razor sharp, highly saturated, high contrast, rich detailed background. CHARACTER STYLE (channel lock): black silhouette stick-figure characters with perfectly round solid pitch-black heads, NO skin color, NO ears, NO nose, only big round white cartoon eyes, white eyebrows and a simple white-outlined mouth. SCENE: Riyadh Boulevard City at night with colorful neon lights and the Kingdom Centre tower glowing in the distance. A young man in a red-orange hoodie stands relaxed, smiling calmly, casually holding a whole red car above his head with one hand like a lunch tray, sipping from a small cup of Arabic coffee with the other hand; a crowd of tiny people stares up in shock and films him with phones. Warm yellow-orange rim light. TOP RIGHT: giant Arabic text "بيد واحدة" in correct right-to-left Arabic script, extra large ultra heavy bold Arabic font, bright yellow #FFD400 letters with an extra thick black outline plus a soft dark drop shadow. No other text, no watermark, no 3D, no realistic human.
+YouTube thumbnail, flat 2D vector cartoon, bold vibrant style, 16:9, 1280x720, razor sharp, highly saturated, high contrast, rich detailed background. CHARACTER STYLE (channel lock): black silhouette stick-figure characters with perfectly round solid pitch-black heads, NO skin color, NO ears, NO nose, only big round white cartoon eyes, white eyebrows and a simple white-outlined mouth. SCENE: Riyadh Boulevard City at night with colorful neon lights and the Kingdom Centre tower glowing in the distance. A young man in a red-orange hoodie stands relaxed, smiling calmly, casually holding a whole red car above his head with one hand like a lunch tray, sipping from a small cup of Arabic coffee with the other hand; a crowd of tiny people stares up in shock and films him with phones. Warm yellow-orange rim light. TOP RIGHT: giant Arabic text "قوة ×100" in correct right-to-left Arabic script, extra large ultra heavy bold Arabic font, bright yellow #FFD400 letters with an extra thick black outline plus a soft dark drop shadow. No other text, no watermark, no 3D, no realistic human.
 ```
 لماذا: (ب) مفارقة مستحيلة هادئة: شاب يرفع سيارة بيد ويشرب القهوة بالأخرى. (أ) صدمة الوجه أمام عظمه المكسور، وتلمّح للثمن دون كشفه. النصان لا يكرران العنوان.
