@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-save-the-child.mp4 | DUR1 |
-| 02-500-days-cave.mp4 | DUR2 |
-| 03-mirror.mp4 | DUR3 |
-| 04-siffre-205-days.mp4 | DUR4 |
+| 01-save-the-child.mp4 | 0:31 |
+| 02-500-days-cave.mp4 | 0:26 |
+| 03-mirror.mp4 | 0:28 |
+| 04-siffre-205-days.mp4 | 0:29 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
