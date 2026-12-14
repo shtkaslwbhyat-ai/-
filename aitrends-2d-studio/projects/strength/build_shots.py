@@ -38,7 +38,7 @@ def sc(set_, chars, labels=None, **kw): return st(set_, chars, labels=[REP()] + 
 
 IN = dict(z0=1.12, z1=1.22, x0=0, x1=-20)
 G = lambda sc, **kw: ins("power", sc=sc, **kw)
-b("تضغط انبوب المعجون", dict(tpl="title", lines=["ماذا لو صارت قوتك بلا حدود…", "إلا حدًّا واحدًا؟"]), bars="scope", cap=False, sfx=[SFX("riser", 0, -12)])
+b("تضغط انبوب المعجون", dict(tpl="title", lines=["ماذا لو صارت قوتك 100 ضعف…", "إلا شيئًا واحدًا؟"]), bars="scope", cap=False, sfx=[SFX("riser", 0, -12)])
 b("فينفجر في وجهك", G("paste"), sfx=[SFX("impact", 0.1, -10)])
 b("ماذا لو صارت قوتك", bl("ماذا لو صارت قوتك بلا حدود… إلا حدًّا واحدًا؟", "archive", size=52), cap=False)
 b("وفي اخر الحلقه ستعرف", G("crack", label="في آخر الحلقة: ما هو هذا الحدّ؟"))
@@ -202,7 +202,7 @@ music.append({"start": cur[2], "end": DUR, "mood": cur[0], "intensity": cur[1]})
 for k, m in enumerate(music):
     if m["mood"] == "wonder":
         t_end = m["end"]; m["end"] = round(m["start"] + 8, 3); music.insert(k + 1, {"start": m["end"], "end": t_end, "mood": "playful", "intensity": 0.45}); break
-story = {"title": "ماذا لو صارت قوتك بلا حدود… إلا حدًّا واحدًا؟", "duration": DUR, "shots": shots, "music": music, "sfx": []}
+story = {"title": "ماذا لو صارت قوتك 100 ضعف… إلا شيئًا واحدًا؟", "duration": DUR, "shots": shots, "music": music, "sfx": []}
 json.dump(story, open(f"{PROJ}/story/shots.json", "w"), ensure_ascii=False, indent=1)
 d = [s["end"] - s["start"] for s in shots]; d.sort()
 print(len(shots), "shots; median", round(d[len(d) // 2], 2), "min", round(d[0], 2), "max", round(d[-1], 2))
