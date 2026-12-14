@@ -31,7 +31,12 @@
 - الفصول: فصل «ما الحقيقي في هذه القصة؟» قبل الأخير دائمًا.
 
 ## 4) الصوت
-عيّنات بثمانية أصوات في deliverables/format-v2/voices/ (النص نفسه). الصوت الحالي باسل (ar-IQ) حتى يختار المالك؛ عند الاختيار يُغيَّر VOICE في tools/make_voice.py فقط.
+اختيار المالك (2026-12-14): **Haytham** من ElevenLabs — voice_id `HCllK7LlviMALv0kxIxp`، model `eleven_v3`، للحلقة 33 وما بعدها (عيّنته: deliverables/format-v2/voices-v2/E3-Haytham-expressive.mp3).
+لا يوجد مفتاح API في البيئة (المالك رفض إضافته)، لذا يمرّ الصوت عبر أداة ElevenLabs في الجلسة:
+1. `python3 tools/make_voice.py <script> <voice_dir> --split-only` → يكتب c1.txt … (≈ 2800 حرف لكل جزء).
+2. لكل جزء: `creative_generate_speech` (prompt = نص الجزء كما هو، voice_id أعلاه، model_id eleven_v3، generations_count 1) — مرة واحدة فقط لكل جزء، لا إعادة محاولة بالاستدعاء نفسه؛ ثم `creative_get_flow_run_status` حتى الاكتمال، ثم `curl` لرابط media.url إلى `<voice_dir>/c<i>.mp3`.
+3. `python3 tools/make_voice.py <script> <voice_dir>` → يدمج ويقصّ الصمت ويفحص المدة.
+التكلفة ≈ حرف = رصيد (≈ 10–11 ألف رصيد للحلقة). إن فشل ElevenLabs (رصيد/اتصال): أوقف الصوت وأبلغ المالك؛ `--engine edge` (باسل) فقط بموافقته. الشورتس تُقص من صوت الحلقة فلا تكلّف شيئًا.
 
 ## مصادر البحث
 - vidIQ: «9 YouTube Hooks That Keep Viewers Watching» — تحقيق وعد العنوان والصورة في أول 5 ثوانٍ.
