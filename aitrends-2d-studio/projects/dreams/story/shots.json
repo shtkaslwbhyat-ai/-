@@ -1,6 +1,6 @@
 {
  "title": "ماذا لو تذكّرت كل حلم… كأنه حدث فعلًا؟",
- "duration": 543.018,
+ "duration": 562.662,
  "shots": [
   {
    "id": "s001",
@@ -4071,7 +4071,7 @@
   {
    "id": "s176",
    "start": 534.75,
-   "end": 538.82,
+   "end": 538.02,
    "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
    "scene": "insert likesub",
    "set": "",
@@ -4095,8 +4095,8 @@
   },
   {
    "id": "s177",
-   "start": 538.82,
-   "end": 543.018,
+   "start": 538.02,
+   "end": 541.478,
    "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
    "scene": "insert likesub",
    "set": "",
@@ -4109,6 +4109,147 @@
     "tpl": "insert",
     "kind": "likesub",
     "label": "إعجاب • اشتراك • جرس • شارك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 541.478,
+   "end": 546.158,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s179",
+   "start": 546.158,
+   "end": 549.618,
+   "line": "والآن سؤالنا لك: هل أنت من مراكش؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa",
+    "label": "هل أنت من مراكش؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 549.618,
+   "end": 552.388,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… وما آخر حلم تتذكره.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من أي مدينة تشاهدنا؟",
+    "small": "وما آخر حلم تتذكره؟ — اكتب في التعليقات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 552.388,
+   "end": 555.578,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… وما آخر حلم تتذكره.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من أي مدينة تشاهدنا؟",
+    "small": "وما آخر حلم تتذكره؟ — اكتب في التعليقات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 555.578,
+   "end": 559.048,
+   "line": "وشارك القصة مع صديق يحكي لك أحلامه كل صباح.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "شارك القصة مع صديق"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 559.048,
+   "end": 562.662,
+   "line": "وشارك القصة مع صديق يحكي لك أحلامه كل صباح.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "شارك القصة مع صديق",
     "cam": {
      "z0": 1.12,
      "z1": 1.2,
@@ -4206,7 +4347,7 @@
   },
   {
    "start": 490.7,
-   "end": 543.018,
+   "end": 562.662,
    "mood": "calm",
    "intensity": 0.3
   }
