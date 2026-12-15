@@ -1,0 +1,4215 @@
+{
+ "title": "ماذا لو تذكّرت كل حلم… كأنه حدث فعلًا؟",
+ "duration": 543.018,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.27,
+   "line": "فوق مراكش ليلا…",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "fly",
+    "ttl": {
+     "lines": [
+      "ماذا لو تذكّرت كل حلم…",
+      "كأنه حدث فعلًا؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.27,
+   "end": 3.87,
+   "line": "ثم تستيقظ.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو تذكّرت كل حلم…",
+      "كأنه حدث فعلًا؟"
+     ],
+     "in": false,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.87,
+   "end": 6.7,
+   "line": "ماذا لو تذكرت كل حلم… كأنه حدث فعلا؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "sit": true,
+    "cloud": "koutoubia",
+    "ttl": {
+     "lines": [
+      "ماذا لو تذكّرت كل حلم…",
+      "كأنه حدث فعلًا؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 6.7,
+   "end": 8.75,
+   "line": "ماذا لو تذكرت كل حلم… كأنه حدث فعلا؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 8.75,
+   "end": 11.32,
+   "line": "وفي آخر الحلقة ستعرف: لماذا ينسى دماغك أحلامك عمدا…",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "clean",
+    "label": "في آخر الحلقة: لماذا ينسى دماغك أحلامك عمدًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 11.32,
+   "end": 14.37,
+   "line": "وفي آخر الحلقة ستعرف: لماذا ينسى دماغك أحلامك عمدا…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 14.37,
+   "end": 17.05,
+   "line": "وماذا يحدث لو توقف.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "clean",
+    "stop": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 17.05,
+   "end": 20.2,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 20.2,
+   "end": 22.055,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "lbl": "وفي القصة شيء حقيقي فعلًا… في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 22.055,
+   "end": 23.91,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 23.91,
+   "end": 25.6,
+   "line": "أنت في سريرك… لكنك ما زلت تشم",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "sit": true,
+    "ex": "awe",
+    "cloud": "square",
+    "label": "مراكش"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 25.6,
+   "end": 27.29,
+   "line": "أنت في سريرك… لكنك ما زلت تشم",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 27.29,
+   "end": 29.48,
+   "line": "دخان الشواء في ساحة جامع الفنا، وتسمع الطبول.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa",
+    "label": "ساحة جامع الفنا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 29.48,
+   "end": 32.23,
+   "line": "دخان الشواء في ساحة جامع الفنا، وتسمع الطبول.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa",
+    "label": "ساحة جامع الفنا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 32.23,
+   "end": 40.17,
+   "line": "هذا خيال. لكن العلم يقول شيئا غريبا: أنت تحلم كل ليلة… ثم تنسى.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هذا خيال… لكن العلم يقول: أنت تحلم كل ليلة… ثم تنسى",
+    "set": "archive",
+    "coral": true,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s016",
+   "start": 40.17,
+   "end": 45.5,
+   "line": "في عام ألف وتسعمئة وثلاثة وخمسين، راقب باحث أمريكي اسمه يوجين أسيرنسكي ابنه أرموند وهو نائم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "aser",
+    "year": "1953",
+    "name": "يوجين أسيرنسكي وابنه أرموند"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 45.5,
+   "end": 50.43,
+   "line": "في عام ألف وتسعمئة وثلاثة وخمسين، راقب باحث أمريكي اسمه يوجين أسيرنسكي ابنه أرموند وهو نائم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "aser",
+    "year": "1953",
+    "name": "يوجين أسيرنسكي وابنه أرموند",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 50.43,
+   "end": 53.3,
+   "line": "فرأى عينيه تتحركان بسرعة تحت الجفون… كأنه مستيقظ.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "old": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 53.3,
+   "end": 56.31,
+   "line": "فرأى عينيه تتحركان بسرعة تحت الجفون… كأنه مستيقظ.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "old": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 56.31,
+   "end": 59.1,
+   "line": "وحين أيقظوا النائمين في تلك اللحظات… حكوا أحلاما كاملة بالصور.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "aser",
+    "fast": true,
+    "point": true,
+    "ex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 59.1,
+   "end": 62.21,
+   "line": "وحين أيقظوا النائمين في تلك اللحظات… حكوا أحلاما كاملة بالصور.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "aser",
+    "fast": true,
+    "point": true,
+    "ex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 62.21,
+   "end": 65.37,
+   "line": "سموها: نوم حركة العين السريعة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "old": true,
+    "lbl": "نوم حركة العين السريعة — REM"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 65.37,
+   "end": 68.88,
+   "line": "وإذا كنت تريد أن تعرف ماذا يحدث لمن لا ينسى… فاضغط إعجابا، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 68.88,
+   "end": 72.67,
+   "line": "وإذا كنت تريد أن تعرف ماذا يحدث لمن لا ينسى… فاضغط إعجابا، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 72.67,
+   "end": 75.4,
+   "line": "في الصباح الأول، تجلس مع أختك سلمى، وتحكي لها حلمك كله.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tell"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 75.4,
+   "end": 78.51,
+   "line": "في الصباح الأول، تجلس مع أختك سلمى، وتحكي لها حلمك كله.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tell",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 78.51,
+   "end": 80.14,
+   "line": "المئذنة، والريح، والسقوط… ولون السماء.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "fly"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 80.14,
+   "end": 82.71,
+   "line": "المئذنة، والريح، والسقوط… ولون السماء.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "fly",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 82.71,
+   "end": 85.41,
+   "line": "كنت تطير حول مئذنة الكتبية…",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "fly",
+    "label": "مئذنة الكتبية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 85.41,
+   "end": 87.8,
+   "line": "وهي في الحقيقة بطول عمارة من نحو عشرين طابقا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "height"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 87.8,
+   "end": 90.21,
+   "line": "وهي في الحقيقة بطول عمارة من نحو عشرين طابقا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "height",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 90.21,
+   "end": 92.62,
+   "line": "وتتذكر حتى عدد النوافذ التي رأيتها فيها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tell"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 92.62,
+   "end": 94.67,
+   "line": "وتتذكر حتى عدد النوافذ التي رأيتها فيها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tell",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 94.67,
+   "end": 96.58,
+   "line": "سلمى تفتح فمها: كيف تتذكر كل هذا؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tell",
+    "wow": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 96.58,
+   "end": 98.94,
+   "line": "سلمى تفتح فمها: كيف تتذكر كل هذا؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tell",
+    "wow": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 98.94,
+   "end": 101.82,
+   "line": "وفي المدرسة، يتجمع أصدقاؤك حولك في الاستراحة: احك لنا حلم البارحة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "circle",
+    "say": "احكِ لنا حلم البارحة!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 101.82,
+   "end": 105.19,
+   "line": "وفي المدرسة، يتجمع أصدقاؤك حولك في الاستراحة: احك لنا حلم البارحة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "circle",
+    "say": "احكِ لنا حلم البارحة!",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 105.19,
+   "end": 107.2,
+   "line": "تصير مثل الحكواتية في ساحة جامع الفنا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 107.2,
+   "end": 108.91,
+   "line": "تصير مثل الحكواتية في ساحة جامع الفنا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 108.91,
+   "end": 113.75,
+   "line": "وهذه الساحة نفسها اختارتها اليونسكو عام ألفين وواحد… تراثا شفهيا للبشرية كلها، بحكواتييها وموسيقاها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa",
+    "unesco": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 113.75,
+   "end": 119.2,
+   "line": "وهذه الساحة نفسها اختارتها اليونسكو عام ألفين وواحد… تراثا شفهيا للبشرية كلها، بحكواتييها وموسيقاها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "halqa",
+    "unesco": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 119.2,
+   "end": 121.28,
+   "line": "وأنت صرت حكواتيا… لا تنفد قصصه.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "circle"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 121.28,
+   "end": 124.29,
+   "line": "وأنت صرت حكواتيا… لا تنفد قصصه.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "circle",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 124.29,
+   "end": 126.56,
+   "line": "وفي اليوم التالي تكتشف أنه ليس حلما واحدا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "day": true,
+    "sit": true,
+    "ex": "awe",
+    "cloud": "square"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 126.56,
+   "end": 128.71,
+   "line": "وفي اليوم التالي تكتشف أنه ليس حلما واحدا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "day": true,
+    "sit": true,
+    "ex": "awe",
+    "cloud": "square",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 128.71,
+   "end": 133.74,
+   "line": "في الليلة الواحدة يعود نوم الأحلام مرة كل تسعين دقيقة تقريبا. أربعة أحلام… أو خمسة… وأنت تحملها كلها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "night"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 133.74,
+   "end": 139.61,
+   "line": "في الليلة الواحدة يعود نوم الأحلام مرة كل تسعين دقيقة تقريبا. أربعة أحلام… أو خمسة… وأنت تحملها كلها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "night",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 139.61,
+   "end": 144.02,
+   "line": "والعلماء يقدرون أن الإنسان البالغ يقضي في نوم الأحلام نحو ربع نومه. يعني ساعتين تقريبا كل ليلة… من أفلام لا يراها أحد غيرك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "night",
+    "share": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 144.02,
+   "end": 148.38,
+   "line": "والعلماء يقدرون أن الإنسان البالغ يقضي في نوم الأحلام نحو ربع نومه. يعني ساعتين تقريبا كل ليلة… من أفلام لا يراها أحد غيرك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "night",
+    "share": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 148.38,
+   "end": 152.85,
+   "line": "والعلماء يقدرون أن الإنسان البالغ يقضي في نوم الأحلام نحو ربع نومه. يعني ساعتين تقريبا كل ليلة… من أفلام لا يراها أحد غيرك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "night",
+    "share": true,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 152.85,
+   "end": 156.24,
+   "line": "والناس ينسون معظمها بعد دقائق من الاستيقاظ. أما أنت… فلا تنسى شيئا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "fade"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 156.24,
+   "end": 160.45,
+   "line": "والناس ينسون معظمها بعد دقائق من الاستيقاظ. أما أنت… فلا تنسى شيئا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "fade",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 160.45,
+   "end": 163.44,
+   "line": "ترسم خريطة لسوق رأيته في الحلم، بكل دكان وكل فانوس.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "map"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 163.44,
+   "end": 166.39,
+   "line": "ترسم خريطة لسوق رأيته في الحلم، بكل دكان وكل فانوس.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "map",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 166.39,
+   "end": 169.03,
+   "line": "وفي ليلة… ترى جدك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "sleep": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 169.03,
+   "end": 171.35,
+   "line": "جدك الذي رحل قبل عامين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "grandpa",
+    "ex": "smile",
+    "yex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 171.35,
+   "end": 174.96,
+   "line": "يجلس معك في حديقة ماجوريل، بين الجدران الزرقاء، ويضحك كما كان يضحك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "grandpa",
+    "laugh": true,
+    "label": "حديقة ماجوريل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 174.96,
+   "end": 178.71,
+   "line": "يجلس معك في حديقة ماجوريل، بين الجدران الزرقاء، ويضحك كما كان يضحك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "grandpa",
+    "laugh": true,
+    "label": "حديقة ماجوريل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 178.71,
+   "end": 182.98,
+   "line": "وحين تستيقظ… تتذكر كل كلمة قالها. تبكي قليلا… ثم تبتسم.هذه",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 182.98,
+   "end": 186.69,
+   "line": "وحين تستيقظ… تتذكر كل كلمة قالها. تبكي قليلا… ثم تبتسم.هذه",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "cry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 186.69,
+   "end": 188.29,
+   "line": "أجمل قدرة في العالم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أجمل قدرة في العالم…",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s062",
+   "start": 188.29,
+   "end": 191.32,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب من كل هذا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "lbl": "وتذكّر: في آخر القصة شيء حقيقي…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 191.32,
+   "end": 194.12,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب من كل هذا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "lbl": "وتذكّر: في آخر القصة شيء حقيقي…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 194.12,
+   "end": 197.4,
+   "line": "لكن… لماذا ينسى الناس أحلامهم أصلا؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لماذا ينسى الناس أحلامهم أصلًا؟",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s065",
+   "start": 197.4,
+   "end": 200.22,
+   "line": "في عام ألفين وتسعة عشر، نشر علماء من اليابان وأمريكا دراسة على الفئران.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mice"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 200.22,
+   "end": 203.49,
+   "line": "في عام ألفين وتسعة عشر، نشر علماء من اليابان وأمريكا دراسة على الفئران.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mice",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 203.49,
+   "end": 205.7,
+   "line": "وجدوا خلايا في عمق الدماغ تنشط أثناء نوم الأحلام.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mice",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 205.7,
+   "end": 207.55,
+   "line": "وجدوا خلايا في عمق الدماغ تنشط أثناء نوم الأحلام.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mice",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 207.55,
+   "end": 211.13,
+   "line": "وحين نشطوها… نسيت الفئران أكثر.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mice",
+    "mode": "on"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 211.13,
+   "end": 214.09,
+   "line": "وحين أوقفوها… تذكرت أكثر.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mice",
+    "mode": "off"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 214.09,
+   "end": 217.12,
+   "line": "يبدو أن الدماغ لا ينسى بالصدفة… بل ينظف نفسه وأنت نائم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "clean"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 217.12,
+   "end": 219.97,
+   "line": "يبدو أن الدماغ لا ينسى بالصدفة… بل ينظف نفسه وأنت نائم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "clean",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 219.97,
+   "end": 223.35,
+   "line": "أما دماغك أنت… فتوقف عن التنظيف.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "clean",
+    "stop": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 223.35,
+   "end": 225.77,
+   "line": "وتبدأ المشكلة الأولى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "المشكلة الأولى: حلم أم واقع؟",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 225.77,
+   "end": 228.62,
+   "line": "تقابل صديقك آدم في الساحة، وتقول له: شكرا على المال الذي أقرضتني.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "label": "ساحة جامع الفنا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 228.62,
+   "end": 231.19,
+   "line": "تقابل صديقك آدم في الساحة، وتقول له: شكرا على المال الذي أقرضتني.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "label": "ساحة جامع الفنا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 231.19,
+   "end": 234.45,
+   "line": "آدم ينظر إليك: أي مال؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "m": "what"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 234.45,
+   "end": 237.38,
+   "line": "وتفهم… أنه أقرضك في الحلم فقط. تضحك… لكن قلبك يدق.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "m": "laugh"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 237.38,
+   "end": 240.17,
+   "line": "وتفهم… أنه أقرضك في الحلم فقط. تضحك… لكن قلبك يدق.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "m": "laugh",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 240.17,
+   "end": 242.0,
+   "line": "ثم تدخل البيت غاضبا: سلمى، لماذا كسرت هاتفي؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "salma"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 242.0,
+   "end": 244.27,
+   "line": "ثم تدخل البيت غاضبا: سلمى، لماذا كسرت هاتفي؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "salma",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 244.27,
+   "end": 247.51,
+   "line": "سلمى تبكي: لم ألمسه!",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "salma",
+    "m": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 247.51,
+   "end": 249.97,
+   "line": "وهاتفك… في جيبك، سليم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "salma",
+    "m": "pocket"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 249.97,
+   "end": 253.13,
+   "line": "وفي المساء تعتذر لأمك عن شجار الأمس.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mom"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 253.13,
+   "end": 255.87,
+   "line": "أمك تستغرب: لم نتشاجر أبدا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "mom",
+    "q": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 255.87,
+   "end": 259.02,
+   "line": "وهذا يحدث لأناس حقيقيين. في عام ألفين وأربعة عشر،",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "narco"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 259.02,
+   "end": 261.42,
+   "line": "وهذا يحدث لأناس حقيقيين. في عام ألفين وأربعة عشر،",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "narco",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 261.42,
+   "end": 265.5,
+   "line": "سألت الباحثة إيرين وامزلي وزملاؤها مرضى الخدار، وهو مرض يجعل الأحلام حية جدا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "narco",
+    "name": "إيرين وامزلي وزملاؤها — 2014"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 265.5,
+   "end": 269.05,
+   "line": "سألت الباحثة إيرين وامزلي وزملاؤها مرضى الخدار، وهو مرض يجعل الأحلام حية جدا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "narco",
+    "name": "إيرين وامزلي وزملاؤها — 2014",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 269.05,
+   "end": 273.76,
+   "line": "ثلاثة وثمانون في المئة منهم خلطوا مرة بين حلم وواقع. وبين الأصحاء… خمسة عشر في المئة فقط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "bars",
+    "title": "خلطوا حلمًا بواقع",
+    "rows": [
+     [
+      "مرضى الخدار",
+      83,
+      "c"
+     ],
+     [
+      "الأصحاء",
+      15,
+      "b"
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 273.76,
+   "end": 278.64,
+   "line": "ثلاثة وثمانون في المئة منهم خلطوا مرة بين حلم وواقع. وبين الأصحاء… خمسة عشر في المئة فقط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "bars",
+    "title": "خلطوا حلمًا بواقع",
+    "rows": [
+     [
+      "مرضى الخدار",
+      83,
+      "c"
+     ],
+     [
+      "الأصحاء",
+      15,
+      "b"
+     ]
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 278.64,
+   "end": 280.99,
+   "line": "وبعض هذه الذكريات الكاذبة بقيت أياما… وأسابيع.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "bars",
+    "title": "خلطوا حلمًا بواقع",
+    "rows": [
+     [
+      "مرضى الخدار",
+      83,
+      "c"
+     ],
+     [
+      "الأصحاء",
+      15,
+      "b"
+     ]
+    ],
+    "foot": "بعضها بقي أيامًا… وأسابيع"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 280.99,
+   "end": 283.37,
+   "line": "وبعض هذه الذكريات الكاذبة بقيت أياما… وأسابيع.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "bars",
+    "title": "خلطوا حلمًا بواقع",
+    "rows": [
+     [
+      "مرضى الخدار",
+      83,
+      "c"
+     ],
+     [
+      "الأصحاء",
+      15,
+      "b"
+     ]
+    ],
+    "foot": "بعضها بقي أيامًا… وأسابيع",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 283.37,
+   "end": 286.25,
+   "line": "وهنا تبدأ المشكلة الثانية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "2",
+    "label": "المشكلة الثانية: الذاكرة ليست تسجيلًا",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 286.25,
+   "end": 290.7,
+   "line": "تظن أنك تستطيع أن تفرق: الحلم غريب، والواقع عادي. لكن أحلامك ليست كلها غريبة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "twin"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 290.7,
+   "end": 294.47,
+   "line": "تظن أنك تستطيع أن تفرق: الحلم غريب، والواقع عادي. لكن أحلامك ليست كلها غريبة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "twin",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 294.47,
+   "end": 297.06,
+   "line": "بعضها فطور عادي… وحديث عادي… في بيت عادي.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "twin",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 297.06,
+   "end": 299.03,
+   "line": "بعضها فطور عادي… وحديث عادي… في بيت عادي.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "twin",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 299.03,
+   "end": 301.95,
+   "line": "والذاكرة نفسها ليست تسجيلا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "puzzle",
+    "txt": "الذاكرة ليست تسجيلًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 301.95,
+   "end": 306.16,
+   "line": "في عام ألف وتسعمئة وخمسة وتسعين، روت عالمة النفس إليزابيث لوفتس لمشاركين قصصا من طفولتهم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "loftus",
+    "label": "إليزابيث لوفتس — 1995"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 306.16,
+   "end": 310.49,
+   "line": "في عام ألف وتسعمئة وخمسة وتسعين، روت عالمة النفس إليزابيث لوفتس لمشاركين قصصا من طفولتهم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "loftus",
+    "label": "إليزابيث لوفتس — 1995",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 310.49,
+   "end": 313.64,
+   "line": "ثلاث قصص حقيقية… وواحدة مخترعة: أنهم ضاعوا في سوق وهم صغار.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "loftus"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 313.64,
+   "end": 316.99,
+   "line": "ثلاث قصص حقيقية… وواحدة مخترعة: أنهم ضاعوا في سوق وهم صغار.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "loftus",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 316.99,
+   "end": 319.12,
+   "line": "ونحو ربعهم… قالوا إنهم يتذكرون ذلك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "loftus",
+    "quarter": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 319.12,
+   "end": 320.93,
+   "line": "ونحو ربعهم… قالوا إنهم يتذكرون ذلك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "loftus",
+    "quarter": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 320.93,
+   "end": 323.26,
+   "line": "الدماغ لا يحفظ الذكرى كما هي… بل يعيد بناءها كل مرة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "puzzle"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 323.26,
+   "end": 325.67,
+   "line": "الدماغ لا يحفظ الذكرى كما هي… بل يعيد بناءها كل مرة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "puzzle",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 325.67,
+   "end": 327.88,
+   "line": "وأنت تعطيه كل ليلة خمس قصص جديدة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "jar",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 327.88,
+   "end": 329.65,
+   "line": "وأنت تعطيه كل ليلة خمس قصص جديدة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "jar",
+    "n": 5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 329.65,
+   "end": 332.45,
+   "line": "وما زال أمامك أغرب جزء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وما زال أمامك أغرب جزء…",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s111",
+   "start": 332.45,
+   "end": 334.34,
+   "line": "وتأتي المشكلة الثالثة: دماغك يمتلئ.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "3",
+    "label": "المشكلة الثالثة: دماغ يمتلئ",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 334.34,
+   "end": 336.53,
+   "line": "وتأتي المشكلة الثالثة: دماغك يمتلئ.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "data",
+    "value": "3",
+    "label": "المشكلة الثالثة: دماغ يمتلئ",
+    "size": 160,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 336.53,
+   "end": 340.01,
+   "line": "في الشهر الأول تحمل أكثر من مئة حلم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "jar"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 340.01,
+   "end": 342.72,
+   "line": "أعراس لم تحضرها، وسفر لم تسافره، وأصدقاء لا وجود لهم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "jar",
+    "list": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 342.72,
+   "end": 345.81,
+   "line": "أعراس لم تحضرها، وسفر لم تسافره، وأصدقاء لا وجود لهم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "jar",
+    "list": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 345.81,
+   "end": 348.36,
+   "line": "وفي الفصل، يشرح المعلم… وأنت ما زلت في حلم البارحة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "class"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 348.36,
+   "end": 351.09,
+   "line": "وفي الفصل، يشرح المعلم… وأنت ما زلت في حلم البارحة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "class",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 351.09,
+   "end": 354.3,
+   "line": "وتستيقظ كل صباح متعبا… كأنك عشت يومين في ليلة واحدة.وصرت",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tired"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 354.3,
+   "end": 357.49,
+   "line": "وتستيقظ كل صباح متعبا… كأنك عشت يومين في ليلة واحدة.وصرت",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tired",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 357.49,
+   "end": 360.58,
+   "line": "تخاف من النوم… لأن كل ليلة تضيف ذكريات لا تريدها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tired",
+    "night": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 360.58,
+   "end": 362.99,
+   "line": "تخاف من النوم… لأن كل ليلة تضيف ذكريات لا تريدها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "tired",
+    "night": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 362.99,
+   "end": 367.4,
+   "line": "وهذا أيضا له قصة حقيقية. امرأة أمريكية اسمها جيل برايس، درسها العلماء في جامعة كاليفورنيا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "price",
+    "name": "جيل برايس — جامعة كاليفورنيا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 367.4,
+   "end": 372.15,
+   "line": "وهذا أيضا له قصة حقيقية. امرأة أمريكية اسمها جيل برايس، درسها العلماء في جامعة كاليفورنيا.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "price",
+    "name": "جيل برايس — جامعة كاليفورنيا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 372.15,
+   "end": 376.12,
+   "line": "تذكر أيام حياتها يوما يوما منذ مراهقتها: التاريخ، واليوم، وما حدث فيه.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "price"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 376.12,
+   "end": 380.43,
+   "line": "تذكر أيام حياتها يوما يوما منذ مراهقتها: التاريخ، واليوم، وما حدث فيه.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "price",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 380.43,
+   "end": 383.76,
+   "line": "ومع ذلك وصفت ذاكرتها بأنها عبء… لا يتوقف، ويرهقها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "price",
+    "sad": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 383.76,
+   "end": 386.93,
+   "line": "ومع ذلك وصفت ذاكرتها بأنها عبء… لا يتوقف، ويرهقها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "price",
+    "sad": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 386.93,
+   "end": 390.1,
+   "line": "وهي تتذكر أياما حقيقية فقط. أما أنت… فتتذكر حياتين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "two"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 390.1,
+   "end": 392.95,
+   "line": "وهي تتذكر أياما حقيقية فقط. أما أنت… فتتذكر حياتين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "two",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 392.95,
+   "end": 396.07,
+   "line": "وهنا يأتي الثمن الذي لم تتوقعه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا يأتي الثمن…",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s131",
+   "start": 396.07,
+   "end": 398.67,
+   "line": "تجلس ليلا وتفكر في جدك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "sit": true,
+    "ex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 398.67,
+   "end": 402.28,
+   "line": "في آخر يوم له في المستشفى، أمسك يدك وقال لك: لا تخف. هكذا تتذكر.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "hospital",
+    "say": true,
+    "label": "المستشفى"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 402.28,
+   "end": 405.81,
+   "line": "في آخر يوم له في المستشفى، أمسك يدك وقال لك: لا تخف. هكذا تتذكر.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "hospital",
+    "say": true,
+    "label": "المستشفى",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 405.81,
+   "end": 408.48,
+   "line": "لكنك رأيته بعد ذلك في عشرات الأحلام… يقول الجملة نفسها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "hospital",
+    "copies": true,
+    "dream": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 408.48,
+   "end": 411.73,
+   "line": "لكنك رأيته بعد ذلك في عشرات الأحلام… يقول الجملة نفسها.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "hospital",
+    "copies": true,
+    "dream": 0.5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 411.73,
+   "end": 413.43,
+   "line": "فهل قالها حقا؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "hospital",
+    "q": "هل قالها حقًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 413.43,
+   "end": 415.52,
+   "line": "أم قالها في حلم؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "hospital",
+    "q": "أم في حلم؟",
+    "dream": 0.8
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 415.52,
+   "end": 417.46,
+   "line": "تسأل أمك. تقول: لم أكن في الغرفة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "photos",
+    "mom": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 417.46,
+   "end": 419.37,
+   "line": "تسأل أمك. تقول: لم أكن في الغرفة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "photos",
+    "mom": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 419.37,
+   "end": 422.11,
+   "line": "تبحث في الصور… لا شيء.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "photos"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 422.11,
+   "end": 425.74,
+   "line": "تغمض عينيك وتحاول أن تتذكر المستشفى. فتظهر لك الغرفة… ثم الجدران الزرقاء لحديقة ماجوريل… ثم المئذنة. كلها تختلط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "blend"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 425.74,
+   "end": 430.11,
+   "line": "تغمض عينيك وتحاول أن تتذكر المستشفى. فتظهر لك الغرفة… ثم الجدران الزرقاء لحديقة ماجوريل… ثم المئذنة. كلها تختلط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "blend",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 430.11,
+   "end": 434.023,
+   "line": "تغمض عينيك وتحاول أن تتذكر المستشفى. فتظهر لك الغرفة… ثم الجدران الزرقاء لحديقة ماجوريل… ثم المئذنة. كلها تختلط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "blend",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 434.023,
+   "end": 438.37,
+   "line": "أغلى ذكرى عندك… لم تعد تعرف إن كانت لك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أغلى ذكرى عندك… لم تعد تعرف إن كانت لك",
+    "set": "archive",
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s145",
+   "start": 438.37,
+   "end": 441.9,
+   "line": "وهذا هو الثمن: حين تتذكر كل شيء… لا تعود تعرف أي شيء حدث فعلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "تتذكر كل شيء…",
+    "small": "ولا تعرف أي شيء حدث فعلًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 441.9,
+   "end": 446.35,
+   "line": "وهذا هو الثمن: حين تتذكر كل شيء… لا تعود تعرف أي شيء حدث فعلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "تتذكر كل شيء…",
+    "small": "ولا تعرف أي شيء حدث فعلًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 446.35,
+   "end": 448.76,
+   "line": "فتقرر أن تفعل شيئا بسيطا. تشتري دفترا أزرق من سوق المدينة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "notebook",
+    "m": "buy",
+    "label": "سوق المدينة القديمة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 448.76,
+   "end": 451.89,
+   "line": "فتقرر أن تفعل شيئا بسيطا. تشتري دفترا أزرق من سوق المدينة.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "notebook",
+    "m": "buy",
+    "label": "سوق المدينة القديمة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 451.89,
+   "end": 454.58,
+   "line": "وكل صباح تكتب فيه أحلامك… وتكتب في أعلى الصفحة: حلم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "notebook",
+    "m": "write"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 454.58,
+   "end": 458.03,
+   "line": "وكل صباح تكتب فيه أحلامك… وتكتب في أعلى الصفحة: حلم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "notebook",
+    "m": "write",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 458.03,
+   "end": 461.24,
+   "line": "وما ليس في الدفتر… هو حياتك. وشيئا فشيئا يعود الخط بين العالمين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "line",
+    "you": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 461.24,
+   "end": 465.25,
+   "line": "وما ليس في الدفتر… هو حياتك. وشيئا فشيئا يعود الخط بين العالمين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "line",
+    "you": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 465.25,
+   "end": 468.2,
+   "line": "تعتذر لسلمى… وترد لآدم مالا لم يقرضك إياه، فيضحك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "m": "ok"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 468.2,
+   "end": 471.01,
+   "line": "تعتذر لسلمى… وترد لآدم مالا لم يقرضك إياه، فيضحك.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "adam",
+    "m": "ok",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 471.01,
+   "end": 473.06,
+   "line": "وتبقى جملة جدك في صفحة وحدها… بلا عنوان.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "notebook",
+    "m": "grandpa"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 473.06,
+   "end": 475.63,
+   "line": "وتبقى جملة جدك في صفحة وحدها… بلا عنوان.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "notebook",
+    "m": "grandpa",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 475.63,
+   "end": 477.67,
+   "line": "والآن تعرف الجواب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لماذا ينسى دماغك أحلامك؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 477.67,
+   "end": 481.44,
+   "line": "دماغك ينسى أحلامك عمدا… ليحمي الخط بين ما عشته وما تخيلته.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "line"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 481.44,
+   "end": 484.61,
+   "line": "دماغك ينسى أحلامك عمدا… ليحمي الخط بين ما عشته وما تخيلته.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "line",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 484.61,
+   "end": 487.38,
+   "line": "ولو توقف عن النسيان… لخسرت ثقتك بذكرياتك كلها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لو توقف عن النسيان…",
+    "small": "لخسرت ثقتك بذكرياتك كلها"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 487.38,
+   "end": 490.7,
+   "line": "ولو توقف عن النسيان… لخسرت ثقتك بذكرياتك كلها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لو توقف عن النسيان…",
+    "small": "لخسرت ثقتك بذكرياتك كلها",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 490.7,
+   "end": 493.91,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن… ما الحقيقي في هذه القصة؟",
+    "set": "archive",
+    "size": 56,
+    "str2": "الحقيقة",
+    "at2": 0.6
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s163",
+   "start": 493.91,
+   "end": 498.16,
+   "line": "في عام ألفين وواحد وعشرين، جرب علماء في أربعة مختبرات شيئا لم يفعله أحد.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "four"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 498.16,
+   "end": 501.99,
+   "line": "في عام ألفين وواحد وعشرين، جرب علماء في أربعة مختبرات شيئا لم يفعله أحد.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "four",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 501.99,
+   "end": 506.24,
+   "line": "تحدثوا مع أناس نائمين… وهم داخل أحلامهم. اختاروا من يعرفون أنهم يحلمون وهم نائمون.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "talk",
+    "m": "ask"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 506.24,
+   "end": 510.25,
+   "line": "تحدثوا مع أناس نائمين… وهم داخل أحلامهم. اختاروا من يعرفون أنهم يحلمون وهم نائمون.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "talk",
+    "m": "ask",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 510.25,
+   "end": 513.25,
+   "line": "وسألوا شابا اسمه كريستوفر مازوريك: كم ثمانية ناقص ستة؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "talk",
+    "m": "ask",
+    "q": true,
+    "name": "كريستوفر مازوريك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 513.25,
+   "end": 516.31,
+   "line": "وسألوا شابا اسمه كريستوفر مازوريك: كم ثمانية ناقص ستة؟",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "talk",
+    "m": "ask",
+    "q": true,
+    "name": "كريستوفر مازوريك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 516.31,
+   "end": 518.82,
+   "line": "فحرك عينيه تحت الجفون مرتين… يعني: اثنان.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "talk",
+    "m": "ans"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 518.82,
+   "end": 521.53,
+   "line": "فحرك عينيه تحت الجفون مرتين… يعني: اثنان.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "talk",
+    "m": "ans",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 521.53,
+   "end": 523.59,
+   "line": "أجاب من داخل الحلم.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "eye",
+    "lbl": "أجاب… من داخل الحلم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 523.59,
+   "end": 527.38,
+   "line": "وحين استيقظ… تذكر أنه أجاب مرة واحدة فقط، مع أنه أجاب مرتين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "half"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 527.38,
+   "end": 531.03,
+   "line": "وحين استيقظ… تذكر أنه أجاب مرة واحدة فقط، مع أنه أجاب مرتين.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "half",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 531.03,
+   "end": 532.72,
+   "line": "حتى وهو يتذكر حلمه… نسي نصفه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "حتى وهو يتذكر حلمه…",
+    "small": "نسي نصفه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 532.72,
+   "end": 534.75,
+   "line": "حتى وهو يتذكر حلمه… نسي نصفه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "حتى وهو يتذكر حلمه…",
+    "small": "نسي نصفه",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 534.75,
+   "end": 538.82,
+   "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 538.82,
+   "end": 543.018,
+   "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 40.17,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 40.17,
+   "end": 72.67,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 72.67,
+   "end": 169.03,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 169.03,
+   "end": 186.69,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 186.69,
+   "end": 194.12,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 194.12,
+   "end": 223.35,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 223.35,
+   "end": 255.87,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 255.87,
+   "end": 283.37,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 283.37,
+   "end": 362.99,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 362.99,
+   "end": 392.95,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 392.95,
+   "end": 446.35,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 446.35,
+   "end": 490.7,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 490.7,
+   "end": 543.018,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
