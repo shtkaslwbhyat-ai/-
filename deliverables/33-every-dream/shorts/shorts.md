@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-rem-1953.mp4 | DUR1 |
-| 02-money-never-lent.mp4 | DUR2 |
-| 03-jill-price.mp4 | DUR3 |
-| 04-talk-in-dream.mp4 | DUR4 |
+| 01-rem-1953.mp4 | 0:26 |
+| 02-money-never-lent.mp4 | 0:31 |
+| 03-jill-price.mp4 | 0:31 |
+| 04-talk-in-dream.mp4 | 0:38 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
