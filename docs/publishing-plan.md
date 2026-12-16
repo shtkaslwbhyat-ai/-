@@ -73,7 +73,7 @@
 | 2027-01-08 | الجمعة | 25-animal-talk/02-cow-thorn | — |
 | 2027-01-09 | السبت | 26-glass-body/02-dubai-invisible | الحلقة 33: كل حلم (33-every-dream) |
 | 2027-01-10 | الأحد | 27-never-stop-growing/02-galileo-giants | — |
-| 2027-01-11 | الاثنين | 28-limitless-strength/02-brain-brake | — |
+| 2027-01-11 | الاثنين | 28-limitless-strength/02-brain-brake | الحلقة 34: ترى بأصابعك (34-seeing-fingers) |
 | 2027-01-12 | الثلاثاء | 29-no-heat-no-cold/02-hottest-asia | — |
 | 2027-01-13 | الأربعاء | 30-no-food/02-minnesota | — |
 | 2027-01-14 | الخميس | 31-all-languages/02-stroop | — |
@@ -99,7 +99,11 @@
 | 2027-02-03 | الأربعاء | 33-every-dream/02-money-never-lent | — |
 | 2027-02-04 | الخميس | 33-every-dream/03-jill-price | — |
 | 2027-02-05 | الجمعة | 33-every-dream/04-talk-in-dream | — |
-| بعد ذلك | — | شورتس الحلقات 16–24 (تُعاد صناعتها عند الطلب) والحلقة 34 فما بعدها | حلقة كل يومين (الحلقة 34 يوم 2027-01-11، بعد توفر رصيد ElevenLabs) |
+| 2027-02-06 | السبت | 34-seeing-fingers/01-chair-1969 | — |
+| 2027-02-07 | الأحد | 34-seeing-fingers/02-erik-tongue | — |
+| 2027-02-08 | الاثنين | 34-seeing-fingers/03-braille-stroke | — |
+| 2027-02-09 | الثلاثاء | 34-seeing-fingers/04-hamra-handshake | — |
+| بعد ذلك | — | شورتس الحلقات 16–24 (تُعاد صناعتها عند الطلب) والحلقة 35 فما بعدها | حلقة كل يومين (الحلقة 35 يوم 2027-01-13) |
 
 ## قائمة تشغيل الشورتس
 العنوان: ماذا لو؟ في دقيقة | شورتس عالم لو

@@ -1,0 +1,4575 @@
+{
+ "title": "ماذا لو رأيت بأصابعك… لا بعينيك؟",
+ "duration": 487.09,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.005,
+   "line": "فتلمس الجدار، وترى!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "wall",
+    "see": true,
+    "ttl": {
+     "lines": [
+      "ماذا لو رأيت بأصابعك…",
+      "لا بعينيك؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.005,
+   "end": 4.01,
+   "line": "فتلمس الجدار، وترى!",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو رأيت بأصابعك…",
+      "لا بعينيك؟"
+     ],
+     "in": false,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.01,
+   "end": 5.71,
+   "line": "ماذا لو رأيت بأصابعك… لا بعينيك؟",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "wall",
+    "see": true,
+    "lit": true,
+    "ex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    },
+    "ttl": {
+     "lines": [
+      "ماذا لو رأيت بأصابعك…",
+      "لا بعينيك؟"
+     ],
+     "in": false,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 5.71,
+   "end": 7.41,
+   "line": "ماذا لو رأيت بأصابعك… لا بعينيك؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو رأيت بأصابعك…",
+      "لا بعينيك؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 7.41,
+   "end": 10.3,
+   "line": "وفي آخر الحلقة ستعرف: من الذي يرى فيك حقا… عيناك أم شيء آخر؟",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "both",
+    "lbl": "في آخر الحلقة: من الذي يرى فيك حقًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 10.3,
+   "end": 13.07,
+   "line": "وفي آخر الحلقة ستعرف: من الذي يرى فيك حقا… عيناك أم شيء آخر؟",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "both",
+    "lbl": "في آخر الحلقة: من الذي يرى فيك حقًا؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 13.07,
+   "end": 15.68,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.68,
+   "end": 18.25,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 18.25,
+   "end": 20.16,
+   "line": "لكن العلم يقول شيئا غريبا: عيناك لا تريان وحدهما.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "eye",
+    "lbl": "عيناك لا تريان وحدهما"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 20.16,
+   "end": 22.59,
+   "line": "لكن العلم يقول شيئا غريبا: عيناك لا تريان وحدهما.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 22.59,
+   "end": 24.525,
+   "line": "في عام ألف وتسعمئة وتسعة وستين، أجلس طبيب أمريكي اسمه بول باخ إي ريتا أناسا مكفوفين على كرسي غريب.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "chair",
+    "doc": true,
+    "name": "بول باخ إي ريتا — 1969"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 24.525,
+   "end": 26.46,
+   "line": "في عام ألف وتسعمئة وتسعة وستين، أجلس طبيب أمريكي اسمه بول باخ إي ريتا أناسا مكفوفين على كرسي غريب.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 26.46,
+   "end": 28.165,
+   "line": "في عام ألف وتسعمئة وتسعة وستين، أجلس طبيب أمريكي اسمه بول باخ إي ريتا أناسا مكفوفين على كرسي غريب.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "chair",
+    "doc": true,
+    "name": "بول باخ إي ريتا — 1969",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 28.165,
+   "end": 29.87,
+   "line": "في عام ألف وتسعمئة وتسعة وستين، أجلس طبيب أمريكي اسمه بول باخ إي ريتا أناسا مكفوفين على كرسي غريب.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 29.87,
+   "end": 31.86,
+   "line": "في ظهر الكرسي أزرار صغيرة تهتز… وأمامهم كاميرا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "chair",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 31.86,
+   "end": 34.61,
+   "line": "في ظهر الكرسي أزرار صغيرة تهتز… وأمامهم كاميرا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "chair",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 34.61,
+   "end": 36.78,
+   "line": "ما تراه الكاميرا… يرسمه الكرسي اهتزازا على ظهورهم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "chair",
+    "cup": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 36.78,
+   "end": 39.05,
+   "line": "ما تراه الكاميرا… يرسمه الكرسي اهتزازا على ظهورهم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "chair",
+    "cup": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 39.05,
+   "end": 41.46,
+   "line": "وبعد تدريب، صاروا يعرفون الأشياء أمامهم… بظهورهم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "back",
+    "lbl": "رأوا… بظهورهم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 41.46,
+   "end": 43.69,
+   "line": "وبعد تدريب، صاروا يعرفون الأشياء أمامهم… بظهورهم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "back",
+    "lbl": "رأوا… بظهورهم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 43.69,
+   "end": 46.91,
+   "line": "العين باب فقط… والذي يرى هو الدماغ.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "العين باب فقط…",
+    "small": "والذي يرى هو الدماغ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 46.91,
+   "end": 49.84,
+   "line": "وإذا كنت تريد أن تعرف ماذا سيحدث لعينيك… فاضغط إعجابا، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 49.84,
+   "end": 52.63,
+   "line": "وإذا كنت تريد أن تعرف ماذا سيحدث لعينيك… فاضغط إعجابا، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 52.63,
+   "end": 55.903,
+   "line": "في تلك الليلة، تغمض عينيك وتلمس الجدار من جديد.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "wall",
+    "see": true,
+    "lit": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 55.903,
+   "end": 58.5,
+   "line": "فترى في رأسك البيت كله: الباب، والدرج، والشمعة على الطاولة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "wall",
+    "see": true,
+    "lit": true,
+    "ex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 58.5,
+   "end": 61.05,
+   "line": "فترى في رأسك البيت كله: الباب، والدرج، والشمعة على الطاولة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "wall",
+    "see": true,
+    "lit": true,
+    "ex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 61.05,
+   "end": 63.4,
+   "line": "والكهرباء تنقطع كثيرا في بيروت… فتصير أنت دليل البيت في الظلام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "guide"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 63.4,
+   "end": 65.77,
+   "line": "والكهرباء تنقطع كثيرا في بيروت… فتصير أنت دليل البيت في الظلام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "guide",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 65.77,
+   "end": 68.2,
+   "line": "تمسك يد أمك… وتقودها إلى المطبخ دون أن تتعثر.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "guide",
+    "label": "تقود أمك إلى المطبخ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 68.2,
+   "end": 70.11,
+   "line": "تمسك يد أمك… وتقودها إلى المطبخ دون أن تتعثر.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "guide",
+    "label": "تقود أمك إلى المطبخ",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 70.11,
+   "end": 73.34,
+   "line": "وفي الصباح، تطلب منك أختك سلمى أن تغمض عينيك. تخفي لعبتها تحت الوسادة… وتضحك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bear"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 73.34,
+   "end": 76.53,
+   "line": "وفي الصباح، تطلب منك أختك سلمى أن تغمض عينيك. تخفي لعبتها تحت الوسادة… وتضحك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bear",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 76.53,
+   "end": 78.98,
+   "line": "تمد يدك… وقبل أن تمسكها، تراها: دب صغير بعين واحدة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bear",
+    "got": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 78.98,
+   "end": 81.61,
+   "line": "تمد يدك… وقبل أن تمسكها، تراها: دب صغير بعين واحدة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bear",
+    "got": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 81.61,
+   "end": 83.89,
+   "line": "سلمى تصرخ: كيف عرفت؟!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bear",
+    "got": true,
+    "say": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 83.89,
+   "end": 85.78,
+   "line": "وتقرأ كتاب المدرسة بأطراف أصابعك… وعيناك مغمضتان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "read"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 85.78,
+   "end": 87.87,
+   "line": "وتقرأ كتاب المدرسة بأطراف أصابعك… وعيناك مغمضتان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "read",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 87.87,
+   "end": 89.72,
+   "line": "وفي امتحان الرسم، تلمس وردة مرة واحدة…",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rose"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 89.72,
+   "end": 91.91,
+   "line": "وفي امتحان الرسم، تلمس وردة مرة واحدة…",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rose",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 91.91,
+   "end": 94.19,
+   "line": "ثم ترسمها ورقة ورقة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rose",
+    "draw": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 94.19,
+   "end": 96.6,
+   "line": "المعلم يرفع رسمتك أمام الصف: هذه أدق رسمة رأيتها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rose",
+    "board": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 96.6,
+   "end": 98.49,
+   "line": "المعلم يرفع رسمتك أمام الصف: هذه أدق رسمة رأيتها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rose",
+    "board": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 98.49,
+   "end": 100.4,
+   "line": "وفي رحلة المدرسة إلى مغارة جعيتا، تنطفئ الأضواء فجأة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "dark",
+    "label": "مغارة جعيتا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 100.4,
+   "end": 102.89,
+   "line": "وفي رحلة المدرسة إلى مغارة جعيتا، تنطفئ الأضواء فجأة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "dark",
+    "label": "مغارة جعيتا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 102.89,
+   "end": 105.14,
+   "line": "الصف كله يصرخ في الظلام… والمعلم لا يرى يده.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "dark"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 105.14,
+   "end": 106.77,
+   "line": "الصف كله يصرخ في الظلام… والمعلم لا يرى يده.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "dark",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 106.77,
+   "end": 109.1,
+   "line": "تلمس الصخر البارد… فترى الممر كله في رأسك، والماء يلمع تحته.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "dark",
+    "see": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 109.1,
+   "end": 111.59,
+   "line": "تلمس الصخر البارد… فترى الممر كله في رأسك، والماء يلمع تحته.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "dark",
+    "see": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 111.59,
+   "end": 115.02,
+   "line": "تقول: أمسكوا أيدي بعضكم… واتبعوني.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "lead",
+    "say": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 115.02,
+   "end": 118.31,
+   "line": "وتخرج بهم واحدا واحدا إلى النور.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "out"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 118.31,
+   "end": 121.53,
+   "line": "وصديقك آدم يهمس لك: أنت ترى في الظلام؟",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "grotto",
+    "m": "out",
+    "say": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 121.53,
+   "end": 123.92,
+   "line": "وعلى شاطئ الرملة البيضاء، تبحث أمك عن خاتمها الضائع.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "beach",
+    "m": "look",
+    "label": "شاطئ الرملة البيضاء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 123.92,
+   "end": 125.67,
+   "line": "وعلى شاطئ الرملة البيضاء، تبحث أمك عن خاتمها الضائع.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "beach",
+    "m": "look",
+    "label": "شاطئ الرملة البيضاء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 125.67,
+   "end": 127.7,
+   "line": "تدخل يدك في الرمل… فترى الخاتم يلمع تحت أصابعك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "beach",
+    "m": "dig"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 127.7,
+   "end": 129.43,
+   "line": "تدخل يدك في الرمل… فترى الخاتم يلمع تحت أصابعك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "beach",
+    "m": "dig",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 129.43,
+   "end": 132.58,
+   "line": "أمك تعانقك… وأبوك يقول: هذه موهبة… فلا تخبر بها أحدا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "beach",
+    "m": "hug",
+    "say": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 132.58,
+   "end": 135.29,
+   "line": "أمك تعانقك… وأبوك يقول: هذه موهبة… فلا تخبر بها أحدا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "beach",
+    "m": "hug",
+    "say": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 135.29,
+   "end": 137.45,
+   "line": "هذه أجمل قدرة في العالم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أجمل قدرة في العالم…",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s059",
+   "start": 137.45,
+   "end": 139.68,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب من كل هذا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: في آخر القصة شيء حقيقي…",
+    "small": "أغرب من كل هذا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 139.68,
+   "end": 142.29,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب من كل هذا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: في آخر القصة شيء حقيقي…",
+    "small": "أغرب من كل هذا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 142.29,
+   "end": 145.55,
+   "line": "لكن… أصابعك لا تعرف متى تتوقف.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن… أصابعك لا تعرف متى تتوقف",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s062",
+   "start": 145.55,
+   "end": 147.61,
+   "line": "وتبدأ المشكلة الأولى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "المشكلة الأولى: كل لمسة صورة",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 147.61,
+   "end": 150.13,
+   "line": "في شارع الحمرا، تصافح صديقك آدم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "shake",
+    "label": "شارع الحمرا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 150.13,
+   "end": 153.1,
+   "line": "فترى في رأسك كفه كلها: خطوطها، وجرحا قديما لم تره من قبل.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "shake",
+    "close": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 153.1,
+   "end": 155.47,
+   "line": "فترى في رأسك كفه كلها: خطوطها، وجرحا قديما لم تره من قبل.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "shake",
+    "close": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 155.47,
+   "end": 157.74,
+   "line": "تركب الباص، وتمسك العمود… فترى مئات البصمات فوق بعضها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bus"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 157.74,
+   "end": 160.37,
+   "line": "تركب الباص، وتمسك العمود… فترى مئات البصمات فوق بعضها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bus",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 160.37,
+   "end": 163.59,
+   "line": "تترك العمود بسرعة… ويدك ترتجف.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bus",
+    "drop": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 163.59,
+   "end": 165.86,
+   "line": "وفي المدرسة، تلمس مقبض الباب… فترى أيدي كل من مر من هنا اليوم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "desk": true,
+    "lbl": "مقبض الباب… كل الأيدي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 165.86,
+   "end": 168.59,
+   "line": "وفي المدرسة، تلمس مقبض الباب… فترى أيدي كل من مر من هنا اليوم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "desk": true,
+    "lbl": "مقبض الباب… كل الأيدي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 168.59,
+   "end": 170.84,
+   "line": "وتلمس دفتر صديقك… فترى رسمة أخفاها عن الجميع.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "read"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 170.84,
+   "end": 172.67,
+   "line": "وتلمس دفتر صديقك… فترى رسمة أخفاها عن الجميع.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "read",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 172.67,
+   "end": 175.77,
+   "line": "فينظر إليك بغضب: لا تلمس أشيائي!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "shake",
+    "label": "لا تلمس أشيائي!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 175.77,
+   "end": 178.69,
+   "line": "وفي البيت، تمد يدك إلى صحن الحمص… فترى كل حبة وكل قطرة زيت.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "hummus"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 178.69,
+   "end": 181.27,
+   "line": "وفي البيت، تمد يدك إلى صحن الحمص… فترى كل حبة وكل قطرة زيت.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "hummus",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 181.27,
+   "end": 183.5,
+   "line": "كل شيء تلمسه يصير صورة… حتى لو لم ترد أن تراه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "كل شيء تلمسه يصير صورة…",
+    "small": "حتى لو لم ترد أن تراه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 183.5,
+   "end": 185.31,
+   "line": "كل شيء تلمسه يصير صورة… حتى لو لم ترد أن تراه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "كل شيء تلمسه يصير صورة…",
+    "small": "حتى لو لم ترد أن تراه",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 185.31,
+   "end": 187.06,
+   "line": "وفي الليل، الغطاء فوق يديك… والصور لا تتوقف.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bed"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 187.06,
+   "end": 189.45,
+   "line": "وفي الليل، الغطاء فوق يديك… والصور لا تتوقف.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bed",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 189.45,
+   "end": 191.66,
+   "line": "عيناك مغمضتان… لكن أصابعك ما زالت ترى.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bed",
+    "wide": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.22,
+     "x0": 0,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 191.66,
+   "end": 193.43,
+   "line": "عيناك مغمضتان… لكن أصابعك ما زالت ترى.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bed",
+    "wide": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 193.43,
+   "end": 194.63,
+   "line": "فلا تنام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bed",
+    "wide": true,
+    "lbl": "فلا تنام"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 194.63,
+   "end": 197.57,
+   "line": "تلبس قفازين… فيهدأ كل شيء.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "gloves",
+    "lbl": "القفازان… فيهدأ كل شيء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 197.57,
+   "end": 200.43,
+   "line": "لكنك لا تستطيع أن تلبسهما طول الوقت.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "gloves"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 200.43,
+   "end": 202.61,
+   "line": "وهنا تبدأ المشكلة الثانية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "2",
+    "label": "المشكلة الثانية: عيناك تضعفان",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 202.61,
+   "end": 204.92,
+   "line": "في الصف، تنظر إلى السبورة… فتراها ضبابية.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "blur": 7
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 204.92,
+   "end": 206.49,
+   "line": "في الصف، تنظر إلى السبورة… فتراها ضبابية.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "blur": 7,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 206.49,
+   "end": 208.38,
+   "line": "الألوان تبهت… ووجوه أصدقائك من بعيد صارت بقعا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "blur": 10
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 208.38,
+   "end": 210.29,
+   "line": "الألوان تبهت… ووجوه أصدقائك من بعيد صارت بقعا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "blur": 10,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 210.29,
+   "end": 212.64,
+   "line": "ثم تلمس الطاولة… فترى كل خدش فيها بوضوح تام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "blur": 10,
+    "desk": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 212.64,
+   "end": 214.79,
+   "line": "ثم تلمس الطاولة… فترى كل خدش فيها بوضوح تام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "class",
+    "blur": 10,
+    "desk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 214.79,
+   "end": 218.31,
+   "line": "أصابعك ترى أكثر… وعيناك تريان أقل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "أصابعك ترى أكثر…",
+    "small": "وعيناك تريان أقل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 218.31,
+   "end": 220.86,
+   "line": "وفي الملعب، يرمي إليك آدم الكرة… فلا تراها إلا حين تضرب وجهك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.85,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "ball"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 220.86,
+   "end": 223.49,
+   "line": "وفي الملعب، يرمي إليك آدم الكرة… فلا تراها إلا حين تضرب وجهك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "ball",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 223.49,
+   "end": 226.93,
+   "line": "وتنزل الدرج… فتتعثر بدرجة لم ترها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stairs"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 226.93,
+   "end": 229.12,
+   "line": "وصرت تمشي ويدك على الجدار… كأنك في الظلام، والشمس فوقك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stairs",
+    "wall": true,
+    "lbl": "كأنك في الظلام… والشمس فوقك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 229.12,
+   "end": 231.81,
+   "line": "وصرت تمشي ويدك على الجدار… كأنك في الظلام، والشمس فوقك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stairs",
+    "wall": true,
+    "lbl": "كأنك في الظلام… والشمس فوقك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 231.81,
+   "end": 233.67,
+   "line": "ولهذا أصل في العلم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ولهذا أصل في العلم",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s099",
+   "start": 233.67,
+   "end": 237.08,
+   "line": "في عام ألفين وثمانية، عصب علماء من جامعة هارفارد أعين متطوعين مبصرين… خمسة أيام كاملة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "blind",
+    "days": true,
+    "name": "جامعة هارفارد — 2008"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 237.08,
+   "end": 240.65,
+   "line": "في عام ألفين وثمانية، عصب علماء من جامعة هارفارد أعين متطوعين مبصرين… خمسة أيام كاملة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "blind",
+    "days": true,
+    "name": "جامعة هارفارد — 2008",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 240.65,
+   "end": 242.96,
+   "line": "وعلموهم طريقة برايل: حروف بارزة تقرأ بالأصابع.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "blind",
+    "braille": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 242.96,
+   "end": 244.77,
+   "line": "وعلموهم طريقة برايل: حروف بارزة تقرأ بالأصابع.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "blind",
+    "braille": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 244.77,
+   "end": 247.55,
+   "line": "وهذه الحروف لها قصة حقيقية أيضا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "lbl": "حروف بارزة… تُقرأ بالأصابع"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 247.55,
+   "end": 250.5,
+   "line": "اخترعها فتى فرنسي اسمه لويس برايل، فقد بصره وهو في الثالثة من عمره.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "boy": true,
+    "name": "لويس برايل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 250.5,
+   "end": 253.15,
+   "line": "اخترعها فتى فرنسي اسمه لويس برايل، فقد بصره وهو في الثالثة من عمره.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "boy": true,
+    "name": "لويس برايل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 253.15,
+   "end": 255.88,
+   "line": "وحين صار في الخامسة عشرة… صنع حروفا كل واحد منها ست نقاط بارزة فقط.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "boy": true,
+    "lbl": "ست نقاط فقط"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 255.88,
+   "end": 258.73,
+   "line": "وحين صار في الخامسة عشرة… صنع حروفا كل واحد منها ست نقاط بارزة فقط.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "boy": true,
+    "lbl": "ست نقاط فقط",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 258.73,
+   "end": 260.7,
+   "line": "وما زال المكفوفون في العالم يقرؤون بها حتى اليوم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "lbl": "ما زالت تُقرأ حتى اليوم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 260.7,
+   "end": 262.53,
+   "line": "وما زال المكفوفون في العالم يقرؤون بها حتى اليوم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "braille",
+    "lbl": "ما زالت تُقرأ حتى اليوم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 262.53,
+   "end": 265.28,
+   "line": "وبعد خمسة أيام فقط… صار جزء الرؤية في دماغهم يعمل حين يلمسون!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "on"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 265.28,
+   "end": 267.95,
+   "line": "وبعد خمسة أيام فقط… صار جزء الرؤية في دماغهم يعمل حين يلمسون!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "on",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 267.95,
+   "end": 270.82,
+   "line": "وحين عطل العلماء هذا الجزء للحظات بمجال مغناطيسي… صعب عليهم أن يقرؤوا بأصابعهم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "tms"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 270.82,
+   "end": 274.37,
+   "line": "وحين عطل العلماء هذا الجزء للحظات بمجال مغناطيسي… صعب عليهم أن يقرؤوا بأصابعهم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "tms",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 274.37,
+   "end": 276.9,
+   "line": "وبعد يوم واحد من نزع العصابة… عاد كل شيء كما كان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "back"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 276.9,
+   "end": 278.99,
+   "line": "وبعد يوم واحد من نزع العصابة… عاد كل شيء كما كان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "back",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 278.99,
+   "end": 281.13,
+   "line": "الدماغ لا يترك جزءا منه بلا عمل… بل يعطيه لمن يحتاجه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "الدماغ لا يترك جزءًا بلا عمل…",
+    "small": "بل يعطيه لمن يحتاجه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 281.13,
+   "end": 283.39,
+   "line": "الدماغ لا يترك جزءا منه بلا عمل… بل يعطيه لمن يحتاجه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "الدماغ لا يترك جزءًا بلا عمل…",
+    "small": "بل يعطيه لمن يحتاجه",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 283.39,
+   "end": 285.83,
+   "line": "وأنت… أعطيته لأصابعك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "wall",
+    "see": true,
+    "lit": true,
+    "ex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 285.83,
+   "end": 287.84,
+   "line": "وتذكر: في آخر الحلقة ستعرف من الذي يرى فيك حقا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "في آخر الحلقة:",
+    "small": "من الذي يرى فيك حقًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 287.84,
+   "end": 289.75,
+   "line": "وتذكر: في آخر الحلقة ستعرف من الذي يرى فيك حقا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "في آخر الحلقة:",
+    "small": "من الذي يرى فيك حقًا؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 289.75,
+   "end": 292.27,
+   "line": "وما زال أمامك أغرب جزء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وما زال أمامك أغرب جزء…",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s122",
+   "start": 292.27,
+   "end": 294.47,
+   "line": "وتأتي المشكلة الثالثة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "3",
+    "label": "المشكلة الثالثة: بلا ألوان",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 294.47,
+   "end": 296.84,
+   "line": "يوم عيد ميلاد سلمى. تركض نحوك بفستان جديد: انظر إلي!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "run"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 296.84,
+   "end": 299.17,
+   "line": "يوم عيد ميلاد سلمى. تركض نحوك بفستان جديد: انظر إلي!",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "run",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 299.17,
+   "end": 302.05,
+   "line": "تنظر… فلا ترى إلا لونا باهتا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "gray"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 302.05,
+   "end": 303.82,
+   "line": "تمد يدك وتلمس وجهها… فترى ابتسامتها بوضوح.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "touch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 303.82,
+   "end": 306.19,
+   "line": "تمد يدك وتلمس وجهها… فترى ابتسامتها بوضوح.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "touch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 306.19,
+   "end": 307.89,
+   "line": "لكن الأصابع لا ترى الألوان.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "الأصابع لا ترى الألوان"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 307.89,
+   "end": 310.71,
+   "line": "سلمى تسأل: هل هو جميل؟",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "ask"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 310.71,
+   "end": 313.21,
+   "line": "وأنت… لا تعرف لونه.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "ask",
+    "lbl": "ولا تعرف لونه…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 313.21,
+   "end": 315.35,
+   "line": "وهنا يأتي الثمن الذي لم تتوقعه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا يأتي الثمن…",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s132",
+   "start": 315.35,
+   "end": 318.77,
+   "line": "تذهب مع أمك إلى طبيبة عيون في الأشرفية.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "clinic",
+    "m": "exam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 318.77,
+   "end": 321.3,
+   "line": "تفحص عينيك طويلا… ثم تقول: عيناك سليمتان تماما.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "clinic",
+    "m": "say"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 321.3,
+   "end": 323.57,
+   "line": "تفحص عينيك طويلا… ثم تقول: عيناك سليمتان تماما.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "clinic",
+    "m": "say",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 323.57,
+   "end": 326.77,
+   "line": "المشكلة ليست في عينيك… بل في دماغك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "both",
+    "lbl": "المشكلة… في الدماغ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 326.77,
+   "end": 329.74,
+   "line": "في دماغك شاشة واحدة للرؤية… وأنت وصلت بها كاميرتين: عينيك وأصابعك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "screen",
+    "mode": "two"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 329.74,
+   "end": 332.4,
+   "line": "في دماغك شاشة واحدة للرؤية… وأنت وصلت بها كاميرتين: عينيك وأصابعك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "screen",
+    "mode": "two",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 332.4,
+   "end": 334.82,
+   "line": "كلما أعطيت الشاشة لأصابعك… أخذتها من عينيك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "screen",
+    "mode": "finger"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 334.82,
+   "end": 336.49,
+   "line": "كلما أعطيت الشاشة لأصابعك… أخذتها من عينيك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "screen",
+    "mode": "finger",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 336.49,
+   "end": 338.74,
+   "line": "وإذا بقيت هكذا… فقد ترى بأصابعك كل شيء، ولا ترى بعينيك شيئا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "screen",
+    "mode": "finger",
+    "lbl": "ترى بأصابعك كل شيء… ولا ترى بعينيك شيئًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 338.74,
+   "end": 341.45,
+   "line": "وإذا بقيت هكذا… فقد ترى بأصابعك كل شيء، ولا ترى بعينيك شيئا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "screen",
+    "mode": "finger",
+    "lbl": "ترى بأصابعك كل شيء… ولا ترى بعينيك شيئًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 341.45,
+   "end": 344.1,
+   "line": "تخرج من العيادة، وأمك تمسك يدك… هذه المرة هي التي تقودك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "clinic",
+    "m": "out"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 344.1,
+   "end": 346.81,
+   "line": "تخرج من العيادة، وأمك تمسك يدك… هذه المرة هي التي تقودك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "clinic",
+    "m": "out",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 346.81,
+   "end": 349.33,
+   "line": "وهذا أيضا له قصة حقيقية.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا أيضًا له قصة حقيقية",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s145",
+   "start": 349.33,
+   "end": 351.26,
+   "line": "امرأة كفيفة منذ ولادتها، كانت تقرأ بطريقة برايل بمهارة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "name": "امرأة كفيفة منذ الولادة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 351.26,
+   "end": 353.75,
+   "line": "امرأة كفيفة منذ ولادتها، كانت تقرأ بطريقة برايل بمهارة.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "name": "امرأة كفيفة منذ الولادة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 353.75,
+   "end": 355.68,
+   "line": "ثم أصابتها جلطة… في جزء الرؤية من دماغها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "lost": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 355.68,
+   "end": 357.65,
+   "line": "ثم أصابتها جلطة… في جزء الرؤية من دماغها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "lost": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 357.65,
+   "end": 360.53,
+   "line": "هي لا ترى أصلا… فماذا خسرت؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "هي لا ترى أصلًا…",
+    "small": "فماذا خسرت؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 360.53,
+   "end": 363.92,
+   "line": "خسرت القراءة بأصابعها. أصابعها ما زالت تحس… لكن الحروف صارت بلا معنى.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "lost": true,
+    "lbl": "خسرت القراءة بأصابعها"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 363.92,
+   "end": 367.13,
+   "line": "خسرت القراءة بأصابعها. أصابعها ما زالت تحس… لكن الحروف صارت بلا معنى.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "lost": true,
+    "lbl": "خسرت القراءة بأصابعها",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 367.13,
+   "end": 369.95,
+   "line": "كتب عنها علماء أمريكيون عام ألفين.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "stroke",
+    "lost": true,
+    "name": "دراسة أمريكية — 2000"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 369.95,
+   "end": 371.74,
+   "line": "أصابعها كانت تقرأ… بالجزء نفسه الذي ترى به أنت.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "on",
+    "lbl": "تقرأ… بجزء الرؤية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 371.74,
+   "end": 374.0,
+   "line": "أصابعها كانت تقرأ… بالجزء نفسه الذي ترى به أنت.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "cortex",
+    "mode": "on",
+    "lbl": "تقرأ… بجزء الرؤية",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 374.0,
+   "end": 377.58,
+   "line": "تجلس على كورنيش بيروت، قرب صخرة الروشة. تخلع القفاز وتلمس السور… فترى البحر كله في رأسك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rail",
+    "m": "touch",
+    "label": "كورنيش بيروت — صخرة الروشة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 377.58,
+   "end": 381.23,
+   "line": "تجلس على كورنيش بيروت، قرب صخرة الروشة. تخلع القفاز وتلمس السور… فترى البحر كله في رأسك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rail",
+    "m": "touch",
+    "label": "كورنيش بيروت — صخرة الروشة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 381.23,
+   "end": 383.97,
+   "line": "ثم تفتح عينيك… فترى الغروب رماديا.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rail",
+    "m": "gray"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 383.97,
+   "end": 386.18,
+   "line": "يد ترى البحر كله… وعينان لا تريان لون الشمس.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "يدٌ ترى البحر كله…",
+    "small": "وعينان لا تريان لون الشمس"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 386.18,
+   "end": 388.35,
+   "line": "يد ترى البحر كله… وعينان لا تريان لون الشمس.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "يدٌ ترى البحر كله…",
+    "small": "وعينان لا تريان لون الشمس",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 388.35,
+   "end": 390.07,
+   "line": "عليك أن تختار.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rail",
+    "m": "choose",
+    "lbl": "عليك أن تختار"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 390.07,
+   "end": 393.41,
+   "line": "تلبس القفازين… وتعطي الشاشة لعينيك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "gloves"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 393.41,
+   "end": 396.25,
+   "line": "يوما بعد يوم… تعود الألوان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rail",
+    "m": "color",
+    "lbl": "تعود الألوان…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 396.25,
+   "end": 398.34,
+   "line": "وتعود إلى سلمى، وتنظر إلى فستانها: أصفر… كالشمس.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "color"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 398.34,
+   "end": 400.97,
+   "line": "وتعود إلى سلمى، وتنظر إلى فستانها: أصفر… كالشمس.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "color",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 400.97,
+   "end": 404.23,
+   "line": "وتقول لها: إنه أجمل فستان رأيته.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "bday",
+    "m": "color",
+    "say": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 404.23,
+   "end": 406.47,
+   "line": "لكنك تحتفظ بشيء واحد.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكنك تحتفظ بشيء واحد…",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s167",
+   "start": 406.47,
+   "end": 409.22,
+   "line": "حين تنقطع الكهرباء… تخلع قفازا واحدا لدقيقة، وتقود أمك في الظلام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "guide",
+    "label": "قفاز واحد… لدقيقة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 409.22,
+   "end": 412.21,
+   "line": "حين تنقطع الكهرباء… تخلع قفازا واحدا لدقيقة، وتقود أمك في الظلام.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "guide",
+    "label": "قفاز واحد… لدقيقة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 412.21,
+   "end": 413.77,
+   "line": "والآن تعرف الجواب.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s170",
+   "start": 413.77,
+   "end": 416.77,
+   "line": "الذي يرى فيك ليس عينيك… بل دماغك.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brain",
+    "mode": "both",
+    "lbl": "الذي يرى فيك… دماغك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 416.77,
+   "end": 418.64,
+   "line": "العينان بابان فقط… والدماغ يفتح الشاشة لمن يطرق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "العينان بابان فقط…",
+    "small": "والدماغ يفتح الشاشة لمن يطرق"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 418.64,
+   "end": 421.03,
+   "line": "العينان بابان فقط… والدماغ يفتح الشاشة لمن يطرق.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "العينان بابان فقط…",
+    "small": "والدماغ يفتح الشاشة لمن يطرق",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 421.03,
+   "end": 423.71,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن… ما الحقيقي في هذه القصة؟",
+    "set": "archive",
+    "size": 56,
+    "str2": "الحقيقة",
+    "at2": 0.6
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s174",
+   "start": 423.71,
+   "end": 426.8,
+   "line": "رجل أمريكي اسمه إريك فاينماير، فقد بصره وهو في الثالثة عشرة من عمره.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "everest",
+    "name": "إريك فاينماير"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 426.8,
+   "end": 429.35,
+   "line": "رجل أمريكي اسمه إريك فاينماير، فقد بصره وهو في الثالثة عشرة من عمره.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "everest",
+    "name": "إريك فاينماير",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 429.35,
+   "end": 432.36,
+   "line": "وفي عام ألفين وواحد… صار أول كفيف يصل إلى قمة إفرست، أعلى جبل في العالم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "everest",
+    "top": true,
+    "lbl": "2001: أول كفيف على قمة إفرست"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 432.36,
+   "end": 435.51,
+   "line": "وفي عام ألفين وواحد… صار أول كفيف يصل إلى قمة إفرست، أعلى جبل في العالم.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "everest",
+    "top": true,
+    "lbl": "2001: أول كفيف على قمة إفرست",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 435.51,
+   "end": 438.45,
+   "line": "وبعد ذلك جرب جهازا اسمه برين بورت.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brainport",
+    "lbl": "جهاز BrainPort"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 438.45,
+   "end": 442.98,
+   "line": "كاميرا صغيرة على نظارته… وشريحة صغيرة على لسانه. ما تراه الكاميرا… يصير وخزا خفيفا على اللسان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brainport",
+    "tongue": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 442.98,
+   "end": 446.87,
+   "line": "كاميرا صغيرة على نظارته… وشريحة صغيرة على لسانه. ما تراه الكاميرا… يصير وخزا خفيفا على اللسان.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brainport",
+    "tongue": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 446.87,
+   "end": 449.9,
+   "line": "ومع التدريب، صار يعرف بلسانه ما أمامه: الكرة، والحروف، والصخور وهو يتسلق.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brainport",
+    "ball": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 449.9,
+   "end": 453.23,
+   "line": "ومع التدريب، صار يعرف بلسانه ما أمامه: الكرة، والحروف، والصخور وهو يتسلق.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brainport",
+    "ball": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 453.23,
+   "end": 456.75,
+   "line": "لسانه صار بابا جديدا… إلى الشاشة نفسها.",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "brainport",
+    "climb": true,
+    "lbl": "لسانه صار بابًا جديدًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 456.75,
+   "end": 459.23,
+   "line": "قصتك خيال… لكن أن يرى الدماغ بغير العين… حقيقة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "قصتك خيال…",
+    "small": "لكن أن يرى الدماغ بغير العين… حقيقة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 459.23,
+   "end": 461.81,
+   "line": "قصتك خيال… لكن أن يرى الدماغ بغير العين… حقيقة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "قصتك خيال…",
+    "small": "لكن أن يرى الدماغ بغير العين… حقيقة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 461.81,
+   "end": 464.62,
+   "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 464.62,
+   "end": 466.91,
+   "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 466.91,
+   "end": 471.41,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s189",
+   "start": 471.41,
+   "end": 474.17,
+   "line": "والآن سؤالنا لك: هل أنت من بيروت؟",
+   "scene": "insert fng",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "fng",
+    "sc": "rail",
+    "m": "color",
+    "label": "هل أنت من بيروت؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 474.17,
+   "end": 477.38,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… ولو رأيت بأصابعك يوما واحدا، فماذا ستلمس أولا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من أي مدينة تشاهدنا؟",
+    "small": "ولو رأيت بأصابعك يومًا… ماذا ستلمس أولًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 477.38,
+   "end": 480.67,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… ولو رأيت بأصابعك يوما واحدا، فماذا ستلمس أولا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من أي مدينة تشاهدنا؟",
+    "small": "ولو رأيت بأصابعك يومًا… ماذا ستلمس أولًا؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 480.67,
+   "end": 484.0,
+   "line": "وشارك القصة مع صديق… يلمس كل شيء يراه.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "شارك القصة مع صديق يلمس كل شيء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 484.0,
+   "end": 487.09,
+   "line": "وشارك القصة مع صديق… يلمس كل شيء يراه.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "شارك القصة مع صديق يلمس كل شيء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 22.59,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 22.59,
+   "end": 52.63,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 52.63,
+   "end": 142.29,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 142.29,
+   "end": 231.81,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 231.81,
+   "end": 292.27,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 292.27,
+   "end": 346.81,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 346.81,
+   "end": 374.0,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 374.0,
+   "end": 390.07,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 390.07,
+   "end": 421.03,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 421.03,
+   "end": 487.09,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
