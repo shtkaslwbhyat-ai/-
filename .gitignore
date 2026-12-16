@@ -7,3 +7,7 @@ aitrends-2d-studio/vo_single/
 voice-samples/
 deliverables/**/*.mp4
 deliverables/**/*_overlay.png
+deliverables/**/voice/*.wav
+deliverables/**/voice/joined.mp3
+deliverables/**/voice/list.txt
+deliverables/**/voice/voiceover.mp3
