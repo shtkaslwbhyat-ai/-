@@ -1,0 +1,4885 @@
+{
+ "title": "ماذا لو حفظت كل ما تسمعه… وأنت نائم؟",
+ "duration": 492.471,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.875,
+   "line": "وتستيقظ والكتاب كله في رأسك!",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "book",
+    "wake": true,
+    "ttl": {
+     "lines": [
+      "ماذا لو حفظت كل ما تسمعه…",
+      "وأنت نائم؟"
+     ],
+     "in": true,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.875,
+   "end": 5.75,
+   "line": "وتستيقظ والكتاب كله في رأسك!",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1,
+    "ttl": {
+     "lines": [
+      "ماذا لو حفظت كل ما تسمعه…",
+      "وأنت نائم؟"
+     ],
+     "in": false,
+     "out": false
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 5.75,
+   "end": 7.55,
+   "line": "ماذا لو حفظت كل ما تسمعه… وأنت نائم؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "book",
+    "ttl": {
+     "lines": [
+      "ماذا لو حفظت كل ما تسمعه…",
+      "وأنت نائم؟"
+     ],
+     "in": false,
+     "out": true
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 7.55,
+   "end": 9.35,
+   "line": "ماذا لو حفظت كل ما تسمعه… وأنت نائم؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 9.35,
+   "end": 11.66,
+   "line": "وفي آخر الحلقة ستعرف: لماذا يغلق دماغك بابه كل ليلة؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "lbl": "في آخر الحلقة: لماذا يُغلق دماغك بابه كل ليلة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 11.66,
+   "end": 13.83,
+   "line": "وفي آخر الحلقة ستعرف: لماذا يغلق دماغك بابه كل ليلة؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "lbl": "في آخر الحلقة: لماذا يُغلق دماغك بابه كل ليلة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 13.83,
+   "end": 16.5,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 16.5,
+   "end": 19.07,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 19.07,
+   "end": 21.3,
+   "line": "لكن العلم يقول شيئا غريبا: دماغك لا ينام تماما.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "open": true,
+    "lbl": "دماغك لا ينام تمامًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 21.3,
+   "end": 23.17,
+   "line": "لكن العلم يقول شيئا غريبا: دماغك لا ينام تماما.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 23.17,
+   "end": 25.48,
+   "line": "في عام ألفين وتسعة، علم علماء أمريكيون متطوعين أماكن صور على شاشة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "learn",
+    "name": "جامعة نورثوسترن — 2009"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 25.48,
+   "end": 28.41,
+   "line": "في عام ألفين وتسعة، علم علماء أمريكيون متطوعين أماكن صور على شاشة.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 28.41,
+   "end": 30.84,
+   "line": "ومع كل صورة صوت خاص: قطة تموء، أو جرس يرن.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "learn"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 30.84,
+   "end": 32.57,
+   "line": "ومع كل صورة صوت خاص: قطة تموء، أو جرس يرن.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "learn",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 32.57,
+   "end": 35.42,
+   "line": "ثم نام المتطوعون… وأسمعوهم بعض هذه الأصوات بهدوء وهم نائمون.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "sleep"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 35.42,
+   "end": 38.05,
+   "line": "ثم نام المتطوعون… وأسمعوهم بعض هذه الأصوات بهدوء وهم نائمون.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "sleep",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 38.05,
+   "end": 40.64,
+   "line": "وفي الصباح، تذكروا أماكن تلك الصور بالذات… أفضل من غيرها.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "test"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 40.64,
+   "end": 42.91,
+   "line": "وفي الصباح، تذكروا أماكن تلك الصور بالذات… أفضل من غيرها.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "rudoy",
+    "m": "test",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 42.91,
+   "end": 46.45,
+   "line": "الصوت في النوم… أيقظ الذكرى دون أن يوقظهم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "الصوت في النوم…",
+    "small": "أيقظ الذكرى دون أن يوقظهم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 46.45,
+   "end": 49.06,
+   "line": "وإذا كنت تريد أن تعرف ماذا سيحدث لك… فاضغط إعجابا، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 49.06,
+   "end": 51.95,
+   "line": "وإذا كنت تريد أن تعرف ماذا سيحدث لك… فاضغط إعجابا، واشترك في القناة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 51.95,
+   "end": 54.85,
+   "line": "في ذلك الصباح، تدخل امتحان التاريخ التجريبي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "exam",
+    "subj": "التاريخ — امتحان تجريبي",
+    "score": "…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 54.85,
+   "end": 57.54,
+   "line": "فتكتب كل تاريخ، وكل اسم، وكل صفحة… كأنك تقرأ من الكتاب.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "book",
+    "wake": true,
+    "day": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 57.54,
+   "end": 60.69,
+   "line": "فتكتب كل تاريخ، وكل اسم، وكل صفحة… كأنك تقرأ من الكتاب.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "book",
+    "wake": true,
+    "day": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 60.69,
+   "end": 63.03,
+   "line": "وتحصل على عشرين من عشرين.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "exam",
+    "subj": "التاريخ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 63.03,
+   "end": 65.82,
+   "line": "في الليلة التالية، تشغل تسجيل درس الفيزياء قرب وسادتك… وتنام.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "pillow",
+    "items": [
+     "درس الفيزياء",
+     "قانون نيوتن",
+     "E = mc²"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 65.82,
+   "end": 68.17,
+   "line": "في الليلة التالية، تشغل تسجيل درس الفيزياء قرب وسادتك… وتنام.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "pillow",
+    "items": [
+     "درس الفيزياء",
+     "قانون نيوتن",
+     "E = mc²"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 68.17,
+   "end": 70.86,
+   "line": "وفي الصباح، تحل كل المسائل… وأنت تشرب الشاي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "exam",
+    "subj": "الفيزياء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 70.86,
+   "end": 72.55,
+   "line": "وفي الصباح، تحل كل المسائل… وأنت تشرب الشاي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "exam",
+    "subj": "الفيزياء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 72.55,
+   "end": 75.0,
+   "line": "وتشغل درس الفرنسية ليلا… فتتكلم في الصباح كمذيع أخبار.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "pillow",
+    "items": [
+     "Bonjour",
+     "Je suis…",
+     "Les nouvelles"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 75.0,
+   "end": 77.51,
+   "line": "وتشغل درس الفرنسية ليلا… فتتكلم في الصباح كمذيع أخبار.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "pillow",
+    "items": [
+     "Bonjour",
+     "Je suis…",
+     "Les nouvelles"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 77.51,
+   "end": 79.84,
+   "line": "وتحفظ قصيدة الشابي كلها في ليلة واحدة: إذا الشعب يوما أراد الحياة…",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "poem"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 79.84,
+   "end": 82.65,
+   "line": "وتحفظ قصيدة الشابي كلها في ليلة واحدة: إذا الشعب يوما أراد الحياة…",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "poem",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 82.65,
+   "end": 85.6,
+   "line": "وتسمعك جدتك وصفة الكسكسي وأنت نائم… فتطبخه في الغد كما تطبخه هي تماما.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "cous"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 85.6,
+   "end": 88.43,
+   "line": "وتسمعك جدتك وصفة الكسكسي وأنت نائم… فتطبخه في الغد كما تطبخه هي تماما.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "cous",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 88.43,
+   "end": 91.23,
+   "line": "جدتك تضحك: من علمك هذا؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "cous",
+    "laugh": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 91.23,
+   "end": 93.8,
+   "line": "وفي سيدي بوسعيد، تغفو في مقهى على التلة… وحولك سياح يتكلمون الألمانية.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidi",
+    "label": "سيدي بوسعيد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 93.8,
+   "end": 96.85,
+   "line": "وفي سيدي بوسعيد، تغفو في مقهى على التلة… وحولك سياح يتكلمون الألمانية.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidi",
+    "label": "سيدي بوسعيد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 96.85,
+   "end": 98.88,
+   "line": "تستيقظ بعد ساعة… وترشدهم إلى الميناء بألمانية سليمة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidi",
+    "wake": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 98.88,
+   "end": 101.42,
+   "line": "تستيقظ بعد ساعة… وترشدهم إلى الميناء بألمانية سليمة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidi",
+    "wake": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 101.42,
+   "end": 103.54,
+   "line": "هم يصفقون… وأنت لا تصدق ما خرج من فمك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidi",
+    "wake": true,
+    "clap": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 103.54,
+   "end": 105.37,
+   "line": "هم يصفقون… وأنت لا تصدق ما خرج من فمك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidi",
+    "wake": true,
+    "clap": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 105.37,
+   "end": 108.44,
+   "line": "وصديقك يوسف يسجل لك دروسه كل مساء… ويقول: أنت أذكى واحد في تونس!",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.38,
+      "pose": "stand",
+      "expr": "joy",
+      "f": 1
+     },
+     {
+      "c": "ADAM",
+      "x": 0.64,
+      "pose": "explain",
+      "expr": "joy",
+      "f": -1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "أذكى واحد في تونس!",
+      "x": 0.5,
+      "y": 0.24,
+      "at": 3.85
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 108.44,
+   "end": 111.39,
+   "line": "وصديقك يوسف يسجل لك دروسه كل مساء… ويقول: أنت أذكى واحد في تونس!",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.38,
+      "pose": "stand",
+      "expr": "joy",
+      "f": 1
+     },
+     {
+      "c": "ADAM",
+      "x": 0.64,
+      "pose": "explain",
+      "expr": "joy",
+      "f": -1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "أذكى واحد في تونس!",
+      "x": 0.5,
+      "y": 0.24,
+      "at": 0.7800000000000069
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 111.39,
+   "end": 114.64,
+   "line": "والمعلم في المعهد يرفع ورقتك أمام القسم: هذه أول مرة أرى فيها علامة كاملة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "exam",
+    "teacher": true,
+    "subj": "الفيزياء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 114.64,
+   "end": 117.45,
+   "line": "والمعلم في المعهد يرفع ورقتك أمام القسم: هذه أول مرة أرى فيها علامة كاملة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "exam",
+    "teacher": true,
+    "subj": "الفيزياء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 117.45,
+   "end": 119.64,
+   "line": "لا تعب، ولا مراجعة، ولا سهر… تنام فقط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "sleep": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 119.64,
+   "end": 121.57,
+   "line": "لا تعب، ولا مراجعة، ولا سهر… تنام فقط.",
+   "scene": "insert drm",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "drm",
+    "sc": "wake",
+    "sleep": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 121.57,
+   "end": 123.69,
+   "line": "هذه أجمل قدرة في العالم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أجمل قدرة في العالم…",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s050",
+   "start": 123.69,
+   "end": 125.86,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب من كل هذا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: في آخر القصة شيء حقيقي…",
+    "small": "أغرب من كل هذا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 125.86,
+   "end": 128.47,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب من كل هذا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: في آخر القصة شيء حقيقي…",
+    "small": "أغرب من كل هذا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 128.47,
+   "end": 131.21,
+   "line": "لكن أذنيك لا تختاران ما تسمعان.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكن… أذناك لا تختاران ما تسمعان",
+    "set": "archive",
+    "coral": true,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s053",
+   "start": 131.21,
+   "end": 133.13,
+   "line": "وتبدأ المشكلة الأولى.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "المشكلة الأولى: كل صوت يُحفظ",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 133.13,
+   "end": 136.37,
+   "line": "بيتكم في المدينة العتيقة، قرب جامع الزيتونة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "medina",
+    "label": "المدينة العتيقة — جامع الزيتونة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 136.37,
+   "end": 139.79,
+   "line": "وجاركم عم الهادي يترك الراديو مفتوحا كل ليلة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "medina",
+    "hadi": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 139.79,
+   "end": 143.14,
+   "line": "فتستيقظ وفي رأسك نشرة الأخبار كلها، وأسعار الطماطم، وإعلان مسحوق غسيل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "head"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 143.14,
+   "end": 145.77,
+   "line": "فتستيقظ وفي رأسك نشرة الأخبار كلها، وأسعار الطماطم، وإعلان مسحوق غسيل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "head",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 145.77,
+   "end": 147.68,
+   "line": "وفي القسم، يسألك المعلم عن معركة تاريخية… فتجيب:",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "laugh",
+    "ask": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 147.68,
+   "end": 149.75,
+   "line": "وفي القسم، يسألك المعلم عن معركة تاريخية… فتجيب:",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "laugh",
+    "ask": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 149.75,
+   "end": 153.17,
+   "line": "الآن بسعر أقل… مسحوق النظافة!",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "laugh"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 153.17,
+   "end": 155.4,
+   "line": "القسم كله يضحك… وأنت لا تعرف من أين جاءت هذه الجملة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "laugh"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 155.4,
+   "end": 157.57,
+   "line": "القسم كله يضحك… وأنت لا تعرف من أين جاءت هذه الجملة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "laugh",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 157.57,
+   "end": 160.08,
+   "line": "وأخوك الصغير يشاهد الرسوم المتحركة في الغرفة نفسها كل مساء.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tv"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 160.08,
+   "end": 161.95,
+   "line": "وأخوك الصغير يشاهد الرسوم المتحركة في الغرفة نفسها كل مساء.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tv",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 161.95,
+   "end": 164.62,
+   "line": "فتجد نفسك في الامتحان تدندن أغنيتها… ولا تستطيع التوقف.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tv",
+    "exam": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 164.62,
+   "end": 166.49,
+   "line": "فتجد نفسك في الامتحان تدندن أغنيتها… ولا تستطيع التوقف.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tv",
+    "exam": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 166.49,
+   "end": 168.56,
+   "line": "وتنام في قطار الضاحية إلى المرسى… عشر دقائق فقط.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "train",
+    "label": "قطار الضاحية — تونس إلى المرسى"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 168.56,
+   "end": 170.95,
+   "line": "وتنام في قطار الضاحية إلى المرسى… عشر دقائق فقط.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "train",
+    "label": "قطار الضاحية — تونس إلى المرسى",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 170.95,
+   "end": 173.38,
+   "line": "فتحفظ كل مكالمة في العربة، وكل شجار، وكل نكتة سخيفة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "train"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 173.38,
+   "end": 175.59,
+   "line": "فتحفظ كل مكالمة في العربة، وكل شجار، وكل نكتة سخيفة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "train",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 175.59,
+   "end": 178.12,
+   "line": "رأسك صار مثل درج لا يغلق… كل شيء يدخل، ولا شيء يخرج.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "drawer",
+    "lbl": "درج لا يُغلق…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 178.12,
+   "end": 180.47,
+   "line": "رأسك صار مثل درج لا يغلق… كل شيء يدخل، ولا شيء يخرج.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "drawer",
+    "lbl": "درج لا يُغلق…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 180.47,
+   "end": 183.59,
+   "line": "وفي الليل، يتشاجر الجيران خلف الجدار.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "wall"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 183.59,
+   "end": 186.23,
+   "line": "وفي الصباح، تحيي جارتك على الدرج… فتخرج من فمك جملة قالها زوجها في الشجار.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "stair"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 186.23,
+   "end": 189.45,
+   "line": "وفي الصباح، تحيي جارتك على الدرج… فتخرج من فمك جملة قالها زوجها في الشجار.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "stair",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 189.45,
+   "end": 193.01,
+   "line": "تنظر إليك مذهولة… وتغلق بابها بقوة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "stair",
+    "slam": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 193.01,
+   "end": 195.29,
+   "line": "وهنا تبدأ المشكلة الثانية.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "2",
+    "label": "المشكلة الثانية: الأسرار",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 195.29,
+   "end": 198.04,
+   "line": "في ليلة هادئة، تهمس أختك ليلى في الهاتف لصديقتها… وهي تظنك نائما.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "phone"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 198.04,
+   "end": 200.99,
+   "line": "في ليلة هادئة، تهمس أختك ليلى في الهاتف لصديقتها… وهي تظنك نائما.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "phone",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 200.99,
+   "end": 203.6,
+   "line": "وفي الفطور، تقول أمام العائلة كلها: ليلى، لماذا رسبت في الرياضيات؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "breakfast",
+    "say": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 203.6,
+   "end": 206.33,
+   "line": "وفي الفطور، تقول أمام العائلة كلها: ليلى، لماذا رسبت في الرياضيات؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "breakfast",
+    "say": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 206.33,
+   "end": 208.9,
+   "line": "تسقط الملعقة من يد أبيك… وليلى تنظر إليك بعينين دامعتين.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "breakfast",
+    "drop": true,
+    "cry": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 208.9,
+   "end": 211.07,
+   "line": "تسقط الملعقة من يد أبيك… وليلى تنظر إليك بعينين دامعتين.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "breakfast",
+    "drop": true,
+    "cry": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 211.07,
+   "end": 212.74,
+   "line": "تقول لك: كنت أثق بك… وتغلق بابها.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "door",
+    "say": "كنت أثق بك…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 212.74,
+   "end": 214.83,
+   "line": "تقول لك: كنت أثق بك… وتغلق بابها.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "door",
+    "say": "كنت أثق بك…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 214.83,
+   "end": 217.38,
+   "line": "ومن تلك الليلة، صار أهلك يتكلمون همسا… حتى وأنت نائم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "hush"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 217.38,
+   "end": 219.53,
+   "line": "ومن تلك الليلة، صار أهلك يتكلمون همسا… حتى وأنت نائم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "hush",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 219.53,
+   "end": 222.23,
+   "line": "ويوسف لم يعد يتصل بك في المساء.",
+   "scene": "stage city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "city",
+    "chars": [
+     {
+      "c": "YOU",
+      "x": 0.3,
+      "pose": "sad",
+      "expr": "sad",
+      "f": 1
+     },
+     {
+      "c": "ADAM",
+      "x": 0.78,
+      "pose": "stand",
+      "expr": "neutral",
+      "f": 1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "يوسف لم يعد يتصل…",
+      "x": 0.5,
+      "y": 0.24
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 222.23,
+   "end": 224.8,
+   "line": "وفي المعهد، صار الجميع يسكتون حين تقترب… كأنك جهاز تسجيل يمشي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "hush",
+    "school": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 224.8,
+   "end": 227.81,
+   "line": "وفي المعهد، صار الجميع يسكتون حين تقترب… كأنك جهاز تسجيل يمشي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "hush",
+    "school": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 227.81,
+   "end": 229.52,
+   "line": "حتى المعلم صار يغلق باب غرفة الأساتذة حين تمر.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "TEACHER",
+      "x": 0.7,
+      "pose": "crossArms",
+      "expr": "worried",
+      "f": -1
+     },
+     {
+      "c": "YOU",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "جهاز تسجيل يمشي؟",
+      "x": 0.5,
+      "y": 0.24
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 229.52,
+   "end": 231.51,
+   "line": "حتى المعلم صار يغلق باب غرفة الأساتذة حين تمر.",
+   "scene": "stage classroom",
+   "set": "classroom",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "classroom",
+    "chars": [
+     {
+      "c": "TEACHER",
+      "x": 0.7,
+      "pose": "crossArms",
+      "expr": "worried",
+      "f": -1
+     },
+     {
+      "c": "YOU",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "sad",
+      "f": 1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "جهاز تسجيل يمشي؟",
+      "x": 0.5,
+      "y": 0.24,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 231.51,
+   "end": 233.35,
+   "line": "ولهذا أصل في العلم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ولهذا أصل في العلم",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s094",
+   "start": 233.35,
+   "end": 236.02,
+   "line": "في عام ألفين وسبعة عشر، أسمع علماء في باريس نائمين أصواتا غريبة طول الليل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "paris",
+    "name": "باريس — 2017"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 236.02,
+   "end": 238.79,
+   "line": "في عام ألفين وسبعة عشر، أسمع علماء في باريس نائمين أصواتا غريبة طول الليل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "paris",
+    "name": "باريس — 2017",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 238.79,
+   "end": 241.52,
+   "line": "ما سمعوه في النوم الخفيف… تعلموه، وعرفوه في الصباح.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "paris",
+    "m": "light"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 241.52,
+   "end": 243.39,
+   "line": "ما سمعوه في النوم الخفيف… تعلموه، وعرفوه في الصباح.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "paris",
+    "m": "light",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 243.39,
+   "end": 245.9,
+   "line": "لكن ما سمعوه في النوم العميق… لم يتعلموه، بل صار أصعب من قبل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "paris",
+    "m": "both"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 245.9,
+   "end": 248.41,
+   "line": "لكن ما سمعوه في النوم العميق… لم يتعلموه، بل صار أصعب من قبل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "paris",
+    "m": "both",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 248.41,
+   "end": 251.36,
+   "line": "كأن الدماغ في النوم العميق يغلق بابه… ويرمي ما يأتيه من الخارج.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 251.36,
+   "end": 253.39,
+   "line": "كأن الدماغ في النوم العميق يغلق بابه… ويرمي ما يأتيه من الخارج.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 253.39,
+   "end": 255.32,
+   "line": "ودماغك أنت… لم يعد يغلق هذا الباب أبدا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "open": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 255.32,
+   "end": 257.17,
+   "line": "ودماغك أنت… لم يعد يغلق هذا الباب أبدا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "open": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 257.17,
+   "end": 259.1,
+   "line": "وتذكر: في آخر الحلقة ستعرف لماذا يغلقه كل ليلة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "في آخر الحلقة:",
+    "small": "لماذا يُغلق دماغك بابه كل ليلة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 259.1,
+   "end": 261.47,
+   "line": "وتذكر: في آخر الحلقة ستعرف لماذا يغلقه كل ليلة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "في آخر الحلقة:",
+    "small": "لماذا يُغلق دماغك بابه كل ليلة؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 261.47,
+   "end": 263.59,
+   "line": "وما زال أمامك أغرب جزء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وما زال أمامك أغرب جزء…",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s107",
+   "start": 263.59,
+   "end": 265.51,
+   "line": "وتأتي المشكلة الثالثة.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "3",
+    "label": "المشكلة الثالثة: ذكريات ليست لك",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 265.51,
+   "end": 268.24,
+   "line": "على العشاء، تحكي لأمك عن رحلتك إلى سوسة… والبحر، والسمك المشوي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sousse",
+    "label": "سوسة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 268.24,
+   "end": 271.29,
+   "line": "على العشاء، تحكي لأمك عن رحلتك إلى سوسة… والبحر، والسمك المشوي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sousse",
+    "label": "سوسة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 271.29,
+   "end": 274.87,
+   "line": "أمك تنظر إليك: أنت لم تذهب إلى سوسة في حياتك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sousse",
+    "q": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 274.87,
+   "end": 277.48,
+   "line": "هذه رحلة عم الهادي… حكاها لزوجته قبل أسبوع، وأنت نائم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sousse",
+    "hadi": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 277.48,
+   "end": 280.23,
+   "line": "هذه رحلة عم الهادي… حكاها لزوجته قبل أسبوع، وأنت نائم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sousse",
+    "hadi": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 280.23,
+   "end": 283.06,
+   "line": "ذكريات الناس صارت تختلط بذكرياتك… ولم تعد تعرف أيها لك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mix",
+    "lbl": "لي… أم لهم؟",
+    "ly": 0.18
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 283.06,
+   "end": 284.99,
+   "line": "ذكريات الناس صارت تختلط بذكرياتك… ولم تعد تعرف أيها لك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mix",
+    "lbl": "لي… أم لهم؟",
+    "ly": 0.18,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 284.99,
+   "end": 287.18,
+   "line": "وتحلم أحلاما ليست لك: أعراس الجيران، وديونهم، وخوفهم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "dreams"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 287.18,
+   "end": 289.43,
+   "line": "وتحلم أحلاما ليست لك: أعراس الجيران، وديونهم، وخوفهم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "dreams",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 289.43,
+   "end": 291.26,
+   "line": "وتستيقظ كل صباح متعبا… كأنك لم تنم لحظة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tired"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 291.26,
+   "end": 293.55,
+   "line": "وتستيقظ كل صباح متعبا… كأنك لم تنم لحظة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tired",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 293.55,
+   "end": 296.24,
+   "line": "وتنسى أين وضعت مفتاح البيت… وأنت الذي لا ينسى شيئا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tired",
+    "key": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 296.24,
+   "end": 298.17,
+   "line": "وتنسى أين وضعت مفتاح البيت… وأنت الذي لا ينسى شيئا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "tired",
+    "key": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 298.17,
+   "end": 300.16,
+   "line": "تقف أمام المرآة، وتسأل نفسك: ما أجمل ذكرى عندي أنا؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mirror"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 300.16,
+   "end": 302.57,
+   "line": "تقف أمام المرآة، وتسأل نفسك: ما أجمل ذكرى عندي أنا؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mirror",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 302.57,
+   "end": 304.84,
+   "line": "فلا تسمع في رأسك إلا الراديو… وأصوات الغرباء.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mirror",
+    "radio": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 304.84,
+   "end": 306.41,
+   "line": "فلا تسمع في رأسك إلا الراديو… وأصوات الغرباء.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mirror",
+    "radio": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 306.41,
+   "end": 308.73,
+   "line": "وهنا يأتي الثمن الذي لم تتوقعه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهنا يأتي الثمن…",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s126",
+   "start": 308.73,
+   "end": 310.68,
+   "line": "تذهب مع أمك إلى طبيبة نوم في مستشفى شارل نيكول.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "c": "YOU",
+      "x": 0.44,
+      "pose": "stand",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "c": "MAYA",
+      "x": 0.74,
+      "pose": "explain",
+      "expr": "neutral",
+      "f": -1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.1
+     },
+     {
+      "s": "مستشفى شارل نيكول — تونس",
+      "x": 0.5,
+      "y": 0.2
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 310.68,
+   "end": 312.39,
+   "line": "تذهب مع أمك إلى طبيبة نوم في مستشفى شارل نيكول.",
+   "scene": "stage clinic",
+   "set": "clinic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "stage",
+    "set": "clinic",
+    "chars": [
+     {
+      "c": "MOM",
+      "x": 0.3,
+      "pose": "stand",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "c": "YOU",
+      "x": 0.44,
+      "pose": "stand",
+      "expr": "worried",
+      "f": 1
+     },
+     {
+      "c": "MAYA",
+      "x": 0.74,
+      "pose": "explain",
+      "expr": "neutral",
+      "f": -1
+     }
+    ],
+    "labels": [
+     {
+      "s": "تمثيل",
+      "x": 0.93,
+      "y": 0.08,
+      "size": 34,
+      "cream": true,
+      "at": 0.05
+     },
+     {
+      "s": "مستشفى شارل نيكول — تونس",
+      "x": 0.5,
+      "y": 0.2,
+      "at": 0.05
+     }
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 312.39,
+   "end": 314.72,
+   "line": "تضع على رأسك أسلاكا صغيرة… وتراقب دماغك ليلة كاملة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 314.72,
+   "end": 316.99,
+   "line": "تضع على رأسك أسلاكا صغيرة… وتراقب دماغك ليلة كاملة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 316.99,
+   "end": 319.0,
+   "line": "وعلى الشاشة أمامها، خطوط ترتفع وتنخفض طول الليل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "nod": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 319.0,
+   "end": 321.15,
+   "line": "وعلى الشاشة أمامها، خطوط ترتفع وتنخفض طول الليل.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "nod": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 321.15,
+   "end": 324.14,
+   "line": "كلما مرت سيارة في الشارع… أو سعل مريض في الغرفة المجاورة… قفزت الخطوط.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "jump": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 324.14,
+   "end": 327.03,
+   "line": "كلما مرت سيارة في الشارع… أو سعل مريض في الغرفة المجاورة… قفزت الخطوط.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "jump": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 327.03,
+   "end": 329.06,
+   "line": "الطبيبة تهز رأسها ببطء، وتكتب في دفترها شيئا لا تراه.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "nod": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 329.06,
+   "end": 331.35,
+   "line": "الطبيبة تهز رأسها ببطء، وتكتب في دفترها شيئا لا تراه.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "nod": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 331.35,
+   "end": 334.06,
+   "line": "وفي الصباح تقول: دماغك يسمع طول الليل… ولا يدخل النوم العميق أبدا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "say": "دماغك يسمع طول الليل…",
+    "awake": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 334.06,
+   "end": 336.93,
+   "line": "وفي الصباح تقول: دماغك يسمع طول الليل… ولا يدخل النوم العميق أبدا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "eeg",
+    "say": "دماغك يسمع طول الليل…",
+    "awake": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 336.93,
+   "end": 339.34,
+   "line": "في النوم العميق يرتب الدماغ ذكريات يومك… ويرمي ما لا تحتاجه.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sort"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 339.34,
+   "end": 341.39,
+   "line": "في النوم العميق يرتب الدماغ ذكريات يومك… ويرمي ما لا تحتاجه.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sort",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 341.39,
+   "end": 343.62,
+   "line": "وأنت… أغلقت غرفة الترتيب، وفتحت الباب لكل صوت.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sort",
+    "closed": true,
+    "lbl": "أغلقت غرفة الترتيب…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 343.62,
+   "end": 346.27,
+   "line": "وأنت… أغلقت غرفة الترتيب، وفتحت الباب لكل صوت.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sort",
+    "closed": true,
+    "lbl": "أغلقت غرفة الترتيب…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 346.27,
+   "end": 348.06,
+   "line": "كلما حفظت من الخارج أكثر… ضاع منك أنت أكثر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "كلما حفظت من الخارج أكثر…",
+    "small": "ضاع منك أنت أكثر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 348.06,
+   "end": 350.07,
+   "line": "كلما حفظت من الخارج أكثر… ضاع منك أنت أكثر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "كلما حفظت من الخارج أكثر…",
+    "small": "ضاع منك أنت أكثر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 350.07,
+   "end": 352.42,
+   "line": "وإذا بقيت هكذا… فقد تحفظ كلام المدينة كله، وتنسى نفسك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mix",
+    "lbl": "تحفظ كلام المدينة… وتنسى نفسك",
+    "ly": 0.18
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 352.42,
+   "end": 354.51,
+   "line": "وإذا بقيت هكذا… فقد تحفظ كلام المدينة كله، وتنسى نفسك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "mix",
+    "lbl": "تحفظ كلام المدينة… وتنسى نفسك",
+    "ly": 0.18,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 354.51,
+   "end": 357.14,
+   "line": "تخرج إلى شارع الحبيب بورقيبة… والساعة الكبيرة تدق.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "avenue",
+    "walk": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 357.14,
+   "end": 358.91,
+   "line": "تخرج إلى شارع الحبيب بورقيبة… والساعة الكبيرة تدق.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "avenue",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 358.91,
+   "end": 361.46,
+   "line": "وأصوات المدينة كلها تدخل رأسك… وأنت تبحث فيه عن صوتك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "avenue",
+    "lbl": "أين صوتك أنت؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 361.46,
+   "end": 363.31,
+   "line": "وأصوات المدينة كلها تدخل رأسك… وأنت تبحث فيه عن صوتك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "avenue",
+    "lbl": "أين صوتك أنت؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 363.31,
+   "end": 364.65,
+   "line": "عليك أن تختار.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "عليك أن تختار",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s151",
+   "start": 364.65,
+   "end": 367.72,
+   "line": "تشتري سدادتين للأذنين… وتطفئ الهاتف… وتغلق النافذة على راديو عم الهادي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "plugs"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 367.72,
+   "end": 371.23,
+   "line": "تشتري سدادتين للأذنين… وتطفئ الهاتف… وتغلق النافذة على راديو عم الهادي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "plugs",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 371.23,
+   "end": 373.28,
+   "line": "وتنام في صمت تام… أول مرة منذ أسابيع.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "calm"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 373.28,
+   "end": 375.13,
+   "line": "وتنام في صمت تام… أول مرة منذ أسابيع.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "calm",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 375.13,
+   "end": 377.8,
+   "line": "وفي الصباح، تستيقظ خفيفا… وتتذكر أين المفتاح.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "calm",
+    "day": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 377.8,
+   "end": 379.73,
+   "line": "وفي الصباح، تستيقظ خفيفا… وتتذكر أين المفتاح.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "calm",
+    "day": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 379.73,
+   "end": 382.0,
+   "line": "وتعود تذاكر وأنت مستيقظ… صفحة صفحة، مثل الجميع.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "study"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 382.0,
+   "end": 384.29,
+   "line": "وتعود تذاكر وأنت مستيقظ… صفحة صفحة، مثل الجميع.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "study",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 384.29,
+   "end": 386.36,
+   "line": "وتطرق باب ليلى، وتقول: آسف… سرك لم يكن لي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "door",
+    "open": true,
+    "say": "آسف… سرّك لم يكن لي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 386.36,
+   "end": 389.11,
+   "line": "وتطرق باب ليلى، وتقول: آسف… سرك لم يكن لي.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "door",
+    "open": true,
+    "say": "آسف… سرّك لم يكن لي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 389.11,
+   "end": 392.45,
+   "line": "تفتح ليلى الباب بعد لحظة… وتبتسم.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "door",
+    "open": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 392.45,
+   "end": 395.14,
+   "line": "وفي المساء، تمشيان معا بين بيوت سيدي بوسعيد البيضاء وأبوابها الزرقاء.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidiwalk",
+    "lbl": "سيدي بوسعيد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 395.14,
+   "end": 397.47,
+   "line": "وفي المساء، تمشيان معا بين بيوت سيدي بوسعيد البيضاء وأبوابها الزرقاء.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidiwalk",
+    "lbl": "سيدي بوسعيد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 397.47,
+   "end": 400.02,
+   "line": "تحكي لك يومها… وأنت مستيقظ تماما، تسمع وتختار ما تحفظ.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidiwalk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 400.02,
+   "end": 402.57,
+   "line": "تحكي لك يومها… وأنت مستيقظ تماما، تسمع وتختار ما تحفظ.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidiwalk",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 402.57,
+   "end": 405.28,
+   "line": "وفي يوم الباكالوريا، تكتب ما تعلمته أنت… لا ما سمعته المدينة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bac"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 405.28,
+   "end": 407.79,
+   "line": "وفي يوم الباكالوريا، تكتب ما تعلمته أنت… لا ما سمعته المدينة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bac",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 407.79,
+   "end": 409.49,
+   "line": "والآن تعرف الجواب.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "الجواب الموعود",
+    "set": "archive"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s169",
+   "start": 409.49,
+   "end": 411.76,
+   "line": "دماغك يغلق بابه كل ليلة… ليحمي ذكرياتك أنت.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "lbl": "يُغلق بابه… ليحمي ذكرياتك أنت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 411.76,
+   "end": 413.71,
+   "line": "دماغك يغلق بابه كل ليلة… ليحمي ذكرياتك أنت.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "gate",
+    "lbl": "يُغلق بابه… ليحمي ذكرياتك أنت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 413.71,
+   "end": 416.84,
+   "line": "النوم العميق ليس وقتا ضائعا… بل هو الحارس الذي يقرر: هذا لك، وهذا ليس لك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "النوم العميق ليس وقتًا ضائعًا…",
+    "small": "بل حارس يقرر: هذا لك، وهذا ليس لك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 416.84,
+   "end": 419.99,
+   "line": "النوم العميق ليس وقتا ضائعا… بل هو الحارس الذي يقرر: هذا لك، وهذا ليس لك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "النوم العميق ليس وقتًا ضائعًا…",
+    "small": "بل حارس يقرر: هذا لك، وهذا ليس لك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 419.99,
+   "end": 422.71,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "والآن… ما الحقيقي في هذه القصة؟",
+    "set": "archive",
+    "size": 56,
+    "str2": "الحقيقة",
+    "at2": 0.6
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s174",
+   "start": 422.71,
+   "end": 425.693,
+   "line": "في عام ألفين وتسعة عشر، في جامعة برن في سويسرا، نام متطوعون وعلى رؤوسهم أسلاك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "name": "جامعة برن، سويسرا — 2019"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 425.693,
+   "end": 428.87,
+   "line": "في عام ألفين وتسعة عشر، في جامعة برن في سويسرا، نام متطوعون وعلى رؤوسهم أسلاك.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "name": "جامعة برن، سويسرا — 2019",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 428.87,
+   "end": 432.38,
+   "line": "وفي أعمق نومهم، أسمعهم العلماء كلمات مخترعة لا معنى لها… ومع كل واحدة كلمة يعرفونها.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "pairs"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 432.38,
+   "end": 435.97,
+   "line": "وفي أعمق نومهم، أسمعهم العلماء كلمات مخترعة لا معنى لها… ومع كل واحدة كلمة يعرفونها.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "pairs",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 435.97,
+   "end": 438.16,
+   "line": "كلمة مخترعة مع «فيل»… وكلمة أخرى مع «مفتاح».",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "pairs",
+    "lbl": "كلمات مخترعة… مع كلمات يعرفونها",
+    "ly": 0.62
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 438.16,
+   "end": 439.87,
+   "line": "كلمة مخترعة مع «فيل»… وكلمة أخرى مع «مفتاح».",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "pairs",
+    "lbl": "كلمات مخترعة… مع كلمات يعرفونها",
+    "ly": 0.62,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 439.87,
+   "end": 442.5,
+   "line": "وتوقتوها بدقة: في اللحظة التي تستيقظ فيها خلايا الدماغ لجزء من الثانية.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "peak"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 442.5,
+   "end": 445.49,
+   "line": "وتوقتوها بدقة: في اللحظة التي تستيقظ فيها خلايا الدماغ لجزء من الثانية.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "peak",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 445.49,
+   "end": 448.97,
+   "line": "وفي الصباح، لم يتذكروا أنهم سمعوا شيئا.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "test",
+    "lbl": "لم يتذكروا شيئًا…",
+    "ly": 0.41
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 448.97,
+   "end": 450.92,
+   "line": "لكن حين سألوهم: هل هذه الكلمة لشيء كبير أم صغير؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "test"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 450.92,
+   "end": 452.77,
+   "line": "لكن حين سألوهم: هل هذه الكلمة لشيء كبير أم صغير؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "test",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 452.77,
+   "end": 456.07,
+   "line": "اختاروا الجواب الصحيح… أكثر من الصدفة.",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "bern",
+    "m": "test"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 456.07,
+   "end": 458.06,
+   "line": "تعلموا كلمات جديدة وهم نائمون… دون أن يعرفوا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "تعلّموا كلمات جديدة وهم نائمون…",
+    "small": "دون أن يعرفوا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 458.06,
+   "end": 460.09,
+   "line": "تعلموا كلمات جديدة وهم نائمون… دون أن يعرفوا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "تعلّموا كلمات جديدة وهم نائمون…",
+    "small": "دون أن يعرفوا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 460.09,
+   "end": 463.26,
+   "line": "قصتك خيال… لكن أن يسمع دماغك ويتعلم وأنت نائم… حقيقة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "قصتك خيال…",
+    "small": "لكن أن يسمع دماغك ويتعلم وأنت نائم… حقيقة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 463.26,
+   "end": 466.11,
+   "line": "قصتك خيال… لكن أن يسمع دماغك ويتعلم وأنت نائم… حقيقة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "قصتك خيال…",
+    "small": "لكن أن يسمع دماغك ويتعلم وأنت نائم… حقيقة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 466.11,
+   "end": 468.34,
+   "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 468.34,
+   "end": 471.19,
+   "line": "إذا أعجبتك القصة، فاضغط إعجابا، واشترك في القناة، وفعل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب • اشتراك • جرس • شارك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 471.19,
+   "end": 475.83,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "str2": "الحلقة القادمة",
+    "at2": 0.8,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s193",
+   "start": 475.83,
+   "end": 478.79,
+   "line": "والآن سؤالنا لك: هل أنت من تونس؟",
+   "scene": "insert slp",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "slp",
+    "sc": "sidiwalk",
+    "lbl": "هل أنت من تونس؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 478.79,
+   "end": 482.76,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… ولو حفظت كل ما تسمعه نائما، فماذا ستشغل قرب وسادتك أولا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من أي مدينة تشاهدنا؟",
+    "small": "ماذا ستشغّل قرب وسادتك أولًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s195",
+   "start": 482.76,
+   "end": 486.89,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… ولو حفظت كل ما تسمعه نائما، فماذا ستشغل قرب وسادتك أولا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من أي مدينة تشاهدنا؟",
+    "small": "ماذا ستشغّل قرب وسادتك أولًا؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 486.89,
+   "end": 489.64,
+   "line": "وشارك القصة مع صديق… ينام دائما في الدرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "شارك القصة مع صديق ينام في الدرس"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 489.64,
+   "end": 492.471,
+   "line": "وشارك القصة مع صديق… ينام دائما في الدرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "شارك القصة مع صديق ينام في الدرس",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 0.0,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 8.0,
+   "end": 23.17,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 23.17,
+   "end": 51.95,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 51.95,
+   "end": 128.47,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 128.47,
+   "end": 206.33,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 206.33,
+   "end": 231.51,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 231.51,
+   "end": 263.59,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 263.59,
+   "end": 306.41,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 306.41,
+   "end": 364.65,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 364.65,
+   "end": 419.99,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 419.99,
+   "end": 492.471,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}

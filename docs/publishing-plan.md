@@ -75,7 +75,7 @@
 | 2027-01-10 | الأحد | 27-never-stop-growing/02-galileo-giants | — |
 | 2027-01-11 | الاثنين | 28-limitless-strength/02-brain-brake | الحلقة 34: ترى بأصابعك (34-seeing-fingers) |
 | 2027-01-12 | الثلاثاء | 29-no-heat-no-cold/02-hottest-asia | — |
-| 2027-01-13 | الأربعاء | 30-no-food/02-minnesota | — |
+| 2027-01-13 | الأربعاء | 30-no-food/02-minnesota | الحلقة 35: تحفظ وأنت نائم (35-sleep-learning) |
 | 2027-01-14 | الخميس | 31-all-languages/02-stroop | — |
 | 2027-01-15 | الجمعة | 25-animal-talk/03-bats-argue | — |
 | 2027-01-16 | السبت | 26-glass-body/03-ana-huna | — |
@@ -103,7 +103,11 @@
 | 2027-02-07 | الأحد | 34-seeing-fingers/02-erik-tongue | — |
 | 2027-02-08 | الاثنين | 34-seeing-fingers/03-braille-stroke | — |
 | 2027-02-09 | الثلاثاء | 34-seeing-fingers/04-hamra-handshake | — |
-| بعد ذلك | — | شورتس الحلقات 16–24 (تُعاد صناعتها عند الطلب) والحلقة 35 فما بعدها | حلقة كل يومين (الحلقة 35 يوم 2027-01-13) |
+| 2027-02-10 | الأربعاء | 35-sleep-learning/01-meow-in-sleep | — |
+| 2027-02-11 | الخميس | 35-sleep-learning/02-bern-words | — |
+| 2027-02-12 | الجمعة | 35-sleep-learning/03-brain-door | — |
+| 2027-02-13 | السبت | 35-sleep-learning/04-sister-secret | — |
+| بعد ذلك | — | شورتس الحلقات 16–24 (تُعاد صناعتها عند الطلب) والحلقة 36 فما بعدها | حلقة كل يومين (الحلقة 36 يوم 2027-01-15) |
 
 ## قائمة تشغيل الشورتس
 العنوان: ماذا لو؟ في دقيقة | شورتس عالم لو
