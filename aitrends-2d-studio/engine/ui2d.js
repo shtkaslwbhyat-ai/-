@@ -79,11 +79,25 @@ export function endScreen(g, t, o = {}) {
   const n = cast.length, gap = Math.min(V(150, 120), (E.W * 0.85) / Math.max(1, n)), y0 = E.H - V(170, 420);
   cast.forEach((of, i) => { const k = ease.out(prog(t, 0.3 + i * 0.08, 0.7 + i * 0.08)); drawFigure(g, { x: E.W / 2 + (i - (n - 1) / 2) * gap, y: y0 + (1 - k) * 40, s: V(0.9, 1.05), facing: 1, outfit: of, pose: POSES.relaxed, expr: 'smile', alpha: k, rim: { color: rim, dir: [0, 1] } }); });
 }
+// Caption phrases never cross a sentence end or a pause, so a short cut at a sentence start
+// never shows words from the previous sentence. Groups are computed once per word list.
+const _capCache = new WeakMap();
+function capGroups(words, max) {
+  const hit = _capCache.get(words); if (hit && hit.max === max) return hit;
+  const start = new Array(words.length), end = new Array(words.length); let s = 0;
+  const flush = (e) => { for (let k = s; k < e; k++) { start[k] = s; end[k] = e; } s = e; };
+  for (let k = 1; k <= words.length; k++) {
+    if (k === words.length) { flush(k); break; }
+    const prev = words[k - 1].word.trim(), brk = /[.؟?!…:]$/.test(prev) || words[k].start - words[k - 1].end > 0.6;
+    if (brk || k - s >= max) flush(k);
+  }
+  const g = { max, start, end }; _capCache.set(words, g); return g;
+}
 // Word-level captions (great for 9:16). Shows a 3–4 word phrase, current word highlighted.
 export function captions(g, globalT, o = {}) {
   const words = E.words; if (!words.length) return; const { y = V(E.H - 150, E.H * 0.79), size = V(56, 74), max = 5, color = '#ffffff', hi = S().ui.gold } = o;
   let i = -1; for (let k = words.length - 1; k >= 0; k--) if (globalT >= words[k].start - 0.05) { if (globalT <= words[k].end + 0.35) i = k; break; } if (i < 0) return;
-  const st = Math.floor(i / max) * max, group = words.slice(st, st + max);
+  const gs = capGroups(words, max), st = gs.start[i], group = words.slice(st, gs.end[i]);
   const clean = (s) => s.trim().replace(/[\u064B-\u0652\u0670]/g, '').replace(/[.؟?!,،]+$/g, '').replace(/^\.+|\.+$/g, '');
   const strs = group.map(w => clean(w.word)); const rtl = /[\u0600-\u06FF]/.test(strs.join(''));
   const w0 = strs.map(s => measure(g, s, size, FONTS.ui, 900)).reduce((a, b) => a + b, 0) + size * 0.3 * (strs.length - 1);
