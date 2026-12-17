@@ -30,3 +30,6 @@ description: المدقق في قناة "عالم لو". يستخدم بعد ك�
 
 ## فحص النصوص (2026-12-03)
 لا توافق على الرندر قبل أن يمر `tools/check_inserts.py` و`tools/check_labels.py` و`tools/check_cast.py` و`tools/check_opening.py` بلا تحذير.
+
+## فحص الاحتفاظ (2026-12-17)
+- لا موافقة على الرندر قبل أن يمر `tools/check_retention.py` بلا فجوات أطول من 60 ث، وبلا عبارة ختام مبكرة.
