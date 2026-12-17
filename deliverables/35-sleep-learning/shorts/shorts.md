@@ -3,10 +3,10 @@
 
 | الملف | المدة |
 |---|---|
-| 01-meow-in-sleep.mp4 | D1 |
-| 02-bern-words.mp4 | D2 |
-| 03-brain-door.mp4 | D3 |
-| 04-sister-secret.mp4 | D4 |
+| 01-meow-in-sleep.mp4 | 0:28 |
+| 02-bern-words.mp4 | 0:34 |
+| 03-brain-door.mp4 | 0:26 |
+| 04-sister-secret.mp4 | 0:27 |
 
 ## 📝 العناوين والأوصاف الكاملة (العنوان بعد "·" الأولى)
 
