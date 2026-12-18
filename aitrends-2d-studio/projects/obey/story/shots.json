@@ -1,0 +1,7004 @@
+{
+ "title": "ماذا لو حفظت كل ما تسمعه… وأنت نائم؟",
+ "duration": 775.482,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.79,
+   "line": "مديرك الذي صرخ في وجهك أمس أمام الجميع…",
+   "scene": "insert oby",
+   "set": "",
+   "bars": "scope",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "lbl": "مديرك الذي صرخ أمس…",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.79,
+   "end": 5.09,
+   "line": "يجلس الآن ويصب لك الشاي!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "lbl": "…يصبّ لك الشاي!",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 5.09,
+   "end": 7.06,
+   "line": "ماذا لو صار كل من يسمع صوتك… يطيعك فورا؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو صار كل من يسمع صوتك…",
+     "يطيعك فورًا؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 7.06,
+   "end": 9.03,
+   "line": "ماذا لو صار كل من يسمع صوتك… يطيعك فورا؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 9.03,
+   "end": 10.695,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كان صوت واحد يقول «لا»… أقوى من قدرتك كلها؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "first",
+    "lbl": "في آخر الحلقة: لماذا كان صوت واحد يقول «لا»… أقوى من قدرتك كلها؟",
+    "ly": 0.1,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 10.695,
+   "end": 12.36,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كان صوت واحد يقول «لا»… أقوى من قدرتك كلها؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 12.36,
+   "end": 15.47,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كان صوت واحد يقول «لا»… أقوى من قدرتك كلها؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "first",
+    "lbl": "في آخر الحلقة: لماذا كان صوت واحد يقول «لا»… أقوى من قدرتك كلها؟",
+    "ly": 0.1,
+    "ls": 40,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.47,
+   "end": 18.14,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 18.14,
+   "end": 20.69,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 20.69,
+   "end": 26.35,
+   "line": "لكن العلم يقول شيئا غريبا: الناس يطيعون أصلا… أكثر مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الناس يطيعون أصلًا… أكثر مما تتخيل",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s011",
+   "start": 26.35,
+   "end": 29.42,
+   "line": "في عام ألف وتسعمئة وستة وستين، اتصل رجل بممرضات في مستشفيين أمريكيين.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "name": "مستشفيان أمريكيان — 1966"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 29.42,
+   "end": 32.07,
+   "line": "في عام ألف وتسعمئة وستة وستين، اتصل رجل بممرضات في مستشفيين أمريكيين.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "name": "مستشفيان أمريكيان — 1966",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 32.07,
+   "end": 35.32,
+   "line": "قال إنه طبيب… وطلب دواء لمريض، بضعف أكبر جرعة مكتوبة على العلبة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "go": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 35.32,
+   "end": 38.17,
+   "line": "قال إنه طبيب… وطلب دواء لمريض، بضعف أكبر جرعة مكتوبة على العلبة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "go": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 38.17,
+   "end": 40.18,
+   "line": "لم تر الممرضات وجهه قط… ولم يسمعن اسمه من قبل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 40.18,
+   "end": 42.09,
+   "line": "لم تر الممرضات وجهه قط… ولم يسمعن اسمه من قبل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 42.09,
+   "end": 45.18,
+   "line": "ومع ذلك… جهزت إحدى وعشرون ممرضة من اثنتين وعشرين الدواء، وذهبن به إلى المريض!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "go": true,
+    "n": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 45.18,
+   "end": 48.59,
+   "line": "ومع ذلك… جهزت إحدى وعشرون ممرضة من اثنتين وعشرين الدواء، وذهبن به إلى المريض!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "go": true,
+    "n": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 48.59,
+   "end": 52.13,
+   "line": "أوقفهن الباحثون في الطريق… قبل أن يصلن إليه.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "nurse",
+    "go": true,
+    "lbl": "أُوقفن قبل الوصول إلى المريض",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 52.13,
+   "end": 54.41,
+   "line": "صوت على الهاتف… كان يكفي.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "صوتٌ على الهاتف…",
+    "small": "كان يكفي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 54.41,
+   "end": 58.15,
+   "line": "أما أنت… فصوتك لا يحتاج إلى هاتف.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أما أنت… فصوتك لا يحتاج إلى هاتف",
+    "set": "archive",
+    "coral": true,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s022",
+   "start": 58.15,
+   "end": 60.89,
+   "line": "تبدأ القصة صباح أحد عادي في جدة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "lbl": "جدة — صباح الأحد",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 60.89,
+   "end": 63.54,
+   "line": "زحمة على طريق المدينة… وحر رطب… وأنت متأخر عشر دقائق.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 63.54,
+   "end": 66.13,
+   "line": "زحمة على طريق المدينة… وحر رطب… وأنت متأخر عشر دقائق.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 66.13,
+   "end": 68.56,
+   "line": "يوقفك شرطي المرور، فتقول له بلا تفكير: «دعني أمر».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "say": "دعني أمرّ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 68.56,
+   "end": 70.87,
+   "line": "يوقفك شرطي المرور، فتقول له بلا تفكير: «دعني أمر».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "say": "دعني أمرّ",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 70.87,
+   "end": 72.9,
+   "line": "فيبتعد فورا… ويشير لك بيده أن تتقدم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "go": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 72.9,
+   "end": 74.79,
+   "line": "فيبتعد فورا… ويشير لك بيده أن تتقدم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "go": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 74.79,
+   "end": 77.53,
+   "line": "تضحك. صدفة؟… لا أكثر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "police",
+    "go": true,
+    "lbl": "صدفة… لا أكثر؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 77.53,
+   "end": 79.4,
+   "line": "في الشركة، ينتظرك الأستاذ ماجد… مديرك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "pose": "stand",
+    "yex": "worried",
+    "ex": "angry",
+    "lbl": "الأستاذ ماجد — المدير"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 79.4,
+   "end": 81.19,
+   "line": "في الشركة، ينتظرك الأستاذ ماجد… مديرك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "pose": "stand",
+    "yex": "worried",
+    "ex": "angry",
+    "lbl": "الأستاذ ماجد — المدير",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 81.19,
+   "end": 84.43,
+   "line": "الرجل نفسه الذي مزق تقريرك أمس أمام الجميع.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "angry",
+    "say": "هذا تقرير؟!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 84.43,
+   "end": 86.52,
+   "line": "وقال لك يومها: «أنت لن تصير شيئا… أبدا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "angry",
+    "say": "أنت لن تصير شيئًا… أبدًا",
+    "yex": "sad",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 86.52,
+   "end": 88.57,
+   "line": "وقال لك يومها: «أنت لن تصير شيئا… أبدا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "angry",
+    "say": "أنت لن تصير شيئًا… أبدًا",
+    "yex": "sad",
+    "pose": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 88.57,
+   "end": 91.39,
+   "line": "يرفع صوته: «متأخر مرة أخرى؟»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "yell": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 91.39,
+   "end": 94.33,
+   "line": "فتقول له، وأنت متعب: «اجلس».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "yell": true,
+    "say": "متأخر مرة أخرى؟!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 94.33,
+   "end": 95.53,
+   "line": "فيجلس.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "sit": true,
+    "pour": false,
+    "you": "point",
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 95.53,
+   "end": 96.97,
+   "line": "يسكت المكتب كله.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "sit": true,
+    "pour": false,
+    "you": "stand",
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 96.97,
+   "end": 99.79,
+   "line": "تقول بصوت أخفض: «صب لي شايا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "sit": true,
+    "pour": false,
+    "you": "point",
+    "yex": "smirk",
+    "say": "صُبّ لي شايًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 99.79,
+   "end": 103.25,
+   "line": "فيقوم ماجد… ويصب لك الشاي بيديه!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 103.25,
+   "end": 106.67,
+   "line": "تنظر إلى زملائك. لا أحد يتنفس.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "tea",
+    "lbl": "لا أحد يتنفّس…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 106.67,
+   "end": 109.14,
+   "line": "الآن فهمت: ليست صدفة. كل من يسمع صوتك… يطيعك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "ليست صدفة…",
+    "small": "كل من يسمع صوتك يطيعك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 109.14,
+   "end": 111.55,
+   "line": "الآن فهمت: ليست صدفة. كل من يسمع صوتك… يطيعك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "ليست صدفة…",
+    "small": "كل من يسمع صوتك يطيعك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 111.55,
+   "end": 113.32,
+   "line": "في الظهر، تقول للمحاسب: «زد راتبي». فيزيده.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "raise"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 113.32,
+   "end": 115.81,
+   "line": "في الظهر، تقول للمحاسب: «زد راتبي». فيزيده.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "raise",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 115.81,
+   "end": 117.84,
+   "line": "وفي العصر، تدخل اجتماع الإدارة وتقول: «أنا المدير الجديد».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "say": "أنا المدير الجديد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 117.84,
+   "end": 120.19,
+   "line": "وفي العصر، تدخل اجتماع الإدارة وتقول: «أنا المدير الجديد».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "say": "أنا المدير الجديد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 120.19,
+   "end": 122.48,
+   "line": "فيصفقون… ويعطونك مكتب ماجد، المطل على البحر الأحمر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "clap": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 122.48,
+   "end": 124.95,
+   "line": "فيصفقون… ويعطونك مكتب ماجد، المطل على البحر الأحمر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "clap": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 124.95,
+   "end": 127.94,
+   "line": "وفي المساء، تدخل مطعما على شارع التحلية، وتقول للنادل: «أحضر أفضل ما عندكم».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "feast",
+    "lbl": "شارع التحلية",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 127.94,
+   "end": 130.45,
+   "line": "وفي المساء، تدخل مطعما على شارع التحلية، وتقول للنادل: «أحضر أفضل ما عندكم».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "feast",
+    "lbl": "شارع التحلية",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 130.45,
+   "end": 132.86,
+   "line": "فيخرج الطهاة كلهم… ويصفون الأطباق أمامك حتى آخر الطاولة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "feast"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 132.86,
+   "end": 135.77,
+   "line": "فيخرج الطهاة كلهم… ويصفون الأطباق أمامك حتى آخر الطاولة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "feast",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 135.77,
+   "end": 137.48,
+   "line": "لكن المفاجأة الأكبر… كانت على كورنيش جدة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap",
+    "lbl": "كورنيش جدة — نافورة الملك فهد",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 137.48,
+   "end": 139.55,
+   "line": "لكن المفاجأة الأكبر… كانت على كورنيش جدة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap",
+    "lbl": "كورنيش جدة — نافورة الملك فهد",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 139.55,
+   "end": 141.42,
+   "line": "تشير إلى نافورة الملك فهد، وتقول للناس: «صفقوا لها».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap",
+    "point": true,
+    "say": "صفّقوا لها!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 141.42,
+   "end": 143.95,
+   "line": "تشير إلى نافورة الملك فهد، وتقول للناس: «صفقوا لها».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap",
+    "point": true,
+    "say": "صفّقوا لها!",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 143.95,
+   "end": 147.05,
+   "line": "فيصفق الكورنيش كله… للنافورة!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 147.05,
+   "end": 148.97,
+   "line": "تضحك حتى تدمع عيناك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 148.97,
+   "end": 151.28,
+   "line": "وفي طريقك إلى السيارة، ترى رجلا يصرخ على بائع صغير في بقالة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "sorry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 151.28,
+   "end": 153.61,
+   "line": "وفي طريقك إلى السيارة، ترى رجلا يصرخ على بائع صغير في بقالة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "sorry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 153.61,
+   "end": 155.85,
+   "line": "فتقول له: «اعتذر منه».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "sorry",
+    "say": "اعتذر منه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 155.85,
+   "end": 157.92,
+   "line": "فيعتذر الرجل… ويدفع ثمن أغراض الطابور كله.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "sorry",
+    "done": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 157.92,
+   "end": 159.75,
+   "line": "فيعتذر الرجل… ويدفع ثمن أغراض الطابور كله.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "sorry",
+    "done": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 159.75,
+   "end": 162.85,
+   "line": "يوم واحد… وصرت أقوى رجل في جدة.",
+   "scene": "bigline city",
+   "set": "city",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "يومٌ واحد… وصرتَ أقوى رجل في جدة",
+    "set": "city",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s066",
+   "start": 162.85,
+   "end": 165.67,
+   "line": "والغريب أن العلم يعرف قوة تشبه قوتك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والغريب أن العلم يعرف قوة تشبه قوتك",
+    "set": "archive",
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s067",
+   "start": 165.67,
+   "end": 168.62,
+   "line": "في عام ألف وتسعمئة وأربعة وسبعين، وقف باحث أمريكي في شوارع نيويورك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "uniform",
+    "name": "بيكمان — نيويورك 1974"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 168.62,
+   "end": 171.51,
+   "line": "في عام ألف وتسعمئة وأربعة وسبعين، وقف باحث أمريكي في شوارع نيويورك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "uniform",
+    "name": "بيكمان — نيويورك 1974",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 171.51,
+   "end": 174.3,
+   "line": "وطلب من المارة أوامر صغيرة: «التقط هذا الكيس»… «قف على الجهة الأخرى».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "uniform",
+    "say": "التقط هذا الكيس"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 174.3,
+   "end": 176.89,
+   "line": "وطلب من المارة أوامر صغيرة: «التقط هذا الكيس»… «قف على الجهة الأخرى».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "uniform",
+    "say": "التقط هذا الكيس",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 176.89,
+   "end": 179.12,
+   "line": "فأطاعه الناس أكثر بكثير… حين لبس زي حارس.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "uniform",
+    "guard": true,
+    "say": "قف على الجهة الأخرى"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 179.12,
+   "end": 181.07,
+   "line": "فأطاعه الناس أكثر بكثير… حين لبس زي حارس.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "uniform",
+    "guard": true,
+    "say": "قف على الجهة الأخرى",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 181.07,
+   "end": 184.45,
+   "line": "زي واحد… جعل الغرباء يطيعون.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "زيٌّ واحد…",
+    "small": "جعل الغرباء يطيعون"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 184.45,
+   "end": 187.49,
+   "line": "وأنت لا تحتاج إلى زي… يكفي صوتك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "smirk",
+    "lbl": "يكفي صوتك",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 187.49,
+   "end": 190.64,
+   "line": "وتذكر: في آخر الحلقة ستعرف لماذا كان صوت واحد يقول «لا»… أقوى من هذا كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: صوتٌ واحد يقول «لا»…",
+    "small": "أقوى من هذا كله — في آخر الحلقة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 190.64,
+   "end": 194.05,
+   "line": "وتذكر: في آخر الحلقة ستعرف لماذا كان صوت واحد يقول «لا»… أقوى من هذا كله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: صوتٌ واحد يقول «لا»…",
+    "small": "أقوى من هذا كله — في آخر الحلقة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 194.05,
+   "end": 196.84,
+   "line": "في البيت، أمك تجهز المندي، وأخوك الصغير يوسف يلعب على الهاتف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 196.84,
+   "end": 198.91,
+   "line": "في البيت، أمك تجهز المندي، وأخوك الصغير يوسف يلعب على الهاتف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 198.91,
+   "end": 200.87,
+   "line": "تقول ليوسف: «نم مبكرا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "say": "نَم مبكرًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 200.87,
+   "end": 203.4,
+   "line": "فيطفئ الهاتف… وينام في الثامنة، لأول مرة في حياته.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "sleep": true,
+    "lbl": "الثامنة مساءً… لأول مرة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 203.4,
+   "end": 206.01,
+   "line": "فيطفئ الهاتف… وينام في الثامنة، لأول مرة في حياته.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "sleep": true,
+    "lbl": "الثامنة مساءً… لأول مرة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 206.01,
+   "end": 208.65,
+   "line": "تسألك أمك مبتسمة: «ماذا فعلت به؟»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "sleep": true,
+    "ask": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 208.65,
+   "end": 211.45,
+   "line": "فتبتسم أنت… ولا تجيب.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "sleep": true,
+    "yex": "smirk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 211.45,
+   "end": 213.91,
+   "line": "في تلك الليلة، تجرب شيئا غريبا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 213.91,
+   "end": 217.23,
+   "line": "تتصل بماجد وتقول له: «لا تطعني».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "say": "لا تطِعني"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 217.23,
+   "end": 219.25,
+   "line": "يسكت طويلا على الهاتف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "nervous",
+    "reply": "…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 219.25,
+   "end": 220.9,
+   "line": "ثم يقول بصوت حائر: «حاضر… لن أطيعك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "confused",
+    "reply": "حاضر… لن أطيعك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 220.9,
+   "end": 222.99,
+   "line": "ثم يقول بصوت حائر: «حاضر… لن أطيعك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "confused",
+    "reply": "حاضر… لن أطيعك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 222.99,
+   "end": 225.27,
+   "line": "حتى رفضه… صار طاعة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "حتى رفضُه…",
+    "small": "صار طاعة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 225.27,
+   "end": 228.67,
+   "line": "تضحك… لكن ضحكتك هذه المرة أقصر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 228.67,
+   "end": 231.94,
+   "line": "بعد أسبوع، صرت تدير أكبر مشروع في الشركة: صفقة حاويات في ميناء جدة الإسلامي.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "lbl": "صفقة حاويات — ميناء جدة الإسلامي",
+    "ly": 0.07
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 231.94,
+   "end": 234.61,
+   "line": "بعد أسبوع، صرت تدير أكبر مشروع في الشركة: صفقة حاويات في ميناء جدة الإسلامي.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "lbl": "صفقة حاويات — ميناء جدة الإسلامي",
+    "ly": 0.07,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 234.61,
+   "end": 237.83,
+   "line": "تجمع الفريق، وتشرح خطتك على الشاشة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 237.83,
+   "end": 239.76,
+   "line": "ثم تقول مبتسما: «أريد أن أسمع أنها خطة ممتازة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "lbl": "«أريد أن أسمع أنها ممتازة»",
+    "ly": 0.07
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 239.76,
+   "end": 241.75,
+   "line": "ثم تقول مبتسما: «أريد أن أسمع أنها خطة ممتازة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "lbl": "«أريد أن أسمع أنها ممتازة»",
+    "ly": 0.07,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 241.75,
+   "end": 244.15,
+   "line": "فيقولون جميعا: «ممتازة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "yes": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 244.15,
+   "end": 246.34,
+   "line": "حتى ماجد… الذي لم يمدحك مرة واحدة في حياته.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "yes": true,
+    "lbl": "حتى ماجد!",
+    "ly": 0.07
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 246.34,
+   "end": 248.23,
+   "line": "حتى ماجد… الذي لم يمدحك مرة واحدة في حياته.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "yes": true,
+    "lbl": "حتى ماجد!",
+    "ly": 0.07,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 248.23,
+   "end": 252.53,
+   "line": "لكن شيئا صغيرا يزعجك: لا أحد يعترض… أبدا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لا أحد يعترض… أبدًا",
+    "set": "archive",
+    "coral": true,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s100",
+   "start": 252.53,
+   "end": 254.79,
+   "line": "وهذا أيضا له أصل في العلم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "asch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 254.79,
+   "end": 257.08,
+   "line": "في الخمسينيات، عرض عالم اسمه سولومون آش على طلاب ثلاثة خطوط.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "lines",
+    "name": "سولومون آش — الخمسينيات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 257.08,
+   "end": 259.49,
+   "line": "في الخمسينيات، عرض عالم اسمه سولومون آش على طلاب ثلاثة خطوط.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "lines",
+    "name": "سولومون آش — الخمسينيات",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 259.49,
+   "end": 262.97,
+   "line": "وسألهم: أيها يساوي في طوله الخط الأول؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "lines"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 262.97,
+   "end": 266.11,
+   "line": "الجواب واضح جدا… يعرفه طفل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "lines",
+    "right": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 266.11,
+   "end": 268.04,
+   "line": "لكن الجالسين حول الطالب كانوا متفقين سرا على جواب خاطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "asch",
+    "give": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 268.04,
+   "end": 270.17,
+   "line": "لكن الجالسين حول الطالب كانوا متفقين سرا على جواب خاطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "asch",
+    "give": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 270.17,
+   "end": 272.64,
+   "line": "فوافقهم نحو ثلاثة أرباع الطلاب على الخطأ… مرة واحدة على الأقل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "asch",
+    "pct": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 272.64,
+   "end": 275.49,
+   "line": "فوافقهم نحو ثلاثة أرباع الطلاب على الخطأ… مرة واحدة على الأقل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "asch",
+    "pct": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 275.49,
+   "end": 279.05,
+   "line": "حين يقول الجميع «نعم»… تختفي الحقيقة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "حين يقول الجميع «نعم»…",
+    "small": "تختفي الحقيقة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 279.05,
+   "end": 282.19,
+   "line": "وفي غرفتك… الجميع يقول «نعم».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "yes": true,
+    "err": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 282.19,
+   "end": 283.98,
+   "line": "بعد ثلاثة أيام، يرن هاتفك في منتصف الليل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "portnight",
+    "phone": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 283.98,
+   "end": 285.89,
+   "line": "بعد ثلاثة أيام، يرن هاتفك في منتصف الليل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "portnight",
+    "phone": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 285.89,
+   "end": 287.6,
+   "line": "السفن وصلت… لكن الحاويات ذهبت إلى الرصيف الخطأ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "portnight",
+    "x": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 287.6,
+   "end": 289.87,
+   "line": "السفن وصلت… لكن الحاويات ذهبت إلى الرصيف الخطأ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "portnight",
+    "x": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 289.87,
+   "end": 291.83,
+   "line": "في خطتك خطأ في رقم واحد.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "err": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 291.83,
+   "end": 294.818,
+   "line": "وماجد رآه من اليوم الأول.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "plan",
+    "err": true,
+    "lbl": "ماجد رآه من اليوم الأول",
+    "ly": 0.07
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 294.818,
+   "end": 297.81,
+   "line": "تسأله غاضبا: «لماذا لم تقل شيئا؟»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "night": true,
+    "ex": "sad",
+    "ysay": "لماذا لم تقل شيئًا؟!",
+    "pose": "point",
+    "yex": "angry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 297.81,
+   "end": 300.3,
+   "line": "فيقول بهدوء: «أنت قلت إنك تريد أن تسمع أنها ممتازة… فأسمعناك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "night": true,
+    "ex": "neutral",
+    "say": "أنت أردتَ أن تسمع «ممتازة»… فأسمعناك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 300.3,
+   "end": 302.69,
+   "line": "فيقول بهدوء: «أنت قلت إنك تريد أن تسمع أنها ممتازة… فأسمعناك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "night": true,
+    "ex": "neutral",
+    "say": "أنت أردتَ أن تسمع «ممتازة»… فأسمعناك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 302.69,
+   "end": 304.8,
+   "line": "خسرت الشركة مليون ريال… في ليلة واحدة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "portnight",
+    "loss": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 304.8,
+   "end": 306.73,
+   "line": "خسرت الشركة مليون ريال… في ليلة واحدة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "portnight",
+    "loss": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 306.73,
+   "end": 308.68,
+   "line": "وفي الصباح، يجتمع مجلس الإدارة… ويبحثون عن مذنب.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "say": "من المذنب؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 308.68,
+   "end": 311.25,
+   "line": "وفي الصباح، يجتمع مجلس الإدارة… ويبحثون عن مذنب.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "say": "من المذنب؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 311.25,
+   "end": 313.44,
+   "line": "كل العيون تنظر إليك… لكن لا أحد يجرؤ أن يقول اسمك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "lbl": "لا أحد يجرؤ أن يقول اسمك…",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 313.44,
+   "end": 315.33,
+   "line": "كل العيون تنظر إليك… لكن لا أحد يجرؤ أن يقول اسمك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "lbl": "لا أحد يجرؤ أن يقول اسمك…",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 315.33,
+   "end": 316.94,
+   "line": "فيقول المدير العام: «ماجد… أنت كنت تعرف».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "say": "ماجد… أنت كنت تعرف"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 316.94,
+   "end": 319.47,
+   "line": "فيقول المدير العام: «ماجد… أنت كنت تعرف».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "board",
+    "say": "ماجد… أنت كنت تعرف",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 319.47,
+   "end": 322.07,
+   "line": "ويطرد ماجد… بدلا منك.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "out": true,
+    "ex": "sad",
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 322.07,
+   "end": 324.37,
+   "line": "كان هذا ما تمنيته قبل شهر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "out": true,
+    "ex": "sad",
+    "yex": "sad",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 324.37,
+   "end": 326.39,
+   "line": "فلماذا لا تشعر بالفرح؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "فلماذا لا تشعر بالفرح؟",
+    "set": "archive",
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s131",
+   "start": 326.39,
+   "end": 329.11,
+   "line": "وهذه… كانت المشكلة الأولى فقط.",
+   "scene": "data ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "data",
+    "value": "1",
+    "label": "وهذه كانت المشكلة الأولى فقط",
+    "size": 160
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 329.11,
+   "end": 332.42,
+   "line": "فقبل أن يخرج ماجد من المبنى، تقول للمجلس: «أرجعوه». فيرجعونه… ولا يسأل أحد لماذا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "confused",
+    "ysay": "أرجِعوه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 332.42,
+   "end": 336.71,
+   "line": "فقبل أن يخرج ماجد من المبنى، تقول للمجلس: «أرجعوه». فيرجعونه… ولا يسأل أحد لماذا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "confused",
+    "ysay": "أرجِعوه",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 336.71,
+   "end": 338.8,
+   "line": "يوم الخميس، تخرج مع صديقك فهد إلى البلد، جدة القديمة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "lbl": "البلد — جدة التاريخية",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 338.8,
+   "end": 341.23,
+   "line": "يوم الخميس، تخرج مع صديقك فهد إلى البلد، جدة القديمة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "lbl": "البلد — جدة التاريخية",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 341.23,
+   "end": 343.64,
+   "line": "بيوت من الحجر المرجاني، ورواشين خشبية، ورائحة الفول في الأزقة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 343.64,
+   "end": 346.15,
+   "line": "بيوت من الحجر المرجاني، ورواشين خشبية، ورائحة الفول في الأزقة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 346.15,
+   "end": 349.09,
+   "line": "فهد صديقك منذ المدرسة الابتدائية.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "lbl": "فهد — صديقك منذ الابتدائية",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 349.09,
+   "end": 351.47,
+   "line": "يحكي لك بعينين لامعتين عن حلمه: مقهى صغير في حي الشاطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "dream": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 351.47,
+   "end": 353.65,
+   "line": "يحكي لك بعينين لامعتين عن حلمه: مقهى صغير في حي الشاطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "dream": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 353.65,
+   "end": 355.37,
+   "line": "ادخر له خمس سنوات.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "dream": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 355.37,
+   "end": 358.22,
+   "line": "اختار الاسم، ورسم القائمة بيده، وجرب القهوة العربية بالهيل عشرات المرات.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "dream": true,
+    "lbl": "القهوة العربية بالهيل",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 358.22,
+   "end": 361.13,
+   "line": "اختار الاسم، ورسم القائمة بيده، وجرب القهوة العربية بالهيل عشرات المرات.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "dream": true,
+    "lbl": "القهوة العربية بالهيل",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 361.13,
+   "end": 363.53,
+   "line": "يقول لك: «أنت أول من أخبره».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "dream": true,
+    "lbl": "«أنت أول من أخبره»",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 363.53,
+   "end": 366.14,
+   "line": "فتقول له، وأنت تنظر إلى هاتفك: «انس المقهى… المقاهي كثيرة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "phone": true,
+    "yex": "neutral",
+    "say": "انسَ المقهى… المقاهي كثيرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 366.14,
+   "end": 368.83,
+   "line": "فتقول له، وأنت تنظر إلى هاتفك: «انس المقهى… المقاهي كثيرة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "phone": true,
+    "yex": "neutral",
+    "say": "انسَ المقهى… المقاهي كثيرة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 368.83,
+   "end": 370.66,
+   "line": "في الصباح، يرسل لك فهد رسالة: «ألغيت المشروع».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "فهد:",
+     "ألغيت المشروع."
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 370.66,
+   "end": 372.81,
+   "line": "في الصباح، يرسل لك فهد رسالة: «ألغيت المشروع».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "فهد:",
+     "ألغيت المشروع."
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 372.81,
+   "end": 376.25,
+   "line": "كلمة عابرة منك… مسحت حلم خمس سنوات.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "كلمةٌ عابرة…",
+    "small": "مسحت حلم خمس سنوات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 376.25,
+   "end": 378.63,
+   "line": "ثم يخطر لك سؤال مخيف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "night": true,
+    "sad": true,
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 378.63,
+   "end": 381.63,
+   "line": "أنت قلت لفهد أمس على الهاتف: «تعال معي».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "أنت:",
+     "تعال معي"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 381.63,
+   "end": 384.12,
+   "line": "فهل جاء لأنه يريد أن يراك… أم لأنه لا يستطيع أن يرفض؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "night": true,
+    "sad": true,
+    "yex": "confused",
+    "lbl": "يريد… أم لا يستطيع أن يرفض؟",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 384.12,
+   "end": 386.23,
+   "line": "فهل جاء لأنه يريد أن يراك… أم لأنه لا يستطيع أن يرفض؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "balad",
+    "night": true,
+    "sad": true,
+    "yex": "confused",
+    "lbl": "يريد… أم لا يستطيع أن يرفض؟",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 386.23,
+   "end": 388.98,
+   "line": "وأمك التي تطبخ ما تطلبه كل يوم… هل تحب ذلك؟ أم أنك أمرتها؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "yex": "worried",
+    "lbl": "تحب ذلك؟ أم أنك أمرتها؟",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 388.98,
+   "end": 391.69,
+   "line": "وأمك التي تطبخ ما تطلبه كل يوم… هل تحب ذلك؟ أم أنك أمرتها؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "yex": "worried",
+    "lbl": "تحب ذلك؟ أم أنك أمرتها؟",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 391.69,
+   "end": 396.15,
+   "line": "منذ صار صوتك أمرا… لم تعد تعرف من يحبك حقا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لم تعد تعرف من يحبك حقًا",
+    "set": "archive",
+    "coral": true,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s157",
+   "start": 396.15,
+   "end": 398.5,
+   "line": "وفي عشاء العائلة يوم الجمعة، تقول مازحا: «كرة القدم لعبة مملة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "dinner",
+    "say": "كرة القدم لعبة مملة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 398.5,
+   "end": 400.93,
+   "line": "وفي عشاء العائلة يوم الجمعة، تقول مازحا: «كرة القدم لعبة مملة».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "dinner",
+    "say": "كرة القدم لعبة مملة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 400.93,
+   "end": 403.98,
+   "line": "فيهز عمك رأسه موافقا… عمك نفسه الذي لم يفته موسم واحد للأهلي في حياته!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "dinner",
+    "nod": true,
+    "lbl": "عمك… مشجع الأهلي منذ عمره!",
+    "ly": 0.1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 403.98,
+   "end": 407.27,
+   "line": "فيهز عمك رأسه موافقا… عمك نفسه الذي لم يفته موسم واحد للأهلي في حياته!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "dinner",
+    "nod": true,
+    "lbl": "عمك… مشجع الأهلي منذ عمره!",
+    "ly": 0.1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 407.27,
+   "end": 409.55,
+   "line": "يوافقك الجميع على كل شيء.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "dinner",
+    "nod": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 409.55,
+   "end": 412.99,
+   "line": "فتشعر أنك تتكلم… مع مرآة كبيرة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "mirror",
+    "lbl": "…مع مرآة كبيرة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 412.99,
+   "end": 415.94,
+   "line": "وتذكر: صوت واحد يقول «لا»… سيغير كل شيء في آخر هذه القصة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: صوتٌ واحد يقول «لا»…",
+    "small": "سيغير كل شيء في آخر القصة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 415.94,
+   "end": 418.89,
+   "line": "وتذكر: صوت واحد يقول «لا»… سيغير كل شيء في آخر هذه القصة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "وتذكّر: صوتٌ واحد يقول «لا»…",
+    "small": "سيغير كل شيء في آخر القصة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 418.89,
+   "end": 421.56,
+   "line": "في تلك الليلة، تبحث على هاتفك: هل يطيع الناس حقا… أي أمر؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "thinking",
+    "lbl": "هل يطيع الناس… أي أمر؟",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 421.56,
+   "end": 424.15,
+   "line": "في تلك الليلة، تبحث على هاتفك: هل يطيع الناس حقا… أي أمر؟",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "thinking",
+    "lbl": "هل يطيع الناس… أي أمر؟",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 424.15,
+   "end": 427.68,
+   "line": "فتجد أشهر تجربة في تاريخ علم النفس. جامعة ييل الأمريكية، عام ألف وتسعمئة وواحد وستين.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 1,
+    "name": "ستانلي ميلغرام — جامعة ييل 1961"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 427.68,
+   "end": 431.33,
+   "line": "فتجد أشهر تجربة في تاريخ علم النفس. جامعة ييل الأمريكية، عام ألف وتسعمئة وواحد وستين.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 1,
+    "name": "ستانلي ميلغرام — جامعة ييل 1961",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 431.33,
+   "end": 434.92,
+   "line": "عالم اسمه ستانلي ميلغرام يطلب من متطوعين أن يعاقبوا رجلا بصدمات كهربائية… كلما أخطأ في الجواب.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 434.92,
+   "end": 438.67,
+   "line": "عالم اسمه ستانلي ميلغرام يطلب من متطوعين أن يعاقبوا رجلا بصدمات كهربائية… كلما أخطأ في الجواب.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 438.67,
+   "end": 442.21,
+   "line": "ومع كل خطأ… صدمة أقوى من التي قبلها.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 442.21,
+   "end": 443.88,
+   "line": "الرجل يصرخ خلف الجدار، ويطلب أن يتوقفوا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 7,
+    "scream": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 443.88,
+   "end": 445.81,
+   "line": "الرجل يصرخ خلف الجدار، ويطلب أن يتوقفوا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 7,
+    "scream": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 445.81,
+   "end": 447.7,
+   "line": "والباحث بمعطفه الرمادي يقول بهدوء: «تابع من فضلك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 7,
+    "say": "تابِع من فضلك",
+    "vex": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 447.7,
+   "end": 449.75,
+   "line": "والباحث بمعطفه الرمادي يقول بهدوء: «تابع من فضلك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 7,
+    "say": "تابِع من فضلك",
+    "vex": "scared",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 449.75,
+   "end": 452.91,
+   "line": "لم يعرف المتطوعون أن الصدمات كانت تمثيلا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 8,
+    "lbl": "الصدمات كانت تمثيلًا",
+    "ly": 0.1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 452.91,
+   "end": 455.64,
+   "line": "ومع ذلك… وصل ستة وعشرون رجلا من أربعين إلى أقوى صدمة على الجهاز.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 10,
+    "pct": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 455.64,
+   "end": 458.39,
+   "line": "ومع ذلك… وصل ستة وعشرون رجلا من أربعين إلى أقوى صدمة على الجهاز.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 10,
+    "pct": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 458.39,
+   "end": 460.09,
+   "line": "خمسة وستون في المئة!",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "65٪",
+    "small": "وصلوا إلى أقوى صدمة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 460.09,
+   "end": 462.7,
+   "line": "وتقول لنفسك: هذا قديم… الناس تغيروا. لكنك تقرأ السطر التالي.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "thinking",
+    "lbl": "هذا قديم… الناس تغيّروا؟",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 462.7,
+   "end": 465.05,
+   "line": "وتقول لنفسك: هذا قديم… الناس تغيروا. لكنك تقرأ السطر التالي.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "thinking",
+    "lbl": "هذا قديم… الناس تغيّروا؟",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 465.05,
+   "end": 468.9,
+   "line": "في عام ألفين وتسعة، أعاد عالم أمريكي اسمه جيري برغر التجربة بحدود أكثر أمانا. فاستمر سبعون في المئة من المتطوعين… بعد أن صرخ الرجل يطلب التوقف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "burger",
+    "name": "جيري برغر — 2009"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 468.9,
+   "end": 473.18,
+   "line": "في عام ألفين وتسعة، أعاد عالم أمريكي اسمه جيري برغر التجربة بحدود أكثر أمانا. فاستمر سبعون في المئة من المتطوعين… بعد أن صرخ الرجل يطلب التوقف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "burger",
+    "name": "جيري برغر — 2009",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 473.18,
+   "end": 477.17,
+   "line": "في عام ألفين وتسعة، أعاد عالم أمريكي اسمه جيري برغر التجربة بحدود أكثر أمانا. فاستمر سبعون في المئة من المتطوعين… بعد أن صرخ الرجل يطلب التوقف.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "burger",
+    "name": "جيري برغر — 2009",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 477.17,
+   "end": 480.25,
+   "line": "بعد خمسين سنة… لم يتغير شيء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "بعد خمسين سنة…",
+    "small": "لم يتغير شيء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 480.25,
+   "end": 485.71,
+   "line": "لا سحر… ولا صوت خارق. مجرد رجل واثق… يقول «تابع».",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "مجرد رجل واثق… يقول «تابع»",
+    "set": "archive",
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s187",
+   "start": 485.71,
+   "end": 489.46,
+   "line": "تغلق الهاتف… ويدك ترتجف. لأنك تعرف الآن: ما يقدر عليه صوتك… أخطر من هذا بكثير.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "scared",
+    "lbl": "صوتك أخطر من هذا بكثير…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 489.46,
+   "end": 493.57,
+   "line": "تغلق الهاتف… ويدك ترتجف. لأنك تعرف الآن: ما يقدر عليه صوتك… أخطر من هذا بكثير.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "call",
+    "yex": "scared",
+    "lbl": "صوتك أخطر من هذا بكثير…",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 493.57,
+   "end": 496.84,
+   "line": "وإذا أعجبتك القصة حتى الآن، فاضغط زر الإعجاب، واشترك في القناة… فالجزء الأخطر لم يبدأ بعد.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك… فالجزء الأخطر لم يبدأ بعد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 496.84,
+   "end": 500.51,
+   "line": "وإذا أعجبتك القصة حتى الآن، فاضغط زر الإعجاب، واشترك في القناة… فالجزء الأخطر لم يبدأ بعد.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "اضغط إعجاب واشترك… فالجزء الأخطر لم يبدأ بعد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 500.51,
+   "end": 504.7,
+   "line": "في البيت، صار كل شيء هادئا… أكثر من اللازم. يوسف لم يعد يجادل. لم يعد يضحك بصوت عال.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "obey": true,
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 504.7,
+   "end": 508.53,
+   "line": "في البيت، صار كل شيء هادئا… أكثر من اللازم. يوسف لم يعد يجادل. لم يعد يضحك بصوت عال.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "obey": true,
+    "yex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 508.53,
+   "end": 510.42,
+   "line": "صار يقف بجانب بابك… وينتظر أن تقول له ماذا يفعل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "obey": true,
+    "yex": "worried",
+    "lbl": "ينتظر أن تقول له ماذا يفعل",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 510.42,
+   "end": 512.79,
+   "line": "صار يقف بجانب بابك… وينتظر أن تقول له ماذا يفعل.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "home",
+    "obey": true,
+    "yex": "worried",
+    "lbl": "ينتظر أن تقول له ماذا يفعل",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s195",
+   "start": 512.79,
+   "end": 515.94,
+   "line": "وفي ليلة، بعد يوم سيئ في الميناء، يسقط يوسف هاتفك بالخطأ… فتنكسر شاشته.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "broken",
+    "phone": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 515.94,
+   "end": 519.23,
+   "line": "وفي ليلة، بعد يوم سيئ في الميناء، يسقط يوسف هاتفك بالخطأ… فتنكسر شاشته.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "broken",
+    "phone": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 519.23,
+   "end": 521.1,
+   "line": "فتصرخ في وجهه: «اخرج من هنا… ولا ترني وجهك!»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "broken",
+    "yell": "اخرج… ولا ترني وجهك!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 521.1,
+   "end": 523.29,
+   "line": "فتصرخ في وجهه: «اخرج من هنا… ولا ترني وجهك!»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "broken",
+    "yell": "اخرج… ولا ترني وجهك!",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 523.29,
+   "end": 524.21,
+   "line": "فيخرج.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "broken",
+    "leave": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s200",
+   "start": 524.21,
+   "end": 525.9,
+   "line": "من الغرفة… ثم من البيت… ثم من الحي كله.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "balad",
+    "hr": "23:00"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 525.9,
+   "end": 528.23,
+   "line": "من الغرفة… ثم من البيت… ثم من الحي كله.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "balad",
+    "hr": "23:00",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 528.23,
+   "end": 530.14,
+   "line": "عمره تسع سنوات… والساعة الحادية عشرة ليلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "عمره تسع سنوات…",
+    "small": "والساعة الحادية عشرة ليلًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s203",
+   "start": 530.14,
+   "end": 532.43,
+   "line": "عمره تسع سنوات… والساعة الحادية عشرة ليلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "عمره تسع سنوات…",
+    "small": "والساعة الحادية عشرة ليلًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s204",
+   "start": 532.43,
+   "end": 534.55,
+   "line": "تركض أنت وأمك في الشوارع.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "corniche",
+    "hr": "23:20"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s205",
+   "start": 534.55,
+   "end": 537.95,
+   "line": "تصرخ بكل قوتك: «يوسف! ارجع!»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "call": true,
+    "hr": "23:40"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s206",
+   "start": 537.95,
+   "end": 540.37,
+   "line": "لكنه بعيد… لا يسمع صوتك.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكنه بعيد… لا يسمع صوتك",
+    "set": "archive",
+    "coral": true,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s207",
+   "start": 540.37,
+   "end": 542.16,
+   "line": "وأمرك الأخير ما زال في رأسه: «لا ترني وجهك».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "«لا ترني وجهك»",
+    "small": "أمرك الأخير ما زال في رأسه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s208",
+   "start": 542.16,
+   "end": 544.07,
+   "line": "وأمرك الأخير ما زال في رأسه: «لا ترني وجهك».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "«لا ترني وجهك»",
+    "small": "أمرك الأخير ما زال في رأسه",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s209",
+   "start": 544.07,
+   "end": 547.04,
+   "line": "ثلاث ساعات من البحث… على الكورنيش، وفي البلد، وبين السيارات الواقفة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "balad",
+    "hr": "01:30"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s210",
+   "start": 547.04,
+   "end": 549.83,
+   "line": "ثلاث ساعات من البحث… على الكورنيش، وفي البلد، وبين السيارات الواقفة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "balad",
+    "hr": "01:30",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s211",
+   "start": 549.83,
+   "end": 553.36,
+   "line": "تسأل حارس عمارة بلهفة: «قل لي إنك رأيته!» فيقول: «نعم… رأيته يمشي نحو البحر».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "liar"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s212",
+   "start": 553.36,
+   "end": 557.01,
+   "line": "تسأل حارس عمارة بلهفة: «قل لي إنك رأيته!» فيقول: «نعم… رأيته يمشي نحو البحر».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "liar",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s213",
+   "start": 557.01,
+   "end": 558.58,
+   "line": "وتركض نحو البحر ساعة كاملة… قبل أن تفهم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "corniche",
+    "hr": "02:10"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s214",
+   "start": 558.58,
+   "end": 560.85,
+   "line": "وتركض نحو البحر ساعة كاملة… قبل أن تفهم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "corniche",
+    "hr": "02:10",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s215",
+   "start": 560.85,
+   "end": 562.7,
+   "line": "الحارس لم يره أبدا. قال ما أمرته أن يقوله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "الحارس لم يره أبدًا…",
+    "small": "قال ما أمرته أن يقوله"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s216",
+   "start": 562.7,
+   "end": 564.65,
+   "line": "الحارس لم يره أبدا. قال ما أمرته أن يقوله.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "الحارس لم يره أبدًا…",
+    "small": "قال ما أمرته أن يقوله",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s217",
+   "start": 564.65,
+   "end": 567.62,
+   "line": "أمك تبكي… وأنت لا تجرؤ أن تقول لها «اهدئي»… لأنها ستهدأ رغما عنها.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "corniche",
+    "hr": "02:30",
+    "lbl": "لا تجرؤ أن تقول لها «اهدئي»",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s218",
+   "start": 567.62,
+   "end": 570.69,
+   "line": "أمك تبكي… وأنت لا تجرؤ أن تقول لها «اهدئي»… لأنها ستهدأ رغما عنها.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "search",
+    "bg": "corniche",
+    "hr": "02:30",
+    "lbl": "لا تجرؤ أن تقول لها «اهدئي»",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s219",
+   "start": 570.69,
+   "end": 573.7,
+   "line": "ثم فجأة… يرن الهاتف: يوسف عند جدتك… في بيتها القديم قرب باب مكة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "جدتك:",
+     "يوسف عندي"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s220",
+   "start": 573.7,
+   "end": 576.65,
+   "line": "ثم فجأة… يرن الهاتف: يوسف عند جدتك… في بيتها القديم قرب باب مكة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "جدتك:",
+     "يوسف عندي"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s221",
+   "start": 576.65,
+   "end": 578.68,
+   "line": "تدخل، فتجده نائما في حضنها… ويداه على وجهه.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "hands": true,
+    "lbl": "بيت جدتك — قرب باب مكة",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s222",
+   "start": 578.68,
+   "end": 581.17,
+   "line": "تدخل، فتجده نائما في حضنها… ويداه على وجهه.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "hands": true,
+    "lbl": "بيت جدتك — قرب باب مكة",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s223",
+   "start": 581.17,
+   "end": 583.44,
+   "line": "نام وهو يخفي وجهه… لأنك قلت له: «لا ترني وجهك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "hands": true,
+    "lbl": "يخفي وجهه… لأنك قلت له",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s224",
+   "start": 583.44,
+   "end": 585.51,
+   "line": "نام وهو يخفي وجهه… لأنك قلت له: «لا ترني وجهك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "hands": true,
+    "lbl": "يخفي وجهه… لأنك قلت له",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s225",
+   "start": 585.51,
+   "end": 587.53,
+   "line": "جدتك تنظر إليك طويلا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "stand",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s226",
+   "start": 587.53,
+   "end": 590.25,
+   "line": "فتقول لها بتعب: «لا تلوميني».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "sad",
+    "say": "لا تلوميني"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s227",
+   "start": 590.25,
+   "end": 593.57,
+   "line": "فتقول: «بل سألومك… وكثيرا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "stand",
+    "yex": "shocked",
+    "gex": "angry",
+    "say": "بل سألومك… وكثيرًا",
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s228",
+   "start": 593.57,
+   "end": 595.78,
+   "line": "تتجمد. لأول مرة منذ شهر… أحد يقول لك «لا».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لأول مرة منذ شهر…",
+    "small": "أحد يقول لك «لا»"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s229",
+   "start": 595.78,
+   "end": 598.33,
+   "line": "تتجمد. لأول مرة منذ شهر… أحد يقول لك «لا».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "لأول مرة منذ شهر…",
+    "small": "أحد يقول لك «لا»",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s230",
+   "start": 598.33,
+   "end": 600.6,
+   "line": "ثم ترى السبب على الطاولة: سماعة أذنها… وبطاريتها فارغة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "aid": true,
+    "you": "stand",
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s231",
+   "start": 600.6,
+   "end": 603.33,
+   "line": "ثم ترى السبب على الطاولة: سماعة أذنها… وبطاريتها فارغة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "aid": true,
+    "you": "stand",
+    "yex": "surprised",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s232",
+   "start": 603.33,
+   "end": 605.18,
+   "line": "جدتك لا تسمع صوتك. إنها تقرأ شفتيك فقط.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "aid": true,
+    "lbl": "تقرأ شفتيك فقط",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s233",
+   "start": 605.18,
+   "end": 607.13,
+   "line": "جدتك لا تسمع صوتك. إنها تقرأ شفتيك فقط.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "aid": true,
+    "lbl": "تقرأ شفتيك فقط",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s234",
+   "start": 607.13,
+   "end": 611.05,
+   "line": "ولذلك… هي الوحيدة في جدة كلها التي ما زالت حرة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الوحيدة في جدة… التي ما زالت حرة",
+    "set": "archive",
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s235",
+   "start": 611.05,
+   "end": 614.47,
+   "line": "تقول لك: «كنت تشتكي من مدير يصرخ في وجهك».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "sad",
+    "say": "كنت تشتكي من مدير يصرخ…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s236",
+   "start": 614.47,
+   "end": 616.95,
+   "line": "«والآن… صرت أنت هو».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "sad",
+    "yex": "cry",
+    "say": "والآن… صرتَ أنت هو",
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s237",
+   "start": 616.95,
+   "end": 619.92,
+   "line": "ثم تمسح على رأس يوسف وتقول: «جدك، رحمه الله، كان أقوى رجل في الحي».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "gex": "smile",
+    "say": "جدّك كان أقوى رجل في الحي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s238",
+   "start": 619.92,
+   "end": 622.95,
+   "line": "ثم تمسح على رأس يوسف وتقول: «جدك، رحمه الله، كان أقوى رجل في الحي».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "gex": "smile",
+    "say": "جدّك كان أقوى رجل في الحي",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s239",
+   "start": 622.95,
+   "end": 625.98,
+   "line": "«وتعرف لماذا؟ لأنه كان يسأل الجميع رأيهم… حتى أصغر صبي في الدكان».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "gex": "smile",
+    "say": "كان يسأل الجميع رأيهم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s240",
+   "start": 625.98,
+   "end": 628.81,
+   "line": "«وتعرف لماذا؟ لأنه كان يسأل الجميع رأيهم… حتى أصغر صبي في الدكان».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "gex": "smile",
+    "say": "كان يسأل الجميع رأيهم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s241",
+   "start": 628.81,
+   "end": 632.09,
+   "line": "«من لا يسمع إلا صدى صوته… يضيع».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "من لا يسمع إلا صدى صوته…",
+    "small": "يضيع"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s242",
+   "start": 632.09,
+   "end": 634.18,
+   "line": "تجلس بجانبها حتى الفجر. وتفهم شيئا لم تفهمه طوال الشهر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "sit",
+    "yex": "thinking",
+    "lbl": "حتى الفجر",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s243",
+   "start": 634.18,
+   "end": 636.85,
+   "line": "تجلس بجانبها حتى الفجر. وتفهم شيئا لم تفهمه طوال الشهر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "gma",
+    "you": "sit",
+    "yex": "thinking",
+    "lbl": "حتى الفجر",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s244",
+   "start": 636.85,
+   "end": 641.99,
+   "line": "القوة ليست أن يطيعك الجميع… بل أن يبقى حولك من يقدر أن يقول «لا».",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "القوة: أن يبقى حولك من يقدر أن يقول «لا»",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s245",
+   "start": 641.99,
+   "end": 644.18,
+   "line": "في الصباح، تتخذ قرارا. لن تأمر أحدا بعد اليوم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "لن آمر أحدًا بعد اليوم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s246",
+   "start": 644.18,
+   "end": 646.27,
+   "line": "في الصباح، تتخذ قرارا. لن تأمر أحدا بعد اليوم.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "لن آمر أحدًا بعد اليوم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s247",
+   "start": 646.27,
+   "end": 649.85,
+   "line": "تكتب بدل أن تتكلم… وتسأل بدل أن تطلب.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "أكتب… وأسأل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s248",
+   "start": 649.85,
+   "end": 653.648,
+   "line": "تكتب ليوسف على ورقة: «أنا آسف… افعل ما تريده أنت». فيقرؤها…",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "أنا آسف… افعل ما تريده أنت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s249",
+   "start": 653.648,
+   "end": 657.446,
+   "line": "تكتب ليوسف على ورقة: «أنا آسف… افعل ما تريده أنت». فيقرؤها…",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "أنا آسف… افعل ما تريده أنت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s250",
+   "start": 657.446,
+   "end": 658.49,
+   "line": "ثم يرميك بالوسادة، ويضحك بصوت عال.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s251",
+   "start": 658.49,
+   "end": 660.53,
+   "line": "لأول مرة منذ شهر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "lbl": "لأول مرة منذ شهر",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s252",
+   "start": 660.53,
+   "end": 662.3,
+   "line": "وتكتب لفهد: «افتح المقهى… وأنا أول زبون».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "أنت:",
+     "افتح المقهى… وأنا أول زبون"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s253",
+   "start": 662.3,
+   "end": 664.77,
+   "line": "وتكتب لفهد: «افتح المقهى… وأنا أول زبون».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "msg",
+    "lines": [
+     "أنت:",
+     "افتح المقهى… وأنا أول زبون"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s254",
+   "start": 664.77,
+   "end": 667.4,
+   "line": "وترسل استقالتك من منصب المدير… وتعيد المكتب إلى ماجد.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "surprised",
+    "pose": "holdFront",
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s255",
+   "start": 667.4,
+   "end": 669.29,
+   "line": "وترسل استقالتك من منصب المدير… وتعيد المكتب إلى ماجد.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "surprised",
+    "pose": "holdFront",
+    "yex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s256",
+   "start": 669.29,
+   "end": 671.97,
+   "line": "يسألك ماجد مذهولا: «لماذا؟»",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "majed",
+    "ex": "confused",
+    "say": "لماذا؟",
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s257",
+   "start": 671.97,
+   "end": 674.56,
+   "line": "فتكتب له: «لأنني أحتاج مديرا… يقول لي: أخطأت».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "أحتاج مديرًا يقول لي: أخطأت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s258",
+   "start": 674.56,
+   "end": 676.51,
+   "line": "فتكتب له: «لأنني أحتاج مديرا… يقول لي: أخطأت».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "note",
+    "paper": "أحتاج مديرًا يقول لي: أخطأت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s259",
+   "start": 676.51,
+   "end": 680.0,
+   "line": "وفي المساء، تطبخ أمك الكبسة… لا المندي الذي تحبه أنت. وتقول لك: «اليوم على ذوقي أنا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "kabsa"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s260",
+   "start": 680.0,
+   "end": 683.93,
+   "line": "وفي المساء، تطبخ أمك الكبسة… لا المندي الذي تحبه أنت. وتقول لك: «اليوم على ذوقي أنا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "kabsa",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s261",
+   "start": 683.93,
+   "end": 685.94,
+   "line": "فتأكل… وتشعر أنها أطيب وجبة أكلتها منذ شهر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "kabsa",
+    "lbl": "أطيب وجبة منذ شهر",
+    "ly": 0.1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s262",
+   "start": 685.94,
+   "end": 688.03,
+   "line": "فتأكل… وتشعر أنها أطيب وجبة أكلتها منذ شهر.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "kabsa",
+    "lbl": "أطيب وجبة منذ شهر",
+    "ly": 0.1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s263",
+   "start": 688.03,
+   "end": 691.59,
+   "line": "وبعد شهرين، تجلس في مقهى فهد في حي الشاطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "lbl": "مقهى فهد — حي الشاطئ",
+    "ly": 0.1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s264",
+   "start": 691.59,
+   "end": 693.92,
+   "line": "وتكتب له على منديل: «القهوة حلوة أكثر من اللازم».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "napkin": "القهوة حلوة أكثر من اللازم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s265",
+   "start": 693.92,
+   "end": 695.55,
+   "line": "وتكتب له على منديل: «القهوة حلوة أكثر من اللازم».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "napkin": "القهوة حلوة أكثر من اللازم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s266",
+   "start": 695.55,
+   "end": 697.92,
+   "line": "فيضحك ويقول: «لا… هذه قهوتي، وستبقى هكذا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "no": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s267",
+   "start": 697.92,
+   "end": 700.41,
+   "line": "فيضحك ويقول: «لا… هذه قهوتي، وستبقى هكذا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "no": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s268",
+   "start": 700.41,
+   "end": 702.54,
+   "line": "وتبتسم… لأن «لا» صارت أجمل كلمة تسمعها.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "yex": "joy",
+    "lbl": "«لا»… أجمل كلمة تسمعها",
+    "ly": 0.1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s269",
+   "start": 702.54,
+   "end": 704.67,
+   "line": "وتبتسم… لأن «لا» صارت أجمل كلمة تسمعها.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "cafe",
+    "yex": "joy",
+    "lbl": "«لا»… أجمل كلمة تسمعها",
+    "ly": 0.1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s270",
+   "start": 704.67,
+   "end": 708.96,
+   "line": "والآن تعرف الجواب. صوت واحد يقول «لا» أقوى من قدرتك كلها… لأنه الصوت الوحيد الذي يخبرك بالحقيقة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "first"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s271",
+   "start": 708.96,
+   "end": 713.19,
+   "line": "والآن تعرف الجواب. صوت واحد يقول «لا» أقوى من قدرتك كلها… لأنه الصوت الوحيد الذي يخبرك بالحقيقة.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "first",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s272",
+   "start": 713.19,
+   "end": 716.43,
+   "line": "ومن دونه… تتبعك المدينة كلها إلى الخطأ.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ومن دونه… تتبعك المدينة كلها إلى الخطأ",
+    "set": "archive",
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s273",
+   "start": 716.43,
+   "end": 719.89,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "big": "ما الحقيقي في هذه القصة؟",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s274",
+   "start": 719.89,
+   "end": 722.26,
+   "line": "أتذكر تجربة ميلغرام؟ خمسة وستون في المئة أطاعوا حتى النهاية.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 10,
+    "pct": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s275",
+   "start": 722.26,
+   "end": 724.69,
+   "line": "أتذكر تجربة ميلغرام؟ خمسة وستون في المئة أطاعوا حتى النهاية.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "milgram",
+    "lvl": 10,
+    "pct": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s276",
+   "start": 724.69,
+   "end": 729.04,
+   "line": "لكن ميلغرام جرب نسخة أخرى… أقل شهرة بكثير. وضع بجانب المتطوع شخصين آخرين… يرفضان أن يكملا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "peers",
+    "name": "ميلغرام — التجربة 17 (1974)"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s277",
+   "start": 729.04,
+   "end": 733.39,
+   "line": "لكن ميلغرام جرب نسخة أخرى… أقل شهرة بكثير. وضع بجانب المتطوع شخصين آخرين… يرفضان أن يكملا.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "peers",
+    "name": "ميلغرام — التجربة 17 (1974)",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s278",
+   "start": 733.39,
+   "end": 735.35,
+   "line": "شخصان فقط يقولان «لا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "peers"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s279",
+   "start": 735.35,
+   "end": 738.28,
+   "line": "فهبطت الطاعة الكاملة من خمسة وستين في المئة… إلى عشرة في المئة فقط!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "peers"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s280",
+   "start": 738.28,
+   "end": 740.85,
+   "line": "فهبطت الطاعة الكاملة من خمسة وستين في المئة… إلى عشرة في المئة فقط!",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "peers",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s281",
+   "start": 740.85,
+   "end": 744.06,
+   "line": "وفي تجربة الخطوط، حين قال شخص واحد فقط الجواب الصحيح… كاد الخطأ أن يختفي.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "lines",
+    "right": true,
+    "lbl": "شخص واحد يقول الحقيقة… فيكاد الخطأ يختفي",
+    "ly": 0.12,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s282",
+   "start": 744.06,
+   "end": 747.09,
+   "line": "وفي تجربة الخطوط، حين قال شخص واحد فقط الجواب الصحيح… كاد الخطأ أن يختفي.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "lines",
+    "right": true,
+    "lbl": "شخص واحد يقول الحقيقة… فيكاد الخطأ يختفي",
+    "ly": 0.12,
+    "ls": 40,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s283",
+   "start": 747.09,
+   "end": 749.74,
+   "line": "الطاعة قوة حقيقية… لكن أقوى شيء في الغرفة هو أول شخص يقول «لا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "first",
+    "lbl": "أقوى شيء في الغرفة: أول شخص يقول «لا»",
+    "ly": 0.1,
+    "ls": 42
+   },
+   "notes": ""
+  },
+  {
+   "id": "s284",
+   "start": 749.74,
+   "end": 752.65,
+   "line": "الطاعة قوة حقيقية… لكن أقوى شيء في الغرفة هو أول شخص يقول «لا».",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "first",
+    "lbl": "أقوى شيء في الغرفة: أول شخص يقول «لا»",
+    "ly": 0.1,
+    "ls": 42,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s285",
+   "start": 752.65,
+   "end": 754.45,
+   "line": "فكن أنت ذلك الشخص.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "فكن أنت ذلك الشخص",
+    "set": "archive",
+    "size": 62
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s286",
+   "start": 754.45,
+   "end": 757.3,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + 🔔"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s287",
+   "start": 757.3,
+   "end": 761.05,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "إعجاب + اشتراك + 🔔",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s288",
+   "start": 761.05,
+   "end": 765.47,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الحلقة القادمة: قصة جديدة… أغرب مما تتخيل",
+    "set": "archive",
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s289",
+   "start": 765.47,
+   "end": 770.58,
+   "line": "هل أنت من جدة؟ اكتب لنا في التعليقات من أي مدينة تشاهدنا… وشارك القصة مع صديق يقول لك «لا» حين تخطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap",
+    "lbl": "هل أنت من جدة؟ اكتب مدينتك في التعليقات",
+    "ly": 0.12,
+    "ls": 42
+   },
+   "notes": ""
+  },
+  {
+   "id": "s290",
+   "start": 770.58,
+   "end": 775.482,
+   "line": "هل أنت من جدة؟ اكتب لنا في التعليقات من أي مدينة تشاهدنا… وشارك القصة مع صديق يقول لك «لا» حين تخطئ.",
+   "scene": "insert oby",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "oby",
+    "sc": "clap",
+    "lbl": "هل أنت من جدة؟ اكتب مدينتك في التعليقات",
+    "ly": 0.12,
+    "ls": 42,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.09,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 5.09,
+   "end": 13.09,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 13.09,
+   "end": 26.35,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 26.35,
+   "end": 58.15,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 58.15,
+   "end": 135.77,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 135.77,
+   "end": 162.85,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 162.85,
+   "end": 211.45,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 211.45,
+   "end": 228.67,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 228.67,
+   "end": 252.53,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 252.53,
+   "end": 282.19,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 282.19,
+   "end": 336.71,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 336.71,
+   "end": 368.83,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 368.83,
+   "end": 418.89,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 418.89,
+   "end": 500.51,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 500.51,
+   "end": 519.23,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 519.23,
+   "end": 576.65,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 576.65,
+   "end": 632.09,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 632.09,
+   "end": 704.67,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 704.67,
+   "end": 775.482,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
