@@ -1,0 +1,5363 @@
+{
+ "title": "ماذا لو لم تستطع أن تؤجل أي شيء… ولو دقيقة؟",
+ "duration": 571.518,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.05,
+   "line": "ثلاث دقائق فقط…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "3:00",
+    "lbl": "ثلاث دقائق فقط…",
+    "ly": 0.34
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.05,
+   "end": 2.69,
+   "line": "وأنت لا تستطيع أن تنتظر ثانية واحدة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "2:59",
+    "hot": true,
+    "yex": "nervous"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 2.69,
+   "end": 4.33,
+   "line": "وأنت لا تستطيع أن تنتظر ثانية واحدة.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 4.33,
+   "end": 6.02,
+   "line": "ماذا لو لم تستطع أن تؤجل أي شيء… ولو دقيقة؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو لم تستطع أن تؤجل أي شيء…",
+     "ولو دقيقة؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 6.02,
+   "end": 7.71,
+   "line": "ماذا لو لم تستطع أن تؤجل أي شيء… ولو دقيقة؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s006",
+   "start": 7.71,
+   "end": 9.435,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ثلاث دقائق مع أختك الصغيرة… أصعب امتحان في حياتك؟",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "2:58",
+    "lbl": "لماذا كانت ثلاث دقائق… أصعب امتحان في حياتك؟",
+    "ly": 0.36,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 9.435,
+   "end": 11.16,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ثلاث دقائق مع أختك الصغيرة… أصعب امتحان في حياتك؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 11.16,
+   "end": 13.115,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ثلاث دقائق مع أختك الصغيرة… أصعب امتحان في حياتك؟",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "2:58",
+    "lbl": "لماذا كانت ثلاث دقائق… أصعب امتحان في حياتك؟",
+    "ly": 0.36,
+    "ls": 40,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 13.115,
+   "end": 15.07,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ثلاث دقائق مع أختك الصغيرة… أصعب امتحان في حياتك؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 15.07,
+   "end": 17.76,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 17.76,
+   "end": 20.25,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 20.25,
+   "end": 26.85,
+   "line": "لكن العلم يقول شيئا غريبا: بين ثمانين وخمسة وتسعين في المئة من طلاب الجامعات… يؤجلون.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "80–95% من طلاب الجامعات… يؤجلون",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s013",
+   "start": 26.85,
+   "end": 30.35,
+   "line": "ونحو نصفهم يؤجل دائما، في كل شيء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ونحو نصفهم… دائمًا",
+    "set": "archive",
+    "coral": false,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s014",
+   "start": 30.35,
+   "end": 32.51,
+   "line": "وأنت… كنت ملكهم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "alarm",
+    "lbl": "وأنت… كنت ملكهم 👑",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 32.51,
+   "end": 35.18,
+   "line": "عمان. جبل اللويبدة. الساعة السابعة صباحا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "alarm",
+    "clock": "7:00",
+    "lbl": "عمّان — جبل اللويبدة",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 35.18,
+   "end": 37.03,
+   "line": "عمان. جبل اللويبدة. الساعة السابعة صباحا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "alarm",
+    "clock": "7:00",
+    "lbl": "عمّان — جبل اللويبدة",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 37.03,
+   "end": 40.07,
+   "line": "عندك بحث في الجامعة الأردنية تأخر أسبوعين،",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "desk",
+    "clock": "",
+    "yex": "sleepy",
+    "pose": "sad",
+    "lbl": "بحث متأخر أسبوعين",
+    "ly": 0.16,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 40.07,
+   "end": 42.83,
+   "line": "ودين لصديقك زيد عمره ثلاثة أشهر،",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "zaid",
+    "zex": "crossArms",
+    "zpose": "crossArms",
+    "yex": "nervous",
+    "pose": "stand",
+    "name": "زيد — 20 دينارًا منذ 3 أشهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 42.83,
+   "end": 45.07,
+   "line": "وغرفة لم ترتب منذ الشتاء.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "drawer",
+    "lbl": "غرفة لم تُرتَّب منذ الشتاء",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 45.07,
+   "end": 48.42,
+   "line": "وفي درج مكتبك… هدية ملفوفة بورق أحمر، خبأتها لعيد ميلاد أمك بعد أسبوعين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "drawer",
+    "open": true,
+    "lbl": "هدية لعيد ميلاد أمك",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 48.42,
+   "end": 51.67,
+   "line": "وفي درج مكتبك… هدية ملفوفة بورق أحمر، خبأتها لعيد ميلاد أمك بعد أسبوعين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "drawer",
+    "open": true,
+    "lbl": "هدية لعيد ميلاد أمك",
+    "ly": 0.16,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 51.67,
+   "end": 53.64,
+   "line": "يرن المنبه. تمد يدك كعادتك لتضغط «غفوة»…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "alarm",
+    "clock": "7:00"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 53.64,
+   "end": 55.55,
+   "line": "يرن المنبه. تمد يدك كعادتك لتضغط «غفوة»…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "alarm",
+    "clock": "7:00",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 55.55,
+   "end": 57.35,
+   "line": "لكن يدك لا تضغط.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "hand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 57.35,
+   "end": 59.86,
+   "line": "جسمك يقوم وحده. يغسل وجهك، ويفتح الحاسوب… ويكتب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "desk",
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 59.86,
+   "end": 62.35,
+   "line": "جسمك يقوم وحده. يغسل وجهك، ويفتح الحاسوب… ويكتب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "desk",
+    "yex": "surprised",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 62.35,
+   "end": 65.18,
+   "line": "تقول لنفسك: «سأكمل بعد الفطور». فتجد أصابعك ما زالت تكتب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "desk",
+    "yex": "confused",
+    "say": "سأكمل بعد الفطور!",
+    "sx": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 65.18,
+   "end": 67.45,
+   "line": "تقول لنفسك: «سأكمل بعد الفطور». فتجد أصابعك ما زالت تكتب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "desk",
+    "yex": "confused",
+    "say": "سأكمل بعد الفطور!",
+    "sx": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 67.45,
+   "end": 69.72,
+   "line": "كل فكرة «لاحقا»… تتحول فورا إلى «الآن».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "«لاحقًا» ← «الآن»",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 69.72,
+   "end": 71.39,
+   "line": "كل فكرة «لاحقا»… تتحول فورا إلى «الآن».",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "«لاحقًا» ← «الآن»",
+    "small": "",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 71.39,
+   "end": 73.49,
+   "line": "في التاسعة، البحث منته.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "desk",
+    "clock": "9:00",
+    "done": true,
+    "yex": "joy",
+    "pose": "cheer"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 73.49,
+   "end": 75.77,
+   "line": "في العاشرة، الغرفة تلمع.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "tidy",
+    "lbl": "10:00",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 75.77,
+   "end": 77.72,
+   "line": "في الحادية عشرة، تقف عند باب زيد… وتعيد له العشرين دينارا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "zaid",
+    "money": true,
+    "lbl": "11:00",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 77.72,
+   "end": 80.45,
+   "line": "في الحادية عشرة، تقف عند باب زيد… وتعيد له العشرين دينارا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "zaid",
+    "money": true,
+    "lbl": "11:00",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 80.45,
+   "end": 82.88,
+   "line": "يحدق فيك زيد ويقول: «من أنت؟ وأين صاحبي؟»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "zaid",
+    "money": true,
+    "zex": "shocked",
+    "say": "من أنت؟ وأين صاحبي؟",
+    "sx": 0.66
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 82.88,
+   "end": 84.93,
+   "line": "يحدق فيك زيد ويقول: «من أنت؟ وأين صاحبي؟»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "zaid",
+    "money": true,
+    "zex": "shocked",
+    "say": "من أنت؟ وأين صاحبي؟",
+    "sx": 0.66,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 84.93,
+   "end": 87.3,
+   "line": "وأمك، حين ترى الغرفة، تجلس على السرير… وتبكي من الفرح.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "tidy",
+    "mom": true,
+    "yex": "happy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 87.3,
+   "end": 89.81,
+   "line": "وأمك، حين ترى الغرفة، تجلس على السرير… وتبكي من الفرح.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "tidy",
+    "mom": true,
+    "yex": "happy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 89.81,
+   "end": 93.19,
+   "line": "أسبوع واحد… وصرت حديث الكلية.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "campus",
+    "sign": "الجامعة الأردنية",
+    "lbl": "أسبوع واحد… وصرت حديث الكلية",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 93.19,
+   "end": 96.29,
+   "line": "تحضر كل محاضرة، وتسلم كل واجب في يومه،",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "campus",
+    "yex": "joy",
+    "pose": "cheer"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 96.29,
+   "end": 98.61,
+   "line": "وتركض في شارع الرينبو كل فجر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "run",
+    "sign": "شارع الرينبو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 98.61,
+   "end": 101.04,
+   "line": "وأختك الصغيرة لانا، عمرها ست سنوات، تنظر إليك كأنك بطل خارق.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "cape": true,
+    "lbl": "لانا — 6 سنوات",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 101.04,
+   "end": 103.99,
+   "line": "وأختك الصغيرة لانا، عمرها ست سنوات، تنظر إليك كأنك بطل خارق.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "cape": true,
+    "lbl": "لانا — 6 سنوات",
+    "ly": 0.16,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 103.99,
+   "end": 106.01,
+   "line": "لكن لماذا نؤجل أصلا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "لكن لماذا نؤجّل أصلًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 106.01,
+   "end": 111.47,
+   "line": "الغريب أن العلماء لا يرون التأجيل كسلا فقط… بل هروبا من شعور. حين تؤجل",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ليس كسلًا فقط… بل هروب من شعور",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s046",
+   "start": 111.47,
+   "end": 114.14,
+   "line": "مهمة مملة أو مخيفة، يرتاح مزاجك الآن… وتدفع الثمن لاحقا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "scale",
+    "a": "راحة الآن",
+    "b": "ثمن لاحقًا",
+    "tilt": -0.25
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 114.14,
+   "end": 116.89,
+   "line": "مهمة مملة أو مخيفة، يرتاح مزاجك الآن… وتدفع الثمن لاحقا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "scale",
+    "a": "راحة الآن",
+    "b": "ثمن لاحقًا",
+    "tilt": -0.25,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 116.89,
+   "end": 120.21,
+   "line": "وفي دراسة تابعت أكثر من ثلاثة آلاف طالب في السويد،",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "السويد: أكثر من 3,000 طالب — 9 أشهر",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 120.21,
+   "end": 122.9,
+   "line": "ارتبط التأجيل بعد تسعة أشهر بقلق أكثر، ونوم أسوأ، ووحدة أكبر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": null,
+    "ex": "thinking",
+    "big": "قلق أكثر · نوم أسوأ · وحدة أكبر",
+    "small": "ارتباط… لا سببية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 122.9,
+   "end": 125.75,
+   "line": "ارتبط التأجيل بعد تسعة أشهر بقلق أكثر، ونوم أسوأ، ووحدة أكبر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": null,
+    "ex": "thinking",
+    "big": "قلق أكثر · نوم أسوأ · وحدة أكبر",
+    "small": "ارتباط… لا سببية",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 125.75,
+   "end": 127.56,
+   "line": "فأنت الآن… شفيت من أسوأ عادة في حياتك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "cape": true,
+    "yex": "joy",
+    "pose": "cheer"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 127.56,
+   "end": 129.39,
+   "line": "فأنت الآن… شفيت من أسوأ عادة في حياتك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "cape": true,
+    "yex": "joy",
+    "pose": "cheer",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 129.39,
+   "end": 130.85,
+   "line": "أو هكذا ظننت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "أو هكذا ظننت…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 130.85,
+   "end": 132.17,
+   "line": "اليوم الثامن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "اليوم الثامن",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 132.17,
+   "end": 133.74,
+   "line": "تركب سيارة أبيك إلى الجامعة. على شارع الملكة رانيا،",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "light",
+    "col": "green",
+    "yex": "smile",
+    "sign": "شارع الملكة رانيا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 133.74,
+   "end": 135.99,
+   "line": "تركب سيارة أبيك إلى الجامعة. على شارع الملكة رانيا،",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "light",
+    "col": "green",
+    "yex": "smile",
+    "sign": "شارع الملكة رانيا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 135.99,
+   "end": 138.25,
+   "line": "تتحول الإشارة إلى الأحمر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "light",
+    "col": "red",
+    "sign": "شارع الملكة رانيا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 138.25,
+   "end": 140.03,
+   "line": "وجسمك لا يحتمل.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "light",
+    "col": "red",
+    "yex": "shocked",
+    "pose": "handsOnHead"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 140.03,
+   "end": 143.2,
+   "line": "يدك تفتح الباب وحدها… فتنزل وتمشي بين السيارات، والأبواق تصرخ خلفك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "light",
+    "col": "red",
+    "walk": true,
+    "horn": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 143.2,
+   "end": 146.01,
+   "line": "يدك تفتح الباب وحدها… فتنزل وتمشي بين السيارات، والأبواق تصرخ خلفك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "light",
+    "col": "red",
+    "walk": true,
+    "horn": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 146.01,
+   "end": 148.15,
+   "line": "في الكافتيريا، تطلب شايا…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "tea",
+    "sign": "الكافتيريا",
+    "yex": "smile",
+    "say": "شاي لو سمحت!",
+    "sx": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 148.15,
+   "end": 150.37,
+   "line": "فتشربه قبل أن يختمر، ماء ساخنا بلون باهت.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "tea",
+    "pale": true,
+    "yex": "confused",
+    "lbl": "ماء ساخن… بلون باهت",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 150.37,
+   "end": 152.19,
+   "line": "فتشربه قبل أن يختمر، ماء ساخنا بلون باهت.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "tea",
+    "pale": true,
+    "yex": "confused",
+    "lbl": "ماء ساخن… بلون باهت",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 152.19,
+   "end": 155.66,
+   "line": "وفي الليل، المشكلة الأكبر: كلما أغمضت عينيك، تذكرت مهمة صغيرة… فتقوم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "night",
+    "night": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 155.66,
+   "end": 158.71,
+   "line": "وفي الليل، المشكلة الأكبر: كلما أغمضت عينيك، تذكرت مهمة صغيرة… فتقوم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bed",
+    "mode": "night",
+    "night": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 158.71,
+   "end": 160.54,
+   "line": "تغسل صحنا. ترد على رسالة. ترتب حذاء.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chores",
+    "clock": "2:40"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 160.54,
+   "end": 162.61,
+   "line": "تغسل صحنا. ترد على رسالة. ترتب حذاء.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chores",
+    "clock": "2:40",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 162.61,
+   "end": 165.3,
+   "line": "والبالغ يحتاج سبع ساعات من النوم على الأقل… وأنت تنام ثلاثا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "sleep",
+    "n": 3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 165.3,
+   "end": 167.93,
+   "line": "والبالغ يحتاج سبع ساعات من النوم على الأقل… وأنت تنام ثلاثا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "sleep",
+    "n": 3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 167.93,
+   "end": 171.11,
+   "line": "لكن هذه… كانت الدرجة الأولى فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "…كانت الدرجة الأولى فقط"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 171.11,
+   "end": 172.79,
+   "line": "الأسبوع الثالث.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "الأسبوع الثالث",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 172.79,
+   "end": 174.98,
+   "line": "ينزل راتبك من عملك الجزئي في مكتبة الجامعة: ثلاثمئة دينار.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "money",
+    "bal": 300
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 174.98,
+   "end": 177.21,
+   "line": "ينزل راتبك من عملك الجزئي في مكتبة الجامعة: ثلاثمئة دينار.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "money",
+    "bal": 300,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 177.21,
+   "end": 179.75,
+   "line": "كنت تريد أن تجمعها للحاسوب الجديد.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "money",
+    "bal": 300,
+    "goal": "🎯 حاسوب جديد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 179.75,
+   "end": 182.87,
+   "line": "لكن الادخار… هو تأجيل أيضا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "لكن الادخار… تأجيل أيضًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 182.87,
+   "end": 186.26,
+   "line": "في ساعة واحدة: حذاء، وسماعة، وعشاء للأصدقاء في جبل عمان… والحساب صفر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "money",
+    "bal": 300,
+    "to": 0,
+    "items": [
+     "حذاء",
+     "سماعة",
+     "عشاء في جبل عمّان"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 186.26,
+   "end": 189.53,
+   "line": "في ساعة واحدة: حذاء، وسماعة، وعشاء للأصدقاء في جبل عمان… والحساب صفر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "money",
+    "bal": 300,
+    "to": 0,
+    "items": [
+     "حذاء",
+     "سماعة",
+     "عشاء في جبل عمّان"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 189.53,
+   "end": 192.73,
+   "line": "وهذا له اسم في العلم: «خصم المستقبل».",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«خصم المستقبل»",
+    "set": "archive",
+    "coral": false,
+    "size": 72
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s079",
+   "start": 192.73,
+   "end": 195.02,
+   "line": "عقل الإنسان يفضل مكافأة صغيرة الآن… على مكافأة أكبر بعد قليل.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "scale",
+    "a": "صغيرة الآن",
+    "b": "أكبر بعد قليل",
+    "tilt": -0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 195.02,
+   "end": 198.19,
+   "line": "عقل الإنسان يفضل مكافأة صغيرة الآن… على مكافأة أكبر بعد قليل.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "scale",
+    "a": "صغيرة الآن",
+    "b": "أكبر بعد قليل",
+    "tilt": -0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 198.19,
+   "end": 202.3,
+   "line": "والجزء الذي يكبح هذا الاندفاع في دماغك، في مقدمة الرأس، يظل ينضج حتى منتصف العشرينات تقريبا… وربما بعدها.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "brain"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 202.3,
+   "end": 206.57,
+   "line": "والجزء الذي يكبح هذا الاندفاع في دماغك، في مقدمة الرأس، يظل ينضج حتى منتصف العشرينات تقريبا… وربما بعدها.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "brain",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 206.57,
+   "end": 208.133,
+   "line": "وأنت… صار فراملك مقطوعة تماما.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "brain",
+    "cut": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 208.133,
+   "end": 210.21,
+   "line": "وأنت… صار فراملك مقطوعة تماما.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "brain",
+    "cut": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 210.21,
+   "end": 212.73,
+   "line": "ثم يأتي ما هو أسوأ من المال.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "ثم يأتي ما هو أسوأ من المال…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 212.73,
+   "end": 216.29,
+   "line": "يرسل لك زيد رسالة يمزح فيها عن «البطل الجديد»…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "زيد:",
+     "يا «بطل» 😂"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 216.29,
+   "end": 217.99,
+   "line": "فتشعر بالغضب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "angry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 217.99,
+   "end": 219.98,
+   "line": "في الأيام العادية، كنت ستترك الرسالة ساعة… حتى تهدأ.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "thinking",
+    "pose": "crossArms",
+    "lbl": "كنت ستنتظر ساعة… حتى تهدأ",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 219.98,
+   "end": 222.39,
+   "line": "في الأيام العادية، كنت ستترك الرسالة ساعة… حتى تهدأ.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "thinking",
+    "pose": "crossArms",
+    "lbl": "كنت ستنتظر ساعة… حتى تهدأ",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 222.39,
+   "end": 223.79,
+   "line": "لكن الساعة تأجيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "angry",
+    "big": "لكن الساعة… تأجيل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 223.79,
+   "end": 226.0,
+   "line": "فتخرج من أصابعك أقسى جملة كتبتها في حياتك… وترسل.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "أنت:",
+     "▇▇▇▇ ▇▇▇",
+     "▇▇▇▇▇ ▇▇"
+    ],
+    "typing": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 226.0,
+   "end": 228.25,
+   "line": "فتخرج من أصابعك أقسى جملة كتبتها في حياتك… وترسل.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "أنت:",
+     "▇▇▇▇ ▇▇▇",
+     "▇▇▇▇▇ ▇▇"
+    ],
+    "typing": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 228.25,
+   "end": 231.45,
+   "line": "ترى علامتي القراءة تصيران زرقاوين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "أنت:",
+     "▇▇▇▇ ▇▇▇",
+     "▇▇▇▇▇ ▇▇"
+    ],
+    "ticks": "blue"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 231.45,
+   "end": 234.78,
+   "line": "ثم… لا شيء. زيد لا يرد. لا ذلك اليوم، ولا الذي بعده.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "worried",
+    "pose": "phone",
+    "lbl": "لا ذلك اليوم… ولا الذي بعده",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 234.78,
+   "end": 237.39,
+   "line": "ثم… لا شيء. زيد لا يرد. لا ذلك اليوم، ولا الذي بعده.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "worried",
+    "pose": "phone",
+    "lbl": "لا ذلك اليوم… ولا الذي بعده",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 237.39,
+   "end": 239.73,
+   "line": "وهنا تفهم شيئا لم تفهمه من قبل:",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 239.73,
+   "end": 245.19,
+   "line": "بعض التأجيل… ليس كسلا. بل هو المسافة بين الغضب والكلمة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "بعض التأجيل… هو المسافة بين الغضب والكلمة",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s098",
+   "start": 245.19,
+   "end": 249.1,
+   "line": "وإذا كنت تعيش القصة معنا حتى الآن، فاضغط زر الإعجاب واشترك في القناة… لأن ما سيحدث لأمك سيغير كل شيء.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "…لأن ما سيحدث لأمك سيغيّر كل شيء"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s099",
+   "start": 249.1,
+   "end": 252.95,
+   "line": "وإذا كنت تعيش القصة معنا حتى الآن، فاضغط زر الإعجاب واشترك في القناة… لأن ما سيحدث لأمك سيغير كل شيء.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "…لأن ما سيحدث لأمك سيغيّر كل شيء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s100",
+   "start": 252.95,
+   "end": 254.37,
+   "line": "الشهر الثاني.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "الشهر الثاني",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 254.37,
+   "end": 257.4,
+   "line": "العائلة كلها تنتظر يوم الجمعة: رحلة إلى البحر الميت، على بعد نحو ساعة بالسيارة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "calendar"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 257.4,
+   "end": 260.13,
+   "line": "العائلة كلها تنتظر يوم الجمعة: رحلة إلى البحر الميت، على بعد نحو ساعة بالسيارة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "calendar",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 260.13,
+   "end": 262.34,
+   "line": "لانا ترسم البحر كل ليلة، وأمك تعد الأيام على التقويم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "calendar",
+    "lbl": "لانا ترسم البحر كل ليلة",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 262.34,
+   "end": 264.51,
+   "line": "لانا ترسم البحر كل ليلة، وأمك تعد الأيام على التقويم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "calendar",
+    "lbl": "لانا ترسم البحر كل ليلة",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 264.51,
+   "end": 267.79,
+   "line": "لكنك يوم الثلاثاء… لا تحتمل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "nervous",
+    "big": "لكنك يوم الثلاثاء… لا تحتمل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 267.79,
+   "end": 270.31,
+   "line": "تأخذ الباص وحدك، وتصل قبل الظهر،",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "bus",
+    "sign": "إلى البحر الميت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 270.31,
+   "end": 273.23,
+   "line": "وتطفو على الماء المالح… وحدك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "deadsea",
+    "empty": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 273.23,
+   "end": 275.11,
+   "line": "والغريب أنك لا تفرح.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "deadsea",
+    "yex": "sad",
+    "lbl": "والغريب… أنك لا تفرح",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 275.11,
+   "end": 277.32,
+   "line": "الماء كما تخيلته، والسماء كما تخيلتها… لكن شيئا مفقودا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "deadsea",
+    "yex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 277.32,
+   "end": 280.29,
+   "line": "الماء كما تخيلته، والسماء كما تخيلتها… لكن شيئا مفقودا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "deadsea",
+    "yex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 280.29,
+   "end": 286.03,
+   "line": "ويقول العلم إن هذا حقيقي. في دراسة هولندية على أكثر من ألف وخمسمئة شخص،",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "هولندا: أكثر من 1,500 شخص",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s112",
+   "start": 286.03,
+   "end": 288.12,
+   "line": "كان المسافرون أسعد من غيرهم… قبل الرحلة، في أسابيع انتظارها.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "study"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 288.12,
+   "end": 290.87,
+   "line": "كان المسافرون أسعد من غيرهم… قبل الرحلة، في أسابيع انتظارها.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "study",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 290.87,
+   "end": 294.41,
+   "line": "أما بعد العودة… فاختفى الفرق تقريبا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "study",
+    "bars": [
+     [
+      "قبل الرحلة",
+      0.85,
+      "#ffd23a"
+     ],
+     [
+      "بعد العودة",
+      0.55,
+      "#9aa0a8"
+     ]
+    ],
+    "head": "بعد العودة… اختفى الفرق تقريبًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 294.41,
+   "end": 297.51,
+   "line": "نصف متعة الأشياء… كان في انتظارها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "نصف متعة الأشياء… في انتظارها",
+    "set": "archive",
+    "coral": false,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s116",
+   "start": 297.51,
+   "end": 300.33,
+   "line": "وأنت… لم تعد تنتظر شيئا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 300.33,
+   "end": 302.48,
+   "line": "تعود في المساء، فتجد لانا على الباب، وفي يدها رسمة البحر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lanadoor",
+    "lex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 302.48,
+   "end": 304.85,
+   "line": "تعود في المساء، فتجد لانا على الباب، وفي يدها رسمة البحر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lanadoor",
+    "lex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 304.85,
+   "end": 306.95,
+   "line": "تقول: «رحت بدوني؟»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lanadoor",
+    "lex": "cry",
+    "say": "رحت بدوني؟",
+    "sx": 0.6,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 306.95,
+   "end": 308.41,
+   "line": "ولا تجد جوابا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lanadoor",
+    "lex": "sad",
+    "yex": "sad",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 308.41,
+   "end": 312.01,
+   "line": "لكن الثمن الحقيقي… كان ينتظرك في الدرج.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "الثمن الحقيقي… في الدرج"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 312.01,
+   "end": 314.38,
+   "line": "قبل عيد ميلاد أمك بيومين، تمر بغرفتك، فترى الورق الأحمر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "drawer",
+    "night": true,
+    "you": true,
+    "yex": "worried",
+    "lbl": "قبل عيد ميلاد أمك بيومين",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 314.38,
+   "end": 316.63,
+   "line": "قبل عيد ميلاد أمك بيومين، تمر بغرفتك، فترى الورق الأحمر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "drawer",
+    "night": true,
+    "you": true,
+    "yex": "worried",
+    "lbl": "قبل عيد ميلاد أمك بيومين",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 316.63,
+   "end": 318.95,
+   "line": "وتعرف ما سيحدث قبل أن يحدث.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "drawer",
+    "night": true,
+    "you": true,
+    "open": true,
+    "yex": "scared",
+    "pose": "handsOnHead"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 318.95,
+   "end": 322.5,
+   "line": "رجلاك تمشيان إلى المطبخ، والهدية في يدك، ولسانك يقول: «كل عام وأنت بخير يا أمي».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "walk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 322.5,
+   "end": 326.05,
+   "line": "رجلاك تمشيان إلى المطبخ، والهدية في يدك، ولسانك يقول: «كل عام وأنت بخير يا أمي».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "walk",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 326.05,
+   "end": 329.33,
+   "line": "في يوم عادي، بين الصحون ورائحة البصل.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "stand",
+    "lbl": "يوم عادي… بين الصحون ورائحة البصل",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 329.33,
+   "end": 331.88,
+   "line": "العقد الذي جمعت ثمنه أربعة أشهر… تفتحه أمك وهي تمسح يديها بالمنشفة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "open",
+    "mex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 331.88,
+   "end": 334.91,
+   "line": "العقد الذي جمعت ثمنه أربعة أشهر… تفتحه أمك وهي تمسح يديها بالمنشفة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "open",
+    "mex": "surprised",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 334.91,
+   "end": 337.5,
+   "line": "تبتسم لك. لكنك ترى في عينيها ما سرقته منها: المفاجأة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "smile",
+    "lbl": "ما سرقته منها: المفاجأة",
+    "ly": 0.16,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 337.5,
+   "end": 339.83,
+   "line": "تبتسم لك. لكنك ترى في عينيها ما سرقته منها: المفاجأة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "kitchen",
+    "m": "smile",
+    "lbl": "ما سرقته منها: المفاجأة",
+    "ly": 0.16,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 339.83,
+   "end": 342.85,
+   "line": "وفي يوم العيد نفسه، لا يبقى شيء يفتح.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "يوم العيد… لا يبقى شيء يُفتح"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 342.85,
+   "end": 345.58,
+   "line": "تلك الليلة تجلس على سطح البيت، وأضواء عمان تحتك، وتقول لنفسك:",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 345.58,
+   "end": 347.89,
+   "line": "تلك الليلة تجلس على سطح البيت، وأضواء عمان تحتك، وتقول لنفسك:",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 347.89,
+   "end": 350.16,
+   "line": "«كنت أظن أن الانتظار عدوي… فإذا هو نصف السعادة».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "thinking",
+    "say": "الانتظار… نصف السعادة",
+    "sx": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 350.16,
+   "end": 352.01,
+   "line": "«كنت أظن أن الانتظار عدوي… فإذا هو نصف السعادة».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "thinking",
+    "say": "الانتظار… نصف السعادة",
+    "sx": 0.4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 352.01,
+   "end": 355.41,
+   "line": "وفي الصباح، تأتي لانا من الروضة بخبر غريب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "lpose": "explain",
+    "lex": "happy",
+    "lbl": "خبر غريب من الروضة",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 355.41,
+   "end": 358.78,
+   "line": "المعلمة ستجري لهم لعبة غدا: قطعة حلوى أمام كل طفل… من ينتظر دون أن يأكلها، يأخذ قطعتين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "yex": "thinking",
+    "lex": "happy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 358.78,
+   "end": 362.83,
+   "line": "المعلمة ستجري لهم لعبة غدا: قطعة حلوى أمام كل طفل… من ينتظر دون أن يأكلها، يأخذ قطعتين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "yex": "thinking",
+    "lex": "happy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 362.83,
+   "end": 365.15,
+   "line": "وهذه لعبة حقيقية فعلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "وهذه لعبة حقيقية فعلًا!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 365.15,
+   "end": 368.94,
+   "line": "في أواخر الستينات وأوائل السبعينات، أجرى عالم النفس والتر ميشيل في روضة جامعة ستانفورد ما عرف بـ«اختبار المارشميلو».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "name": "والتر ميشيل — ستانفورد",
+    "lbl": "أواخر الستينات",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 368.94,
+   "end": 372.99,
+   "line": "في أواخر الستينات وأوائل السبعينات، أجرى عالم النفس والتر ميشيل في روضة جامعة ستانفورد ما عرف بـ«اختبار المارشميلو».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "name": "والتر ميشيل — ستانفورد",
+    "lbl": "أواخر الستينات",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 372.99,
+   "end": 377.0,
+   "line": "وفي متابعة صغيرة بعد سنوات، بدا أن الذين انتظروا أطول… حصلوا على درجات أعلى في امتحان دخول الجامعة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "two": true,
+    "kex": "happy",
+    "lbl": "متابعة صغيرة: درجات أعلى؟",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 377.0,
+   "end": 380.87,
+   "line": "وفي متابعة صغيرة بعد سنوات، بدا أن الذين انتظروا أطول… حصلوا على درجات أعلى في امتحان دخول الجامعة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "two": true,
+    "kex": "happy",
+    "lbl": "متابعة صغيرة: درجات أعلى؟",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 380.87,
+   "end": 383.01,
+   "line": "لكن القصة لم تنته هناك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "لكن القصة لم تنتهِ هناك…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 383.01,
+   "end": 389.81,
+   "line": "في عام ألفين وثمانية عشر، أعيدت الدراسة على نحو تسعمئة طفل… فكان الأثر نصف ما قيل تقريبا،",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "2018: نحو 900 طفل… الأثر نصف ما قيل",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s147",
+   "start": 389.81,
+   "end": 394.01,
+   "line": "وكان أغلبه يعود إلى ظروف العائلة وقدرات الطفل المبكرة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وأغلبه: ظروف العائلة وقدرات الطفل المبكرة",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s148",
+   "start": 394.01,
+   "end": 395.92,
+   "line": "والمفاجأة الأكبر جاءت من جامعة روتشستر عام ألفين واثني عشر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "crayons": true,
+    "res": true,
+    "name": "جامعة روتشستر — 2012",
+    "lbl": "المفاجأة الأكبر",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 395.92,
+   "end": 397.97,
+   "line": "والمفاجأة الأكبر جاءت من جامعة روتشستر عام ألفين واثني عشر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "crayons": true,
+    "res": true,
+    "name": "جامعة روتشستر — 2012",
+    "lbl": "المفاجأة الأكبر",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 397.97,
+   "end": 399.98,
+   "line": "قبل الاختبار، وعد الباحثون بعض الأطفال بأدوات رسم أفضل…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "crayons": true,
+    "res": true,
+    "kex": "happy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 399.98,
+   "end": 402.09,
+   "line": "قبل الاختبار، وعد الباحثون بعض الأطفال بأدوات رسم أفضل…",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "crayons": true,
+    "res": true,
+    "kex": "happy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 402.09,
+   "end": 403.76,
+   "line": "فوفوا بالوعد لنصفهم، وأخلفوه مع النصف الآخر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "crayons": true,
+    "broken": true,
+    "res": true,
+    "kex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 403.76,
+   "end": 405.95,
+   "line": "فوفوا بالوعد لنصفهم، وأخلفوه مع النصف الآخر.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "crayons": true,
+    "broken": true,
+    "res": true,
+    "kex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 405.95,
+   "end": 408.17,
+   "line": "الأطفال الذين رأوا الوعد يوفى… انتظروا أطول بأربع مرات تقريبا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "trust"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 408.17,
+   "end": 410.97,
+   "line": "الأطفال الذين رأوا الوعد يوفى… انتظروا أطول بأربع مرات تقريبا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "trust",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 410.97,
+   "end": 414.01,
+   "line": "الصبر لم يكن قوة إرادة فقط… كان ثقة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الصبر لم يكن قوة إرادة فقط… كان ثقة",
+    "set": "archive",
+    "coral": false,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s157",
+   "start": 414.01,
+   "end": 416.7,
+   "line": "ولانا تنظر إليك وتسأل: «إذا انتظرت… هل ستأتي القطعة الثانية فعلا؟»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "lpose": "sit",
+    "lex": "worried",
+    "say": "هل ستأتي القطعة الثانية فعلًا؟",
+    "sx": 0.7,
+    "sy": 0.36
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 416.7,
+   "end": 419.69,
+   "line": "ولانا تنظر إليك وتسأل: «إذا انتظرت… هل ستأتي القطعة الثانية فعلا؟»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "lpose": "sit",
+    "lex": "worried",
+    "say": "هل ستأتي القطعة الثانية فعلًا؟",
+    "sx": 0.7,
+    "sy": 0.36,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 419.69,
+   "end": 422.02,
+   "line": "وأنت، الرجل الذي أخلف رحلة البحر، لا تعرف بماذا تجيب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "yex": "sad",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 422.02,
+   "end": 424.21,
+   "line": "وأنت، الرجل الذي أخلف رحلة البحر، لا تعرف بماذا تجيب.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "yex": "sad",
+    "pose": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 424.21,
+   "end": 425.97,
+   "line": "ثم تخطر لك فكرة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "ثم تخطر لك فكرة…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 425.97,
+   "end": 430.21,
+   "line": "أنت لا تستطيع أن تؤجل… لكنك تستطيع أن تعد الآن.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لا تستطيع أن تؤجّل… لكنك تستطيع أن تَعِد",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s163",
+   "start": 430.21,
+   "end": 434.42,
+   "line": "تقول لها: «سنتدرب اليوم. معا. وأعدك: إذا انتظرنا، تأخذين قطعتين… وأنا أيضا».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "yex": "determined",
+    "pose": "explain",
+    "say": "أعدك: قطعتان… لكِ ولي",
+    "sx": 0.3,
+    "sy": 0.36
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 434.42,
+   "end": 438.23,
+   "line": "تقول لها: «سنتدرب اليوم. معا. وأعدك: إذا انتظرنا، تأخذين قطعتين… وأنا أيضا».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "yex": "determined",
+    "pose": "explain",
+    "say": "أعدك: قطعتان… لكِ ولي",
+    "sx": 0.3,
+    "sy": 0.36,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 438.23,
+   "end": 441.32,
+   "line": "تضع قطعة مارشميلو أمامها، وقطعة أمامك. وتضبط المؤقت: ثلاث دقائق.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "3:00"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 441.32,
+   "end": 444.13,
+   "line": "تضع قطعة مارشميلو أمامها، وقطعة أمامك. وتضبط المؤقت: ثلاث دقائق.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "3:00",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 444.13,
+   "end": 447.1,
+   "line": "الدقيقة الأولى… يدك ترتجف. جسمك كله يصرخ: الآن!",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "2:30",
+    "hot": true,
+    "yex": "nervous",
+    "lbl": "الدقيقة الأولى",
+    "ly": 0.34
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 447.1,
+   "end": 449.61,
+   "line": "الدقيقة الأولى… يدك ترتجف. جسمك كله يصرخ: الآن!",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "2:30",
+    "hot": true,
+    "yex": "nervous",
+    "lbl": "الدقيقة الأولى",
+    "ly": 0.34,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 449.61,
+   "end": 453.48,
+   "line": "لكن ميشيل لاحظ شيئا: الأطفال الذين صبروا لم يحدقوا في الحلوى… بل غطوا عيونهم، وغنوا، ولعبوا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "kpose": "crossArms",
+    "kex": "sleepy",
+    "res": false,
+    "lbl": "غطّوا عيونهم… وغنّوا… ولعبوا",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 453.48,
+   "end": 457.31,
+   "line": "لكن ميشيل لاحظ شيئا: الأطفال الذين صبروا لم يحدقوا في الحلوى… بل غطوا عيونهم، وغنوا، ولعبوا.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "kpose": "crossArms",
+    "kex": "sleepy",
+    "res": false,
+    "lbl": "غطّوا عيونهم… وغنّوا… ولعبوا",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 457.31,
+   "end": 459.7,
+   "line": "فتغني مع لانا أغنية الروضة. وتعدان النجوم على السقف.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "sing",
+    "tm": "1:40"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 459.7,
+   "end": 461.65,
+   "line": "فتغني مع لانا أغنية الروضة. وتعدان النجوم على السقف.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "sing",
+    "tm": "1:40",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 461.65,
+   "end": 463.45,
+   "line": "وتغمضان أعينكما.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "sing",
+    "tm": "1:20",
+    "eyes": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 463.45,
+   "end": 465.52,
+   "line": "الدقيقة الثانية… تضحك لانا لأن صوتك نشاز.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "sing",
+    "tm": "1:00",
+    "lbl": "الدقيقة الثانية",
+    "ly": 0.34,
+    "lex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 465.52,
+   "end": 467.45,
+   "line": "الدقيقة الثانية… تضحك لانا لأن صوتك نشاز.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "sing",
+    "tm": "1:00",
+    "lbl": "الدقيقة الثانية",
+    "ly": 0.34,
+    "lex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 467.45,
+   "end": 470.39,
+   "line": "الدقيقة الثالثة… يرن المؤقت.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "tempt",
+    "tm": "0:00",
+    "ring": true,
+    "lbl": "الدقيقة الثالثة",
+    "ly": 0.34
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 470.39,
+   "end": 473.45,
+   "line": "والقطعتان… ما زالتا في مكانهما.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "tm": "0:00"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 473.45,
+   "end": 476.02,
+   "line": "تفتح عينيك، ولا تصدق. أول انتظار تنجح فيه منذ شهرين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "yex": "awe",
+    "lbl": "أول انتظار تنجح فيه منذ شهرين",
+    "ly": 0.34
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 476.02,
+   "end": 478.51,
+   "line": "تفتح عينيك، ولا تصدق. أول انتظار تنجح فيه منذ شهرين.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "yex": "awe",
+    "lbl": "أول انتظار تنجح فيه منذ شهرين",
+    "ly": 0.34,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 478.51,
+   "end": 480.3,
+   "line": "وتفي بوعدك: قطعتان للانا… وقطعتان لك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "two": true,
+    "lbl": "قطعتان للانا… وقطعتان لك",
+    "ly": 0.34,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 480.3,
+   "end": 482.55,
+   "line": "وتفي بوعدك: قطعتان للانا… وقطعتان لك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "two": true,
+    "lbl": "قطعتان للانا… وقطعتان لك",
+    "ly": 0.34,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 482.55,
+   "end": 485.02,
+   "line": "وفي اليوم التالي، تعود لانا من الروضة راكضة: «انتظرت كل الوقت!»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "lpose": "cheer",
+    "lex": "joy",
+    "say": "انتظرت كل الوقت!",
+    "sx": 0.62
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 485.02,
+   "end": 487.11,
+   "line": "وفي اليوم التالي، تعود لانا من الروضة راكضة: «انتظرت كل الوقت!»",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lana",
+    "lpose": "cheer",
+    "lex": "joy",
+    "say": "انتظرت كل الوقت!",
+    "sx": 0.62,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 487.11,
+   "end": 490.37,
+   "line": "وتلك الليلة، تكتب لزيد رسالة جديدة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "إلى زيد:",
+     "▇▇▇▇▇▇ ▇▇▇▇"
+    ],
+    "typing": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 490.37,
+   "end": 493.3,
+   "line": "تكتبها، ثم تغمض عينيك، وتغني في سرك أغنية لانا… دقيقة كاملة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "sleepy",
+    "pose": "phone",
+    "lbl": "♪ دقيقة كاملة…",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 493.3,
+   "end": 496.41,
+   "line": "تكتبها، ثم تغمض عينيك، وتغني في سرك أغنية لانا… دقيقة كاملة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "face",
+    "yex": "sleepy",
+    "pose": "phone",
+    "lbl": "♪ دقيقة كاملة…",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 496.41,
+   "end": 497.89,
+   "line": "ثم تمسحها.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "إلى زيد:",
+     "▇▇▇▇▇▇ ▇▇▇▇"
+    ],
+    "erase": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 497.89,
+   "end": 501.33,
+   "line": "وتكتب كلمتين فقط: «سامحني يا صاحبي».",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "chat",
+    "lines": [
+     "إلى زيد:",
+     "سامحني يا صاحبي"
+    ],
+    "ticks": "blue"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 501.33,
+   "end": 503.6,
+   "line": "والآن تعرف لماذا كانت ثلاث دقائق مع لانا أصعب امتحان في حياتك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "two": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 503.6,
+   "end": 505.77,
+   "line": "والآن تعرف لماذا كانت ثلاث دقائق مع لانا أصعب امتحان في حياتك.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "plate",
+    "m": "win",
+    "two": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 505.77,
+   "end": 509.37,
+   "line": "لأنها لم تكن امتحانا للصبر… بل للوعد.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "لم تكن امتحانًا للصبر… بل للوعد",
+    "set": "archive",
+    "coral": false,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s192",
+   "start": 509.37,
+   "end": 514.67,
+   "line": "الانتظار ليس كسلا. الانتظار ثقة بأن ما تنتظره… سيأتي.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الانتظار ثقة… بأن ما تنتظره سيأتي",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s193",
+   "start": 514.67,
+   "end": 517.79,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الحقيقي في هذه القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 517.79,
+   "end": 522.69,
+   "line": "القدرة التي تمنعك من التأجيل خيال. لكن كل ما حولها حقيقي.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "القدرة: خيال — وكل ما حولها حقيقي",
+    "set": "archive",
+    "coral": false,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s195",
+   "start": 522.69,
+   "end": 525.78,
+   "line": "أغلب طلاب الجامعات يؤجلون فعلا، والعلماء يرون التأجيل هروبا من شعور لا كسلا فقط.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "scale",
+    "a": "راحة الآن",
+    "b": "ثمن لاحقًا",
+    "tilt": -0.25,
+    "lbl": "80–95% من الطلاب يؤجلون",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 525.78,
+   "end": 528.57,
+   "line": "أغلب طلاب الجامعات يؤجلون فعلا، والعلماء يرون التأجيل هروبا من شعور لا كسلا فقط.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "scale",
+    "a": "راحة الآن",
+    "b": "ثمن لاحقًا",
+    "tilt": -0.25,
+    "lbl": "80–95% من الطلاب يؤجلون",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 528.57,
+   "end": 531.44,
+   "line": "واختبار المارشميلو حقيقي، وإعادته عام ألفين وثمانية عشر أضعفت أشهر نتائجه.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "lbl": "ميشيل + إعادة 2018",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 531.44,
+   "end": 534.25,
+   "line": "واختبار المارشميلو حقيقي، وإعادته عام ألفين وثمانية عشر أضعفت أشهر نتائجه.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "lab",
+    "year": true,
+    "lbl": "ميشيل + إعادة 2018",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 534.25,
+   "end": 536.88,
+   "line": "وتجربة روتشستر أثبتت أن الأطفال يصبرون أطول… حين يثقون بمن وعدهم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "trust"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s200",
+   "start": 536.88,
+   "end": 539.71,
+   "line": "وتجربة روتشستر أثبتت أن الأطفال يصبرون أطول… حين يثقون بمن وعدهم.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "trust",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 539.71,
+   "end": 542.0,
+   "line": "والمسافرون في الدراسة الهولندية كانوا أسعد… وهم ينتظرون الرحلة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "study"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 542.0,
+   "end": 544.53,
+   "line": "والمسافرون في الدراسة الهولندية كانوا أسعد… وهم ينتظرون الرحلة.",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "study",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s203",
+   "start": 544.53,
+   "end": 550.55,
+   "line": "بعبارة أخرى: التأجيل الدائم يسرق حياتك… لكن العجلة الدائمة تسرق فرحها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "التأجيل الدائم يسرق حياتك… والعجلة الدائمة تسرق فرحها",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s204",
+   "start": 550.55,
+   "end": 553.94,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنسَ الجرس 🔔"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s205",
+   "start": 553.94,
+   "end": 557.07,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "لا تنسَ الجرس 🔔",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s206",
+   "start": 557.07,
+   "end": 558.96,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "الحلقة القادمة…",
+    "small": "أغرب مما تتخيل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s207",
+   "start": 558.96,
+   "end": 561.57,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "الحلقة القادمة…",
+    "small": "أغرب مما تتخيل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s208",
+   "start": 561.57,
+   "end": 566.66,
+   "line": "هل أنت من عمان؟ اكتب لنا في التعليقات من أي مدينة تشاهدنا… وقل لنا: ما الشيء الذي تتمنى لو انتظرت قبله؟",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "smile",
+    "say": "ما الشيء الذي تتمنى لو انتظرت قبله؟",
+    "sx": 0.5,
+    "sy": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s209",
+   "start": 566.66,
+   "end": 571.518,
+   "line": "هل أنت من عمان؟ اكتب لنا في التعليقات من أي مدينة تشاهدنا… وقل لنا: ما الشيء الذي تتمنى لو انتظرت قبله؟",
+   "scene": "insert wt",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "wt",
+    "sc": "roof",
+    "yex": "smile",
+    "say": "ما الشيء الذي تتمنى لو انتظرت قبله؟",
+    "sx": 0.5,
+    "sy": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.33,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 4.33,
+   "end": 12.33,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 12.33,
+   "end": 30.35,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 30.35,
+   "end": 57.35,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 57.35,
+   "end": 103.99,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 103.99,
+   "end": 129.39,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 129.39,
+   "end": 210.21,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 210.21,
+   "end": 252.95,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 252.95,
+   "end": 264.51,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 264.51,
+   "end": 308.41,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 308.41,
+   "end": 342.85,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 342.85,
+   "end": 352.01,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 352.01,
+   "end": 424.21,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 424.21,
+   "end": 470.39,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 470.39,
+   "end": 487.11,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 487.11,
+   "end": 501.33,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 501.33,
+   "end": 514.67,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 514.67,
+   "end": 571.518,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
