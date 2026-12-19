@@ -1,0 +1,132 @@
+{
+ "film": "/home/user/-/.styles/كيف صار أبو عبدالله يربح ٢٥ ألف/delivery/flat/film.mp4",
+ "seconds": 18.967,
+ "size": "1080x1920",
+ "fps": "30/1",
+ "sha256": "e4523b1b8b39d47994bf33cf19b08734d2c41af94feba19de92b56a89cf2b88e",
+ "lufs": -14.2,
+ "true_peak_dbtp": -1.5,
+ "music": "none",
+ "fx_db": -5,
+ "cues": 13,
+ "cues_ok": false,
+ "onsets_in_words": 0,
+ "in_words": [],
+ "longest_without_cue_s": 3.207,
+ "placed_again": 0,
+ "forced": 0,
+ "stills_over_2_5_s": [],
+ "blank_spans": 0,
+ "frames": 4,
+ "thumbs": 6,
+ "list": [
+  {
+   "t": 1.371,
+   "onset": 1.371,
+   "family": "tick",
+   "sound": "tick",
+   "where": "look",
+   "why": "a man stops at the door and looks in"
+  },
+  {
+   "t": 3.368,
+   "onset": 3.328,
+   "family": "whoosh",
+   "sound": "swish",
+   "where": "look",
+   "why": "the man walks away; Abu Abdullah's shoulders drop"
+  },
+  {
+   "t": 3.368,
+   "onset": 3.368,
+   "family": "pop",
+   "sound": "sparkle",
+   "where": "look",
+   "why": "an idea lights over Abu Abdullah's head"
+  },
+  {
+   "t": 4.46,
+   "onset": 4.46,
+   "family": "pop",
+   "sound": "bloop",
+   "where": "look",
+   "why": "a card with an empty tray pops up"
+  },
+  {
+   "t": 5.542,
+   "onset": 5.542,
+   "family": "pop",
+   "sound": "knock",
+   "where": "look",
+   "why": "the word package lands on the tray"
+  },
+  {
+   "t": 5.538,
+   "onset": 5.492,
+   "family": "hit",
+   "sound": "clank",
+   "where": "look",
+   "why": "the coffee cup drops onto the tray"
+  },
+  {
+   "t": 8.206,
+   "onset": 8.206,
+   "family": "pop",
+   "sound": "sparkle",
+   "where": "look",
+   "why": "one tray, all three on it: it shines"
+  },
+  {
+   "t": 8.256,
+   "onset": 8.163,
+   "family": "whoosh",
+   "sound": "whoosh",
+   "where": "look",
+   "why": "the card leaves, the camera goes to the price board"
+  },
+  {
+   "t": 10.85,
+   "onset": 10.809,
+   "family": "hit",
+   "sound": "knock",
+   "where": "look",
+   "why": "cheaper: the word lands on the board"
+  },
+  {
+   "t": 12.483,
+   "onset": 12.438,
+   "family": "whoosh",
+   "sound": "swish",
+   "where": "look",
+   "why": "they walk in through the door"
+  },
+  {
+   "t": 12.488,
+   "onset": 12.488,
+   "family": "pop",
+   "sound": "pop",
+   "where": "look",
+   "why": "the café is full, a tray on every table"
+  },
+  {
+   "t": 14.999,
+   "onset": 14.999,
+   "family": "pop",
+   "sound": "chime",
+   "where": "look",
+   "why": "the number glows: a month's income"
+  },
+  {
+   "t": 18.206,
+   "onset": 18.206,
+   "family": "pop",
+   "sound": "chime",
+   "where": "look",
+   "why": "the question hangs: the film ends"
+  }
+ ],
+ "ok": false,
+ "fails": [
+  "13 cues (30 or more)"
+ ]
+}

@@ -161,7 +161,7 @@
     // the money counter: zero in line 1, climbs in line 4
     const z0 = EV.zero - 0.05;
     let txt = "صفر", pop = bump(t, z0, 0.35), col = "#E2503D";
-    const up0 = EV.tickA - 0.05, up1 = EV.k25;
+    const up0 = EV.full - 0.25, up1 = EV.k25;
     if (t >= up0) {
       const v = Math.round(25 * smooth((t - up0) / Math.max(0.3, up1 - up0)));
       txt = t >= up1 ? AR("25") + " ألف" : AR(String(v)) + " ألف"; col = t >= up1 ? "#2E8B57" : "#1F1A17"; pop = bump(t, up1 - 0.02, 0.4) + 0.4 * bump(t, EV.month, 0.5);
