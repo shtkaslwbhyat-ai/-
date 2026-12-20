@@ -1,0 +1,8211 @@
+{
+ "title": "ماذا لو عدت طفلًا… وصار أبوك زميلك في الفصل؟",
+ "duration": 900.739,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.765,
+   "line": "ورقة ممزقة… وطفل في العاشرة يبكي أمامك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "pieces": true,
+    "mpose": "sad",
+    "mex": "cry",
+    "yex": "shocked",
+    "lbl": "هذا أبي!",
+    "ly": 0.2,
+    "lc": "#ffd23a",
+    "ls": 64
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.765,
+   "end": 3.53,
+   "line": "ورقة ممزقة… وطفل في العاشرة يبكي أمامك.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.53,
+   "end": 5.89,
+   "line": "وهذا الطفل… هو أبوك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 1.0,
+    "lbl": "…هو أبوك",
+    "ly": 0.16,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 5.89,
+   "end": 7.91,
+   "line": "ماذا لو عدت طفلا… وصار أبوك زميلك في الفصل؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو عدت طفلًا…",
+     "وصار أبوك زميلك في الفصل؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 7.91,
+   "end": 9.93,
+   "line": "ماذا لو عدت طفلا… وصار أبوك زميلك في الفصل؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s006",
+   "start": 9.93,
+   "end": 11.725,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ورقة ممزقة، ملصقة بشريط قديم… أغلى ما يملكه أبوك؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "glow": true,
+    "lbl": "لماذا كانت هذه الورقة… أغلى ما يملكه أبوك؟",
+    "ly": 0.14,
+    "ls": 42
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 11.725,
+   "end": 13.52,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ورقة ممزقة، ملصقة بشريط قديم… أغلى ما يملكه أبوك؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 13.52,
+   "end": 15.385,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ورقة ممزقة، ملصقة بشريط قديم… أغلى ما يملكه أبوك؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "glow": true,
+    "lbl": "لماذا كانت هذه الورقة… أغلى ما يملكه أبوك؟",
+    "ly": 0.14,
+    "ls": 42,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 15.385,
+   "end": 17.25,
+   "line": "وفي آخر الحلقة ستعرف: لماذا كانت ورقة ممزقة، ملصقة بشريط قديم… أغلى ما يملكه أبوك؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 17.25,
+   "end": 20.02,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 20.02,
+   "end": 22.51,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 22.51,
+   "end": 29.23,
+   "line": "لكن العلم يقول شيئا غريبا: أغلبنا لا يتذكر تقريبا أي شيء من حياته قبل سن الثالثة أو الرابعة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أغلبنا لا يتذكر شيئًا… قبل سن 3–4",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s013",
+   "start": 29.23,
+   "end": 33.61,
+   "line": "ولا نعرف عن طفولة آبائنا… إلا ما يحكونه لنا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ولا نعرف عن طفولة آبائنا… إلا ما يحكونه",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s014",
+   "start": 33.61,
+   "end": 36.01,
+   "line": "وأبوك… لا يحكي شيئا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "dex": "neutral",
+    "yex": "sad",
+    "pose": "stand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 36.01,
+   "end": 38.94,
+   "line": "القاهرة. شبرا. ليلة باردة من ديسمبر، سنة ألفين وستة وعشرين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "lbl": "القاهرة — شبرا، ديسمبر 2026",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 38.94,
+   "end": 41.93,
+   "line": "القاهرة. شبرا. ليلة باردة من ديسمبر، سنة ألفين وستة وعشرين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "lbl": "القاهرة — شبرا، ديسمبر 2026",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 41.93,
+   "end": 44.14,
+   "line": "عمرك اثنان وعشرون عاما، وقد تخرجت للتو من كلية الهندسة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "cert": true,
+    "yex": "joy",
+    "pose": "holdFront",
+    "lbl": "22 عامًا — مهندس",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 44.14,
+   "end": 46.43,
+   "line": "عمرك اثنان وعشرون عاما، وقد تخرجت للتو من كلية الهندسة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "cert": true,
+    "yex": "joy",
+    "pose": "holdFront",
+    "lbl": "22 عامًا — مهندس",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 46.43,
+   "end": 49.24,
+   "line": "تدخل البيت وفي يدك شهادة التقدير… وأبوك محمود يجلس أمام التلفاز.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "cert": true,
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 49.24,
+   "end": 51.67,
+   "line": "تدخل البيت وفي يدك شهادة التقدير… وأبوك محمود يجلس أمام التلفاز.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "cert": true,
+    "yex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 51.67,
+   "end": 54.4,
+   "line": "ينظر إليها ثانيتين، ثم يقول: «جيد. المهم أن تجد عملا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "cert": true,
+    "dpose": "sit",
+    "dex": "neutral",
+    "say": "جيد. المهم أن تجد عملًا",
+    "sx": 0.34,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 54.4,
+   "end": 57.29,
+   "line": "ينظر إليها ثانيتين، ثم يقول: «جيد. المهم أن تجد عملا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "cert": true,
+    "dpose": "sit",
+    "dex": "neutral",
+    "say": "جيد. المهم أن تجد عملًا",
+    "sx": 0.34,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 57.29,
+   "end": 59.03,
+   "line": "جيد؟ فقط؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "جيد؟ فقط؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 59.03,
+   "end": 61.52,
+   "line": "ترفع صوتك لأول مرة في حياتك: «أنت لم تقل لي يوما: أنا فخور بك!»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "yex": "angry",
+    "pose": "point",
+    "say": "لم تقل لي يومًا: أنا فخور بك!",
+    "sx": 0.7,
+    "sy": 0.24,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 61.52,
+   "end": 64.25,
+   "line": "ترفع صوتك لأول مرة في حياتك: «أنت لم تقل لي يوما: أنا فخور بك!»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "yex": "angry",
+    "pose": "point",
+    "say": "لم تقل لي يومًا: أنا فخور بك!",
+    "sx": 0.7,
+    "sy": 0.24,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 64.25,
+   "end": 66.75,
+   "line": "يسكت أبوك، ويطفئ التلفاز،",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "tv": false,
+    "dex": "sad",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 66.75,
+   "end": 69.55,
+   "line": "ويدخل غرفته… ويغلق الباب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "door",
+    "close": true,
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 69.55,
+   "end": 72.52,
+   "line": "في منتصف الليل، تبحث في درج المكتب عن شاحن هاتفك، فتجد صورة قديمة بالأبيض والأسود.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "you": true,
+    "lbl": "منتصف الليل",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 72.52,
+   "end": 75.55,
+   "line": "في منتصف الليل، تبحث في درج المكتب عن شاحن هاتفك، فتجد صورة قديمة بالأبيض والأسود.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "you": true,
+    "lbl": "منتصف الليل",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 75.55,
+   "end": 79.66,
+   "line": "صورة فصل مدرسي. على ظهرها بخط باهت: «الصف الخامس… ألف وتسعمئة وتسعة وثمانون».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "back": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 79.66,
+   "end": 83.73,
+   "line": "صورة فصل مدرسي. على ظهرها بخط باهت: «الصف الخامس… ألف وتسعمئة وتسعة وثمانون».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "back": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 83.73,
+   "end": 85.82,
+   "line": "وفي الصف الأول، طفل نحيل يبتسم… بعيني أبيك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "ring": true,
+    "lbl": "…بعينَي أبيك",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 85.82,
+   "end": 88.07,
+   "line": "وفي الصف الأول، طفل نحيل يبتسم… بعيني أبيك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "ring": true,
+    "lbl": "…بعينَي أبيك",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 88.07,
+   "end": 90.22,
+   "line": "تنام والصورة على صدرك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "swirl": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 90.22,
+   "end": 92.77,
+   "line": "وتستيقظ… على صوت جرس.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "swirl": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 92.77,
+   "end": 96.54,
+   "line": "سبورة خضراء. ورائحة طباشير. وأكثر من خمسين طفلا في فصل واحد، ثلاثة على كل مقعد.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": false,
+    "yex": "shocked",
+    "lbl": "أكثر من خمسين طفلًا",
+    "ly": 0.44
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 96.54,
+   "end": 100.25,
+   "line": "سبورة خضراء. ورائحة طباشير. وأكثر من خمسين طفلا في فصل واحد، ثلاثة على كل مقعد.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": false,
+    "yex": "shocked",
+    "lbl": "أكثر من خمسين طفلًا",
+    "ly": 0.44,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 100.25,
+   "end": 103.53,
+   "line": "تنظر إلى يديك… فتجدهما صغيرتين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "hands",
+    "shock": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 103.53,
+   "end": 106.62,
+   "line": "وعلى السبورة، بخط الأستاذ: «السبت، الرابع من نوفمبر، ألف وتسعمئة وتسعة وثمانون».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": false,
+    "board": [
+     "السبت 4 نوفمبر 1989"
+    ],
+    "yex": "shocked",
+    "teacher": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 106.62,
+   "end": 110.09,
+   "line": "وعلى السبورة، بخط الأستاذ: «السبت، الرابع من نوفمبر، ألف وتسعمئة وتسعة وثمانون».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": false,
+    "board": [
+     "السبت 4 نوفمبر 1989"
+    ],
+    "yex": "shocked",
+    "teacher": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 110.09,
+   "end": 112.88,
+   "line": "ينادي الأستاذ الأسماء، ثم يقول: «محمود… أين واجبك؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "tpose": "point",
+    "say": "محمود… أين واجبك؟",
+    "sx": 0.2,
+    "sy": 0.48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 112.88,
+   "end": 115.19,
+   "line": "ينادي الأستاذ الأسماء، ثم يقول: «محمود… أين واجبك؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "tpose": "point",
+    "say": "محمود… أين واجبك؟",
+    "sx": 0.2,
+    "sy": 0.48,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 115.19,
+   "end": 117.23,
+   "line": "فيقف الطفل الذي بجانبك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mpose": "stand",
+    "mex": "nervous",
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 117.23,
+   "end": 120.68,
+   "line": "نحيل، وشعره مقصوص قصيرا، وعلى خده الأيسر شامة صغيرة… تعرفها جيدا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mpose": "stand",
+    "mex": "nervous",
+    "yex": "awe",
+    "lbl": "شامة صغيرة… تعرفها جيدًا",
+    "ly": 0.44
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 120.68,
+   "end": 123.85,
+   "line": "نحيل، وشعره مقصوص قصيرا، وعلى خده الأيسر شامة صغيرة… تعرفها جيدا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mpose": "stand",
+    "mex": "nervous",
+    "yex": "awe",
+    "lbl": "شامة صغيرة… تعرفها جيدًا",
+    "ly": 0.44,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 123.85,
+   "end": 126.57,
+   "line": "إنه أبوك. في العاشرة من عمره.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "إنه أبوك.",
+    "small": "في العاشرة من عمره"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 126.57,
+   "end": 129.99,
+   "line": "ويهمس لك: «أعرني كراستك… بسرعة!»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mpose": "sit",
+    "mex": "worried",
+    "say": "أعرني كراستك… بسرعة!",
+    "sx": 0.6,
+    "sy": 0.48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 129.99,
+   "end": 132.38,
+   "line": "تمد يدك بالكراسة دون أن تفكر… فينسخ منها سطرين ويده ترتجف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mpose": "sit",
+    "mex": "nervous",
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 132.38,
+   "end": 135.07,
+   "line": "تمد يدك بالكراسة دون أن تفكر… فينسخ منها سطرين ويده ترتجف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mpose": "sit",
+    "mex": "nervous",
+    "yex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 135.07,
+   "end": 138.18,
+   "line": "لكن الأستاذ أسرع. يسحب الكراستين معا، ويرفع المسطرة الخشبية.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "tpose": "point",
+    "tex": "angry",
+    "mex": "scared",
+    "yex": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 138.18,
+   "end": 140.67,
+   "line": "لكن الأستاذ أسرع. يسحب الكراستين معا، ويرفع المسطرة الخشبية.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "tpose": "point",
+    "tex": "angry",
+    "mex": "scared",
+    "yex": "scared",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 140.67,
+   "end": 141.97,
+   "line": "«من نقل من من؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "tex": "angry",
+    "say": "من نقل من مَن؟",
+    "sx": 0.2,
+    "sy": 0.48,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 141.97,
+   "end": 144.98,
+   "line": "ينظر إليك محمود نظرة رعب… فتقول: «أنا يا أستاذ. أنا الذي نقلت».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "mex": "scared",
+    "yex": "determined",
+    "pose": "stand",
+    "say": "أنا يا أستاذ!",
+    "sx": 0.5,
+    "sy": 0.48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 144.98,
+   "end": 147.87,
+   "line": "ينظر إليك محمود نظرة رعب… فتقول: «أنا يا أستاذ. أنا الذي نقلت».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "mex": "scared",
+    "yex": "determined",
+    "pose": "stand",
+    "say": "أنا يا أستاذ!",
+    "sx": 0.5,
+    "sy": 0.48,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 147.87,
+   "end": 150.22,
+   "line": "ضربتان على كفك الصغيرة. تؤلمان أكثر مما تتذكر.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 0.9,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "hit": true,
+    "tex": "angry",
+    "yex": "cry",
+    "pose": "stand"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 150.22,
+   "end": 152.23,
+   "line": "ضربتان على كفك الصغيرة. تؤلمان أكثر مما تتذكر.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "teacher": true,
+    "ruler": true,
+    "hit": true,
+    "tex": "angry",
+    "yex": "cry",
+    "pose": "stand",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 152.23,
+   "end": 155.1,
+   "line": "وحين تجلس، يهمس محمود: «لماذا فعلت ذلك؟ أنت لا تعرفني».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "awe",
+    "say": "لماذا فعلت ذلك؟",
+    "sx": 0.62,
+    "sy": 0.48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 155.1,
+   "end": 157.59,
+   "line": "وحين تجلس، يهمس محمود: «لماذا فعلت ذلك؟ أنت لا تعرفني».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "awe",
+    "say": "لماذا فعلت ذلك؟",
+    "sx": 0.62,
+    "sy": 0.48,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 157.59,
+   "end": 159.96,
+   "line": "وتبتسم رغم الألم… لأنك تعرفه أكثر من أي إنسان في هذا الفصل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "awe",
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 159.96,
+   "end": 162.69,
+   "line": "وتبتسم رغم الألم… لأنك تعرفه أكثر من أي إنسان في هذا الفصل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "awe",
+    "yex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 162.69,
+   "end": 164.48,
+   "line": "في الفسحة، تقف معه عند بائع الفول أمام باب المدرسة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "lbl": "عربة الفول — أمام باب المدرسة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 164.48,
+   "end": 166.57,
+   "line": "في الفسحة، تقف معه عند بائع الفول أمام باب المدرسة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "lbl": "عربة الفول — أمام باب المدرسة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 166.57,
+   "end": 169.52,
+   "line": "يشتري سندويتشا واحدا… ويقسمه نصفين، ويعطيك النصف الأكبر.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "bread": true,
+    "mex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 169.52,
+   "end": 172.03,
+   "line": "يشتري سندويتشا واحدا… ويقسمه نصفين، ويعطيك النصف الأكبر.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "bread": true,
+    "mex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 172.03,
+   "end": 174.6,
+   "line": "تنظر إليه ولا تصدق. أبوك الذي لا يضحك… يضحك من قلبه على نكتة سخيفة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "mex": "joy",
+    "mpose": "cheer",
+    "yex": "awe",
+    "lbl": "أبوك… يضحك!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 174.6,
+   "end": 177.47,
+   "line": "تنظر إليه ولا تصدق. أبوك الذي لا يضحك… يضحك من قلبه على نكتة سخيفة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "mex": "joy",
+    "mpose": "cheer",
+    "yex": "awe",
+    "lbl": "أبوك… يضحك!",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 177.47,
+   "end": 181.5,
+   "line": "ويخرج من حقيبته كراسة مخبأة، كلها رسوم: سيارات، ووجوه الأساتذة، ولاعبو كرة يطيرون في الهواء.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sketch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 181.5,
+   "end": 185.71,
+   "line": "ويخرج من حقيبته كراسة مخبأة، كلها رسوم: سيارات، ووجوه الأساتذة، ولاعبو كرة يطيرون في الهواء.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sketch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 185.71,
+   "end": 187.77,
+   "line": "رسوم… مدهشة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sketch",
+    "items": [
+     "goal",
+     "face",
+     "car"
+    ],
+    "lbl": "رسوم… مدهشة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 187.77,
+   "end": 190.64,
+   "line": "ويقول لك: «حين أكبر… سأصير رساما. لكن لا تخبر أبي».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "mpose": "explain",
+    "mex": "smile",
+    "say": "سأصير رسامًا… لا تخبر أبي",
+    "sx": 0.42,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 190.64,
+   "end": 193.33,
+   "line": "ويقول لك: «حين أكبر… سأصير رساما. لكن لا تخبر أبي».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "ful",
+    "mpose": "explain",
+    "mex": "smile",
+    "say": "سأصير رسامًا… لا تخبر أبي",
+    "sx": 0.42,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 193.33,
+   "end": 196.31,
+   "line": "أبوك… كان يريد أن يكون رساما؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "أبوك… رسّام؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 196.31,
+   "end": 201.09,
+   "line": "في حياتك كلها، لم تره يمسك قلما إلا ليوقع فواتير الكهرباء.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لم تره يمسك قلمًا… إلا ليوقّع فواتير الكهرباء",
+    "set": "archive",
+    "coral": false,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s074",
+   "start": 201.09,
+   "end": 203.42,
+   "line": "وفي الأيام التالية، تكتشف قدرتك الحقيقية: أنت تعرف المستقبل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": false,
+    "board": [
+     "12 × 12 = 144"
+    ],
+    "yex": "smirk",
+    "pose": "cheer",
+    "teacher": true,
+    "tpose": "explain",
+    "tex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 203.42,
+   "end": 205.91,
+   "line": "وفي الأيام التالية، تكتشف قدرتك الحقيقية: أنت تعرف المستقبل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": false,
+    "board": [
+     "12 × 12 = 144"
+    ],
+    "yex": "smirk",
+    "pose": "cheer",
+    "teacher": true,
+    "tpose": "explain",
+    "tex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 205.91,
+   "end": 208.18,
+   "line": "تعرف جواب كل سؤال في الحساب، فيعلق الأستاذ اسمك على لوحة الشرف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "board": [
+     "لوحة الشرف: …أنت"
+    ],
+    "yex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 208.18,
+   "end": 210.85,
+   "line": "تعرف جواب كل سؤال في الحساب، فيعلق الأستاذ اسمك على لوحة الشرف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "board": [
+     "لوحة الشرف: …أنت"
+    ],
+    "yex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 210.85,
+   "end": 214.2,
+   "line": "وتعرف أن الهاتف سيصير يوما في جيب كل إنسان، وأن هذه الحارة ستمتلئ بالأبراج.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "📱 في جيب كل إنسان",
+    "small": "…وأبراج مكان الحارة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 214.2,
+   "end": 216.77,
+   "line": "وتعرف أن الهاتف سيصير يوما في جيب كل إنسان، وأن هذه الحارة ستمتلئ بالأبراج.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "📱 في جيب كل إنسان",
+    "small": "…وأبراج مكان الحارة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 216.77,
+   "end": 218.78,
+   "line": "لكن أغرب ما تعرفه… هو الطفل الجالس بجانبك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "smile",
+    "yex": "thinking"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 218.78,
+   "end": 220.61,
+   "line": "لكن أغرب ما تعرفه… هو الطفل الجالس بجانبك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "smile",
+    "yex": "thinking",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 220.61,
+   "end": 222.36,
+   "line": "تعرف أين سيعمل، ومن سيتزوج، وكيف سيشيب شعره.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "happy",
+    "yex": "sad",
+    "lbl": "أين سيعمل… ومن سيتزوج… وكيف سيشيب",
+    "ly": 0.44,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 222.36,
+   "end": 224.97,
+   "line": "تعرف أين سيعمل، ومن سيتزوج، وكيف سيشيب شعره.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "happy",
+    "yex": "sad",
+    "lbl": "أين سيعمل… ومن سيتزوج… وكيف سيشيب",
+    "ly": 0.44,
+    "ls": 40,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 224.97,
+   "end": 226.95,
+   "line": "وهو لا يعرف عنك شيئا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "joy",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 226.95,
+   "end": 229.34,
+   "line": "فلماذا كبر هذا الطفل الضاحك… وصار ذلك الرجل الصامت؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "فلماذا صار الطفل الضاحك…",
+    "small": "ذلك الرجل الصامت؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 229.34,
+   "end": 231.29,
+   "line": "فلماذا كبر هذا الطفل الضاحك… وصار ذلك الرجل الصامت؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "فلماذا صار الطفل الضاحك…",
+    "small": "ذلك الرجل الصامت؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 231.29,
+   "end": 233.94,
+   "line": "في آخر النهار، يأخذك محمود إلى سطح عمارتهم، حيث أقفاص الحمام والغسيل المنشور.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "lbl": "سطح عمارة في شبرا",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 233.94,
+   "end": 237.41,
+   "line": "في آخر النهار، يأخذك محمود إلى سطح عمارتهم، حيث أقفاص الحمام والغسيل المنشور.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "lbl": "سطح عمارة في شبرا",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 237.41,
+   "end": 240.36,
+   "line": "ينظر إلى أسطح شبرا الممتدة، ويسألك: «وأنت… ماذا ستصير حين تكبر؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mpose": "sit",
+    "mex": "smile",
+    "say": "وأنت… ماذا ستصير؟",
+    "sx": 0.6,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 240.36,
+   "end": 242.85,
+   "line": "ينظر إلى أسطح شبرا الممتدة، ويسألك: «وأنت… ماذا ستصير حين تكبر؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mpose": "sit",
+    "mex": "smile",
+    "say": "وأنت… ماذا ستصير؟",
+    "sx": 0.6,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 242.85,
+   "end": 244.95,
+   "line": "تقول: «مهندسا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "say": "مهندسًا",
+    "sx": 0.34,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 244.95,
+   "end": 247.55,
+   "line": "فيضحك: «أبوك سيفرح إذن».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mex": "joy",
+    "say": "أبوك سيفرح إذن!",
+    "sx": 0.6,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 247.55,
+   "end": 249.58,
+   "line": "ثم يسكت قليلا، ويسألك سؤالا يقطع أنفاسك:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mex": "sad",
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 249.58,
+   "end": 251.27,
+   "line": "ثم يسكت قليلا، ويسألك سؤالا يقطع أنفاسك:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mex": "sad",
+    "yex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 251.27,
+   "end": 254.21,
+   "line": "«هل يقول لك أبوك… إنه فخور بك؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mex": "sad",
+    "yex": "shocked",
+    "say": "هل يقول لك أبوك… إنه فخور بك؟",
+    "sx": 0.55,
+    "sy": 0.28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 254.21,
+   "end": 256.08,
+   "line": "ولا تعرف بماذا تجيب الطفل الذي سيصير… أباك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mex": "sad",
+    "yex": "sad",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 256.08,
+   "end": 257.95,
+   "line": "ولا تعرف بماذا تجيب الطفل الذي سيصير… أباك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "mex": "sad",
+    "yex": "sad",
+    "pose": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 257.95,
+   "end": 259.88,
+   "line": "بعد أسبوع، يدعوك محمود إلى بيتهم لتذاكرا معا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "mex": "joy",
+    "yex": "smile",
+    "lbl": "بيت محمود — شارع شبرا",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 259.88,
+   "end": 261.59,
+   "line": "بعد أسبوع، يدعوك محمود إلى بيتهم لتذاكرا معا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "mex": "joy",
+    "yex": "smile",
+    "lbl": "بيت محمود — شارع شبرا",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 261.59,
+   "end": 264.34,
+   "line": "شقة صغيرة في حارة ضيقة من شارع شبرا، وتلفاز خشبي، ورائحة ملوخية.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "mex": "smile",
+    "yex": "awe",
+    "lbl": "تلفاز خشبي… ورائحة ملوخية",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 264.34,
+   "end": 267.51,
+   "line": "شقة صغيرة في حارة ضيقة من شارع شبرا، وتلفاز خشبي، ورائحة ملوخية.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "mex": "smile",
+    "yex": "awe",
+    "lbl": "تلفاز خشبي… ورائحة ملوخية",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 267.51,
+   "end": 269.58,
+   "line": "وفي الصالة… رجل طويل بشارب كثيف: جدك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gex": "neutral",
+    "gpose": "stand",
+    "mex": "nervous",
+    "yex": "awe",
+    "lbl": "…جدك",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 269.58,
+   "end": 272.03,
+   "line": "وفي الصالة… رجل طويل بشارب كثيف: جدك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gex": "neutral",
+    "gpose": "stand",
+    "mex": "nervous",
+    "yex": "awe",
+    "lbl": "…جدك",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 272.03,
+   "end": 274.23,
+   "line": "لم تره في حياتك؛ مات قبل أن تولد.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gex": "neutral",
+    "gpose": "stand",
+    "yex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 274.23,
+   "end": 278.06,
+   "line": "يصافحك بيد خشنة، ثم ينظر إلى محمود ويقول: «الواجب أولا. لا أريد أن أرى قلم رصاص يرسم».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gpose": "point",
+    "gex": "angry",
+    "mex": "scared",
+    "say": "لا أريد أن أرى قلم رصاص يرسم!",
+    "sx": 0.7,
+    "sy": 0.24,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 278.06,
+   "end": 282.27,
+   "line": "يصافحك بيد خشنة، ثم ينظر إلى محمود ويقول: «الواجب أولا. لا أريد أن أرى قلم رصاص يرسم».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gpose": "point",
+    "gex": "angry",
+    "mex": "scared",
+    "say": "لا أريد أن أرى قلم رصاص يرسم!",
+    "sx": 0.7,
+    "sy": 0.24,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 282.27,
+   "end": 290.23,
+   "line": "يعمل جدك سائقا على أتوبيس من الفجر إلى الليل، ويحلم أن يصير ابنه موظفا محترما… لا \"صاحب ألوان\".",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "سائق أتوبيس من الفجر إلى الليل… يحلم بابن «موظف محترم»",
+    "set": "archive",
+    "coral": false,
+    "size": 42
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s108",
+   "start": 290.23,
+   "end": 292.6,
+   "line": "وحين يخرج، يرفع محمود المرتبة، فتجد تحتها عشرات الرسوم.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "mattress"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 292.6,
+   "end": 294.75,
+   "line": "وحين يخرج، يرفع محمود المرتبة، فتجد تحتها عشرات الرسوم.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "mattress",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 294.75,
+   "end": 298.01,
+   "line": "يقول وهو يبتسم: «هنا لا يراها أحد».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "mattress",
+    "say": "هنا لا يراها أحد",
+    "sx": 0.7,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 298.01,
+   "end": 300.88,
+   "line": "وتفهم شيئا لم تفهمه من قبل: أبوك لم يولد صامتا… بل تعلم الصمت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "لم يولد صامتًا…",
+    "small": "بل تعلّم الصمت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 300.88,
+   "end": 303.61,
+   "line": "وتفهم شيئا لم تفهمه من قبل: أبوك لم يولد صامتا… بل تعلم الصمت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "لم يولد صامتًا…",
+    "small": "بل تعلّم الصمت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 303.61,
+   "end": 306.24,
+   "line": "وفي المطبخ، تضع جدتك أمامك كوب شاي بالحليب، وتهمس كأنها تفشي سرا:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "gmpose": "stand",
+    "gmex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 306.24,
+   "end": 309.21,
+   "line": "وفي المطبخ، تضع جدتك أمامك كوب شاي بالحليب، وتهمس كأنها تفشي سرا:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "gmpose": "stand",
+    "gmex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 309.21,
+   "end": 311.66,
+   "line": "«لا تزعل من جدك يا حبيبي. هو أيضا كان يحب الغناء وهو صغير…»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "notes": true,
+    "say": "جدك أيضًا… كان يحب الغناء",
+    "sx": 0.6,
+    "sy": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 311.66,
+   "end": 313.99,
+   "line": "«لا تزعل من جدك يا حبيبي. هو أيضا كان يحب الغناء وهو صغير…»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "notes": true,
+    "say": "جدك أيضًا… كان يحب الغناء",
+    "sx": 0.6,
+    "sy": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 313.99,
+   "end": 316.44,
+   "line": "«حتى سمعه أبوه مرة، فضربه، وقال له: الغناء لا يطعم خبزا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "gmex": "sad",
+    "say": "الغناء لا يُطعم خبزًا",
+    "sx": 0.6,
+    "sy": 0.2,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 316.44,
+   "end": 319.13,
+   "line": "«حتى سمعه أبوه مرة، فضربه، وقال له: الغناء لا يطعم خبزا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "gmex": "sad",
+    "say": "الغناء لا يُطعم خبزًا",
+    "sx": 0.6,
+    "sy": 0.2,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 319.13,
+   "end": 321.89,
+   "line": "«ومن يومها… لم يغن أبدا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "kitchen",
+    "gmex": "sad",
+    "yex": "sad",
+    "lbl": "…ولم يغنِّ أبدًا",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 321.89,
+   "end": 324.46,
+   "line": "جد أبيك قالها لجدك… وجدك يقولها لأبيك… وأبوك قالها لك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "chain"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 324.46,
+   "end": 327.41,
+   "line": "جد أبيك قالها لجدك… وجدك يقولها لأبيك… وأبوك قالها لك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "chain",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 327.41,
+   "end": 331.15,
+   "line": "جملة واحدة… تنتقل في العائلة مثل الميراث.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "جملة واحدة… تنتقل في العائلة مثل الميراث",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s123",
+   "start": 331.15,
+   "end": 333.27,
+   "line": "ويقول العلم إن هذا يحدث فعلا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أسلوب التربية… يميل إلى الانتقال بين الأجيال",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s124",
+   "start": 333.27,
+   "end": 337.88,
+   "line": "فأسلوب التربية يميل إلى الانتقال من جيل إلى جيل: من نشأ مع أب قاس أو بارد… يزيد احتمال أن يكون كذلك مع أبنائه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "chain"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 337.88,
+   "end": 342.49,
+   "line": "فأسلوب التربية يميل إلى الانتقال من جيل إلى جيل: من نشأ مع أب قاس أو بارد… يزيد احتمال أن يكون كذلك مع أبنائه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "chain",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 342.49,
+   "end": 348.11,
+   "line": "لكن الدراسات نفسها تقول إن هذا ليس قدرا محتوما. كثيرون يكسرون الدائرة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لكنه ليس قدرًا… كثيرون يكسرون الدائرة",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s127",
+   "start": 348.11,
+   "end": 351.07,
+   "line": "فهل تستطيع أن تكسرها… قبل أن تبدأ؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "هل تكسرها…",
+    "small": "قبل أن تبدأ؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 351.07,
+   "end": 353.24,
+   "line": "تقرر أن تغير الماضي. خطوة صغيرة أولا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "خطوة صغيرة أولًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 353.24,
+   "end": 355.15,
+   "line": "تقرر أن تغير الماضي. خطوة صغيرة أولا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "خطوة صغيرة أولًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 355.15,
+   "end": 358.32,
+   "line": "في اليوم التالي، يأخذ ولد ضخم من الصف السادس كراسة رسوم محمود، ويلوح بها للجميع.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "lbl": "ولد من الصف السادس",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 358.32,
+   "end": 361.71,
+   "line": "في اليوم التالي، يأخذ ولد ضخم من الصف السادس كراسة رسوم محمود، ويلوح بها للجميع.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "lbl": "ولد من الصف السادس",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 361.71,
+   "end": 364.69,
+   "line": "في القصة الأصلية، لا أحد يدافع عنه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "yex": "sad",
+    "pose": "stand",
+    "lbl": "في القصة الأصلية: لا أحد يدافع عنه",
+    "ly": 0.14,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 364.69,
+   "end": 365.75,
+   "line": "لكنك الآن هنا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "pose": "stand",
+    "yex": "determined"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 365.75,
+   "end": 369.02,
+   "line": "تقف أمام الولد الضخم، وتقول بصوت لا يشبه صوت طفل: «أعدها… الآن».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "pose": "point",
+    "say": "أعِدها… الآن.",
+    "sx": 0.4,
+    "sy": 0.3,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 369.02,
+   "end": 372.25,
+   "line": "تقف أمام الولد الضخم، وتقول بصوت لا يشبه صوت طفل: «أعدها… الآن».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "pose": "point",
+    "say": "أعِدها… الآن.",
+    "sx": 0.4,
+    "sy": 0.3,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 372.25,
+   "end": 375.15,
+   "line": "فيعيدها، وهو لا يفهم لماذا خاف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "back": true,
+    "mpose": "stand",
+    "mex": "awe",
+    "pose": "crossArms"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 375.15,
+   "end": 377.73,
+   "line": "ومحمود ينظر إليك كأنك بطل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bully",
+    "back": true,
+    "mpose": "cheer",
+    "mex": "joy",
+    "pose": "cheer",
+    "yex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 377.73,
+   "end": 379.9,
+   "line": "لكن تلك الليلة، وأنت مستلق على سريرك الصغير، يحدث شيء غريب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 379.9,
+   "end": 382.53,
+   "line": "لكن تلك الليلة، وأنت مستلق على سريرك الصغير، يحدث شيء غريب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 382.53,
+   "end": 385.0,
+   "line": "تحاول أن تتذكر يوم علمك أبوك ركوب الدراجة، في حديقة الأزهر، وأنت في السابعة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "lbl": "حديقة الأزهر — أنت في السابعة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 385.0,
+   "end": 387.93,
+   "line": "تحاول أن تتذكر يوم علمك أبوك ركوب الدراجة، في حديقة الأزهر، وأنت في السابعة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "lbl": "حديقة الأزهر — أنت في السابعة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 387.93,
+   "end": 390.3,
+   "line": "تتذكر الدراجة الزرقاء… وتتذكر الحديقة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 390.3,
+   "end": 391.99,
+   "line": "تتذكر الدراجة الزرقاء… وتتذكر الحديقة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 391.99,
+   "end": 394.77,
+   "line": "لكن وجه أبيك في الذكرى… فارغ.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "blank": true,
+    "at": 0.3,
+    "lbl": "…فارغ",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 394.77,
+   "end": 397.26,
+   "line": "كل شيء تغيره في الماضي… يمحو ذكرى من ذكرياتك أنت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "كل تغيير في الماضي…",
+    "small": "يمحو ذكرى من ذكرياتك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 397.26,
+   "end": 399.31,
+   "line": "كل شيء تغيره في الماضي… يمحو ذكرى من ذكرياتك أنت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "كل تغيير في الماضي…",
+    "small": "يمحو ذكرى من ذكرياتك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 399.31,
+   "end": 402.17,
+   "line": "والمخيف أن هذا ليس بعيدا عن الحقيقة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والمخيف: هذا ليس بعيدًا عن الحقيقة",
+    "set": "archive",
+    "coral": false,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s148",
+   "start": 402.17,
+   "end": 405.38,
+   "line": "فالعلماء وجدوا أن الأطفال بعد السابعة تقريبا ينسون بسرعة كثيرا من ذكريات سنواتهم الأولى.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "كم يتذكر الأطفال من ذكريات سن الثالثة؟",
+    "bars": [
+     [
+      "في 5–7 سنوات",
+      0.62,
+      "#9af09a"
+     ],
+     [
+      "في 8–9 سنوات",
+      0.38,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "أكثر من 60%",
+     "أقل من 40%"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 405.38,
+   "end": 408.41,
+   "line": "فالعلماء وجدوا أن الأطفال بعد السابعة تقريبا ينسون بسرعة كثيرا من ذكريات سنواتهم الأولى.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "كم يتذكر الأطفال من ذكريات سن الثالثة؟",
+    "bars": [
+     [
+      "في 5–7 سنوات",
+      0.62,
+      "#9af09a"
+     ],
+     [
+      "في 8–9 سنوات",
+      0.38,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "أكثر من 60%",
+     "أقل من 40%"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 408.41,
+   "end": 413.93,
+   "line": "والذاكرة ليست صندوقا مغلقا… بل قصة نعيد كتابتها كلما تذكرناها.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الذاكرة ليست صندوقًا… بل قصة نعيد كتابتها",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s151",
+   "start": 413.93,
+   "end": 416.46,
+   "line": "فإن غيرت كل شيء… فقد تعود إلى ألفين وستة وعشرين بلا أب تتذكره.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "blank": true,
+    "at": 0.0,
+    "lbl": "2026… بلا أب تتذكره",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 416.46,
+   "end": 419.11,
+   "line": "فإن غيرت كل شيء… فقد تعود إلى ألفين وستة وعشرين بلا أب تتذكره.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "blank": true,
+    "at": 0.0,
+    "lbl": "2026… بلا أب تتذكره",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 419.11,
+   "end": 422.01,
+   "line": "لكنك عنيد… مثل أبيك تماما.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "لكنك عنيد…",
+    "small": "مثل أبيك تمامًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 422.01,
+   "end": 425.04,
+   "line": "فتأخذ أجمل رسمة لمحمود، وتسجلها سرا في مسابقة الرسم في المدرسة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "contest",
+    "lbl": "مسابقة الرسم — سرًّا",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 425.04,
+   "end": 427.29,
+   "line": "فتأخذ أجمل رسمة لمحمود، وتسجلها سرا في مسابقة الرسم في المدرسة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "contest",
+    "lbl": "مسابقة الرسم — سرًّا",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 427.29,
+   "end": 430.32,
+   "line": "وبعد أيام، يقف الناظر في طابور الصباح ويعلن: «المركز الأول… محمود».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "contest",
+    "win": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 430.32,
+   "end": 433.63,
+   "line": "وبعد أيام، يقف الناظر في طابور الصباح ويعلن: «المركز الأول… محمود».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "contest",
+    "win": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 433.63,
+   "end": 436.33,
+   "line": "لم تر في حياتك وجها بهذه السعادة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "contest",
+    "win": true,
+    "lbl": "لم ترَ وجهًا بهذه السعادة",
+    "ly": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 436.33,
+   "end": 438.7,
+   "line": "لكنك في الليل تحاول أن تتذكر صوت أبيك وهو يقرأ لك قصة قبل النوم…",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 438.7,
+   "end": 441.29,
+   "line": "لكنك في الليل تحاول أن تتذكر صوت أبيك وهو يقرأ لك قصة قبل النوم…",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 441.29,
+   "end": 444.17,
+   "line": "فلا تسمع شيئا. صمت كامل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "blank": true,
+    "at": 0.0,
+    "nosound": true,
+    "lbl": "صمت كامل",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 444.17,
+   "end": 445.69,
+   "line": "لقد ضاع صوته.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "cry",
+    "big": "لقد ضاع صوته."
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 445.69,
+   "end": 451.43,
+   "line": "وتفهم القاعدة القاسية: كلما كان التغيير أكبر… كانت الذكرى التي تخسرها أغلى.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "كلما كان التغيير أكبر… كانت الذكرى أغلى",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s164",
+   "start": 451.43,
+   "end": 454.68,
+   "line": "وما زلت لا تعرف كيف ستصير رسمة ممزقة أغلى ما يملكه أبوك… لكن تلك الليلة تقترب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0.6,
+    "lbl": "…وتلك الليلة تقترب",
+    "ly": 0.16,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 454.68,
+   "end": 457.81,
+   "line": "وما زلت لا تعرف كيف ستصير رسمة ممزقة أغلى ما يملكه أبوك… لكن تلك الليلة تقترب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0.6,
+    "lbl": "…وتلك الليلة تقترب",
+    "ly": 0.16,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 457.81,
+   "end": 462.08,
+   "line": "وإذا كنت تعيش القصة معنا حتى الآن، فاضغط زر الإعجاب واشترك في القناة… لأن ما سيحدث لرسمة محمود سيغير كل شيء.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "ما سيحدث للرسمة سيغيّر كل شيء"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s167",
+   "start": 462.08,
+   "end": 466.23,
+   "line": "وإذا كنت تعيش القصة معنا حتى الآن، فاضغط زر الإعجاب واشترك في القناة… لأن ما سيحدث لرسمة محمود سيغير كل شيء.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "ما سيحدث للرسمة سيغيّر كل شيء",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s168",
+   "start": 466.23,
+   "end": 467.75,
+   "line": "الأسبوع الثاني.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "street",
+    "lbl": "الأسبوع الثاني",
+    "ly": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 467.75,
+   "end": 471.26,
+   "line": "كل مصر لا تتكلم إلا عن شيء واحد: مباراة مصر والجزائر، يوم الجمعة، السابع عشر من نوفمبر.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "score": "مصر × الجزائر — الجمعة 17 نوفمبر",
+    "lbl": "",
+    "ly": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 471.26,
+   "end": 474.69,
+   "line": "كل مصر لا تتكلم إلا عن شيء واحد: مباراة مصر والجزائر، يوم الجمعة، السابع عشر من نوفمبر.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "score": "مصر × الجزائر — الجمعة 17 نوفمبر",
+    "lbl": "",
+    "ly": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 474.69,
+   "end": 478.33,
+   "line": "من يفز… يصعد إلى كأس العالم في إيطاليا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الفائز… إلى كأس العالم في إيطاليا",
+    "set": "archive",
+    "coral": false,
+    "size": 52
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s172",
+   "start": 478.33,
+   "end": 482.91,
+   "line": "ومصر لم تصعد إلى كأس العالم منذ عام ألف وتسعمئة وأربعة وثلاثين.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "مصر لم تصعد منذ 1934",
+    "set": "archive",
+    "coral": false,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s173",
+   "start": 482.91,
+   "end": 486.44,
+   "line": "في الفسحة، يتجادل الأطفال: تعادل؟ هزيمة؟ ضربات ترجيح؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": true,
+    "mex": "thinking",
+    "board": [
+     "تعادل؟ هزيمة؟ ترجيح؟"
+    ],
+    "yex": "smirk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 486.44,
+   "end": 488.85,
+   "line": "في الفسحة، يتجادل الأطفال: تعادل؟ هزيمة؟ ضربات ترجيح؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "m": true,
+    "mex": "thinking",
+    "board": [
+     "تعادل؟ هزيمة؟ ترجيح؟"
+    ],
+    "yex": "smirk",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 488.85,
+   "end": 490.39,
+   "line": "وأنت تعرف الجواب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "yex": "smirk",
+    "pose": "crossArms"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 490.39,
+   "end": 493.3,
+   "line": "فتقول بثقة: «مصر ستفوز، واحد لصفر. والهدف برأس حسام حسن».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "pose": "point",
+    "yex": "determined",
+    "say": "1–0 لمصر… برأس حسام حسن",
+    "sx": 0.42,
+    "sy": 0.48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 493.3,
+   "end": 496.25,
+   "line": "فتقول بثقة: «مصر ستفوز، واحد لصفر. والهدف برأس حسام حسن».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "pose": "point",
+    "yex": "determined",
+    "say": "1–0 لمصر… برأس حسام حسن",
+    "sx": 0.42,
+    "sy": 0.48,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 496.25,
+   "end": 499.81,
+   "line": "يضحك الجميع. ويلقبونك: «العراف».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "laugh": true,
+    "yex": "nervous",
+    "lbl": "«العرّاف» 😂",
+    "ly": 0.3,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 499.81,
+   "end": 502.34,
+   "line": "إلا محمودا… فهو ينظر إليك طويلا، ثم يقول: «أنا أصدقك».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "determined",
+    "say": "أنا أصدّقك",
+    "sx": 0.62,
+    "sy": 0.48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 502.34,
+   "end": 505.21,
+   "line": "إلا محمودا… فهو ينظر إليك طويلا، ثم يقول: «أنا أصدقك».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "class",
+    "mex": "determined",
+    "say": "أنا أصدّقك",
+    "sx": 0.62,
+    "sy": 0.48,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 505.21,
+   "end": 507.46,
+   "line": "ويوم الجمعة، تجلس في صالة بيت جدك، أمام التلفاز الخشبي.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "lbl": "الجمعة 17 نوفمبر 1989",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 507.46,
+   "end": 509.89,
+   "line": "ويوم الجمعة، تجلس في صالة بيت جدك، أمام التلفاز الخشبي.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "lbl": "الجمعة 17 نوفمبر 1989",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 509.89,
+   "end": 512.48,
+   "line": "الجيران كلهم هنا، وجدك في المقدمة، يشد شاربه مع كل هجمة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 512.48,
+   "end": 514.73,
+   "line": "الجيران كلهم هنا، وجدك في المقدمة، يشد شاربه مع كل هجمة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 514.73,
+   "end": 515.95,
+   "line": "وفي الدقائق الأولى…",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 515.95,
+   "end": 518.72,
+   "line": "كرة عالية. وحسام حسن يقفز… ويضربها برأسه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "goal": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 518.72,
+   "end": 521.17,
+   "line": "كرة عالية. وحسام حسن يقفز… ويضربها برأسه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "goal": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 521.17,
+   "end": 522.15,
+   "line": "هدف!",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "cheer",
+     "gain": -6
+    },
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "party": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 522.15,
+   "end": 524.64,
+   "line": "تنفجر شبرا كلها. الزغاريد من الشبابيك، والأبواق في الشوارع.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "street"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 524.64,
+   "end": 527.11,
+   "line": "تنفجر شبرا كلها. الزغاريد من الشبابيك، والأبواق في الشوارع.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "street",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 527.11,
+   "end": 529.3,
+   "line": "وجدك الصارم… يحمل محمودا على كتفيه ويرقص.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "party": true,
+    "lbl": "جدك… يرقص!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 529.3,
+   "end": 531.45,
+   "line": "وجدك الصارم… يحمل محمودا على كتفيه ويرقص.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "party": true,
+    "lbl": "جدك… يرقص!",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 531.45,
+   "end": 534.16,
+   "line": "وتمر بقية المباراة كأنها ساعة… حتى الصافرة الأخيرة: مصر في كأس العالم.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "score": "مصر 1 – 0 الجزائر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 534.16,
+   "end": 537.27,
+   "line": "وتمر بقية المباراة كأنها ساعة… حتى الصافرة الأخيرة: مصر في كأس العالم.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "score": "مصر 1 – 0 الجزائر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s195",
+   "start": 537.27,
+   "end": 539.1,
+   "line": "ومحمود يهمس لك وسط الصياح: «كيف عرفت؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "party": true,
+    "say": "كيف عرفت؟",
+    "sx": 0.4,
+    "sy": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 539.1,
+   "end": 540.95,
+   "line": "ومحمود يهمس لك وسط الصياح: «كيف عرفت؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "party": true,
+    "say": "كيف عرفت؟",
+    "sx": 0.4,
+    "sy": 0.4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 540.95,
+   "end": 542.57,
+   "line": "فتبتسم ولا تجيب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "watch",
+    "party": true,
+    "yex": "smirk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 542.57,
+   "end": 553.65,
+   "line": "وهذا كله حقيقي. في السابع عشر من نوفمبر عام ألف وتسعمئة وتسعة وثمانين، في استاد القاهرة، فازت مصر على الجزائر واحدا لصفر، برأسية حسام حسن.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "17 نوفمبر 1989 — استاد القاهرة: مصر 1–0",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s199",
+   "start": 553.65,
+   "end": 557.55,
+   "line": "وصعدت إلى كأس العالم لأول مرة منذ ست وخمسين سنة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أول تأهل منذ 56 سنة",
+    "set": "archive",
+    "coral": false,
+    "size": 64
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s200",
+   "start": 557.55,
+   "end": 560.4,
+   "line": "تلك الليلة، لا ينام محمود. يجلس تحت ضوء الشارع عند الشباك، ويرسم.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "window",
+    "mex": "determined"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 560.4,
+   "end": 563.29,
+   "line": "تلك الليلة، لا ينام محمود. يجلس تحت ضوء الشارع عند الشباك، ويرسم.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "window",
+    "mex": "determined",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 563.29,
+   "end": 568.14,
+   "line": "وفي الصباح، يريك أجمل ما رأيت: حسام حسن في الهواء، والكرة على رأسه، وخلفه مدرجات كاملة من الناس… كل وجه فيها مختلف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "glow": true,
+    "lbl": "أجمل ما رأيت",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s203",
+   "start": 568.14,
+   "end": 573.29,
+   "line": "وفي الصباح، يريك أجمل ما رأيت: حسام حسن في الهواء، والكرة على رأسه، وخلفه مدرجات كاملة من الناس… كل وجه فيها مختلف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "glow": true,
+    "lbl": "أجمل ما رأيت",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s204",
+   "start": 573.29,
+   "end": 575.9,
+   "line": "يقول: «سأريها لأبي اليوم. هو فرحان… ربما يحبها».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "window",
+    "morning": true,
+    "mex": "joy",
+    "say": "سأريها لأبي… ربما يحبها",
+    "sx": 0.6,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s205",
+   "start": 575.9,
+   "end": 578.65,
+   "line": "يقول: «سأريها لأبي اليوم. هو فرحان… ربما يحبها».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "window",
+    "morning": true,
+    "mex": "joy",
+    "say": "سأريها لأبي… ربما يحبها",
+    "sx": 0.6,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s206",
+   "start": 578.65,
+   "end": 581.01,
+   "line": "وهنا… ينقبض قلبك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "…وهنا ينقبض قلبك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s207",
+   "start": 581.01,
+   "end": 584.22,
+   "line": "لأنك تتذكر فجأة شيئا قاله أبوك مرة واحدة في حياته، وأنت صغير، حين رآك ترسم:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "kid": true,
+    "tod": "day",
+    "dpose": "point",
+    "dex": "angry",
+    "yex": "sad",
+    "lbl": "أنت صغيرًا… وأبوك",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s208",
+   "start": 584.22,
+   "end": 587.33,
+   "line": "لأنك تتذكر فجأة شيئا قاله أبوك مرة واحدة في حياته، وأنت صغير، حين رآك ترسم:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fight",
+    "kid": true,
+    "tod": "day",
+    "dpose": "point",
+    "dex": "angry",
+    "yex": "sad",
+    "lbl": "أنت صغيرًا… وأبوك",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s209",
+   "start": 587.33,
+   "end": 590.303,
+   "line": "«توقف. الرسم لا يطعم خبزا».",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "«توقّف. الرسم لا يُطعم خبزًا»",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s210",
+   "start": 590.303,
+   "end": 593.47,
+   "line": "الجملة نفسها. بالكلمات نفسها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "الجملة نفسها.",
+    "small": "بالكلمات نفسها"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s211",
+   "start": 593.47,
+   "end": 595.76,
+   "line": "في المساء، يضع محمود الرسمة في كراسة الواجب، ويفتحها أمام أبيه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "stand",
+    "gex": "neutral",
+    "mpose": "holdFront",
+    "mex": "happy",
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s212",
+   "start": 595.76,
+   "end": 598.45,
+   "line": "في المساء، يضع محمود الرسمة في كراسة الواجب، ويفتحها أمام أبيه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "stand",
+    "gex": "neutral",
+    "mpose": "holdFront",
+    "mex": "happy",
+    "yex": "worried",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s213",
+   "start": 598.45,
+   "end": 600.58,
+   "line": "وينظر جدك إلى الصفحة… حيث يجب أن تكون مسائل الحساب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "crossArms",
+    "gex": "angry",
+    "mex": "nervous",
+    "yex": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s214",
+   "start": 600.58,
+   "end": 602.67,
+   "line": "وينظر جدك إلى الصفحة… حيث يجب أن تكون مسائل الحساب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "crossArms",
+    "gex": "angry",
+    "mex": "nervous",
+    "yex": "scared",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s215",
+   "start": 602.67,
+   "end": 605.29,
+   "line": "وترى يده تمتد إلى الورقة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "reach",
+    "gex": "angry",
+    "mex": "scared",
+    "yex": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s216",
+   "start": 605.29,
+   "end": 608.59,
+   "line": "أنت تعرف ما سيحدث. وتستطيع أن تمنعه.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "determined",
+    "big": "تستطيع أن تمنعه…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s217",
+   "start": 608.59,
+   "end": 611.38,
+   "line": "تستطيع أن تقف، وتصرخ، وتخبر جدك أن ابنه موهوب، وأنك رأيت المستقبل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "reach",
+    "gex": "angry",
+    "pose": "reach",
+    "yex": "determined"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s218",
+   "start": 611.38,
+   "end": 614.49,
+   "line": "تستطيع أن تقف، وتصرخ، وتخبر جدك أن ابنه موهوب، وأنك رأيت المستقبل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "reach",
+    "gex": "angry",
+    "pose": "reach",
+    "yex": "determined",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s219",
+   "start": 614.49,
+   "end": 616.79,
+   "line": "لكنك تعرف الثمن أيضا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "…لكنك تعرف الثمن"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s220",
+   "start": 616.79,
+   "end": 620.22,
+   "line": "تغيير بهذا الحجم… قد يمحو كل ما تتذكره عن أبيك: الدراجة، وصوته، ويده على رأسك يوم مرضت.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "blank": true,
+    "at": 0.0,
+    "lbl": "الدراجة… صوته… يده على رأسك",
+    "ly": 0.14,
+    "ls": 42
+   },
+   "notes": ""
+  },
+  {
+   "id": "s221",
+   "start": 620.22,
+   "end": 624.23,
+   "line": "تغيير بهذا الحجم… قد يمحو كل ما تتذكره عن أبيك: الدراجة، وصوته، ويده على رأسك يوم مرضت.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "blank": true,
+    "at": 0.0,
+    "lbl": "الدراجة… صوته… يده على رأسك",
+    "ly": 0.14,
+    "ls": 42,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s222",
+   "start": 624.23,
+   "end": 630.81,
+   "line": "وربما يصير محمود رساما… في مدينة أخرى، وحياة أخرى، لا تولد فيها أنت أصلا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وربما… لا تولد أنت أصلًا",
+    "set": "archive",
+    "coral": false,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s223",
+   "start": 630.81,
+   "end": 634.01,
+   "line": "فتبقى جالسا. ويداك ترتجفان.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gpose": "reach",
+    "gex": "angry",
+    "pose": "sit",
+    "yex": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s224",
+   "start": 634.01,
+   "end": 635.74,
+   "line": "ويمزق جدك الرسمة… نصفين، ثم أربعة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 0.9,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "tear": true,
+    "gpose": "reach",
+    "gex": "angry",
+    "mex": "shocked",
+    "yex": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s225",
+   "start": 635.74,
+   "end": 637.85,
+   "line": "ويمزق جدك الرسمة… نصفين، ثم أربعة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "tear": true,
+    "gpose": "reach",
+    "gex": "angry",
+    "mex": "shocked",
+    "yex": "cry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s226",
+   "start": 637.85,
+   "end": 640.16,
+   "line": "ويقول بهدوء أقسى من الصراخ: «الرسم لا يطعم خبزا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "pieces": true,
+    "gpose": "crossArms",
+    "gex": "angry",
+    "say": "الرسم لا يُطعم خبزًا",
+    "sx": 0.74,
+    "sy": 0.24,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s227",
+   "start": 640.16,
+   "end": 641.83,
+   "line": "ويقول بهدوء أقسى من الصراخ: «الرسم لا يطعم خبزا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "pieces": true,
+    "gpose": "crossArms",
+    "gex": "angry",
+    "say": "الرسم لا يُطعم خبزًا",
+    "sx": 0.74,
+    "sy": 0.24,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s228",
+   "start": 641.83,
+   "end": 643.91,
+   "line": "لا يبكي محمود أمامه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "pieces": true,
+    "gpose": "crossArms",
+    "mpose": "stand",
+    "mex": "sad",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s229",
+   "start": 643.91,
+   "end": 646.16,
+   "line": "ينتظر حتى يخرج… ثم يبكي أمامك، والقطع الأربع على الأرض.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gp": false,
+    "pieces": true,
+    "mpose": "sad",
+    "mex": "cry",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s230",
+   "start": 646.16,
+   "end": 648.59,
+   "line": "ينتظر حتى يخرج… ثم يبكي أمامك، والقطع الأربع على الأرض.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "night": true,
+    "gp": false,
+    "pieces": true,
+    "mpose": "sad",
+    "mex": "cry",
+    "yex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s231",
+   "start": 648.59,
+   "end": 652.02,
+   "line": "وهذه هي اللحظة التي بدأت بها الحكاية. ورقة ممزقة. وطفل في العاشرة يبكي أمامك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "night": true,
+    "pieces": true,
+    "mpose": "sad",
+    "mex": "cry",
+    "yex": "shocked",
+    "lbl": "…اللحظة التي بدأت بها الحكاية",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s232",
+   "start": 652.02,
+   "end": 655.45,
+   "line": "وهذه هي اللحظة التي بدأت بها الحكاية. ورقة ممزقة. وطفل في العاشرة يبكي أمامك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "flat",
+    "gp": false,
+    "night": true,
+    "pieces": true,
+    "mpose": "sad",
+    "mex": "cry",
+    "yex": "shocked",
+    "lbl": "…اللحظة التي بدأت بها الحكاية",
+    "ly": 0.16,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s233",
+   "start": 655.45,
+   "end": 658.25,
+   "line": "لم تغير الماضي… ولن تغيره.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "لم تغيّر الماضي…",
+    "small": "ولن تغيّره"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s234",
+   "start": 658.25,
+   "end": 664.99,
+   "line": "لكنك لاحظت شيئا: كل شيء كبير غيرته محا ذكرى… أما الكلمات الصغيرة، فلم تمح شيئا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "التغيير الكبير يمحو… والكلمة الصغيرة لا",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s235",
+   "start": 664.99,
+   "end": 667.15,
+   "line": "فتجمع القطع الأربع من الأرض.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tape"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s236",
+   "start": 667.15,
+   "end": 670.31,
+   "line": "وتخرج من درج المطبخ بكرة شريط لاصق شفاف.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tape"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s237",
+   "start": 670.31,
+   "end": 673.22,
+   "line": "وتلصقها قطعة قطعة، ببطء، حتى يعود حسام حسن إلى الهواء.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0.8,
+    "anim": "tape",
+    "tape": true,
+    "glow": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s238",
+   "start": 673.22,
+   "end": 675.53,
+   "line": "وتلصقها قطعة قطعة، ببطء، حتى يعود حسام حسن إلى الهواء.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0.8,
+    "anim": "tape",
+    "tape": true,
+    "glow": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s239",
+   "start": 675.53,
+   "end": 679.4,
+   "line": "ثم تعطيها لمحمود، وتنظر في عينيه، وتقول الجملة التي انتظرتها اثنين وعشرين عاما… لكن معكوسة:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "proud",
+    "mex": "sad",
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s240",
+   "start": 679.4,
+   "end": 683.29,
+   "line": "ثم تعطيها لمحمود، وتنظر في عينيه، وتقول الجملة التي انتظرتها اثنين وعشرين عاما… لكن معكوسة:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "proud",
+    "mex": "sad",
+    "yex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s241",
+   "start": 683.29,
+   "end": 685.04,
+   "line": "«محمود… أنا فخور بك. أنت رسام حقيقي».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "proud",
+    "pose": "explain",
+    "say": "أنا فخور بك… أنت رسام حقيقي",
+    "sx": 0.44,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s242",
+   "start": 685.04,
+   "end": 687.31,
+   "line": "«محمود… أنا فخور بك. أنت رسام حقيقي».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "proud",
+    "pose": "explain",
+    "say": "أنا فخور بك… أنت رسام حقيقي",
+    "sx": 0.44,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s243",
+   "start": 687.31,
+   "end": 690.64,
+   "line": "يمسح دموعه بكمه، ويضحك ضحكته الكبيرة تلك، ويطوي الرسمة… ويضعها في جيب قميصه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "proud",
+    "mpose": "cheer",
+    "mex": "joy",
+    "yex": "joy",
+    "card": false
+   },
+   "notes": ""
+  },
+  {
+   "id": "s244",
+   "start": 690.64,
+   "end": 694.13,
+   "line": "يمسح دموعه بكمه، ويضحك ضحكته الكبيرة تلك، ويطوي الرسمة… ويضعها في جيب قميصه.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "proud",
+    "mpose": "cheer",
+    "mex": "joy",
+    "yex": "joy",
+    "card": false,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s245",
+   "start": 694.13,
+   "end": 696.58,
+   "line": "وتلك الليلة، تغمض عينيك على صوت الأبواق البعيدة في شارع شبرا…",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "swirl": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s246",
+   "start": 696.58,
+   "end": 698.8,
+   "line": "وتلك الليلة، تغمض عينيك على صوت الأبواق البعيدة في شارع شبرا…",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "swirl": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s247",
+   "start": 698.8,
+   "end": 700.65,
+   "line": "وتفتحهما على صوت هاتفك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "wake"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s248",
+   "start": 700.65,
+   "end": 703.17,
+   "line": "سنة ألفين وستة وعشرين.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "2026"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s249",
+   "start": 703.17,
+   "end": 705.2,
+   "line": "يداك كبيرتان من جديد. والصورة القديمة على صدرك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "you": true,
+    "yex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s250",
+   "start": 705.2,
+   "end": 707.11,
+   "line": "يداك كبيرتان من جديد. والصورة القديمة على صدرك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "photo",
+    "you": true,
+    "yex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s251",
+   "start": 707.11,
+   "end": 710.11,
+   "line": "لكن… هل ضاع أبوك من ذاكرتك؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "هل ضاع أبوك من ذاكرتك؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s252",
+   "start": 710.11,
+   "end": 712.96,
+   "line": "تحاول أن تتذكر يوم الدراجة… فتجد وجه أبيك فيه، واضحا، يضحك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "lbl": "…وجهه واضح. يضحك.",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s253",
+   "start": 712.96,
+   "end": 715.41,
+   "line": "تحاول أن تتذكر يوم الدراجة… فتجد وجه أبيك فيه، واضحا، يضحك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "bike",
+    "lbl": "…وجهه واضح. يضحك.",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s254",
+   "start": 715.41,
+   "end": 716.79,
+   "line": "لم يضع شيء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "joy",
+    "big": "لم يضِع شيء."
+   },
+   "notes": ""
+  },
+  {
+   "id": "s255",
+   "start": 716.79,
+   "end": 719.28,
+   "line": "تخرج إلى الصالة، فتجد أباك جالسا ينتظرك، وعلى الطاولة شاي لاثنين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "dex": "sad",
+    "lbl": "شاي… لاثنين",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s256",
+   "start": 719.28,
+   "end": 721.95,
+   "line": "تخرج إلى الصالة، فتجد أباك جالسا ينتظرك، وعلى الطاولة شاي لاثنين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "dex": "sad",
+    "lbl": "شاي… لاثنين",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s257",
+   "start": 721.95,
+   "end": 724.3,
+   "line": "يقول دون أن ينظر إليك: «كلامك أمس… كان صحيحا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "dex": "sad",
+    "say": "كلامك أمس… كان صحيحًا",
+    "sx": 0.7,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s258",
+   "start": 724.3,
+   "end": 726.41,
+   "line": "يقول دون أن ينظر إليك: «كلامك أمس… كان صحيحا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "dex": "sad",
+    "say": "كلامك أمس… كان صحيحًا",
+    "sx": 0.7,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s259",
+   "start": 726.41,
+   "end": 728.68,
+   "line": "ثم يخرج من محفظته ورقة صفراء قديمة، مطوية ألف مرة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "dex": "neutral",
+    "yex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s260",
+   "start": 728.68,
+   "end": 731.11,
+   "line": "ثم يخرج من محفظته ورقة صفراء قديمة، مطوية ألف مرة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "dex": "neutral",
+    "yex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s261",
+   "start": 731.11,
+   "end": 733.62,
+   "line": "يفتحها بحرص… فترى أربع قطع، ملصقة بشريط اصفر مع السنين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "glow": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s262",
+   "start": 733.62,
+   "end": 736.19,
+   "line": "يفتحها بحرص… فترى أربع قطع، ملصقة بشريط اصفر مع السنين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "glow": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s263",
+   "start": 736.19,
+   "end": 739.17,
+   "line": "وحسام حسن… ما زال في الهواء.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "lbl": "…ما زال في الهواء",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s264",
+   "start": 739.17,
+   "end": 742.14,
+   "line": "يقول: «في الصف الخامس، كان معي زميل غريب… كان يعرف كل شيء قبل أن يحدث».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "say": "كان معي زميل غريب…",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s265",
+   "start": 742.14,
+   "end": 745.17,
+   "line": "يقول: «في الصف الخامس، كان معي زميل غريب… كان يعرف كل شيء قبل أن يحدث».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "say": "كان معي زميل غريب…",
+    "sx": 0.7,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s266",
+   "start": 745.17,
+   "end": 747.1,
+   "line": "«وفي يوم سيئ جدا، قال لي إنه فخور بي».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "sad",
+    "yex": "cry",
+    "say": "قال لي إنه فخور بي",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s267",
+   "start": 747.1,
+   "end": 748.97,
+   "line": "«وفي يوم سيئ جدا، قال لي إنه فخور بي».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "sad",
+    "yex": "cry",
+    "say": "قال لي إنه فخور بي",
+    "sx": 0.7,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s268",
+   "start": 748.97,
+   "end": 750.72,
+   "line": "«ثم انتقل من المدرسة فجأة، ولم أره بعدها أبدا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "sad",
+    "yex": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s269",
+   "start": 750.72,
+   "end": 752.65,
+   "line": "«ثم انتقل من المدرسة فجأة، ولم أره بعدها أبدا».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "sad",
+    "yex": "cry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s270",
+   "start": 752.65,
+   "end": 756.98,
+   "line": "«لم أصر رساما… لكني احتفظت بهذه الرسمة سبعة وثلاثين عاما. لأنها المرة الوحيدة التي سمعت فيها تلك الجملة».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "sad",
+    "lbl": "37 عامًا في محفظته",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s271",
+   "start": 756.98,
+   "end": 761.21,
+   "line": "«لم أصر رساما… لكني احتفظت بهذه الرسمة سبعة وثلاثين عاما. لأنها المرة الوحيدة التي سمعت فيها تلك الجملة».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "sad",
+    "lbl": "37 عامًا في محفظته",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s272",
+   "start": 761.21,
+   "end": 763.633,
+   "line": "ثم يرفع عينيه إليك، وترى فيهما الطفل الذي يقسم سندويتش الفول نصفين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "yex": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s273",
+   "start": 763.633,
+   "end": 766.43,
+   "line": "ثم يرفع عينيه إليك، وترى فيهما الطفل الذي يقسم سندويتش الفول نصفين.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "yex": "cry",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s274",
+   "start": 766.43,
+   "end": 768.84,
+   "line": "ويقول بصوت متردد، كأنه يتعلم لغة جديدة:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "yex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s275",
+   "start": 768.84,
+   "end": 770.67,
+   "line": "ويقول بصوت متردد، كأنه يتعلم لغة جديدة:",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "yex": "awe",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s276",
+   "start": 770.67,
+   "end": 772.65,
+   "line": "«وأنا… فخور بك».",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "card": true,
+    "dex": "smile",
+    "dpose": "reach",
+    "yex": "cry",
+    "say": "…وأنا فخور بك",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s277",
+   "start": 772.65,
+   "end": 774.74,
+   "line": "ثم يفتح درج المكتب، ويخرج قلم رصاص قديما لم تره من قبل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "pencil": true,
+    "dex": "joy",
+    "yex": "joy"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s278",
+   "start": 774.74,
+   "end": 777.01,
+   "line": "ثم يفتح درج المكتب، ويخرج قلم رصاص قديما لم تره من قبل.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "pencil": true,
+    "dex": "joy",
+    "yex": "joy",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s279",
+   "start": 777.01,
+   "end": 781.36,
+   "line": "ويقول وهو يبتسم ابتسامة طفل في العاشرة: «أتعرف؟ لم أرسم منذ سبعة وثلاثين عاما… هل تظن أني ما زلت أعرف؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "pencil": true,
+    "dex": "joy",
+    "say": "هل تظن أني ما زلت أعرف؟",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s280",
+   "start": 781.36,
+   "end": 785.73,
+   "line": "ويقول وهو يبتسم ابتسامة طفل في العاشرة: «أتعرف؟ لم أرسم منذ سبعة وثلاثين عاما… هل تظن أني ما زلت أعرف؟»",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "pencil": true,
+    "dex": "joy",
+    "say": "هل تظن أني ما زلت أعرف؟",
+    "sx": 0.7,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s281",
+   "start": 785.73,
+   "end": 788.43,
+   "line": "ولأول مرة، تجلسان معا حتى الفجر… أب وابنه، وورقة بيضاء بينهما.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "dawn",
+    "lbl": "أبٌ وابنه… حتى الفجر",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s282",
+   "start": 788.43,
+   "end": 791.41,
+   "line": "ولأول مرة، تجلسان معا حتى الفجر… أب وابنه، وورقة بيضاء بينهما.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "dawn",
+    "lbl": "أبٌ وابنه… حتى الفجر",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s283",
+   "start": 791.41,
+   "end": 794.42,
+   "line": "والآن تعرف لماذا كانت ورقة ممزقة ملصقة بشريط قديم… أغلى ما يملكه أبوك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "glow": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s284",
+   "start": 794.42,
+   "end": 797.37,
+   "line": "والآن تعرف لماذا كانت ورقة ممزقة ملصقة بشريط قديم… أغلى ما يملكه أبوك.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "card",
+    "torn": 0,
+    "tape": true,
+    "old": true,
+    "glow": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s285",
+   "start": 797.37,
+   "end": 802.75,
+   "line": "لأنها لم تكن رسمة فقط… بل كانت الدليل الوحيد على أن أحدا رآه يوما.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bigline",
+    "str": "لم تكن رسمة… بل الدليل أن أحدًا رآه",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s286",
+   "start": 802.75,
+   "end": 809.13,
+   "line": "والكلمة التي لم يسمعها من أبيه… احتاج سبعة وثلاثين عاما ليتعلم كيف يقولها لابنه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "37 عامًا… ليتعلّم كيف يقولها لابنه",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s287",
+   "start": 809.13,
+   "end": 812.31,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الحقيقي في هذه القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s288",
+   "start": 812.31,
+   "end": 816.03,
+   "line": "العودة بالزمن خيال. لكن كل ما حولها حقيقي.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "العودة بالزمن: خيال — وكل ما حولها حقيقي",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s289",
+   "start": 816.03,
+   "end": 821.0,
+   "line": "مباراة السابع عشر من نوفمبر عام ألف وتسعمئة وتسعة وثمانين حقيقية، ورأسية حسام حسن أدخلت مصر كأس العالم بعد ست وخمسين سنة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "score": "17/11/1989 — مصر 1–0 الجزائر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s290",
+   "start": 821.0,
+   "end": 825.59,
+   "line": "مباراة السابع عشر من نوفمبر عام ألف وتسعمئة وتسعة وثمانين حقيقية، ورأسية حسام حسن أدخلت مصر كأس العالم بعد ست وخمسين سنة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tv",
+    "score": "17/11/1989 — مصر 1–0 الجزائر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s291",
+   "start": 825.59,
+   "end": 828.16,
+   "line": "ونسيان ذكريات الطفولة الأولى حقيقي، ويتسارع بعد السابعة تقريبا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "كم يتذكرون من سن الثالثة؟ (باور ولاركينا)",
+    "bars": [
+     [
+      "5–7 سنوات",
+      0.62,
+      "#9af09a"
+     ],
+     [
+      "8–9 سنوات",
+      0.38,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "أكثر من 60%",
+     "أقل من 40%"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s292",
+   "start": 828.16,
+   "end": 830.51,
+   "line": "ونسيان ذكريات الطفولة الأولى حقيقي، ويتسارع بعد السابعة تقريبا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "كم يتذكرون من سن الثالثة؟ (باور ولاركينا)",
+    "bars": [
+     [
+      "5–7 سنوات",
+      0.62,
+      "#9af09a"
+     ],
+     [
+      "8–9 سنوات",
+      0.38,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "أكثر من 60%",
+     "أقل من 40%"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s293",
+   "start": 830.51,
+   "end": 832.92,
+   "line": "وانتقال أسلوب التربية من جيل إلى جيل حقيقي… وكسر الدائرة ممكن أيضا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "chain"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s294",
+   "start": 832.92,
+   "end": 836.29,
+   "line": "وانتقال أسلوب التربية من جيل إلى جيل حقيقي… وكسر الدائرة ممكن أيضا.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "chain",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s295",
+   "start": 836.29,
+   "end": 838.92,
+   "line": "بل وجدت مراجعة علمية حديثة أن الذين كسروا الدائرة كانوا أكثر من الذين كرروها.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "مراجعة علمية 2025",
+    "bars": [
+     [
+      "كرّروها",
+      0.32,
+      "#ff8a7a"
+     ],
+     [
+      "كسروها",
+      0.45,
+      "#9af09a"
+     ]
+    ],
+    "vals": [
+     "17%",
+     "24%"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s296",
+   "start": 838.92,
+   "end": 841.43,
+   "line": "بل وجدت مراجعة علمية حديثة أن الذين كسروا الدائرة كانوا أكثر من الذين كرروها.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "مراجعة علمية 2025",
+    "bars": [
+     [
+      "كرّروها",
+      0.32,
+      "#ff8a7a"
+     ],
+     [
+      "كسروها",
+      0.45,
+      "#9af09a"
+     ]
+    ],
+    "vals": [
+     "17%",
+     "24%"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s297",
+   "start": 841.43,
+   "end": 850.45,
+   "line": "وما نعيشه بين العاشرة والثلاثين تقريبا يبقى في ذاكرتنا أقوى من أي عمر آخر… ولهذا لا ينسى رجل كبير ليلة عاشها في العاشرة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ذكريات 10–30 سنة… الأقوى في العمر كله",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s298",
+   "start": 850.45,
+   "end": 854.06,
+   "line": "وأغرب ما في الأمر: في جامعة إيموري الأمريكية، سأل باحثان أطفالا عشرين سؤالا عن عائلاتهم: أين نشأ آباؤهم؟ كيف التقى الأب والأم؟ ما الصعوبات التي مرت بها العائلة؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "جامعة إيموري: 20 سؤالًا عن العائلة",
+    "bars": [
+     [
+      "يعرف قليلًا",
+      0.35,
+      "#9aa0a8"
+     ],
+     [
+      "يعرف كثيرًا",
+      0.7,
+      "#ffd23a"
+     ]
+    ],
+    "vals": [
+     "ثقة أقل",
+     "ثقة أكبر"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s299",
+   "start": 854.06,
+   "end": 858.44,
+   "line": "وأغرب ما في الأمر: في جامعة إيموري الأمريكية، سأل باحثان أطفالا عشرين سؤالا عن عائلاتهم: أين نشأ آباؤهم؟ كيف التقى الأب والأم؟ ما الصعوبات التي مرت بها العائلة؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "جامعة إيموري: 20 سؤالًا عن العائلة",
+    "bars": [
+     [
+      "يعرف قليلًا",
+      0.35,
+      "#9aa0a8"
+     ],
+     [
+      "يعرف كثيرًا",
+      0.7,
+      "#ffd23a"
+     ]
+    ],
+    "vals": [
+     "ثقة أقل",
+     "ثقة أكبر"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s300",
+   "start": 858.44,
+   "end": 862.05,
+   "line": "وأغرب ما في الأمر: في جامعة إيموري الأمريكية، سأل باحثان أطفالا عشرين سؤالا عن عائلاتهم: أين نشأ آباؤهم؟ كيف التقى الأب والأم؟ ما الصعوبات التي مرت بها العائلة؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "head": "جامعة إيموري: 20 سؤالًا عن العائلة",
+    "bars": [
+     [
+      "يعرف قليلًا",
+      0.35,
+      "#9aa0a8"
+     ],
+     [
+      "يعرف كثيرًا",
+      0.7,
+      "#ffd23a"
+     ]
+    ],
+    "vals": [
+     "ثقة أقل",
+     "ثقة أكبر"
+    ],
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.06,
+     "x0": -60,
+     "x1": 30
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s301",
+   "start": 862.05,
+   "end": 866.46,
+   "line": "فوجدا أن الأطفال الذين يعرفون قصصا أكثر عن عائلاتهم… كانوا في المتوسط أكثر ثقة بأنفسهم، وأقدر على مواجهة الصعاب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "pencil": true,
+    "dex": "joy",
+    "yex": "joy",
+    "lbl": "أين نشأ أبوك؟ كيف التقى أمك؟",
+    "ly": 0.14,
+    "ls": 42
+   },
+   "notes": ""
+  },
+  {
+   "id": "s302",
+   "start": 866.46,
+   "end": 871.13,
+   "line": "فوجدا أن الأطفال الذين يعرفون قصصا أكثر عن عائلاتهم… كانوا في المتوسط أكثر ثقة بأنفسهم، وأقدر على مواجهة الصعاب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "tea",
+    "pencil": true,
+    "dex": "joy",
+    "yex": "joy",
+    "lbl": "أين نشأ أبوك؟ كيف التقى أمك؟",
+    "ly": 0.14,
+    "ls": 42,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s303",
+   "start": 871.13,
+   "end": 877.33,
+   "line": "بعبارة أخرى: لست مضطرا للعودة بالزمن لتعرف أباك طفلا… يكفي أن تسأله.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لا تحتاج آلة زمن لتعرف أباك طفلًا… يكفي أن تسأله",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s304",
+   "start": 877.33,
+   "end": 881.52,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس… وشاركها مع أبيك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "وشاركها مع أبيك ❤️"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s305",
+   "start": 881.52,
+   "end": 885.51,
+   "line": "وإذا استمتعت بهذه القصة، فلا تنس زر الإعجاب، والاشتراك في القناة، وتفعيل الجرس… وشاركها مع أبيك.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "وشاركها مع أبيك ❤️",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s306",
+   "start": 885.51,
+   "end": 887.32,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "الحلقة القادمة…",
+    "small": "أغرب مما تتخيل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s307",
+   "start": 887.32,
+   "end": 889.83,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "الحلقة القادمة…",
+    "small": "أغرب مما تتخيل",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s308",
+   "start": 889.83,
+   "end": 895.22,
+   "line": "هل أنت من شبرا أو من القاهرة؟ اكتب لنا في التعليقات من أي مدينة تشاهدنا… وقل لنا: ما القصة التي لا تعرفها عن طفولة أبيك؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "tod": "dusk",
+    "say": "ما القصة التي لا تعرفها عن أبيك؟",
+    "sx": 0.5,
+    "sy": 0.22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s309",
+   "start": 895.22,
+   "end": 900.739,
+   "line": "هل أنت من شبرا أو من القاهرة؟ اكتب لنا في التعليقات من أي مدينة تشاهدنا… وقل لنا: ما القصة التي لا تعرفها عن طفولة أبيك؟",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "roof",
+    "tod": "dusk",
+    "say": "ما القصة التي لا تعرفها عن أبيك؟",
+    "sx": 0.5,
+    "sy": 0.22,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.89,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 5.89,
+   "end": 13.89,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 13.89,
+   "end": 33.61,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 33.61,
+   "end": 69.55,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 69.55,
+   "end": 92.77,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 92.77,
+   "end": 162.69,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 162.69,
+   "end": 226.95,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 226.95,
+   "end": 247.55,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 247.55,
+   "end": 257.95,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 257.95,
+   "end": 342.49,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 342.49,
+   "end": 355.15,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 355.15,
+   "end": 377.73,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 377.73,
+   "end": 419.11,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 419.11,
+   "end": 436.33,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 436.33,
+   "end": 466.23,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 466.23,
+   "end": 505.21,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 505.21,
+   "end": 521.17,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 521.17,
+   "end": 557.55,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 557.55,
+   "end": 578.65,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 578.65,
+   "end": 598.45,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 598.45,
+   "end": 658.25,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 658.25,
+   "end": 716.79,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 716.79,
+   "end": 761.21,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 761.21,
+   "end": 791.41,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 791.41,
+   "end": 809.13,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 809.13,
+   "end": 900.739,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
