@@ -1,0 +1,5375 @@
+{
+ "title": "ماذا لو استيقظت… فوجدت نفسك آخر إنسان على الأرض؟",
+ "duration": 554.852,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.44,
+   "line": "سيارات واقفة في وسط الشارع… وأبوابها مفتوحة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "yex": "shocked",
+    "pose": "sad",
+    "lbl": "لا أحد!",
+    "ly": 0.18,
+    "lc": "#ffd23a",
+    "ls": 72
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.44,
+   "end": 4.05,
+   "line": "سيارات واقفة في وسط الشارع… وأبوابها مفتوحة.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.05,
+   "end": 5.25,
+   "line": "ولا أحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dusk",
+    "yex": "scared",
+    "yx": 0.4,
+    "cars": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 5.25,
+   "end": 7.22,
+   "line": "ماذا لو استيقظت… فوجدت نفسك آخر إنسان على الأرض؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو استيقظت…",
+     "فوجدت نفسك آخر إنسان على الأرض؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 7.22,
+   "end": 9.19,
+   "line": "ماذا لو استيقظت… فوجدت نفسك آخر إنسان على الأرض؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s006",
+   "start": 9.19,
+   "end": 11.56,
+   "line": "وفي آخر الحلقة ستعرف: من ترك رسالة على بابك… إذا لم يبق أحد؟",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "من ترك هذه الرسالة؟",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 11.56,
+   "end": 14.45,
+   "line": "وفي آخر الحلقة ستعرف: من ترك رسالة على بابك… إذا لم يبق أحد؟",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "من ترك هذه الرسالة؟",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 14.45,
+   "end": 17.16,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 17.16,
+   "end": 19.71,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 19.71,
+   "end": 22.15,
+   "line": "والعلماء فكروا في هذا السؤال بجد:",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والعلماء فكروا في هذا السؤال بجد",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s011",
+   "start": 22.15,
+   "end": 25.85,
+   "line": "ماذا يحدث لمدينة… إذا اختفى منها البشر فجأة؟",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماذا يحدث لمدينة… إذا اختفى منها البشر فجأة؟",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 25.85,
+   "end": 28.19,
+   "line": "والجواب يبدأ صباح يوم عادي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dawn",
+    "y": false,
+    "cars": 0
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 28.19,
+   "end": 30.66,
+   "line": "بغداد. الكرادة. الساعة السابعة صباحا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "day",
+    "y": false,
+    "lbl": "بغداد — الكرادة، 7:00 صباحًا",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 30.66,
+   "end": 32.51,
+   "line": "بغداد. الكرادة. الساعة السابعة صباحا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "day",
+    "y": false,
+    "lbl": "بغداد — الكرادة، 7:00 صباحًا",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 32.51,
+   "end": 34.85,
+   "line": "تفتح عينيك على صمت غريب.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "sleep",
+    "swirl": false
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 34.85,
+   "end": 36.8,
+   "line": "لا أبواق، ولا بائع غاز، ولا صوت أمك في المطبخ.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "لا أبواق… لا بائع غاز",
+    "small": "ولا صوت أمك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 36.8,
+   "end": 38.65,
+   "line": "لا أبواق، ولا بائع غاز، ولا صوت أمك في المطبخ.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "لا أبواق… لا بائع غاز",
+    "small": "ولا صوت أمك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 38.65,
+   "end": 40.6,
+   "line": "تخرج إلى الشارع. السيارات واقفة كأن الزمن توقف،",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "yex": "surprised",
+    "pose": "walk",
+    "yx": 0.42
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 40.6,
+   "end": 42.81,
+   "line": "تخرج إلى الشارع. السيارات واقفة كأن الزمن توقف،",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "yex": "surprised",
+    "pose": "walk",
+    "yx": 0.42,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 42.81,
+   "end": 45.21,
+   "line": "ومحرك إحداها ما زال يعمل.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "yex": "shocked",
+    "yx": 0.62,
+    "lbl": "…ومحرك ما زال يعمل",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 45.21,
+   "end": 48.03,
+   "line": "في المقهى، استكانتا شاي على الطاولة…",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "tea",
+    "you": true,
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 48.03,
+   "end": 49.19,
+   "line": "باردتان.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "tea",
+    "you": true,
+    "cold": true,
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 49.19,
+   "end": 51.36,
+   "line": "وهاتف صاحبهما بجانبهما، يرن… ولا أحد يجيب.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "tea",
+    "you": true,
+    "yex": "scared",
+    "lbl": "يرنّ… ولا أحد يجيب",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 51.36,
+   "end": 53.65,
+   "line": "وهاتف صاحبهما بجانبهما، يرن… ولا أحد يجيب.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "tea",
+    "you": true,
+    "yex": "scared",
+    "lbl": "يرنّ… ولا أحد يجيب",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 53.65,
+   "end": 55.91,
+   "line": "تتصل بأمك. بأبيك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "phone",
+    "ptxt": "أمي… لا رد",
+    "bat": "📞"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 55.91,
+   "end": 58.65,
+   "line": "بصديقك علي. لا أحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "phone",
+    "ptxt": "علي… لا رد",
+    "bat": "📞"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 58.65,
+   "end": 60.7,
+   "line": "وحين تعود إلى بيتك، تجد على الباب ورقة لم تكن هناك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "you": true,
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 60.7,
+   "end": 62.59,
+   "line": "وحين تعود إلى بيتك، تجد على الباب ورقة لم تكن هناك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "you": true,
+    "yex": "surprised",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 62.59,
+   "end": 64.98,
+   "line": "مكتوب فيها بخط مستعجل: «إذا قرأت هذا… فأنت لست…»",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 64.98,
+   "end": 67.53,
+   "line": "مكتوب فيها بخط مستعجل: «إذا قرأت هذا… فأنت لست…»",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 67.53,
+   "end": 68.45,
+   "line": "والباقي ممزق.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "…والباقي ممزق",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 68.45,
+   "end": 70.28,
+   "line": "لست ماذا؟ من كتبها؟ ومتى؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "لستَ… ماذا؟",
+    "small": "من كتبها؟ ومتى؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 70.28,
+   "end": 72.07,
+   "line": "لست ماذا؟ من كتبها؟ ومتى؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "لستَ… ماذا؟",
+    "small": "من كتبها؟ ومتى؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 72.07,
+   "end": 74.77,
+   "line": "في اليوم الأول، تبحث في كل مكان.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.35
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "yex": "worried",
+    "pose": "walk",
+    "lbl": "اليوم الأول",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 74.77,
+   "end": 76.86,
+   "line": "تدخل مستشفى… الأسرة مرتبة، ولا مريض ولا طبيب.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "hospital",
+    "yex": "worried",
+    "yx": 0.82,
+    "f": -1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 76.86,
+   "end": 78.89,
+   "line": "تدخل مستشفى… الأسرة مرتبة، ولا مريض ولا طبيب.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "hospital",
+    "yex": "worried",
+    "yx": 0.82,
+    "f": -1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 78.89,
+   "end": 81.52,
+   "line": "تدخل مركز شرطة… القبعات على المكاتب، ولا شرطي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "police",
+    "yex": "surprised",
+    "yx": 0.82,
+    "f": -1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 81.52,
+   "end": 83.51,
+   "line": "تدخل مركز شرطة… القبعات على المكاتب، ولا شرطي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "police",
+    "yex": "surprised",
+    "yx": 0.82,
+    "f": -1,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 83.51,
+   "end": 86.74,
+   "line": "حتى المطار: طائرات على المدرج، وأبوابها مفتوحة… ولا راكب واحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "airport",
+    "yex": "shocked",
+    "yx": 0.16,
+    "lbl": "طائرات… بلا راكب واحد",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 86.74,
+   "end": 89.25,
+   "line": "حتى المطار: طائرات على المدرج، وأبوابها مفتوحة… ولا راكب واحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "airport",
+    "yex": "shocked",
+    "yx": 0.16,
+    "lbl": "طائرات… بلا راكب واحد",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 89.25,
+   "end": 91.13,
+   "line": "تقود أي سيارة تريد،",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "day",
+    "sign": "بغداد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 91.13,
+   "end": 93.69,
+   "line": "وتصرخ في الشوارع حتى يبح صوتك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "pose": "cheer",
+    "yex": "scared",
+    "say": "هل يسمعني أحد؟!",
+    "sx": 0.5,
+    "sy": 0.24,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 93.69,
+   "end": 97.03,
+   "line": "لكن في اليوم الثاني… يتغير شعورك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "اليوم الثاني…",
+    "small": "يتغير شعورك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 97.03,
+   "end": 98.81,
+   "line": "المدينة كلها لك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "pose": "cheer",
+    "yex": "joy",
+    "lbl": "المدينة كلها لك",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 98.81,
+   "end": 101.26,
+   "line": "تمشي في شارع المتنبي، شارع الكتب، وتأخذ أي كتاب تريد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "books",
+    "pose": "walk",
+    "yex": "smile"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 101.26,
+   "end": 103.31,
+   "line": "تمشي في شارع المتنبي، شارع الكتب، وتأخذ أي كتاب تريد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "books",
+    "pose": "walk",
+    "yex": "smile",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 103.31,
+   "end": 104.95,
+   "line": "لا بائع ولا ثمن.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "books",
+    "pose": "cheer",
+    "yex": "joy",
+    "lbl": "لا بائع… ولا ثمن",
+    "ly": 0.88,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 104.95,
+   "end": 107.42,
+   "line": "تجلس على ضفة دجلة عند جسر الجمهورية، والشمس تغرب، ولا أحد يزاحمك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "river"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 107.42,
+   "end": 110.13,
+   "line": "تجلس على ضفة دجلة عند جسر الجمهورية، والشمس تغرب، ولا أحد يزاحمك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "river",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 110.13,
+   "end": 112.92,
+   "line": "وفي الليل، تقود على طريق محمد القاسم السريع بأقصى سرعة… وتضحك وحدك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "night",
+    "sign": "طريق محمد القاسم السريع",
+    "lbl": "بأقصى سرعة!",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 112.92,
+   "end": 115.79,
+   "line": "وفي الليل، تقود على طريق محمد القاسم السريع بأقصى سرعة… وتضحك وحدك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "night",
+    "sign": "طريق محمد القاسم السريع",
+    "lbl": "بأقصى سرعة!",
+    "ly": 0.16,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 115.79,
+   "end": 118.2,
+   "line": "تدخل أكبر مركز تجاري، وتختار أغلى ساعة… وتخرج بها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "mall",
+    "pose": "cheer",
+    "yex": "smirk",
+    "yx": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 118.2,
+   "end": 120.45,
+   "line": "تدخل أكبر مركز تجاري، وتختار أغلى ساعة… وتخرج بها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "inside",
+    "k": "mall",
+    "pose": "cheer",
+    "yex": "smirk",
+    "yx": 0.5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 120.45,
+   "end": 121.55,
+   "line": "فمن سيحاسبك؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "فمن سيحاسبك؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 121.55,
+   "end": 125.11,
+   "line": "لا دوام، ولا امتحان، ولا زحمة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لا دوام… ولا امتحان… ولا زحمة",
+    "set": "archive",
+    "coral": false,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s056",
+   "start": 125.11,
+   "end": 126.74,
+   "line": "لكن في تلك الليلة… يحدث أول شيء مخيف.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "lit": 0.6,
+    "yex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 126.74,
+   "end": 128.83,
+   "line": "لكن في تلك الليلة… يحدث أول شيء مخيف.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "lit": 0.6,
+    "yex": "neutral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 128.83,
+   "end": 131.83,
+   "line": "الأضواء تنطفئ… حيا بعد حي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "off": true,
+    "yex": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 131.83,
+   "end": 137.17,
+   "line": "وهذا ما يتوقعه الخبراء فعلا: شبكة الكهرباء تحتاج من يوازنها كل لحظة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "شبكة الكهرباء… تحتاج من يوازنها كل لحظة",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s060",
+   "start": 137.17,
+   "end": 140.42,
+   "line": "وحين يغيب الناس، تفصل المحطات نفسها تلقائيا… خلال ساعات إلى أيام قليلة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "y": false,
+    "lbl": "خلال ساعات إلى أيام قليلة",
+    "ly": 0.3,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 140.42,
+   "end": 143.91,
+   "line": "وحين يغيب الناس، تفصل المحطات نفسها تلقائيا… خلال ساعات إلى أيام قليلة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "y": false,
+    "lbl": "خلال ساعات إلى أيام قليلة",
+    "ly": 0.3,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 143.91,
+   "end": 145.87,
+   "line": "لأول مرة في حياتك، ترى سماء بغداد مليئة بالنجوم.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "awe",
+    "pose": "stand",
+    "lbl": "سماء بغداد… مليئة بالنجوم",
+    "ly": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 145.87,
+   "end": 147.77,
+   "line": "لأول مرة في حياتك، ترى سماء بغداد مليئة بالنجوم.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "awe",
+    "pose": "stand",
+    "lbl": "سماء بغداد… مليئة بالنجوم",
+    "ly": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 147.77,
+   "end": 150.62,
+   "line": "تصعد إلى السطح، وتنظر إلى المدينة: ملايين النوافذ… ولا نور في واحدة منها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "lantern": true,
+    "yex": "sad",
+    "yx": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 150.62,
+   "end": 153.93,
+   "line": "تصعد إلى السطح، وتنظر إلى المدينة: ملايين النوافذ… ولا نور في واحدة منها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "lantern": true,
+    "yex": "sad",
+    "yx": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 153.93,
+   "end": 156.23,
+   "line": "جميلة… ومرعبة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "جميلة… ومرعبة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 156.23,
+   "end": 159.77,
+   "line": "وفي الصمت الكامل، تسمع خرير دجلة من سطح بيتك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "river",
+    "tod": "night",
+    "place": false,
+    "pose": "sit",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 159.77,
+   "end": 162.14,
+   "line": "في الصباح، تفتح الثلاجة… وتغلقها بسرعة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "fridge",
+    "you": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 162.14,
+   "end": 163.69,
+   "line": "في الصباح، تفتح الثلاجة… وتغلقها بسرعة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "fridge",
+    "you": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 163.69,
+   "end": 167.08,
+   "line": "فالثلاجة المغلقة بلا كهرباء تحفظ الطعام نحو أربع ساعات فقط، والمجمدة الممتلئة نحو يومين.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "fridge",
+    "big": "الثلاجة: ~4 ساعات · المجمّدة: ~يومان"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 167.08,
+   "end": 170.53,
+   "line": "فالثلاجة المغلقة بلا كهرباء تحفظ الطعام نحو أربع ساعات فقط، والمجمدة الممتلئة نحو يومين.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "fridge",
+    "big": "الثلاجة: ~4 ساعات · المجمّدة: ~يومان",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 170.53,
+   "end": 173.32,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب… فأمامك أغرب جزء.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامك أغرب جزء…"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s073",
+   "start": 173.32,
+   "end": 175.95,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب… فأمامك أغرب جزء.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامك أغرب جزء…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s074",
+   "start": 175.95,
+   "end": 177.83,
+   "line": "ثم يأتي اليوم الثالث.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "day",
+    "y": false,
+    "cars": 1,
+    "lbl": "اليوم الثالث",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 177.83,
+   "end": 180.07,
+   "line": "تفتح هاتفك: «لا توجد شبكة».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "phone",
+    "ptxt": "لا توجد شبكة",
+    "bat": "3%"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 180.07,
+   "end": 186.09,
+   "line": "فأبراج الهاتف فيها بطاريات تصمد ساعات، ومولدات تكفي يوما إلى ثلاثة أيام…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "بطاريات تصمد ساعات… ومولدات تكفي يومًا إلى ثلاثة أيام",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s077",
+   "start": 186.09,
+   "end": 188.43,
+   "line": "ثم يصمت الهاتف إلى الأبد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "phone",
+    "dead": true,
+    "lbl": "…إلى الأبد",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 188.43,
+   "end": 190.95,
+   "line": "آخر صلة لك بالعالم… انقطعت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "آخر صلة بالعالم…",
+    "small": "انقطعت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 190.95,
+   "end": 193.72,
+   "line": "لكن تذكر: الرسالة ما زالت في جيبك. ومن كتبها… لم يظهر بعد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "ومن كتبها… لم يظهر بعد",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 193.72,
+   "end": 196.97,
+   "line": "لكن تذكر: الرسالة ما زالت في جيبك. ومن كتبها… لم يظهر بعد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "ومن كتبها… لم يظهر بعد",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 196.97,
+   "end": 198.47,
+   "line": "تمر الأسابيع.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dusk",
+    "grass": 0.4,
+    "y": false,
+    "lbl": "بعد أسابيع",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 198.47,
+   "end": 200.8,
+   "line": "تملأ بيتك بالمعلبات وقناني الماء، وتشعل فانوسا كل ليلة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "pose": "stand",
+    "yex": "neutral"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 200.8,
+   "end": 202.89,
+   "line": "تملأ بيتك بالمعلبات وقناني الماء، وتشعل فانوسا كل ليلة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "pose": "stand",
+    "yex": "neutral",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 202.89,
+   "end": 204.7,
+   "line": "وفي إحدى الليالي، تسمع نباحا… قريبا جدا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "lantern": true,
+    "yex": "scared",
+    "yx": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 204.7,
+   "end": 206.69,
+   "line": "وفي إحدى الليالي، تسمع نباحا… قريبا جدا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "lantern": true,
+    "yex": "scared",
+    "yx": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 206.69,
+   "end": 209.26,
+   "line": "تنظر من النافذة: خمسة كلاب تحت بيتك، وعيونها تلمع في ضوء الفانوس.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "night",
+    "dark": true,
+    "dogs": 5,
+    "y": false,
+    "cars": 1,
+    "lbl": "خمسة كلاب… تحت بيتك",
+    "ly": 0.16,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 209.26,
+   "end": 212.123,
+   "line": "تنظر من النافذة: خمسة كلاب تحت بيتك، وعيونها تلمع في ضوء الفانوس.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "night",
+    "dark": true,
+    "dogs": 5,
+    "y": false,
+    "cars": 1,
+    "lbl": "خمسة كلاب… تحت بيتك",
+    "ly": 0.16,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 212.123,
+   "end": 213.82,
+   "line": "تطفئ الفانوس… وتحبس أنفاسك حتى تبتعد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "scared",
+    "pose": "sad",
+    "yx": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 213.82,
+   "end": 215.99,
+   "line": "تطفئ الفانوس… وتحبس أنفاسك حتى تبتعد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "scared",
+    "pose": "sad",
+    "yx": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 215.99,
+   "end": 218.26,
+   "line": "كلاب كانت تنام في بيوت دافئة، صارت تجوع وتتجمع في الشوارع.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dusk",
+    "dogs": 4,
+    "y": false,
+    "cars": 1,
+    "grass": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 218.26,
+   "end": 220.69,
+   "line": "كلاب كانت تنام في بيوت دافئة، صارت تجوع وتتجمع في الشوارع.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dusk",
+    "dogs": 4,
+    "y": false,
+    "cars": 1,
+    "grass": 0.4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 220.69,
+   "end": 225.05,
+   "line": "وهذا حدث فعلا: في منطقة تشيرنوبيل يعيش اليوم مئات الكلاب،",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "تشيرنوبيل اليوم: مئات الكلاب",
+    "set": "archive",
+    "coral": false,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s093",
+   "start": 225.05,
+   "end": 230.15,
+   "line": "أحفاد حيوانات أليفة تركها أصحابها سنة ألف وتسعمئة وست وثمانين.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أحفاد حيوانات أليفة… تركها أصحابها سنة 1986",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s094",
+   "start": 230.15,
+   "end": 233.2,
+   "line": "وبعد غياب البشر هناك، صار عدد الذئاب نحو سبعة أضعاف ما في المحميات المجاورة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "الذئاب في منطقة تشيرنوبيل بعد غياب البشر",
+    "bars": [
+     [
+      "المحميات المجاورة",
+      0.14,
+      "#9ab0d0"
+     ],
+     [
+      "منطقة تشيرنوبيل",
+      0.98,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "1×",
+     "≈ 7×"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 233.2,
+   "end": 235.91,
+   "line": "وبعد غياب البشر هناك، صار عدد الذئاب نحو سبعة أضعاف ما في المحميات المجاورة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "الذئاب في منطقة تشيرنوبيل بعد غياب البشر",
+    "bars": [
+     [
+      "المحميات المجاورة",
+      0.14,
+      "#9ab0d0"
+     ],
+     [
+      "منطقة تشيرنوبيل",
+      0.98,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "1×",
+     "≈ 7×"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 235.91,
+   "end": 238.5,
+   "line": "وفي بغداد أيضا، يبدأ العشب يشق الأرصفة… وكأن الأرض تستعيد مدينتها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "day",
+    "grass": 1,
+    "y": false,
+    "cars": 1,
+    "lbl": "الأرض تستعيد مدينتها",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 238.5,
+   "end": 241.67,
+   "line": "وفي بغداد أيضا، يبدأ العشب يشق الأرصفة… وكأن الأرض تستعيد مدينتها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "day",
+    "grass": 1,
+    "y": false,
+    "cars": 1,
+    "lbl": "الأرض تستعيد مدينتها",
+    "ly": 0.16,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 241.67,
+   "end": 244.06,
+   "line": "لكن أخطر ما يتغير… ليس المدينة. بل أنت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "أخطر ما يتغير…",
+    "small": "ليس المدينة. بل أنت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 244.06,
+   "end": 246.11,
+   "line": "لكن أخطر ما يتغير… ليس المدينة. بل أنت.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "أخطر ما يتغير…",
+    "small": "ليس المدينة. بل أنت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 246.11,
+   "end": 248.38,
+   "line": "وإن لم تكن مشتركا بعد، فاشترك في القناة… فأمامنا ما هو أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "وصاحب الرسالة… ما زال مجهولًا"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s101",
+   "start": 248.38,
+   "end": 250.79,
+   "line": "وإن لم تكن مشتركا بعد، فاشترك في القناة… فأمامنا ما هو أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "وصاحب الرسالة… ما زال مجهولًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s102",
+   "start": 250.79,
+   "end": 254.33,
+   "line": "بعد شهر، تلاحظ أنك تتكلم بصوت عال.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "talk",
+    "tod": "day",
+    "yex": "smile",
+    "lbl": "بعد شهر",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 254.33,
+   "end": 256.32,
+   "line": "تقول لاستكان الشاي كل صباح: «صباح الخير يا صديقي».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "talk",
+    "tod": "day",
+    "say": "صباح الخير يا صديقي",
+    "sx": 0.4,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 256.32,
+   "end": 258.21,
+   "line": "تقول لاستكان الشاي كل صباح: «صباح الخير يا صديقي».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "talk",
+    "tod": "day",
+    "say": "صباح الخير يا صديقي",
+    "sx": 0.4,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 258.21,
+   "end": 262.43,
+   "line": "والكلام مع النفس أمر طبيعي، بل قد يساعدك على التركيز.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الكلام مع النفس طبيعي… بل قد يساعدك على التركيز",
+    "set": "archive",
+    "coral": false,
+    "size": 46
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s106",
+   "start": 262.43,
+   "end": 264.7,
+   "line": "لكن في إحدى الليالي… تسمع اسمك. بصوت أمك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "shocked",
+    "say": "…يا ولدي",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 264.7,
+   "end": 266.67,
+   "line": "لكن في إحدى الليالي… تسمع اسمك. بصوت أمك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "shocked",
+    "say": "…يا ولدي",
+    "sx": 0.7,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 266.67,
+   "end": 269.33,
+   "line": "تركض إلى الشرفة. لا أحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "night",
+    "dark": true,
+    "yex": "scared",
+    "pose": "walk",
+    "lbl": "لا أحد",
+    "ly": 0.3,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 269.33,
+   "end": 272.06,
+   "line": "فتبدأ تكتب على جدار غرفتك كل صباح: «اليوم الأربعون… ما زلت هنا».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "wall"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 272.06,
+   "end": 274.93,
+   "line": "فتبدأ تكتب على جدار غرفتك كل صباح: «اليوم الأربعون… ما زلت هنا».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "wall",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 274.93,
+   "end": 276.86,
+   "line": "حتى لا تنسى كم مر من الوقت… وحتى لا تنسى نفسك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "wall",
+    "yex": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 276.86,
+   "end": 278.57,
+   "line": "حتى لا تنسى كم مر من الوقت… وحتى لا تنسى نفسك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "wall",
+    "yex": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 278.57,
+   "end": 284.23,
+   "line": "وهذا أيضا معروف: كثيرون عاشوا عزلة طويلة، فرأوا وسمعوا ما ليس موجودا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "في العزلة الطويلة… يرى الناس ويسمعون ما ليس موجودًا",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s114",
+   "start": 284.23,
+   "end": 287.32,
+   "line": "البحار جوشوا سلوكم، وهو وحيد في المحيط، كتب أنه رأى رجلا غريبا يمسك دفة مركبه.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "sea"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 287.32,
+   "end": 290.53,
+   "line": "البحار جوشوا سلوكم، وهو وحيد في المحيط، كتب أنه رأى رجلا غريبا يمسك دفة مركبه.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "sea",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 290.53,
+   "end": 292.75,
+   "line": "لكن الوحدة لا تتعب العقل فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "لكن الوحدة…",
+    "small": "لا تتعب العقل فقط"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 292.75,
+   "end": 297.88,
+   "line": "حلل باحثون مئة وثمانيا وأربعين دراسة عن أكثر من ثلاثمئة ألف إنسان… فوجدوا أن أصحاب العلاقات الأقوى، فرصتهم في البقاء أعلى بنحو خمسين في المئة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "148 دراسة · أكثر من 300 ألف إنسان",
+    "bars": [
+     [
+      "علاقات ضعيفة",
+      0.55,
+      "#ff8a7a"
+     ],
+     [
+      "علاقات قوية",
+      0.82,
+      "#9af09a"
+     ]
+    ],
+    "vals": [
+     "",
+     "فرصة بقاء أعلى ~50%"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 297.88,
+   "end": 303.37,
+   "line": "حلل باحثون مئة وثمانيا وأربعين دراسة عن أكثر من ثلاثمئة ألف إنسان… فوجدوا أن أصحاب العلاقات الأقوى، فرصتهم في البقاء أعلى بنحو خمسين في المئة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "148 دراسة · أكثر من 300 ألف إنسان",
+    "bars": [
+     [
+      "علاقات ضعيفة",
+      0.55,
+      "#ff8a7a"
+     ],
+     [
+      "علاقات قوية",
+      0.82,
+      "#9af09a"
+     ]
+    ],
+    "vals": [
+     "",
+     "فرصة بقاء أعلى ~50%"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 303.37,
+   "end": 307.43,
+   "line": "ويقول تقرير الجراح العام الأمريكي سنة ألفين وثلاث وعشرين:",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "تقرير الجراح العام الأمريكي — 2023",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s120",
+   "start": 307.43,
+   "end": 312.85,
+   "line": "إن أثر الانقطاع عن الناس يشبه أثر تدخين ما يصل إلى خمس عشرة سيجارة في اليوم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الانقطاع عن الناس… كتدخين ما يصل إلى 15 سيجارة يوميًا",
+    "set": "archive",
+    "coral": true,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s121",
+   "start": 312.85,
+   "end": 315.67,
+   "line": "أنت لا تدخن… لكن وحدتك تفعل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "أنت لا تدخن…",
+    "small": "لكن وحدتك تفعل"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 315.67,
+   "end": 318.4,
+   "line": "وما زال أمامك أخطر اكتشاف… ثم الشيء الحقيقي الذي وعدتك به.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "وما زال أمامك…",
+    "small": "أخطر اكتشاف"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 318.4,
+   "end": 320.99,
+   "line": "وما زال أمامك أخطر اكتشاف… ثم الشيء الحقيقي الذي وعدتك به.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "وما زال أمامك…",
+    "small": "أخطر اكتشاف",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 320.99,
+   "end": 323.22,
+   "line": "وتذكر: صاحب الرسالة… ستعرفه قبل أن تنتهي القصة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "صاحب الرسالة… ستعرفه قبل النهاية",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 323.22,
+   "end": 325.71,
+   "line": "وتذكر: صاحب الرسالة… ستعرفه قبل أن تنتهي القصة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "صاحب الرسالة… ستعرفه قبل النهاية",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 325.71,
+   "end": 329.19,
+   "line": "في شارع المتنبي، تقع يدك على كتاب عن سدود العراق.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "books",
+    "pose": "stand",
+    "yex": "worried",
+    "lbl": "كتاب عن سدود العراق",
+    "ly": 0.88,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 329.19,
+   "end": 331.31,
+   "line": "وتقرأ شيئا يجمد دمك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "شيء يجمّد دمك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 331.31,
+   "end": 333.22,
+   "line": "سد الموصل، على بعد نحو أربعمئة كيلومتر شمالا،",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "map",
+    "lbl": "نحو 400 كم شمالًا",
+    "ly": 0.4,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 333.22,
+   "end": 335.09,
+   "line": "سد الموصل، على بعد نحو أربعمئة كيلومتر شمالا،",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "map",
+    "lbl": "نحو 400 كم شمالًا",
+    "ly": 0.4,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 335.09,
+   "end": 336.66,
+   "line": "مبني فوق صخور من الجبس… تذوب في الماء.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 336.66,
+   "end": 338.93,
+   "line": "مبني فوق صخور من الجبس… تذوب في الماء.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 338.93,
+   "end": 341.64,
+   "line": "ولهذا يحقن العمال أساسه بالإسمنت بلا توقف منذ ثمانينيات القرن الماضي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam",
+    "grout": true,
+    "lbl": "حقن بلا توقف منذ الثمانينيات",
+    "ly": 0.1,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 341.64,
+   "end": 344.19,
+   "line": "ولهذا يحقن العمال أساسه بالإسمنت بلا توقف منذ ثمانينيات القرن الماضي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam",
+    "grout": true,
+    "lbl": "حقن بلا توقف منذ الثمانينيات",
+    "ly": 0.1,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 344.19,
+   "end": 349.63,
+   "line": "سنة ألفين وست، وصفه فيلق المهندسين الأمريكي بأنه أخطر سد في العالم.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "2006 — فيلق المهندسين الأمريكي: «أخطر سد في العالم»",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s135",
+   "start": 349.63,
+   "end": 352.21,
+   "line": "واليوم… لا أحد يحقنه.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam",
+    "lbl": "…ولا أحد يحقنه",
+    "ly": 0.1,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 352.21,
+   "end": 354.98,
+   "line": "الفراغات تحته تتسع عاما بعد عام. والسؤال ليس: هل ينهار؟ بل: متى؟",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam",
+    "crack": true,
+    "decay": 1,
+    "lbl": "ليس: هل ينهار؟ بل: متى؟",
+    "ly": 0.1,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 354.98,
+   "end": 358.31,
+   "line": "الفراغات تحته تتسع عاما بعد عام. والسؤال ليس: هل ينهار؟ بل: متى؟",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "dam",
+    "crack": true,
+    "decay": 1,
+    "lbl": "ليس: هل ينهار؟ بل: متى؟",
+    "ly": 0.1,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 358.31,
+   "end": 362.94,
+   "line": "ووفق دراسة أوروبية، إذا انهار، تصل الموجة إلى الموصل في أقل من ساعتين، وقد يبلغ ارتفاعها خمسة وعشرين مترا في بعض الأماكن…",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "map",
+    "flood": true,
+    "lbl": "الموصل: أقل من ساعتين",
+    "ly": 0.4,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 362.94,
+   "end": 367.73,
+   "line": "ووفق دراسة أوروبية، إذا انهار، تصل الموجة إلى الموصل في أقل من ساعتين، وقد يبلغ ارتفاعها خمسة وعشرين مترا في بعض الأماكن…",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "map",
+    "flood": true,
+    "lbl": "الموصل: أقل من ساعتين",
+    "ly": 0.4,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 367.73,
+   "end": 371.16,
+   "line": "وتصل إلى بغداد بعد نحو ثلاثة أيام ونصف، وقد يبلغ عمق الماء في بعض أحيائها ثمانية أمتار.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "map",
+    "flood": true,
+    "you": true,
+    "lbl": "بغداد: ~3.5 أيام · حتى 8 أمتار",
+    "ly": 0.4,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 371.16,
+   "end": 374.75,
+   "line": "وتصل إلى بغداد بعد نحو ثلاثة أيام ونصف، وقد يبلغ عمق الماء في بعض أحيائها ثمانية أمتار.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "map",
+    "flood": true,
+    "you": true,
+    "lbl": "بغداد: ~3.5 أيام · حتى 8 أمتار",
+    "ly": 0.4,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 374.75,
+   "end": 376.96,
+   "line": "المدينة التي صارت لك وحدك… لن تبقى لك إلى الأبد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "المدينة التي صارت لك…",
+    "small": "لن تبقى لك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 376.96,
+   "end": 378.59,
+   "line": "المدينة التي صارت لك وحدك… لن تبقى لك إلى الأبد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "المدينة التي صارت لك…",
+    "small": "لن تبقى لك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 378.59,
+   "end": 380.44,
+   "line": "تدخل بيتك، وتنظر إلى صورة عائلتك على الجدار.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "family",
+    "you": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 380.44,
+   "end": 382.22,
+   "line": "تدخل بيتك، وتنظر إلى صورة عائلتك على الجدار.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "family",
+    "you": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 382.22,
+   "end": 385.29,
+   "line": "أمك تبتسم، وأبوك يضع يده على كتفك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "family"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 385.29,
+   "end": 387.04,
+   "line": "تأخذ الصورة معك… فأنت لا تعرف هل ستعود.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "family",
+    "you": true,
+    "lbl": "هل ستعود؟",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 387.04,
+   "end": 389.01,
+   "line": "تأخذ الصورة معك… فأنت لا تعرف هل ستعود.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "family",
+    "you": true,
+    "lbl": "هل ستعود؟",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 389.01,
+   "end": 391.64,
+   "line": "تلك الليلة، توصل راديو قديما ببطارية سيارة، وتدير المؤشر ببطء.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 391.64,
+   "end": 394.11,
+   "line": "تلك الليلة، توصل راديو قديما ببطارية سيارة، وتدير المؤشر ببطء.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 394.11,
+   "end": 396.03,
+   "line": "تشويش… تشويش…",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "yex": "worried",
+    "lbl": "تشويش… تشويش…",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 396.03,
+   "end": 398.34,
+   "line": "تمر ليلة، ثم ليلتان، ثم أسبوع… وأنت لا تترك الراديو.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "pose": "sad",
+    "yex": "sad",
+    "lbl": "ليلة… ليلتان… أسبوع",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 398.34,
+   "end": 401.07,
+   "line": "تمر ليلة، ثم ليلتان، ثم أسبوع… وأنت لا تترك الراديو.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "pose": "sad",
+    "yex": "sad",
+    "lbl": "ليلة… ليلتان… أسبوع",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 401.07,
+   "end": 403.58,
+   "line": "وفي الليلة الثامنة، حين كدت تيأس… ينقطع التشويش فجأة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "pose": "stand",
+    "yex": "shocked"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 403.58,
+   "end": 405.95,
+   "line": "وفي الليلة الثامنة، حين كدت تيأس… ينقطع التشويش فجأة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "pose": "stand",
+    "yex": "shocked",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 405.95,
+   "end": 409.05,
+   "line": "ثم كلمة واحدة، بصوت بعيد: «الموصل».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "yex": "shocked",
+    "say": "…الموصل",
+    "sx": 0.6,
+    "sy": 0.22
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 409.05,
+   "end": 411.18,
+   "line": "تخرج الرسالة من جيبك. وتنظر إلى طرفها الممزق.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "…والطرف الممزق",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 411.18,
+   "end": 413.47,
+   "line": "تخرج الرسالة من جيبك. وتنظر إلى طرفها الممزق.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "…والطرف الممزق",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 413.47,
+   "end": 415.7,
+   "line": "وفي الفجر، تملأ سيارة بالوقود والماء… وتتجه شمالا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "dawn",
+    "sign": "الموصل 400 كم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 415.7,
+   "end": 417.71,
+   "line": "وفي الفجر، تملأ سيارة بالوقود والماء… وتتجه شمالا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "dawn",
+    "sign": "الموصل 400 كم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 417.71,
+   "end": 421.68,
+   "line": "أربعمئة كيلومتر من الطريق الفارغ. لا إشارات، ولا نقاط تفتيش، ولا سيارة واحدة تقابلك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "day",
+    "sign": "الموصل 300 كم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 421.68,
+   "end": 425.11,
+   "line": "أربعمئة كيلومتر من الطريق الفارغ. لا إشارات، ولا نقاط تفتيش، ولا سيارة واحدة تقابلك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "day",
+    "sign": "الموصل 300 كم",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 425.11,
+   "end": 427.92,
+   "line": "تمر بسامراء ومئذنتها الملوية، ثم بتكريت… والمدن كلها صامتة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "day",
+    "sign": "سامراء — تكريت"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 427.92,
+   "end": 430.33,
+   "line": "تمر بسامراء ومئذنتها الملوية، ثم بتكريت… والمدن كلها صامتة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "road",
+    "tod": "day",
+    "sign": "سامراء — تكريت",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 430.33,
+   "end": 433.76,
+   "line": "وكلما اقتربت، يزيد سؤال واحد في رأسك: ماذا لو كان صوت الراديو… من خيالك أيضا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "وماذا لو كان الصوت…",
+    "small": "من خيالك أيضًا؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 433.76,
+   "end": 437.51,
+   "line": "وكلما اقتربت، يزيد سؤال واحد في رأسك: ماذا لو كان صوت الراديو… من خيالك أيضا؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "وماذا لو كان الصوت…",
+    "small": "من خيالك أيضًا؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 437.51,
+   "end": 440.28,
+   "line": "وحين تدخل الموصل مع الغروب، ترى على باب محل صغير… ورقة تعرف خطها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dusk",
+    "grass": 0.6,
+    "yex": "awe",
+    "pose": "walk",
+    "yx": 0.3,
+    "lbl": "الموصل — مع الغروب",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 440.28,
+   "end": 443.37,
+   "line": "وحين تدخل الموصل مع الغروب، ترى على باب محل صغير… ورقة تعرف خطها.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "street",
+    "tod": "dusk",
+    "grass": 0.6,
+    "yex": "awe",
+    "pose": "walk",
+    "yx": 0.3,
+    "lbl": "الموصل — مع الغروب",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 443.37,
+   "end": 446.29,
+   "line": "«إذا قرأت هذا… فأنت لست وحدك».",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "full": true,
+    "tod": "dusk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 446.29,
+   "end": 449.6,
+   "line": "تقف أمام الورقة، ويداك ترتجفان. ثم تسمع خطوات… خطوات حقيقية.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "full": true,
+    "you": true,
+    "yex": "shocked",
+    "tod": "dusk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 449.6,
+   "end": 452.75,
+   "line": "تقف أمام الورقة، ويداك ترتجفان. ثم تسمع خطوات… خطوات حقيقية.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "full": true,
+    "you": true,
+    "yex": "shocked",
+    "tod": "dusk",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 452.75,
+   "end": 454.57,
+   "line": "والآن تعرف الجواب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "awe",
+    "big": "والآن تعرف الجواب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 454.57,
+   "end": 456.48,
+   "line": "من خلف الباب تخرج فتاة تحمل فانوسا، اسمها نور.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dusk",
+    "walk": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 456.48,
+   "end": 458.33,
+   "line": "من خلف الباب تخرج فتاة تحمل فانوسا، اسمها نور.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dusk",
+    "walk": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 458.33,
+   "end": 460.82,
+   "line": "استيقظت مثلك في بغداد، في الصباح نفسه، وظنت مثلك أنها الأخيرة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dusk",
+    "yex": "awe",
+    "nex": "smile",
+    "npose": "explain"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 460.82,
+   "end": 463.35,
+   "line": "استيقظت مثلك في بغداد، في الصباح نفسه، وظنت مثلك أنها الأخيرة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dusk",
+    "yex": "awe",
+    "nex": "smile",
+    "npose": "explain",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 463.35,
+   "end": 466.42,
+   "line": "فكتبت رسائل على عجل، وألصقتها على أبواب الحي… ثم قادت شمالا إلى بيت أهلها في الموصل.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dusk",
+    "note": true,
+    "nex": "smile",
+    "npose": "explain",
+    "lbl": "رسائل على أبواب الحي",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 466.42,
+   "end": 470.03,
+   "line": "فكتبت رسائل على عجل، وألصقتها على أبواب الحي… ثم قادت شمالا إلى بيت أهلها في الموصل.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dusk",
+    "note": true,
+    "nex": "smile",
+    "npose": "explain",
+    "lbl": "رسائل على أبواب الحي",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 470.03,
+   "end": 472.34,
+   "line": "ومن هناك، صارت تنادي كل ليلة بالراديو، على أمل أن يسمعها أحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "y": false,
+    "lbl": "تنادي كل ليلة…",
+    "ly": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 472.34,
+   "end": 474.95,
+   "line": "ومن هناك، صارت تنادي كل ليلة بالراديو، على أمل أن يسمعها أحد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "radio",
+    "lantern": true,
+    "y": false,
+    "lbl": "تنادي كل ليلة…",
+    "ly": 0.16,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 474.95,
+   "end": 476.41,
+   "line": "والريح مزقت رسالتك.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "note",
+    "lbl": "والريح… مزقت رسالتك",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 476.41,
+   "end": 478.99,
+   "line": "لستما آخر إنسان على الأرض.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dawn",
+    "yex": "joy",
+    "nex": "joy",
+    "pose": "cheer",
+    "npose": "cheer"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 478.99,
+   "end": 481.79,
+   "line": "بل أول اثنين… في عالم جديد.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dawn",
+    "yex": "smile",
+    "nex": "smile",
+    "lbl": "أول اثنين… في عالم جديد",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 481.79,
+   "end": 485.07,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الحقيقي في هذه القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 485.07,
+   "end": 488.84,
+   "line": "في التاسع والعشرين من أغسطس سنة ألف وتسعمئة وإحدى عشرة، خرج رجل جائع من الغابة قرب بلدة أوروفيل في كاليفورنيا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishiOut",
+    "lbl": "29 أغسطس 1911",
+    "ly": 0.12,
+    "lc": "#2a1a0a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 488.84,
+   "end": 492.77,
+   "line": "في التاسع والعشرين من أغسطس سنة ألف وتسعمئة وإحدى عشرة، خرج رجل جائع من الغابة قرب بلدة أوروفيل في كاليفورنيا.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishiOut",
+    "lbl": "29 أغسطس 1911",
+    "ly": 0.12,
+    "lc": "#2a1a0a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 492.77,
+   "end": 495.13,
+   "line": "كان آخر من عرف من شعب الياهي.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishi",
+    "lbl": "آخر من عُرف من شعب الياهي",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 495.13,
+   "end": 497.9,
+   "line": "عاش وحده قرابة ثلاث سنوات، بعد أن تفرق آخر من بقي من أهله.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishi",
+    "pose": "sad",
+    "lbl": "وحيدًا… قرابة 3 سنوات",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 497.9,
+   "end": 500.17,
+   "line": "عاش وحده قرابة ثلاث سنوات، بعد أن تفرق آخر من بقي من أهله.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishi",
+    "pose": "sad",
+    "lbl": "وحيدًا… قرابة 3 سنوات",
+    "ly": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 500.17,
+   "end": 505.81,
+   "line": "ولم يقل اسمه الحقيقي أبدا، فسموه «إيشي»… أي «رجل» بلغة قومه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "لم يقل اسمه أبدًا… فسمّوه «إيشي»: أي «رجل»",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s191",
+   "start": 505.81,
+   "end": 508.39,
+   "line": "لقد كان آخر إنسان في عالمه.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishi",
+    "lbl": "آخر إنسان في عالمه",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 508.39,
+   "end": 511.87,
+   "line": "ومع ذلك، خرج من الغابة… إلى الناس.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishiOut",
+    "lbl": "…إلى الناس",
+    "ly": 0.12,
+    "lc": "#2a1a0a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 511.87,
+   "end": 516.47,
+   "line": "عاش بعدها نحو خمس سنوات في متحف جامعة كاليفورنيا في سان فرانسيسكو،",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "عاش نحو 5 سنوات في متحف جامعة كاليفورنيا",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s194",
+   "start": 516.47,
+   "end": 518.86,
+   "line": "وتوفي بالسل في الخامس والعشرين من مارس سنة ألف وتسعمئة وست عشرة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishi",
+    "pose": "sad",
+    "lbl": "توفي بالسل — 25 مارس 1916",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s195",
+   "start": 518.86,
+   "end": 520.93,
+   "line": "وتوفي بالسل في الخامس والعشرين من مارس سنة ألف وتسعمئة وست عشرة.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "ishi",
+    "pose": "sad",
+    "lbl": "توفي بالسل — 25 مارس 1916",
+    "ly": 0.2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 520.93,
+   "end": 523.56,
+   "line": "فالإنسان يستطيع أن يعيش بلا كهرباء، وبلا هاتف، وبلا مدينة…",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "بلا كهرباء… بلا هاتف… بلا مدينة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 523.56,
+   "end": 525.91,
+   "line": "فالإنسان يستطيع أن يعيش بلا كهرباء، وبلا هاتف، وبلا مدينة…",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "بلا كهرباء… بلا هاتف… بلا مدينة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 525.91,
+   "end": 527.72,
+   "line": "لكنه لا يستطيع أن يعيش طويلا… بلا أحد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "لكن ليس طويلًا…",
+    "small": "بلا أحد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 527.72,
+   "end": 529.83,
+   "line": "لكنه لا يستطيع أن يعيش طويلا… بلا أحد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "لكن ليس طويلًا…",
+    "small": "بلا أحد",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s200",
+   "start": 529.83,
+   "end": 533.42,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s201",
+   "start": 533.42,
+   "end": 536.67,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s202",
+   "start": 536.67,
+   "end": 538.48,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s203",
+   "start": 538.48,
+   "end": 541.11,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smirk",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s204",
+   "start": 541.11,
+   "end": 544.52,
+   "line": "والآن سؤالي لك: هل تخيلت ذلك حقا وأنت تسمع القصة؟ ومن أول شخص كنت ستبحث عنه؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "هل تخيلت ذلك حقًا؟",
+    "small": "ومن أول شخص كنت ستبحث عنه؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s205",
+   "start": 544.52,
+   "end": 547.67,
+   "line": "والآن سؤالي لك: هل تخيلت ذلك حقا وأنت تسمع القصة؟ ومن أول شخص كنت ستبحث عنه؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "هل تخيلت ذلك حقًا؟",
+    "small": "ومن أول شخص كنت ستبحث عنه؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s206",
+   "start": 547.67,
+   "end": 551.34,
+   "line": "اكتب جوابك في التعليقات… وشارك القصة مع صديق لا تتخيل العالم بدونه.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dawn",
+    "yex": "smile",
+    "nex": "smile",
+    "lbl": "وشاركها مع صديق ❤️",
+    "ly": 0.16,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s207",
+   "start": 551.34,
+   "end": 554.852,
+   "line": "اكتب جوابك في التعليقات… وشارك القصة مع صديق لا تتخيل العالم بدونه.",
+   "scene": "insert ll",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ll",
+    "sc": "meet",
+    "tod": "dawn",
+    "yex": "smile",
+    "nex": "smile",
+    "lbl": "وشاركها مع صديق ❤️",
+    "ly": 0.16,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 5.25,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 5.25,
+   "end": 13.25,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 13.25,
+   "end": 25.85,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 25.85,
+   "end": 58.65,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 58.65,
+   "end": 93.69,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 93.69,
+   "end": 125.11,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 125.11,
+   "end": 188.43,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 188.43,
+   "end": 196.97,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 196.97,
+   "end": 202.89,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 202.89,
+   "end": 250.79,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 250.79,
+   "end": 262.43,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 262.43,
+   "end": 315.67,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 315.67,
+   "end": 374.75,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 374.75,
+   "end": 389.01,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 389.01,
+   "end": 413.47,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 413.47,
+   "end": 430.33,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 430.33,
+   "end": 443.37,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 443.37,
+   "end": 481.79,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 481.79,
+   "end": 529.83,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 529.83,
+   "end": 554.852,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
