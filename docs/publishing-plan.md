@@ -85,7 +85,7 @@
 | 2027-01-20 | الأربعاء | 30-no-food/03-salts-heart | — |
 | 2027-01-21 | الخميس | 31-all-languages/03-your-name | الحلقة 39: أبوك زميلك في الفصل (39-dad-classmate) — 14:59، شبرا 1989، أول حلقة طويلة |
 | 2027-01-22 | الجمعة | 25-animal-talk/04-clever-hans | — |
-| 2027-01-23 | السبت | 26-glass-body/04-invisible-blind | الحلقة 40: آخر إنسان على الأرض (40-last-human) — 9:14، بغداد، صوت باسل |
+| 2027-01-23 | السبت | 26-glass-body/04-invisible-blind | الحلقة 40: آخر إنسان على الأرض (40-last-human) — 9:15، بغداد، صوت باسل |
 | 2027-01-24 | الأحد | 27-never-stop-growing/04-wadlow-blister | — |
 | 2027-01-25 | الاثنين | 28-limitless-strength/04-muscles-break-bones | — |
 | 2027-01-26 | الثلاثاء | 29-no-heat-no-cold/04-freezing-undress | — |
