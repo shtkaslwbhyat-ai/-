@@ -42,3 +42,5 @@
 - vidIQ: «9 YouTube Hooks That Keep Viewers Watching» — تحقيق وعد العنوان والصورة في أول 5 ثوانٍ.
 - 1of10: «How to Hook Viewers in the First 30 Seconds» و«Storytelling Techniques Top YouTubers Use» — الحلقة المفتوحة (سؤال مبكر وجواب مؤجل) وإعادة التشويق كل 2–3 دقائق.
 - Social Media Examiner: نافذة الخطاف تقصر إلى نحو 8 ثوانٍ.
+
+- **قرار المالك 2026-12-21: اسم ملف الفيديو = عنوانه.** بعد القص والضغط تُعاد تسمية الملفات: الحلقة «<عنوان الحلقة بلا إيموجي>.mp4» في deliverables/<NN-slug>/، وكل شورت «<رقم> <عنوان الشورت بلا إيموجي ولا #shorts>.mp4» (مثل «01 بغداد فارغة… وعلى بابي ورقة ممزقة!.mp4»)، ويُحدَّث جدول shorts.md بالأسماء الجديدة.
