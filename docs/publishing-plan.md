@@ -87,7 +87,7 @@
 | 2027-01-22 | الجمعة | 25-animal-talk/04-clever-hans | — |
 | 2027-01-23 | السبت | 26-glass-body/04-invisible-blind | الحلقة 40: آخر إنسان على الأرض (40-last-human) — 9:15، بغداد، صوت باسل |
 | 2027-01-24 | الأحد | 27-never-stop-growing/04-wadlow-blister | — |
-| 2027-01-25 | الاثنين | 28-limitless-strength/04-muscles-break-bones | الحلقة 41: ثمن الكذبة (41-lie-price) — 9:13، مسقط/مطرح، صوت باسل |
+| 2027-01-25 | الاثنين | 28-limitless-strength/04-muscles-break-bones | الحلقة 41: ثمن الكذبة (41-lie-price) — 9:15، مسقط/مطرح، صوت باسل |
 | 2027-01-26 | الثلاثاء | 29-no-heat-no-cold/04-freezing-undress | — |
 | 2027-01-27 | الأربعاء | 30-no-food/04-first-bite | — |
 | 2027-01-28 | الخميس | 31-all-languages/04-anil | — |
