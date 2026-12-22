@@ -86,7 +86,7 @@ b("تكتب نعم", KY("chat", msgs=[["them", "حلوة؟", 0], ["me", "نعم"
 b("وتكتب بدلا", KY("chat", msgs=[["them", "حلوة؟", 0], ["me", "نعم", 0], ["me", "جريئة!", 0.5]], strike=1, n=4))
 b("تنظر الى الصورة على", KY("photo", present=P4, n=4, yex="happy", pose="relaxed", lbl="ما زالوا أربعة", ly=0.12, lc=GOLDC))
 b("لكن امك تطبخ", KY("lunch", dad=True, yex="joy", n=4, lbl="مقبوس باللحم", ly=0.12, lc=GOLDC))
-b("تاخذ اول لقمة", KY("lunch", dad=True, salt=True, yex="shocked", n=4, lbl="!ملح", ly=0.12, lc=CORC))
+b("تاخذ اول لقمة", KY("lunch", dad=True, salt=True, yex="shocked", n=4, lbl="ملح!", ly=0.12, lc=CORC))
 b("وامك تنظر اليك", KY("lunch", dad=True, salt=True, yex="nervous", n=4, say="حلو؟", sx=0.76, sy=0.3, mpose="holdFront"))
 b("وقبل ان تفكر", KY("lunch", dad=True, yex="smile", n=4, say="لذيذ جدًا!", sx=0.26, sy=0.34, hot=True))
 b("وتسقط ملعقة", KY("lunch", dad="gone", yex="shocked", n=3), sfx=[SFX("impact", 0, -8)])
@@ -151,7 +151,7 @@ b("وريم تقفز", KY("sofa", tod="day", dad=True, hamad=True, yex="joy", re
 b("خمسة في الصورة", KY("photo", present=P5, back="HAMAD", n=5, yex="thinking", pose="think"))
 b("فاي كذبة محته", FZ(big="فأي كذبة محت جدك؟", small="أنت لم تره اليوم أصلًا", ex="thinking"), music_cut="tension")
 b("ثم تتذكر", KY("call", gp=True, yex="smile", lbl="مكالمة البارحة", ly=0.12, lc=BLUEC))
-b("اتصل بك جدك", KY("call", gp=True, yex="smile", gex="smile", say="تعال اشرب معي القهوة", sx=0.74, sy=0.12))
+b("اتصل بك جدك", KY("call", gp=True, yex="smile", gex="smile", say="تعال اشرب معي القهوة", sx=0.74, sy=0.5))
 b("وكنت تلعب", KY("call", gp=True, yex="smirk", gex="sad", say="أنا مشغول يا جدي… أذاكر", sx=0.36, sy=0.3))
 b("هذه هي الكذبة", FZ(big="هذه هي الكذبة الأولى", small="قلتها قبل منتصف الليل…", ex="shocked"), sfx=[SFX("impact", 0, -8)])
 # ---- the run to grandpa's house ----
@@ -159,16 +159,16 @@ b("تركض في حارة", KY("lane", tod="night", yex="determined", n=5, lbl="
 b("تمر بالبيوت", KY("lane", tod="night", yex="cry", yx=0.6, n=5))
 b("بيت جدك مفتوح", KY("majlis", yex="cry", pose="stand", n=5, lbl="المجلس… فارغ", ly=0.12, lc=BLUEC), music_cut="sad")
 b("تجلس على الارض", KY("majlis", yex="cry", n=5))
-b("لم اكن مشغولا", KY("majlis", yex="cry", n=5, say="لم أكن مشغولًا يا جدي… كنت ألعب", sx=0.36, sy=0.3))
+b("لم اكن مشغولا", KY("majlis", yex="cry", n=5, say="لم أكن مشغولًا… كنت ألعب", sx=0.4, sy=0.3))
 b("وكنت اظن", KY("majlis", yex="cry", n=5, lbl="…وكنت أظن أن عندي وقتًا كثيرًا", ly=0.12))
 b("وتسمع خلفك", KY("majlis", jadd=True, yex="surprised", n=5), sfx=[SFX("pop", 0.2, -10)], music_cut="hopeful")
 b("جدك يقف", KY("majlis", jadd=True, yex="cry", jex="smile", n=5))
-b("يبتسم ويقول", KY("majlis", jadd=True, yex="joy", jex="smile", n=5, say="كنت أعرف يا ولدي… لكنك قلتها", sx=0.7, sy=0.24))
+b("يبتسم ويقول", KY("majlis", jadd=True, yex="joy", jex="smile", n=5, say="كنت أعرف يا ولدي… لكنك قلتها", sx=0.6, sy=0.24))
 b("وفي بيتكم", KY("photo", present=P6, back=G, n=6, y=False, lbl="ستة… من جديد", ly=0.12, lc=GOLDC), sfx=[SFX("shimmer", 0, -10)])
 b("وتشرب معه", KY("majlis", jadd=True, yex="joy", jex="joy", n=6, lbl="أطول قهوة في حياتك", ly=0.12, lc=GOLDC))
 b("تحكي له كل", KY("majlis", jadd=True, yex="smile", pose="sit", jex="surprised", n=6))
 b("فيضحك جدك", KY("majlis", jadd=True, yex="joy", jex="joy", n=6))
-b("الكذبة الصغيرة مثل", KY("majlis", jadd=True, yex="smile", jex="smile", n=6, say="مثل حبة رمل في الحذاء", sx=0.7, sy=0.24))
+b("الكذبة الصغيرة مثل", KY("majlis", jadd=True, yex="smile", jex="smile", n=6, say="مثل حبة رمل في الحذاء", sx=0.62, sy=0.24))
 b("ويحكي لك القصة", KY("cherry", kpose="holdFront", kex="nervous", lbl="القصة التي كان يحكيها لك", ly=0.12, lc=GOLDC), music_cut="calm")
 b("عن الطفل جورج", KY("cherry", cut=True, kpose="holdFront", kex="nervous", lbl="جورج واشنطن… وشجرة الكرز", ly=0.12))
 b("ثم قال لابيه", KY("cherry", cut=True, dad=True, kpose="explain", kex="sad", say="لا أستطيع أن أكذب", sx=0.4, sy=0.28))
@@ -191,7 +191,7 @@ b("لكنها تبعدك", KY("photo", present=P6, n=6, yex="smile", pose="relax
 b("اذا وصلت الى هنا", ins("likesub", label="حتى لا تفوتك قصة"), cap=False)
 b("وفي الحلقة القادمة", FZ(big="قصة جديدة… أغرب مما تتخيل", small="الحلقة القادمة", ex="smile"))
 b("والان سؤالي", FZ(big="هل أنت من مسقط؟", small="وكم كذبة قلت اليوم؟", ex="smile"))
-b("اكتب لنا", KY("majlis", jadd=True, yex="joy", jex="joy", n=6, lbl="وشاركها مع شخص لا تريد أن تفقده ❤️", ly=0.12, lc=GOLDC))
+b("اكتب لنا", KY("majlis", jadd=True, yex="joy", jex="joy", lbl="وشاركها مع شخص لا تريد أن تفقده ❤️", ly=0.12, lc=GOLDC))
 # ---- resolve anchors -> contiguous shots ----
 shots = []; pos = 0; idxs = []
 for anchor, params, meta in B:
@@ -223,6 +223,7 @@ base_shots = list(shots)
 
 
 # ---- auto-split long shots (> 6 s) at a word boundary for a livelier pace ----
+SOFT = [dict(z0=1.0, z1=1.03, x0=30, x1=-20), dict(z0=1.03, z1=1.0, x0=-30, x1=20)]
 VAR = [dict(z0=1.12, z1=1.2, x0=40, x1=-20), dict(z0=1.0, z1=1.06, x0=-60, x1=30)]
 out = []
 for sh in shots:
@@ -237,7 +238,7 @@ for sh in shots:
         for k in range(len(bounds) - 1):
             p2 = json.loads(json.dumps(sh["params"]))
             if k > 0:
-                p2["cam"] = VAR[(k - 1) % 2]
+                p2["cam"] = (SOFT if p2.get("kind") in ("ky", "dd") else VAR)[(k - 1) % 2]
                 for Lb in p2.get("labels", []): Lb["at"] = max(0.05, Lb.get("at", 0.3) - (bounds[k] - bounds[0]))
             s2 = dict(sh, start=bounds[k], end=bounds[k + 1], params=p2)
             if k > 0: s2["in"] = {"type": "cut"}; s2["sfx"] = []
