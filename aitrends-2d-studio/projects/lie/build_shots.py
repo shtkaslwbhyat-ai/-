@@ -95,6 +95,7 @@ b("وهذا ما وجدته", AR("أكثر كذباتنا صغيرة: للمجا
 b("وكان الطلاب يكذبون", DD("fact", base=0.7, head="الكذب في أحاديث طلاب الجامعة", bars=[["أحاديث فيها كذب", 0.33, "#ff8a7a"], ["بلا كذب", 0.67, "#9ab0d0"]], vals=["≈ 1/3", ""]))
 b("ثلاثة في الصورة", KY("photo", present=P3, fade="ABU", n=3, yex="cry", pose="sad"))
 b("وامك لا تسال", KY("table", seats=[None, None, "UMM", None, "YOU", "REEM"], yex="sad", n=3, lbl="ثلاثة صحون فقط", ly=0.12, lc=CORC))
+b("فمن سيختفي بعده", KY("photo", present=P3, n=3, yex="scared", pose="handsOnHead", lbl="فمن التالي؟", ly=0.12, lc=CORC))
 b("في العصر تاخذ", KY("corniche", tod="dusk", yex="worried", n=3, lbl="كورنيش مطرح", ly=0.12, lc=GOLDC), music_cut="hopeful")
 b("السفن في الميناء", KY("corniche", tod="dusk", yx=0.3, yex="sad", rex="joy", n=3))
 b("وتقول لك ريم", KY("corniche", tod="dusk", dates=True, yex="surprised", rex="smirk", n=3, say="أنا ما أكلت شيئًا!", sx=0.52, sy=0.36))
@@ -226,7 +227,7 @@ VAR = [dict(z0=1.12, z1=1.2, x0=40, x1=-20), dict(z0=1.0, z1=1.06, x0=-60, x1=30
 out = []
 for sh in shots:
     d = sh["end"] - sh["start"]; tpl = sh["params"]["tpl"]
-    if d > 3.6 and tpl in ("stage", "insert", "archive", "data"):
+    if d > 4.4 and tpl in ("stage", "insert", "archive", "data"):
         n = 2 if d < 11 else 3; cuts = [sh["start"] + d * k / n for k in range(1, n)]
         cut_t = []
         for c in cuts:

@@ -1,0 +1,6398 @@
+{
+ "title": "ماذا لو اختفى شخص من عائلتك… مع كل كذبة تقولها؟",
+ "duration": 553.232,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 1.625,
+   "line": "كرسي جدك فارغ…",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "shocked",
+    "n": 5,
+    "lbl": "كرسي جدك… فارغ!",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "ls": 64
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.625,
+   "end": 3.251,
+   "line": "كرسي جدك فارغ…",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 3.251,
+   "end": 3.851,
+   "line": "وأمك تسألك: «أي جد؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "scared",
+    "n": 5,
+    "say": "أيّ جد؟",
+    "sx": 0.42,
+    "sy": 0.3,
+    "ex": {
+     "UMM": "confused"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 3.851,
+   "end": 5.671,
+   "line": "ماذا لو اختفى شخص من عائلتك… مع كل كذبة تقولها؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو اختفى شخص من عائلتك…",
+     "مع كل كذبة تقولها؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 5.671,
+   "end": 7.49,
+   "line": "ماذا لو اختفى شخص من عائلتك… مع كل كذبة تقولها؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s006",
+   "start": 7.49,
+   "end": 10.66,
+   "line": "وفي آخر الحلقة ستعرف: لماذا اختفى جدك أولا… مع أنك لم تكذب عليه اليوم؟",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "n": 5,
+    "yex": "thinking",
+    "pose": "think",
+    "lbl": "لماذا اختفى جدك أولًا؟",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 10.66,
+   "end": 12.335,
+   "line": "وفي آخر الحلقة ستعرف: لماذا اختفى جدك أولا… مع أنك لم تكذب عليه اليوم؟",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "n": 5,
+    "yex": "thinking",
+    "pose": "think",
+    "lbl": "لماذا اختفى جدك أولًا؟",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 12.335,
+   "end": 14.01,
+   "line": "وفي آخر الحلقة ستعرف: لماذا اختفى جدك أولا… مع أنك لم تكذب عليه اليوم؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 14.01,
+   "end": 16.3,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 16.3,
+   "end": 18.85,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 18.85,
+   "end": 21.25,
+   "line": "والعلماء عدوا كذباتنا بالفعل…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والعلماء عدّوا كذباتنا بالفعل…",
+    "set": "archive",
+    "coral": false,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 21.25,
+   "end": 23.51,
+   "line": "والرقم أكبر مما تظن.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "والرقم أكبر مما تظن",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s013",
+   "start": 23.51,
+   "end": 26.45,
+   "line": "مسقط. مطرح. صباح الجمعة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "day",
+    "y": false,
+    "yx": -1,
+    "lbl": "مسقط — مطرح",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 26.45,
+   "end": 28.61,
+   "line": "البحر هادئ أمام الكورنيش،",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 28.61,
+   "end": 31.01,
+   "line": "ورائحة خبز الرخال تملأ البيت.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     "JADDSALIM",
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "yex": "smile",
+    "ex": {
+     "JADDSALIM": "smile",
+     "UMM": "smile",
+     "REEM": "joy"
+    },
+    "lbl": "خبز الرخال… وقهوة الجمعة",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 31.01,
+   "end": 32.9,
+   "line": "كل جمعة يأتي جدك سالم للفطور، ومعه التمر ودلة القهوة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "pose": "sit",
+    "lbl": "جدك سالم",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 32.9,
+   "end": 35.43,
+   "line": "كل جمعة يأتي جدك سالم للفطور، ومعه التمر ودلة القهوة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "pose": "sit",
+    "lbl": "جدك سالم",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 35.43,
+   "end": 37.41,
+   "line": "لكن كرسيه اليوم فارغ.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "surprised",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 37.41,
+   "end": 39.56,
+   "line": "تسأل أمك عنه، فتنظر إليك باستغراب: «أي جد يا حبيبي؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "worried",
+    "n": 5,
+    "say": "أيّ جد يا حبيبي؟",
+    "sx": 0.42,
+    "sy": 0.3,
+    "ex": {
+     "UMM": "confused"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 39.56,
+   "end": 41.83,
+   "line": "تسأل أمك عنه، فتنظر إليك باستغراب: «أي جد يا حبيبي؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "worried",
+    "n": 5,
+    "say": "أيّ جد يا حبيبي؟",
+    "sx": 0.42,
+    "sy": 0.3,
+    "ex": {
+     "UMM": "confused"
+    },
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 41.83,
+   "end": 42.79,
+   "line": "تضحك…",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "joy",
+    "n": 5,
+    "ex": {
+     "UMM": "neutral"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 42.79,
+   "end": 45.59,
+   "line": "ثم ترى وجهها. إنها لا تمزح.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "shocked",
+    "n": 5,
+    "ex": {
+     "UMM": "worried"
+    },
+    "lbl": "إنها لا تمزح",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 45.59,
+   "end": 48.96,
+   "line": "وعلى الجدار صورة العائلة: كانوا ستة… والآن خمسة، ومكان جدك فيها فارغ.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "n": 5,
+    "yex": "shocked",
+    "lbl": "كانوا ستة… والآن خمسة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 48.96,
+   "end": 51.87,
+   "line": "وعلى الجدار صورة العائلة: كانوا ستة… والآن خمسة، ومكان جدك فيها فارغ.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "n": 5,
+    "yex": "shocked",
+    "lbl": "كانوا ستة… والآن خمسة",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 51.87,
+   "end": 53.64,
+   "line": "ثم يسألك أبوك وهو يصب الشاي: «نمت مبكرا البارحة؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "yex": "nervous",
+    "n": 5,
+    "say": "نمت مبكرًا البارحة؟",
+    "sx": 0.3,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 53.64,
+   "end": 55.55,
+   "line": "ثم يسألك أبوك وهو يصب الشاي: «نمت مبكرا البارحة؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "yex": "nervous",
+    "n": 5,
+    "say": "نمت مبكرًا البارحة؟",
+    "sx": 0.3,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 55.55,
+   "end": 58.47,
+   "line": "وأنت سهرت على الهاتف حتى الفجر.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "call",
+    "yex": "joy",
+    "lbl": "…حتى الفجر",
+    "ly": 0.12,
+    "lc": "#9fd0ff"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 58.47,
+   "end": 59.87,
+   "line": "فتقول: «نعم».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "yex": "smirk",
+    "n": 5,
+    "say": "نعم",
+    "sx": 0.72,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 59.87,
+   "end": 61.48,
+   "line": "وفي اللحظة نفسها… يختفي أخوك حمد من كرسيه.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "spin": 3,
+    "yex": "shocked",
+    "n": 4,
+    "lbl": "!",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "ls": 90
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 61.48,
+   "end": 63.85,
+   "line": "وفي اللحظة نفسها… يختفي أخوك حمد من كرسيه.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "spin": 3,
+    "yex": "shocked",
+    "n": 4,
+    "lbl": "!",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "ls": 90,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 63.85,
+   "end": 66.63,
+   "line": "فنجانه ما زال يدور على الطاولة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "spin": 3,
+    "yex": "scared",
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 66.63,
+   "end": 68.77,
+   "line": "ولا أحد في البيت غيرك يتذكره.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "hi": 3,
+    "yex": "scared",
+    "n": 4,
+    "lbl": "لا أحد يتذكره… غيرك",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 68.77,
+   "end": 71.77,
+   "line": "تنظر إلى الصورة: صار فيها أربعة فقط.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "fade": "HAMAD",
+    "n": 4,
+    "yex": "shocked"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 71.77,
+   "end": 73.47,
+   "line": "تصرخ: «أين حمد؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "hi": 3,
+    "yex": "scared",
+    "n": 4,
+    "say": "أين حمد؟",
+    "sx": 0.72,
+    "sy": 0.3,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 73.47,
+   "end": 75.91,
+   "line": "فيسألك أبوك بهدوء: «من حمد؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "hi": 3,
+    "yex": "shocked",
+    "n": 4,
+    "say": "مَن حمد؟",
+    "sx": 0.28,
+    "sy": 0.3,
+    "ex": {
+     "ABU": "confused"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 75.91,
+   "end": 78.06,
+   "line": "وتفهم القاعدة: كل كذبة تقولها… تمحو شخصا من عائلتك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "كل كذبة تقولها…",
+    "small": "تمحو شخصًا من عائلتك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 78.06,
+   "end": 80.61,
+   "line": "وتفهم القاعدة: كل كذبة تقولها… تمحو شخصا من عائلتك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "كل كذبة تقولها…",
+    "small": "تمحو شخصًا من عائلتك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 80.61,
+   "end": 82.88,
+   "line": "وهنا يبدأ الرعب الحقيقي. فكم مرة تكذب في اليوم؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "فكم مرة تكذب في اليوم؟",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 82.88,
+   "end": 84.89,
+   "line": "وهنا يبدأ الرعب الحقيقي. فكم مرة تكذب في اليوم؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "فكم مرة تكذب في اليوم؟",
+    "small": "",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 84.89,
+   "end": 89.33,
+   "line": "في سنة ألف وتسعمئة وست وتسعين، طلبت عالمة النفس بيلا ديباولو",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "بيلا ديباولو — 1996",
+    "set": "archive",
+    "coral": false,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s041",
+   "start": 89.33,
+   "end": 92.73,
+   "line": "من مشاركين أن يكتبوا كل كذبة يقولونها أسبوعا كاملا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "سجّل المشاركون كل كذبة… أسبوعًا كاملًا",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s042",
+   "start": 92.73,
+   "end": 95.26,
+   "line": "فكان طلاب الجامعة يكذبون نحو كذبتين في اليوم، وغيرهم نحو كذبة واحدة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "كم كذبة في اليوم؟",
+    "bars": [
+     [
+      "طلاب الجامعة",
+      0.8,
+      "#ff8a7a"
+     ],
+     [
+      "غيرهم",
+      0.4,
+      "#9ab0d0"
+     ]
+    ],
+    "vals": [
+     "≈ 2",
+     "≈ 1"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 95.26,
+   "end": 98.19,
+   "line": "فكان طلاب الجامعة يكذبون نحو كذبتين في اليوم، وغيرهم نحو كذبة واحدة.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "كم كذبة في اليوم؟",
+    "bars": [
+     [
+      "طلاب الجامعة",
+      0.8,
+      "#ff8a7a"
+     ],
+     [
+      "غيرهم",
+      0.4,
+      "#9ab0d0"
+     ]
+    ],
+    "vals": [
+     "≈ 2",
+     "≈ 1"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 98.19,
+   "end": 100.52,
+   "line": "كذبة أو اثنتان كل يوم… وعائلتك أربعة فقط.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "n": 4,
+    "yex": "worried",
+    "lbl": "…وعائلتك أربعة فقط",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 100.52,
+   "end": 102.45,
+   "line": "كذبة أو اثنتان كل يوم… وعائلتك أربعة فقط.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "n": 4,
+    "yex": "worried",
+    "lbl": "…وعائلتك أربعة فقط",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 102.45,
+   "end": 105.18,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب… فالعداد بدأ ينزل.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فالعداد بدأ ينزل…"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s047",
+   "start": 105.18,
+   "end": 107.77,
+   "line": "وإذا أعجبتك القصة حتى الآن، اضغط زر الإعجاب… فالعداد بدأ ينزل.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فالعداد بدأ ينزل…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s048",
+   "start": 107.77,
+   "end": 110.83,
+   "line": "وما زال السؤال: لماذا اختفى جدك أولا؟",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     "ABU",
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "hi": 0,
+    "yex": "thinking",
+    "n": 4,
+    "lbl": "لماذا اختفى جدك أولًا؟",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 110.83,
+   "end": 113.71,
+   "line": "تقرر ألا تتكلم مع أحد اليوم.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "yex": "determined",
+    "pose": "crossArms",
+    "rex": "neutral",
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 113.71,
+   "end": 117.14,
+   "line": "تغلق باب غرفتك، وتكتب على ورقة بخط كبير: «لا كذب اليوم… ولا كلمة واحدة».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "lit": true,
+    "y": true,
+    "yx": 0.3,
+    "yex": "determined",
+    "pose": "holdFront",
+    "lbl": "لا كذب اليوم… ولا كلمة!",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 117.14,
+   "end": 120.17,
+   "line": "تغلق باب غرفتك، وتكتب على ورقة بخط كبير: «لا كذب اليوم… ولا كلمة واحدة».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "lit": true,
+    "y": true,
+    "yx": 0.3,
+    "yex": "determined",
+    "pose": "holdFront",
+    "lbl": "لا كذب اليوم… ولا كلمة!",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 120.17,
+   "end": 123.26,
+   "line": "لكن هاتفك يهتز. صديقك يرسل صورة قصة شعره الجديدة، ويسأل: «حلوة؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "chat",
+    "msgs": [
+     [
+      "them",
+      "حلوة؟",
+      0.4
+     ]
+    ],
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 123.26,
+   "end": 126.57,
+   "line": "لكن هاتفك يهتز. صديقك يرسل صورة قصة شعره الجديدة، ويسأل: «حلوة؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "chat",
+    "msgs": [
+     [
+      "them",
+      "حلوة؟",
+      0.4
+     ]
+    ],
+    "n": 4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 126.57,
+   "end": 128.87,
+   "line": "وهي… ليست حلوة أبدا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "chat",
+    "msgs": [
+     [
+      "them",
+      "حلوة؟",
+      0
+     ]
+    ],
+    "n": 4,
+    "lbl": "…ليست حلوة أبدًا",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 128.87,
+   "end": 130.96,
+   "line": "تكتب «نعم»… ثم تمسحها بسرعة، ويدك ترتجف.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "chat",
+    "msgs": [
+     [
+      "them",
+      "حلوة؟",
+      0
+     ],
+     [
+      "me",
+      "نعم",
+      0.2
+     ]
+    ],
+    "strike": 1,
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 130.96,
+   "end": 133.25,
+   "line": "تكتب «نعم»… ثم تمسحها بسرعة، ويدك ترتجف.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "chat",
+    "msgs": [
+     [
+      "them",
+      "حلوة؟",
+      0
+     ],
+     [
+      "me",
+      "نعم",
+      0.2
+     ]
+    ],
+    "strike": 1,
+    "n": 4,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 133.25,
+   "end": 135.67,
+   "line": "وتكتب بدلا منها: «جريئة!»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "chat",
+    "msgs": [
+     [
+      "them",
+      "حلوة؟",
+      0
+     ],
+     [
+      "me",
+      "نعم",
+      0
+     ],
+     [
+      "me",
+      "جريئة!",
+      0.5
+     ]
+    ],
+    "strike": 1,
+    "n": 4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 135.67,
+   "end": 138.28,
+   "line": "تنظر إلى الصورة على الجدار. ما زالوا أربعة. وتتنفس أخيرا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "n": 4,
+    "yex": "happy",
+    "pose": "relaxed",
+    "lbl": "ما زالوا أربعة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 138.28,
+   "end": 140.73,
+   "line": "تنظر إلى الصورة على الجدار. ما زالوا أربعة. وتتنفس أخيرا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "n": 4,
+    "yex": "happy",
+    "pose": "relaxed",
+    "lbl": "ما زالوا أربعة",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 140.73,
+   "end": 142.84,
+   "line": "لكن أمك تطبخ الغداء: مقبوس باللحم، طبقك المفضل.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": true,
+    "yex": "joy",
+    "n": 4,
+    "lbl": "مقبوس باللحم",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 142.84,
+   "end": 145.35,
+   "line": "لكن أمك تطبخ الغداء: مقبوس باللحم، طبقك المفضل.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": true,
+    "yex": "joy",
+    "n": 4,
+    "lbl": "مقبوس باللحم",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 145.35,
+   "end": 148.75,
+   "line": "تأخذ أول لقمة… والملح فيه كثير جدا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": true,
+    "salt": true,
+    "yex": "shocked",
+    "n": 4,
+    "lbl": "!ملح",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 148.75,
+   "end": 150.64,
+   "line": "وأمك تنظر إليك بعينين تنتظران: «حلو؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": true,
+    "salt": true,
+    "yex": "nervous",
+    "n": 4,
+    "say": "حلو؟",
+    "sx": 0.76,
+    "sy": 0.3,
+    "mpose": "holdFront"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 150.64,
+   "end": 152.95,
+   "line": "وأمك تنظر إليك بعينين تنتظران: «حلو؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": true,
+    "salt": true,
+    "yex": "nervous",
+    "n": 4,
+    "say": "حلو؟",
+    "sx": 0.76,
+    "sy": 0.3,
+    "mpose": "holdFront",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 152.95,
+   "end": 156.13,
+   "line": "وقبل أن تفكر، يخرج من فمك: «لذيذ جدا!»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": true,
+    "yex": "smile",
+    "n": 4,
+    "say": "لذيذ جدًا!",
+    "sx": 0.26,
+    "sy": 0.34,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 156.13,
+   "end": 158.12,
+   "line": "وتسقط ملعقة أبيك على الأرض… وكرسيه فارغ.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": "gone",
+    "yex": "shocked",
+    "n": 3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 158.12,
+   "end": 160.21,
+   "line": "وتسقط ملعقة أبيك على الأرض… وكرسيه فارغ.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": "gone",
+    "yex": "shocked",
+    "n": 3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 160.21,
+   "end": 162.76,
+   "line": "لم تكن تريد أن تكذب. كانت كذبة بيضاء… لتسعد أمك فقط.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": "gone",
+    "yex": "cry",
+    "pose": "sad",
+    "n": 3,
+    "lbl": "كذبة بيضاء… فقط",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 162.76,
+   "end": 165.23,
+   "line": "لم تكن تريد أن تكذب. كانت كذبة بيضاء… لتسعد أمك فقط.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": "gone",
+    "yex": "cry",
+    "pose": "sad",
+    "n": 3,
+    "lbl": "كذبة بيضاء… فقط",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 165.23,
+   "end": 171.51,
+   "line": "وهذا ما وجدته ديباولو أيضا: أكثر كذباتنا صغيرة، نقولها لنجامل أو لنهرب من إحراج.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أكثر كذباتنا صغيرة: للمجاملة… أو هربًا من الإحراج",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s071",
+   "start": 171.51,
+   "end": 173.42,
+   "line": "وكان الطلاب يكذبون في نحو ثلث أحاديثهم مع الناس.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "الكذب في أحاديث طلاب الجامعة",
+    "bars": [
+     [
+      "أحاديث فيها كذب",
+      0.33,
+      "#ff8a7a"
+     ],
+     [
+      "بلا كذب",
+      0.67,
+      "#9ab0d0"
+     ]
+    ],
+    "vals": [
+     "≈ 1/3",
+     ""
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 173.42,
+   "end": 175.37,
+   "line": "وكان الطلاب يكذبون في نحو ثلث أحاديثهم مع الناس.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "الكذب في أحاديث طلاب الجامعة",
+    "bars": [
+     [
+      "أحاديث فيها كذب",
+      0.33,
+      "#ff8a7a"
+     ],
+     [
+      "بلا كذب",
+      0.67,
+      "#9ab0d0"
+     ]
+    ],
+    "vals": [
+     "≈ 1/3",
+     ""
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 175.37,
+   "end": 177.88,
+   "line": "ثلاثة في الصورة الآن: أنت، وأمك، وأختك الصغيرة ريم.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "fade": "ABU",
+    "n": 3,
+    "yex": "cry",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 177.88,
+   "end": 180.33,
+   "line": "ثلاثة في الصورة الآن: أنت، وأمك، وأختك الصغيرة ريم.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "fade": "ABU",
+    "n": 3,
+    "yex": "cry",
+    "pose": "sad",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 180.33,
+   "end": 183.22,
+   "line": "وأمك لا تسأل عن أبيك. تضع ثلاثة صحون فقط… كأنكم كنتم ثلاثة دائما.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     null,
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "yex": "sad",
+    "n": 3,
+    "lbl": "ثلاثة صحون فقط",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 183.22,
+   "end": 185.99,
+   "line": "وأمك لا تسأل عن أبيك. تضع ثلاثة صحون فقط… كأنكم كنتم ثلاثة دائما.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     null,
+     null,
+     "UMM",
+     null,
+     "YOU",
+     "REEM"
+    ],
+    "yex": "sad",
+    "n": 3,
+    "lbl": "ثلاثة صحون فقط",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 185.99,
+   "end": 188.14,
+   "line": "في العصر، تأخذ ريم إلى كورنيش مطرح، بعيدا عن الأسئلة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "yex": "worried",
+    "n": 3,
+    "lbl": "كورنيش مطرح",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 188.14,
+   "end": 190.25,
+   "line": "في العصر، تأخذ ريم إلى كورنيش مطرح، بعيدا عن الأسئلة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "yex": "worried",
+    "n": 3,
+    "lbl": "كورنيش مطرح",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 190.25,
+   "end": 192.84,
+   "line": "السفن في الميناء، والنوارس فوق الماء، وأنت تمسك يدها بقوة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "yx": 0.3,
+    "yex": "sad",
+    "rex": "joy",
+    "n": 3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 192.84,
+   "end": 195.41,
+   "line": "السفن في الميناء، والنوارس فوق الماء، وأنت تمسك يدها بقوة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "yx": 0.3,
+    "yex": "sad",
+    "rex": "joy",
+    "n": 3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 195.41,
+   "end": 197.2,
+   "line": "وتقول لك ريم وفمها مليء بالتمر: «أنا ما أكلت شيئا!»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "dates": true,
+    "yex": "surprised",
+    "rex": "smirk",
+    "n": 3,
+    "say": "أنا ما أكلت شيئًا!",
+    "sx": 0.52,
+    "sy": 0.36
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 197.2,
+   "end": 199.03,
+   "line": "وتقول لك ريم وفمها مليء بالتمر: «أنا ما أكلت شيئا!»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "dates": true,
+    "yex": "surprised",
+    "rex": "smirk",
+    "n": 3,
+    "say": "أنا ما أكلت شيئًا!",
+    "sx": 0.52,
+    "sy": 0.36,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 199.03,
+   "end": 202.55,
+   "line": "حتى ريم، وعمرها أربع سنوات، تكذب.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "dates": true,
+    "yex": "smile",
+    "rex": "smirk",
+    "n": 3,
+    "lbl": "حتى ريم… تكذب",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 202.55,
+   "end": 204.54,
+   "line": "والعلماء يقولون إن هذا طبيعي: في تجربة للعالم كانغ لي،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "peek",
+    "adult": true,
+    "at": 1.2,
+    "lbl": "تجربة كانغ لي",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 204.54,
+   "end": 206.91,
+   "line": "والعلماء يقولون إن هذا طبيعي: في تجربة للعالم كانغ لي،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "peek",
+    "adult": true,
+    "at": 1.2,
+    "lbl": "تجربة كانغ لي",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 206.91,
+   "end": 209.44,
+   "line": "كان أكثر أطفال الثالثة الذين نظروا خلسة إلى لعبة ممنوعة ينكرون ذلك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "peek",
+    "adult": true,
+    "at": 0.4,
+    "lbl": "نظروا خلسة… ثم أنكروا",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 209.44,
+   "end": 211.73,
+   "line": "كان أكثر أطفال الثالثة الذين نظروا خلسة إلى لعبة ممنوعة ينكرون ذلك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "peek",
+    "adult": true,
+    "at": 0.4,
+    "lbl": "نظروا خلسة… ثم أنكروا",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 211.73,
+   "end": 213.89,
+   "line": "فالكذب يظهر مع نمو العقل…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الكذب يظهر مع نمو العقل…",
+    "set": "archive",
+    "coral": false,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s089",
+   "start": 213.89,
+   "end": 216.95,
+   "line": "حين يفهم الطفل أن غيره لا يعرف ما في رأسه.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "حين يفهم الطفل أن غيره لا يعرف ما في رأسه",
+    "set": "archive",
+    "coral": false,
+    "size": 44
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s090",
+   "start": 216.95,
+   "end": 218.88,
+   "line": "لكن كذبة ريم لا تمحو أحدا. القاعدة عليك أنت وحدك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "yex": "thinking",
+    "rex": "smile",
+    "n": 3,
+    "lbl": "القاعدة عليك وحدك",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 218.88,
+   "end": 221.59,
+   "line": "لكن كذبة ريم لا تمحو أحدا. القاعدة عليك أنت وحدك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "corniche",
+    "tod": "dusk",
+    "yex": "thinking",
+    "rex": "smile",
+    "n": 3,
+    "lbl": "القاعدة عليك وحدك",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 221.59,
+   "end": 223.8,
+   "line": "وتذكر: جدك اختفى قبل أن تكذب أي كذبة اليوم. فمن محاه؟",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "n": 3,
+    "yex": "thinking",
+    "pose": "think",
+    "lbl": "فمن محا جدك؟",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 223.8,
+   "end": 226.17,
+   "line": "وتذكر: جدك اختفى قبل أن تكذب أي كذبة اليوم. فمن محاه؟",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "UMM",
+     "YOU",
+     "REEM"
+    ],
+    "n": 3,
+    "yex": "thinking",
+    "pose": "think",
+    "lbl": "فمن محا جدك؟",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 226.17,
+   "end": 228.36,
+   "line": "في سوق مطرح، في الأزقة المسقوفة التي يسميها أهلها «سوق الظلام»،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "ak": false,
+    "yex": "worried",
+    "n": 3,
+    "lbl": "سوق الظلام",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 228.36,
+   "end": 231.01,
+   "line": "في سوق مطرح، في الأزقة المسقوفة التي يسميها أهلها «سوق الظلام»،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "ak": false,
+    "yex": "worried",
+    "n": 3,
+    "lbl": "سوق الظلام",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 231.01,
+   "end": 232.95,
+   "line": "يوقفك جاركم أبو خالد.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "nervous",
+    "aex": "smile",
+    "apose": "wave",
+    "n": 3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 232.95,
+   "end": 235.54,
+   "line": "رائحة اللبان والبخور في كل مكان، والحلوى العمانية تلمع في القدور النحاسية.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "nervous",
+    "aex": "smile",
+    "n": 3,
+    "lbl": "لبان… وبخور… وحلوى عمانية",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 235.54,
+   "end": 238.29,
+   "line": "رائحة اللبان والبخور في كل مكان، والحلوى العمانية تلمع في القدور النحاسية.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "nervous",
+    "aex": "smile",
+    "n": 3,
+    "lbl": "لبان… وبخور… وحلوى عمانية",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 238.29,
+   "end": 241.27,
+   "line": "«أين أبوك؟ لم يأت إلى صلاة العصر».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "scared",
+    "aex": "thinking",
+    "n": 3,
+    "say": "أين أبوك؟",
+    "sx": 0.64,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 241.27,
+   "end": 243.44,
+   "line": "لا تستطيع أن تقول: «اختفى بسببي». سيظنك مجنونا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "worried",
+    "aex": "thinking",
+    "n": 3,
+    "lbl": "«اختفى بسببي»؟",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 243.44,
+   "end": 245.71,
+   "line": "لا تستطيع أن تقول: «اختفى بسببي». سيظنك مجنونا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "worried",
+    "aex": "thinking",
+    "n": 3,
+    "lbl": "«اختفى بسببي»؟",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 245.71,
+   "end": 247.34,
+   "line": "فتقول بسرعة: «مسافر… إلى صلالة».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "smirk",
+    "aex": "smile",
+    "n": 3,
+    "say": "مسافر… إلى صلالة",
+    "sx": 0.36,
+    "sy": 0.32,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 247.34,
+   "end": 249.43,
+   "line": "فتقول بسرعة: «مسافر… إلى صلالة».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "smirk",
+    "aex": "smile",
+    "n": 3,
+    "say": "مسافر… إلى صلالة",
+    "sx": 0.36,
+    "sy": 0.32,
+    "hot": true,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 249.43,
+   "end": 252.65,
+   "line": "والغريب… أن الكذبة خرجت سهلة هذه المرة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "souk",
+    "yex": "thinking",
+    "aex": "smile",
+    "n": 3,
+    "lbl": "…خرجت سهلة هذه المرة",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 252.65,
+   "end": 255.77,
+   "line": "وحين تعود إلى البيت، المطبخ مظلم.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "yex": "shocked",
+    "n": 2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 255.77,
+   "end": 258.95,
+   "line": "وقدر أمك باردة على النار المطفأة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "yex": "cry",
+    "pose": "sad",
+    "n": 2,
+    "lbl": "القدر… باردة",
+    "ly": 0.12,
+    "lc": "#9fd0ff"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 258.95,
+   "end": 262.13,
+   "line": "لا أحد في الصورة الآن… إلا أنت وريم.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "YOU",
+     "REEM"
+    ],
+    "fade": "UMM",
+    "n": 2,
+    "yex": "cry",
+    "pose": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 262.13,
+   "end": 264.24,
+   "line": "تجلس في الصالة المظلمة، وريم نائمة على كتفك، وتعد على أصابعك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "sad",
+    "rpose": "sit",
+    "rex": "sleepy",
+    "n": 2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 264.24,
+   "end": 266.71,
+   "line": "تجلس في الصالة المظلمة، وريم نائمة على كتفك، وتعد على أصابعك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "sad",
+    "rpose": "sit",
+    "rex": "sleepy",
+    "n": 2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 266.71,
+   "end": 269.06,
+   "line": "ثلاث كذبات في يوم واحد… وأنت الذي قررت في الصباح ألا تكذب أبدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "ثلاث كذبات في يوم واحد…",
+    "small": "وأنت قررت ألا تكذب أبدًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 269.06,
+   "end": 271.99,
+   "line": "ثلاث كذبات في يوم واحد… وأنت الذي قررت في الصباح ألا تكذب أبدا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "ثلاث كذبات في يوم واحد…",
+    "small": "وأنت قررت ألا تكذب أبدًا",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 271.99,
+   "end": 274.78,
+   "line": "وإن لم تكن مشتركا بعد، فاشترك في القناة… فأمامك أخطر لحظة في القصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامك أخطر لحظة في القصة…"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s113",
+   "start": 274.78,
+   "end": 277.63,
+   "line": "وإن لم تكن مشتركا بعد، فاشترك في القناة… فأمامك أخطر لحظة في القصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامك أخطر لحظة في القصة…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s114",
+   "start": 277.63,
+   "end": 279.63,
+   "line": "لماذا صارت الكذبة أسهل؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "لماذا صارت الكذبة أسهل؟",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 279.63,
+   "end": 282.54,
+   "line": "في سنة ألفين وست عشرة، طلب باحثون في لندن من مشاركين أن يقدروا عدد النقود في جرة،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "jar",
+    "lbl": "لندن — 2016",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 282.54,
+   "end": 285.37,
+   "line": "في سنة ألفين وست عشرة، طلب باحثون في لندن من مشاركين أن يقدروا عدد النقود في جرة،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "jar",
+    "lbl": "لندن — 2016",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 285.37,
+   "end": 287.25,
+   "line": "ويخبروا شريكا… وكلما كذبوا، ربحوا أكثر.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "jar",
+    "lbl": "كلما كذبوا… ربحوا أكثر",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 287.25,
+   "end": 289.13,
+   "line": "ويخبروا شريكا… وكلما كذبوا، ربحوا أكثر.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "jar",
+    "lbl": "كلما كذبوا… ربحوا أكثر",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 289.13,
+   "end": 292.69,
+   "line": "وراقبوا أدمغة بعضهم بجهاز الرنين المغناطيسي.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "brain",
+    "lvl": 1,
+    "lbl": "الرنين المغناطيسي",
+    "ly": 0.12,
+    "lc": "#9fd0ff"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 292.69,
+   "end": 295.28,
+   "line": "في أول كذبة، كانت اللوزة الدماغية تستجيب بقوة، كأنها جرس إنذار.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "brain",
+    "lvl": 1,
+    "lbl": "جرس إنذار",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 295.28,
+   "end": 297.71,
+   "line": "في أول كذبة، كانت اللوزة الدماغية تستجيب بقوة، كأنها جرس إنذار.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "brain",
+    "lvl": 1,
+    "lbl": "جرس إنذار",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 297.71,
+   "end": 300.3,
+   "line": "ومع تكرار الكذب… كان الجرس يخفت. وكانت الكذبات تكبر شيئا فشيئا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "brain",
+    "bars": true,
+    "lbl": "الجرس يخفت… والكذبة تكبر",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 300.3,
+   "end": 303.33,
+   "line": "ومع تكرار الكذب… كان الجرس يخفت. وكانت الكذبات تكبر شيئا فشيئا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "brain",
+    "bars": true,
+    "lbl": "الجرس يخفت… والكذبة تكبر",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 303.33,
+   "end": 307.17,
+   "line": "كذبة صغيرة اليوم… تسهل كذبة أكبر غدا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "كذبة صغيرة اليوم… تسهّل كذبة أكبر غدًا",
+    "set": "archive",
+    "coral": true,
+    "size": 48
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s125",
+   "start": 307.17,
+   "end": 309.58,
+   "line": "وما زال أمامك سر جدك… ثم الشيء الحقيقي الذي وعدتك به.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "YOU",
+     "REEM"
+    ],
+    "n": 2,
+    "yex": "worried",
+    "lbl": "سرّ جدك… والشيء الحقيقي",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 309.58,
+   "end": 312.07,
+   "line": "وما زال أمامك سر جدك… ثم الشيء الحقيقي الذي وعدتك به.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "YOU",
+     "REEM"
+    ],
+    "n": 2,
+    "yex": "worried",
+    "lbl": "سرّ جدك… والشيء الحقيقي",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 312.07,
+   "end": 314.37,
+   "line": "في الليل، تجلس ريم بجانبك،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "cry",
+    "rex": "worried",
+    "rpose": "sit",
+    "n": 2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 314.37,
+   "end": 316.18,
+   "line": "وتسألك بصوت صغير: «لماذا تبكي؟ هل أنت بخير؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "cry",
+    "rex": "worried",
+    "n": 2,
+    "say": "لماذا تبكي؟ هل أنت بخير؟",
+    "sx": 0.6,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 316.18,
+   "end": 318.35,
+   "line": "وتسألك بصوت صغير: «لماذا تبكي؟ هل أنت بخير؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "cry",
+    "rex": "worried",
+    "n": 2,
+    "say": "لماذا تبكي؟ هل أنت بخير؟",
+    "sx": 0.6,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 318.35,
+   "end": 321.75,
+   "line": "وعبارة «أنا بخير» على طرف لسانك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "nervous",
+    "rex": "worried",
+    "n": 2,
+    "lbl": "«أنا بخير»…",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 321.75,
+   "end": 323.58,
+   "line": "كلمتان صغيرتان… وستنام ريم مطمئنة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "sad",
+    "rex": "sleepy",
+    "n": 2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 323.58,
+   "end": 325.43,
+   "line": "كلمتان صغيرتان… وستنام ريم مطمئنة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "sad",
+    "rex": "sleepy",
+    "n": 2,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 325.43,
+   "end": 327.5,
+   "line": "كذبة واحدة… وتختفي ريم، آخر من بقي لك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "YOU",
+     "REEM"
+    ],
+    "n": 2,
+    "yex": "scared",
+    "lbl": "…وتختفي ريم",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 327.5,
+   "end": 329.27,
+   "line": "كذبة واحدة… وتختفي ريم، آخر من بقي لك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "YOU",
+     "REEM"
+    ],
+    "n": 2,
+    "yex": "scared",
+    "lbl": "…وتختفي ريم",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 329.27,
+   "end": 330.41,
+   "line": "تسكت طويلا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "sad",
+    "rex": "worried",
+    "n": 2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 330.41,
+   "end": 333.97,
+   "line": "ثم تقول الحقيقة: «لست بخير يا ريم.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "cry",
+    "rex": "surprised",
+    "n": 2,
+    "say": "لستُ بخير يا ريم",
+    "sx": 0.4,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 333.97,
+   "end": 335.94,
+   "line": "وأبو خالد… كذبت عليه. أبي ليس مسافرا».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "determined",
+    "rex": "surprised",
+    "n": 2,
+    "say": "أبي ليس مسافرًا",
+    "sx": 0.4,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 335.94,
+   "end": 337.83,
+   "line": "وأبو خالد… كذبت عليه. أبي ليس مسافرا».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "yex": "determined",
+    "rex": "surprised",
+    "n": 2,
+    "say": "أبي ليس مسافرًا",
+    "sx": 0.4,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 337.83,
+   "end": 340.17,
+   "line": "وفجأة… يضيء المطبخ.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "lit": true,
+    "mom": true,
+    "mex": "surprised",
+    "yex": "awe",
+    "n": 3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 340.17,
+   "end": 343.61,
+   "line": "وصوت أمك: «من أطفأ النار تحت القدر؟»",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "lit": true,
+    "mom": true,
+    "mex": "confused",
+    "yex": "joy",
+    "n": 3,
+    "say": "من أطفأ النار تحت القدر؟",
+    "sx": 0.7,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 343.61,
+   "end": 346.63,
+   "line": "تركض إليها وتحضنها، وهي لا تفهم شيئا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "kitchen",
+    "lit": true,
+    "mom": true,
+    "mex": "surprised",
+    "mpose": "reach",
+    "yex": "cry",
+    "pose": "reach",
+    "yx": 0.62,
+    "n": 3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 346.63,
+   "end": 349.32,
+   "line": "وتفهم أنت القاعدة الثانية: كل كذبة تعترف بها… تعيد من محته.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "joy",
+    "big": "كل كذبة تعترف بها…",
+    "small": "تعيد مَن محته"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 349.32,
+   "end": 351.93,
+   "line": "وتفهم أنت القاعدة الثانية: كل كذبة تعترف بها… تعيد من محته.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "joy",
+    "big": "كل كذبة تعترف بها…",
+    "small": "تعيد مَن محته",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 351.93,
+   "end": 354.4,
+   "line": "فتقول لأمك ما لم تقله من قبل: «المقبوس كان مالحا جدا».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": "gone",
+    "yex": "nervous",
+    "n": 3,
+    "say": "المقبوس كان مالحًا جدًا",
+    "sx": 0.3,
+    "sy": 0.32
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 354.4,
+   "end": 356.66,
+   "line": "فتقول لأمك ما لم تقله من قبل: «المقبوس كان مالحا جدا».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lunch",
+    "dad": "gone",
+    "yex": "nervous",
+    "n": 3,
+    "say": "المقبوس كان مالحًا جدًا",
+    "sx": 0.3,
+    "sy": 0.32,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 356.66,
+   "end": 358.56,
+   "line": "فيفتح الباب، ويدخل أبوك ضاحكا: «كنت أعرف!",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "n": 4,
+    "say": "كنت أعرف!",
+    "sx": 0.86,
+    "sy": 0.26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 358.56,
+   "end": 360.31,
+   "line": "فيفتح الباب، ويدخل أبوك ضاحكا: «كنت أعرف!",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "n": 4,
+    "say": "كنت أعرف!",
+    "sx": 0.86,
+    "sy": 0.26,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 360.31,
+   "end": 362.43,
+   "line": "شربت لترين من الماء».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "n": 4,
+    "lbl": "لتران من الماء!",
+    "ly": 0.12,
+    "lc": "#9fd0ff"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 362.43,
+   "end": 364.56,
+   "line": "ثم تنظر إلى أبيك: «ولم أنم مبكرا. سهرت على الهاتف».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "yex": "nervous",
+    "rex": "smile",
+    "n": 4,
+    "say": "ولم أنم مبكرًا…",
+    "sx": 0.4,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 364.56,
+   "end": 367.23,
+   "line": "ثم تنظر إلى أبيك: «ولم أنم مبكرا. سهرت على الهاتف».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "yex": "nervous",
+    "rex": "smile",
+    "n": 4,
+    "say": "ولم أنم مبكرًا…",
+    "sx": 0.4,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 367.23,
+   "end": 369.33,
+   "line": "ويظهر حمد على الكنبة، يتثاءب كأنه لم يغب لحظة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "hamad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 369.33,
+   "end": 371.15,
+   "line": "ويظهر حمد على الكنبة، يتثاءب كأنه لم يغب لحظة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "hamad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "n": 5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 371.15,
+   "end": 373.2,
+   "line": "وريم تقفز عليه وتصرخ فرحا… وهي لا تعرف لماذا تفرح.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "hamad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "rpose": "cheer",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 373.2,
+   "end": 375.43,
+   "line": "وريم تقفز عليه وتصرخ فرحا… وهي لا تعرف لماذا تفرح.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "sofa",
+    "tod": "day",
+    "dad": true,
+    "hamad": true,
+    "yex": "joy",
+    "rex": "joy",
+    "rpose": "cheer",
+    "n": 5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 375.43,
+   "end": 377.88,
+   "line": "خمسة في الصورة. ومكان جدك… ما زال فارغا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "back": "HAMAD",
+    "n": 5,
+    "yex": "thinking",
+    "pose": "think"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 377.88,
+   "end": 380.09,
+   "line": "خمسة في الصورة. ومكان جدك… ما زال فارغا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "back": "HAMAD",
+    "n": 5,
+    "yex": "thinking",
+    "pose": "think",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 380.09,
+   "end": 383.25,
+   "line": "فأي كذبة محته؟ أنت لم تره اليوم أصلا.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "فأي كذبة محت جدك؟",
+    "small": "أنت لم تره اليوم أصلًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 383.25,
+   "end": 386.49,
+   "line": "ثم تتذكر… مكالمة البارحة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "call",
+    "gp": true,
+    "yex": "smile",
+    "lbl": "مكالمة البارحة",
+    "ly": 0.12,
+    "lc": "#9fd0ff"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 386.49,
+   "end": 388.88,
+   "line": "اتصل بك جدك قبل النوم: «تعال اشرب معي القهوة يا ولدي، اشتقت إليك».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "call",
+    "gp": true,
+    "yex": "smile",
+    "gex": "smile",
+    "say": "تعال اشرب معي القهوة",
+    "sx": 0.74,
+    "sy": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 388.88,
+   "end": 391.21,
+   "line": "اتصل بك جدك قبل النوم: «تعال اشرب معي القهوة يا ولدي، اشتقت إليك».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "call",
+    "gp": true,
+    "yex": "smile",
+    "gex": "smile",
+    "say": "تعال اشرب معي القهوة",
+    "sx": 0.74,
+    "sy": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 391.21,
+   "end": 394.26,
+   "line": "وكنت تلعب على الهاتف. فقلت: «أنا مشغول يا جدي… أذاكر».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "call",
+    "gp": true,
+    "yex": "smirk",
+    "gex": "sad",
+    "say": "أنا مشغول يا جدي… أذاكر",
+    "sx": 0.36,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 394.26,
+   "end": 396.75,
+   "line": "وكنت تلعب على الهاتف. فقلت: «أنا مشغول يا جدي… أذاكر».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "call",
+    "gp": true,
+    "yex": "smirk",
+    "gex": "sad",
+    "say": "أنا مشغول يا جدي… أذاكر",
+    "sx": 0.36,
+    "sy": 0.3,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 396.75,
+   "end": 399.46,
+   "line": "هذه هي الكذبة الأولى. قلتها قبل منتصف الليل… واستيقظت عليها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "هذه هي الكذبة الأولى",
+    "small": "قلتها قبل منتصف الليل…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 399.46,
+   "end": 402.21,
+   "line": "هذه هي الكذبة الأولى. قلتها قبل منتصف الليل… واستيقظت عليها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "هذه هي الكذبة الأولى",
+    "small": "قلتها قبل منتصف الليل…",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 402.21,
+   "end": 405.77,
+   "line": "تركض في حارة مطرح القديمة، والقمر فوق الجبال.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lane",
+    "tod": "night",
+    "yex": "determined",
+    "n": 5,
+    "lbl": "حارة مطرح القديمة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 405.77,
+   "end": 409.36,
+   "line": "تمر بالبيوت البيضاء والأبواب الخشبية، وتصعد الدرج الضيق الذي كنت تصعده طفلا على كتفي جدك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lane",
+    "tod": "night",
+    "yex": "cry",
+    "yx": 0.6,
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 409.36,
+   "end": 412.41,
+   "line": "تمر بالبيوت البيضاء والأبواب الخشبية، وتصعد الدرج الضيق الذي كنت تصعده طفلا على كتفي جدك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "lane",
+    "tod": "night",
+    "yex": "cry",
+    "yx": 0.6,
+    "n": 5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 412.41,
+   "end": 414.98,
+   "line": "بيت جدك مفتوح. المجلس فارغ، ودلته باردة في مكانها.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "yex": "cry",
+    "pose": "stand",
+    "n": 5,
+    "lbl": "المجلس… فارغ",
+    "ly": 0.12,
+    "lc": "#9fd0ff"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 414.98,
+   "end": 417.33,
+   "line": "بيت جدك مفتوح. المجلس فارغ، ودلته باردة في مكانها.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "yex": "cry",
+    "pose": "stand",
+    "n": 5,
+    "lbl": "المجلس… فارغ",
+    "ly": 0.12,
+    "lc": "#9fd0ff",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 417.33,
+   "end": 419.52,
+   "line": "تجلس على الأرض أمام مسنده، وتقول بصوت مرتجف:",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "yex": "cry",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 419.52,
+   "end": 421.17,
+   "line": "تجلس على الأرض أمام مسنده، وتقول بصوت مرتجف:",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "yex": "cry",
+    "n": 5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 421.17,
+   "end": 424.13,
+   "line": "«لم أكن مشغولا يا جدي. كنت ألعب.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "yex": "cry",
+    "n": 5,
+    "say": "لم أكن مشغولًا يا جدي… كنت ألعب",
+    "sx": 0.36,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 424.13,
+   "end": 426.81,
+   "line": "وكنت أظن أن عندي وقتا كثيرا معك».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "yex": "cry",
+    "n": 5,
+    "lbl": "…وكنت أظن أن عندي وقتًا كثيرًا",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 426.81,
+   "end": 428.87,
+   "line": "وتسمع خلفك صوت فناجين.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "surprised",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 428.87,
+   "end": 430.8,
+   "line": "جدك يقف عند الباب، وفي يده الدلة وطبق التمر.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "cry",
+    "jex": "smile",
+    "n": 5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 430.8,
+   "end": 432.87,
+   "line": "جدك يقف عند الباب، وفي يده الدلة وطبق التمر.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "cry",
+    "jex": "smile",
+    "n": 5,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 432.87,
+   "end": 435.2,
+   "line": "يبتسم ويقول: «كنت أعرف يا ولدي. لكنك قلتها».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "smile",
+    "n": 5,
+    "say": "كنت أعرف يا ولدي… لكنك قلتها",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 435.2,
+   "end": 437.25,
+   "line": "يبتسم ويقول: «كنت أعرف يا ولدي. لكنك قلتها».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "smile",
+    "n": 5,
+    "say": "كنت أعرف يا ولدي… لكنك قلتها",
+    "sx": 0.7,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 437.25,
+   "end": 439.46,
+   "line": "وفي بيتكم، على الجدار… ستة في الصورة من جديد.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "JADDSALIM",
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "back": "JADDSALIM",
+    "n": 6,
+    "y": false,
+    "lbl": "ستة… من جديد",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 439.46,
+   "end": 441.61,
+   "line": "وفي بيتكم، على الجدار… ستة في الصورة من جديد.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "JADDSALIM",
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "back": "JADDSALIM",
+    "n": 6,
+    "y": false,
+    "lbl": "ستة… من جديد",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 441.61,
+   "end": 443.45,
+   "line": "وتشرب معه القهوة… أطول قهوة في حياتك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "joy",
+    "n": 6,
+    "lbl": "أطول قهوة في حياتك",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 443.45,
+   "end": 445.29,
+   "line": "وتشرب معه القهوة… أطول قهوة في حياتك.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "joy",
+    "n": 6,
+    "lbl": "أطول قهوة في حياتك",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 445.29,
+   "end": 447.94,
+   "line": "تحكي له كل شيء: الكرسي الفارغ، وحمدا، والمقبوس، وأبا خالد.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "smile",
+    "pose": "sit",
+    "jex": "surprised",
+    "n": 6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 447.94,
+   "end": 450.77,
+   "line": "تحكي له كل شيء: الكرسي الفارغ، وحمدا، والمقبوس، وأبا خالد.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "smile",
+    "pose": "sit",
+    "jex": "surprised",
+    "n": 6,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 450.77,
+   "end": 453.95,
+   "line": "فيضحك جدك حتى تدمع عيناه، ثم يقول:",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "joy",
+    "n": 6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 453.95,
+   "end": 457.32,
+   "line": "«الكذبة الصغيرة مثل حبة رمل في الحذاء يا ولدي… لا تقتلك، لكنها تتعب كل خطوة».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "smile",
+    "jex": "smile",
+    "n": 6,
+    "say": "مثل حبة رمل في الحذاء",
+    "sx": 0.7,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s187",
+   "start": 457.32,
+   "end": 460.63,
+   "line": "«الكذبة الصغيرة مثل حبة رمل في الحذاء يا ولدي… لا تقتلك، لكنها تتعب كل خطوة».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "smile",
+    "jex": "smile",
+    "n": 6,
+    "say": "مثل حبة رمل في الحذاء",
+    "sx": 0.7,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 460.63,
+   "end": 464.03,
+   "line": "ويحكي لك القصة التي كان يحكيها لك وأنت صغير:",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "cherry",
+    "kpose": "holdFront",
+    "kex": "nervous",
+    "lbl": "القصة التي كان يحكيها لك",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 464.03,
+   "end": 467.47,
+   "line": "عن الطفل جورج واشنطن، الذي جرح شجرة الكرز بفأسه…",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "cherry",
+    "cut": true,
+    "kpose": "holdFront",
+    "kex": "nervous",
+    "lbl": "جورج واشنطن… وشجرة الكرز",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 467.47,
+   "end": 469.92,
+   "line": "ثم قال لأبيه: «لا أستطيع أن أكذب… أنا فعلتها».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "cherry",
+    "cut": true,
+    "dad": true,
+    "kpose": "explain",
+    "kex": "sad",
+    "say": "لا أستطيع أن أكذب",
+    "sx": 0.4,
+    "sy": 0.28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 469.92,
+   "end": 472.19,
+   "line": "ثم قال لأبيه: «لا أستطيع أن أكذب… أنا فعلتها».",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "cherry",
+    "cut": true,
+    "dad": true,
+    "kpose": "explain",
+    "kex": "sad",
+    "say": "لا أستطيع أن أكذب",
+    "sx": 0.4,
+    "sy": 0.28,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 472.19,
+   "end": 474.73,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الحقيقي في هذه القصة؟",
+    "small": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s193",
+   "start": 474.73,
+   "end": 478.15,
+   "line": "قصة شجرة الكرز من أشهر دروس الصدق في أمريكا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "cherry",
+    "dad": true,
+    "kpose": "explain",
+    "kex": "smile",
+    "lbl": "من أشهر دروس الصدق في أمريكا",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s194",
+   "start": 478.15,
+   "end": 481.07,
+   "line": "تحكى للأطفال منذ أكثر من مئتي سنة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "تُحكى للأطفال منذ أكثر من 200 سنة",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s195",
+   "start": 481.07,
+   "end": 483.12,
+   "line": "لكنها لم تظهر إلا سنة ألف وثمانمئة وست، بعد موت واشنطن،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "lbl": "أول ظهور: 1806",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s196",
+   "start": 483.12,
+   "end": 485.39,
+   "line": "لكنها لم تظهر إلا سنة ألف وثمانمئة وست، بعد موت واشنطن،",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "lbl": "أول ظهور: 1806",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s197",
+   "start": 485.39,
+   "end": 487.4,
+   "line": "في الطبعة الخامسة من كتاب عنه كتبه رجل اسمه ماسون ويمز.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "lbl": "الطبعة الخامسة — بعد موت واشنطن",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s198",
+   "start": 487.4,
+   "end": 489.31,
+   "line": "في الطبعة الخامسة من كتاب عنه كتبه رجل اسمه ماسون ويمز.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "lbl": "الطبعة الخامسة — بعد موت واشنطن",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s199",
+   "start": 489.31,
+   "end": 491.04,
+   "line": "ونسبها ويمز إلى سيدة عجوز لم يذكر اسمها…",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "lbl": "«سيدة عجوز»… بلا اسم",
+    "ly": 0.12,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s200",
+   "start": 491.04,
+   "end": 492.91,
+   "line": "ونسبها ويمز إلى سيدة عجوز لم يذكر اسمها…",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "lbl": "«سيدة عجوز»… بلا اسم",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s201",
+   "start": 492.91,
+   "end": 496.03,
+   "line": "ولا يوجد أي دليل على أنها حدثت.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "book",
+    "stamp": "لا دليل",
+    "lbl": "",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s202",
+   "start": 496.03,
+   "end": 500.39,
+   "line": "ويعدها موقع بيت واشنطن نفسه، ماونت فيرنون، أسطورة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ماونت فيرنون: «أسطورة»",
+    "set": "archive",
+    "coral": true,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s203",
+   "start": 500.39,
+   "end": 502.02,
+   "line": "أي إن واحدة من أشهر قصص الصدق… قد تكون هي نفسها كذبة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "أشهر قصص الصدق…",
+    "small": "قد تكون هي نفسها كذبة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s204",
+   "start": 502.02,
+   "end": 504.27,
+   "line": "أي إن واحدة من أشهر قصص الصدق… قد تكون هي نفسها كذبة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "أشهر قصص الصدق…",
+    "small": "قد تكون هي نفسها كذبة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s205",
+   "start": 504.27,
+   "end": 508.87,
+   "line": "وهناك حقيقة أخرى: في دراسة شملت ألف أمريكي سنة ألفين وعشر،",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "دراسة على 1000 أمريكي — 2010",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s206",
+   "start": 508.87,
+   "end": 511.02,
+   "line": "قال نحو ستين في المئة إنهم لم يكذبوا أي كذبة في اليوم السابق.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "في اليوم السابق…",
+    "bars": [
+     [
+      "لم يكذبوا أبدًا",
+      0.6,
+      "#9af09a"
+     ],
+     [
+      "كذبوا",
+      0.4,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "≈ 60%",
+     ""
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s207",
+   "start": 511.02,
+   "end": 513.21,
+   "line": "قال نحو ستين في المئة إنهم لم يكذبوا أي كذبة في اليوم السابق.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "في اليوم السابق…",
+    "bars": [
+     [
+      "لم يكذبوا أبدًا",
+      0.6,
+      "#9af09a"
+     ],
+     [
+      "كذبوا",
+      0.4,
+      "#ff8a7a"
+     ]
+    ],
+    "vals": [
+     "≈ 60%",
+     ""
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s208",
+   "start": 513.21,
+   "end": 514.98,
+   "line": "بينما قال نحو خمسة في المئة فقط قرابة نصف كل الكذبات.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "من قال نصف كل الكذبات؟",
+    "bars": [
+     [
+      "5% من الناس",
+      0.5,
+      "#ff8a7a"
+     ],
+     [
+      "الباقون",
+      0.5,
+      "#9ab0d0"
+     ]
+    ],
+    "vals": [
+     "≈ النصف",
+     "≈ النصف"
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s209",
+   "start": 514.98,
+   "end": 516.83,
+   "line": "بينما قال نحو خمسة في المئة فقط قرابة نصف كل الكذبات.",
+   "scene": "insert dd",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "dd",
+    "sc": "fact",
+    "base": 0.7,
+    "head": "من قال نصف كل الكذبات؟",
+    "bars": [
+     [
+      "5% من الناس",
+      0.5,
+      "#ff8a7a"
+     ],
+     [
+      "الباقون",
+      0.5,
+      "#9ab0d0"
+     ]
+    ],
+    "vals": [
+     "≈ النصف",
+     "≈ النصف"
+    ],
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s210",
+   "start": 516.83,
+   "end": 522.67,
+   "line": "أي إن الصدق ليس مستحيلا… وإن أكثر الكذب عند قلة قليلة من الناس.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "الصدق ليس مستحيلًا…",
+    "set": "archive",
+    "coral": false,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s211",
+   "start": 522.67,
+   "end": 525.45,
+   "line": "فالكذبة الصغيرة لا تمحو أحدا في الواقع…",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "table",
+    "seats": [
+     "JADDSALIM",
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "yex": "joy",
+    "ex": {
+     "JADDSALIM": "joy",
+     "UMM": "smile",
+     "REEM": "joy",
+     "HAMAD": "smile",
+     "ABU": "smile"
+    },
+    "n": 6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s212",
+   "start": 525.45,
+   "end": 528.63,
+   "line": "لكنها تبعدك عنهم قليلا… كل مرة.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "photo",
+    "present": [
+     "JADDSALIM",
+     "ABU",
+     "UMM",
+     "HAMAD",
+     "YOU",
+     "REEM"
+    ],
+    "n": 6,
+    "yex": "smile",
+    "pose": "relaxed",
+    "lbl": "…تبعدك عنهم قليلًا كل مرة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s213",
+   "start": 528.63,
+   "end": 532.2,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s214",
+   "start": 532.2,
+   "end": 535.84,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s215",
+   "start": 535.84,
+   "end": 537.76,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s216",
+   "start": 537.76,
+   "end": 539.89,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s217",
+   "start": 539.89,
+   "end": 542.28,
+   "line": "والآن سؤالي لك: هل أنت من مسقط؟ وكم كذبة قلت اليوم؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "هل أنت من مسقط؟",
+    "small": "وكم كذبة قلت اليوم؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s218",
+   "start": 542.28,
+   "end": 544.89,
+   "line": "والآن سؤالي لك: هل أنت من مسقط؟ وكم كذبة قلت اليوم؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "هل أنت من مسقط؟",
+    "small": "وكم كذبة قلت اليوم؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s219",
+   "start": 544.89,
+   "end": 548.98,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… وشارك القصة مع شخص لا تريد أن تفقده أبدا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "joy",
+    "n": 6,
+    "lbl": "وشاركها مع شخص لا تريد أن تفقده ❤️",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s220",
+   "start": 548.98,
+   "end": 553.232,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… وشارك القصة مع شخص لا تريد أن تفقده أبدا.",
+   "scene": "insert ky",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "ky",
+    "sc": "majlis",
+    "jadd": true,
+    "yex": "joy",
+    "jex": "joy",
+    "n": 6,
+    "lbl": "وشاركها مع شخص لا تريد أن تفقده ❤️",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 3.851,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 3.851,
+   "end": 11.851,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 11.851,
+   "end": 23.51,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 23.51,
+   "end": 35.43,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 35.43,
+   "end": 84.89,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 84.89,
+   "end": 110.83,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 110.83,
+   "end": 165.23,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 165.23,
+   "end": 185.99,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 185.99,
+   "end": 226.17,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 226.17,
+   "end": 258.95,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 258.95,
+   "end": 277.63,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 277.63,
+   "end": 312.07,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 312.07,
+   "end": 337.83,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 337.83,
+   "end": 380.09,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 380.09,
+   "end": 412.41,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 412.41,
+   "end": 426.81,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 426.81,
+   "end": 460.63,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 460.63,
+   "end": 522.67,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 522.67,
+   "end": 553.232,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}
