@@ -1,0 +1,5282 @@
+{
+ "title": "ماذا لو غبت عن توأمك سنة واحدة… ورجعت فوجدت له أحفادًا؟",
+ "duration": 574.182,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.91,
+   "line": "تعود بعد سنة… فتجد توأمك عجوزا.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.64,
+      "reach",
+      "sad",
+      -1,
+      1
+     ],
+     [
+      "GRANDSON",
+      0.82,
+      "stand",
+      "surprised"
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "shocked",
+    "pose": "handsOnHead",
+    "lbl": "توأمي… صار عجوزًا!",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "ls": 60
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.91,
+   "end": 5.42,
+   "line": "ماذا لو غبت عن توأمك سنة واحدة… ورجعت فوجدت له أحفادا؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو غبت عن توأمك سنة…",
+     "ورجعت فوجدت له أحفادًا؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s003",
+   "start": 5.42,
+   "end": 7.93,
+   "line": "ماذا لو غبت عن توأمك سنة واحدة… ورجعت فوجدت له أحفادا؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 7.93,
+   "end": 10.98,
+   "line": "وفي آخر الحلقة ستعرف: لماذا يبكي حفيد أخيك حين يراك… وهو لم يقابلك قط؟",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.66,
+      "stand",
+      "cry"
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "surprised",
+    "lbl": "لماذا يبكي حين يراك؟",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "ls": 52
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 10.98,
+   "end": 13.97,
+   "line": "وفي آخر الحلقة ستعرف: لماذا يبكي حفيد أخيك حين يراك… وهو لم يقابلك قط؟",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.66,
+      "stand",
+      "cry"
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "surprised",
+    "lbl": "لماذا يبكي حين يراك؟",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "ls": 52,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 13.97,
+   "end": 16.68,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 16.68,
+   "end": 19.29,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 19.29,
+   "end": 22.0,
+   "line": "هذا خيال… لكن السفر إلى المستقبل حقيقي، وقد قاسه العلماء بالساعات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "خيال…",
+    "b": "لكنه حقيقي!",
+    "lbl": "السفر إلى المستقبل",
+    "ly": 0.08
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 22.0,
+   "end": 24.77,
+   "line": "هذا خيال… لكن السفر إلى المستقبل حقيقي، وقد قاسه العلماء بالساعات.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 24.77,
+   "end": 26.72,
+   "line": "دبي. قبل سنة واحدة… بساعتك أنت.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "day",
+    "y": false,
+    "lbl": "دبي — قبل سنة واحدة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 26.72,
+   "end": 28.67,
+   "line": "دبي. قبل سنة واحدة… بساعتك أنت.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 28.67,
+   "end": 31.25,
+   "line": "أنت وتوأمك حمد في الثامنة عشرة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "crowd": [
+     [
+      "TWIN",
+      0.6,
+      "cheer",
+      "joy",
+      -1
+     ]
+    ],
+    "yx": 0.42,
+    "yex": "joy",
+    "pose": "wave",
+    "lbl": "أنت وتوأمك حمد — 18 سنة",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 31.25,
+   "end": 33.85,
+   "line": "وجه واحد، وضحكة واحدة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "photo": true,
+    "crowd": [
+     [
+      "TWIN",
+      0.62,
+      "point",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.42,
+    "yex": "smile",
+    "lbl": "وجه واحد… وضحكة واحدة",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 33.85,
+   "end": 36.16,
+   "line": "وفي مركز محمد بن راشد للفضاء، يخبرونك أنك اخترت لرحلة تجريبية.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "airport",
+    "board": "مركز محمد بن راشد للفضاء",
+    "crowd": [
+     [
+      "ENGR",
+      0.7,
+      "explain",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.42,
+    "yex": "surprised",
+    "lbl": "رحلة تجريبية؟!",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 36.16,
+   "end": 38.65,
+   "line": "وفي مركز محمد بن راشد للفضاء، يخبرونك أنك اخترت لرحلة تجريبية.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "airport",
+    "board": "مركز محمد بن راشد للفضاء",
+    "crowd": [
+     [
+      "ENGR",
+      0.7,
+      "explain",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.42,
+    "yex": "surprised",
+    "lbl": "رحلة تجريبية؟!",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 38.65,
+   "end": 41.68,
+   "line": "سفينة خيالية، تطير قريبا جدا من سرعة الضوء، وتصلها الرسائل في لحظتها…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.8,
+    "lbl": "سفينة خيالية",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 41.68,
+   "end": 44.69,
+   "line": "سفينة خيالية، تطير قريبا جدا من سرعة الضوء، وتصلها الرسائل في لحظتها…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.8,
+    "lbl": "سفينة خيالية",
+    "ly": 0.2,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 44.69,
+   "end": 47.65,
+   "line": "سنة واحدة بساعتك، ثم تعود.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "سنة واحدة",
+    "b": "؟",
+    "lbl": "ثم تعود",
+    "ly": 0.08
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 47.65,
+   "end": 51.47,
+   "line": "يضحك حمد: «سنة فقط؟ سأسبقك إلى الجامعة إذن.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "TWIN",
+      0.64,
+      "cheer",
+      "joy",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "smile",
+    "say": "سنة فقط؟ سأسبقك إلى الجامعة!",
+    "sx": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 51.47,
+   "end": 53.7,
+   "line": "وفي بيتكم في الكرامة، تكتب ورقة وتلصقها على باب غرفتك:",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yex": "smile",
+    "pose": "holdFront",
+    "lbl": "البيت — الكرامة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 53.7,
+   "end": 56.17,
+   "line": "وفي بيتكم في الكرامة، تكتب ورقة وتلصقها على باب غرفتك:",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yex": "smile",
+    "pose": "holdFront",
+    "lbl": "البيت — الكرامة",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 56.17,
+   "end": 59.39,
+   "line": "«لا تلمسوا شيئا… سأعود بعد سنة.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yex": "joy",
+    "pose": "point",
+    "say": "لا تلمسوا شيئًا… سأعود بعد سنة",
+    "sx": 0.5,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 59.39,
+   "end": 62.63,
+   "line": "وفي المطار، تعانقك أمك طويلا، وتهمس:",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "airport",
+    "crowd": [
+     [
+      "MOMT",
+      0.6,
+      "reach",
+      "sad",
+      -1
+     ],
+     [
+      "TWIN",
+      0.78,
+      "wave",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "smile",
+    "pose": "wave"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 62.63,
+   "end": 64.51,
+   "line": "«سنة واحدة… وعد؟»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "airport",
+    "crowd": [
+     [
+      "MOMT",
+      0.56,
+      "reach",
+      "cry",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "smile",
+    "say": "سنة واحدة… وعد؟",
+    "sx": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 64.51,
+   "end": 66.91,
+   "line": "فتقول: «وعد.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "airport",
+    "crowd": [
+     [
+      "MOMT",
+      0.56,
+      "stand",
+      "sad",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "determined",
+    "pose": "explain",
+    "say": "وعد.",
+    "sx": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 66.91,
+   "end": 70.21,
+   "line": "لكن هذا الوعد… لن يكون كما تظن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "لكن هذا الوعد…",
+    "small": "لن يكون كما تظن"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 70.21,
+   "end": 73.15,
+   "line": "تنطلق السفينة، وعلى الشاشة أمامك ساعتان.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.1,
+    "er": 260,
+    "ex": 0.22,
+    "lbl": "الانطلاق",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 73.15,
+   "end": 77.39,
+   "line": "الأولى اسمها: ساعتك. والثانية: ساعة الأرض.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 0.3,
+    "ck": [
+     "00:00",
+     "00:00"
+    ],
+    "yex": "awe",
+    "lbl": "ساعتك… وساعة الأرض",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 77.39,
+   "end": 80.88,
+   "line": "ثم تبلغ السفينة سرعتها الخيالية: نحو تسعة وتسعين فاصلة سبعة وتسعين بالمئة من سرعة الضوء.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 1.4,
+    "earth": false,
+    "lbl": "99.97% من سرعة الضوء",
+    "ly": 0.2,
+    "lc": "#ffd23a",
+    "ls": 60
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 80.88,
+   "end": 84.37,
+   "line": "ثم تبلغ السفينة سرعتها الخيالية: نحو تسعة وتسعين فاصلة سبعة وتسعين بالمئة من سرعة الضوء.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 1.4,
+    "earth": false,
+    "lbl": "99.97% من سرعة الضوء",
+    "ly": 0.2,
+    "lc": "#ffd23a",
+    "ls": 60,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 84.37,
+   "end": 86.74,
+   "line": "كلما مر يوم على ساعتك… مر أربعون يوما على ساعة الأرض.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "يوم",
+    "b": "40 يومًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 86.74,
+   "end": 88.89,
+   "line": "كلما مر يوم على ساعتك… مر أربعون يوما على ساعة الأرض.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "يوم",
+    "b": "40 يومًا",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 88.89,
+   "end": 93.01,
+   "line": "أنت لا تسافر في الفضاء فقط… أنت تسافر إلى المستقبل.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "يوم 0",
+     "يوم 0"
+    ],
+    "yex": "awe",
+    "pose": "pointUp",
+    "lbl": "أنت تسافر إلى المستقبل!",
+    "ly": 0.2,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 93.01,
+   "end": 95.78,
+   "line": "في يومك الأول تصلك رسالة من حمد: «أين شاحني؟ هل أخذته معك إلى الفضاء؟»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "يوم 1",
+     "يوم 40"
+    ],
+    "yex": "smile",
+    "yx": 0.62,
+    "msg": {
+     "who": "TWIN",
+     "cap": "حمد",
+     "pose": "shrug",
+     "ex": "smile"
+    },
+    "say": "أين شاحني؟!",
+    "sx": 0.25,
+    "sy": 0.16
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 95.78,
+   "end": 98.63,
+   "line": "في يومك الأول تصلك رسالة من حمد: «أين شاحني؟ هل أخذته معك إلى الفضاء؟»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "يوم 1",
+     "يوم 40"
+    ],
+    "yex": "smile",
+    "yx": 0.62,
+    "msg": {
+     "who": "TWIN",
+     "cap": "حمد",
+     "pose": "shrug",
+     "ex": "smile"
+    },
+    "say": "أين شاحني؟!",
+    "sx": 0.25,
+    "sy": 0.16,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 98.63,
+   "end": 101.69,
+   "line": "تضحك… ثم تنظر إلى تاريخ الرسالة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "يوم 1",
+     "يوم 40"
+    ],
+    "yex": "surprised",
+    "yx": 0.62,
+    "msg": {
+     "who": "TWIN",
+     "cap": "تاريخ الرسالة؟",
+     "ex": "smile"
+    },
+    "lbl": "تاريخ الرسالة؟!",
+    "ly": 0.2,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 101.69,
+   "end": 105.75,
+   "line": "عندك مر يوم واحد… وعنده مر أكثر من شهر.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "عندك: يوم",
+    "b": "عنده: شهر!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 105.75,
+   "end": 108.61,
+   "line": "وبعد أسبوع بساعتك، يصلك فيديو.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "أسبوع",
+     "9 أشهر"
+    ],
+    "yex": "surprised",
+    "yx": 0.62,
+    "msg": {
+     "who": "TWIN",
+     "cap": "فيديو من حمد",
+     "pose": "wave",
+     "ex": "joy"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 108.61,
+   "end": 112.47,
+   "line": "حمد أمام باب الجامعة، وقد نبتت له لحية خفيفة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "TWIN",
+    "mpose": "cheer",
+    "mex": "joy",
+    "cap": "أمام باب الجامعة… بلحية خفيفة!",
+    "stamp": "9 أشهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 112.47,
+   "end": 114.43,
+   "line": "«قلت لك إني سأسبقك.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "TWIN",
+    "mpose": "point",
+    "mex": "smirk",
+    "say": "قلت لك إني سأسبقك!",
+    "sy": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 114.43,
+   "end": 117.66,
+   "line": "وخلفه أمك، تحمل كعكة عليها شمعتان… فقد مر عيد ميلادكما، وأنت غائب.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "TWIN",
+      0.38,
+      "wave",
+      "smile"
+     ],
+     [
+      "MOMT",
+      0.62,
+      "holdFront",
+      "sad"
+     ]
+    ],
+    "cap": "عيد ميلادكما… وأنت غائب",
+    "capc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 117.66,
+   "end": 120.73,
+   "line": "وخلفه أمك، تحمل كعكة عليها شمعتان… فقد مر عيد ميلادكما، وأنت غائب.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "TWIN",
+      0.38,
+      "wave",
+      "smile"
+     ],
+     [
+      "MOMT",
+      0.62,
+      "holdFront",
+      "sad"
+     ]
+    ],
+    "cap": "عيد ميلادكما… وأنت غائب",
+    "capc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 120.73,
+   "end": 122.94,
+   "line": "ساعتك: أسبوع واحد. ساعة الأرض: تسعة أشهر.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "أسبوع",
+    "b": "9 أشهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 122.94,
+   "end": 125.15,
+   "line": "ساعتك: أسبوع واحد. ساعة الأرض: تسعة أشهر.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "أسبوع",
+    "b": "9 أشهر",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 125.15,
+   "end": 128.13,
+   "line": "فكيف يمضي الزمن بسرعتين مختلفتين؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "كيف يمضي الزمن بسرعتين؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 128.13,
+   "end": 130.24,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب مما تظن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "في آخر القصة شيء حقيقي…",
+    "small": "أغرب مما تظن"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 130.24,
+   "end": 132.83,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب مما تظن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "في آخر القصة شيء حقيقي…",
+    "small": "أغرب مما تظن",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 132.83,
+   "end": 138.95,
+   "line": "سنة ألف وتسعمئة وخمس، توقعت نظرية أينشتاين أن من يسافر بسرعة هائلة ثم يعود…",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "1905 — نظرية أينشتاين",
+    "set": "archive",
+    "coral": false,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 138.95,
+   "end": 142.01,
+   "line": "يجد ساعته متأخرة عن ساعات من بقوا.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "من سافر وعاد",
+    "b": "من بقي",
+    "lbl": "ساعته متأخرة!",
+    "ly": 0.08,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 142.01,
+   "end": 146.61,
+   "line": "كلام يبدو مستحيلا… لكن عالمين اختبراه بأيديهما.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "كلام يبدو مستحيلًا…",
+    "set": "archive",
+    "coral": true,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s051",
+   "start": 146.61,
+   "end": 148.82,
+   "line": "في أكتوبر سنة ألف وتسعمئة وإحدى وسبعين، حمل جوزيف هافيل وريتشارد كيتنغ",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "east",
+    "n": "1971 — هافيل وكيتنغ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 148.82,
+   "end": 151.363,
+   "line": "في أكتوبر سنة ألف وتسعمئة وإحدى وسبعين، حمل جوزيف هافيل وريتشارد كيتنغ",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "east",
+    "n": "1971 — هافيل وكيتنغ",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 151.363,
+   "end": 154.75,
+   "line": "أربع ساعات ذرية… على طائرات ركاب عادية.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "east",
+    "n": "4 ساعات ذرية… في طائرات ركاب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 154.75,
+   "end": 157.98,
+   "line": "دارا بها حول العالم شرقا ثم غربا… وقارناها بساعات بقيت على الأرض.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "west",
+    "n": "شرقًا… ثم غربًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 157.98,
+   "end": 160.67,
+   "line": "دارا بها حول العالم شرقا ثم غربا… وقارناها بساعات بقيت على الأرض.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "west",
+    "n": "شرقًا… ثم غربًا",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 160.67,
+   "end": 163.37,
+   "line": "والنتيجة؟ الساعات لم تعد متفقة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "الساعات لم تعد متفقة!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 163.37,
+   "end": 167.39,
+   "line": "شرقا خسرت نحو تسعة وخمسين جزءا من مليار من الثانية.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "east",
+    "n": "−59 نانوثانية",
+    "nc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 167.39,
+   "end": 170.99,
+   "line": "وغربا كسبت نحو مئتين وثلاثة وسبعين جزءا.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "west",
+    "n": "+273 نانوثانية"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 170.99,
+   "end": 175.41,
+   "line": "فرق صغير جدا… لكنه قريب مما توقعته النظرية.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "قريب مما توقعته النظرية",
+    "set": "archive",
+    "coral": false,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s060",
+   "start": 175.41,
+   "end": 177.79,
+   "line": "وهذا لا يحدث في الطائرات فقط.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وليس في الطائرات فقط…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 177.79,
+   "end": 182.34,
+   "line": "سنة ألفين وعشر، رفع علماء في أمريكا ساعة ذرية ثلاثة وثلاثين سنتيمترا فقط… فصارت أسرع قليلا من أختها التي تحتها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "k": 1.0,
+    "a": "تحت",
+    "b": "أعلى بـ33 سم",
+    "lbl": "2010 — ساعات ذرية",
+    "ly": 0.08
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 182.34,
+   "end": 186.39,
+   "line": "سنة ألفين وعشر، رفع علماء في أمريكا ساعة ذرية ثلاثة وثلاثين سنتيمترا فقط… فصارت أسرع قليلا من أختها التي تحتها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "k": 1.0,
+    "a": "تحت",
+    "b": "أعلى بـ33 سم",
+    "lbl": "2010 — ساعات ذرية",
+    "ly": 0.08,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 186.39,
+   "end": 190.73,
+   "line": "يعني أن الزمن يمر على رأسك أسرع قليلا مما يمر على قدميك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "day",
+    "yx": 0.5,
+    "yex": "surprised",
+    "pose": "pointUp",
+    "lbl": "رأسك أسرع من قدميك!",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 190.73,
+   "end": 192.88,
+   "line": "والآن تخترق جسدك جسيمات من أعالي السماء، اسمها الميونات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.4,
+    "earth": true,
+    "er": 300,
+    "ex": 0.5,
+    "lbl": "الميونات",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 192.88,
+   "end": 195.21,
+   "line": "والآن تخترق جسدك جسيمات من أعالي السماء، اسمها الميونات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.4,
+    "earth": true,
+    "er": 300,
+    "ex": 0.5,
+    "lbl": "الميونات",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 195.21,
+   "end": 199.85,
+   "line": "عمرها قصير جدا… وكان يجب أن يختفي أكثرها في الطريق.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "عمرها قصير جدًا…",
+    "set": "archive",
+    "coral": false,
+    "size": 60
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s067",
+   "start": 199.85,
+   "end": 203.81,
+   "line": "لكنها تصل بكثرة… لأن سرعتها الهائلة تبطئ زمنها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "gamma",
+    "lbl": "سرعتها تبطئ زمنها",
+    "ly": 0.1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 203.81,
+   "end": 206.44,
+   "line": "ساعتك: عشرة أيام. ساعة الأرض: أكثر من سنة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "10 أيام",
+    "b": "أكثر من سنة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 206.44,
+   "end": 208.75,
+   "line": "ساعتك: عشرة أيام. ساعة الأرض: أكثر من سنة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "10 أيام",
+    "b": "أكثر من سنة",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 208.75,
+   "end": 212.99,
+   "line": "الزمن يتمدد فعلا… لكن الرسائل بدأت تتغير.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "10 أيام",
+     "سنة+"
+    ],
+    "yex": "worried",
+    "lbl": "لكن الرسائل بدأت تتغير…",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 212.99,
+   "end": 216.83,
+   "line": "بعد شهر ونصف بساعتك، يتخرج حمد من الجامعة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "TWIN",
+    "mpose": "cheer",
+    "mex": "joy",
+    "cap": "حمد تخرّج!",
+    "stamp": "5 سنوات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 216.83,
+   "end": 219.42,
+   "line": "وبعد شهرين، يصلك صوته… وقد صار أعمق، كصوت رجل لا تعرفه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "شهران",
+     "6 سنوات"
+    ],
+    "yex": "worried",
+    "yx": 0.62,
+    "msg": {
+     "who": "TWIN",
+     "cap": "صوت رجل لا تعرفه",
+     "pose": "stand",
+     "ex": "smile"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 219.42,
+   "end": 222.05,
+   "line": "وبعد شهرين، يصلك صوته… وقد صار أعمق، كصوت رجل لا تعرفه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "شهران",
+     "6 سنوات"
+    ],
+    "yex": "worried",
+    "yx": 0.62,
+    "msg": {
+     "who": "TWIN",
+     "cap": "صوت رجل لا تعرفه",
+     "pose": "stand",
+     "ex": "smile"
+    },
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 222.05,
+   "end": 225.71,
+   "line": "«تزوجت اليوم. تمنيت لو كنت بجانبي.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "TWIN",
+      0.42,
+      "wave",
+      "joy"
+     ],
+     [
+      "TWINWIFE",
+      0.58,
+      "stand",
+      "smile"
+     ]
+    ],
+    "cap": "«تزوجت اليوم»",
+    "capc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 225.71,
+   "end": 229.45,
+   "line": "لكنك في صورة العرس… لا تعرف نصف الوجوه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "DAD",
+      0.25,
+      "stand",
+      "smile"
+     ],
+     [
+      "TWIN",
+      0.42,
+      "cheer",
+      "joy"
+     ],
+     [
+      "TWINWIFE",
+      0.56,
+      "stand",
+      "smile"
+     ],
+     [
+      "ADAM",
+      0.72,
+      "stand",
+      "smile"
+     ]
+    ],
+    "cap": "لا تعرف نصف الوجوه…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 229.45,
+   "end": 233.31,
+   "line": "وبعد أيام، يرسل لك صورة طفل صغير: «هذا ابني.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "TWIN",
+      0.44,
+      "holdFront",
+      "joy"
+     ],
+     [
+      "SALMA",
+      0.6,
+      "stand",
+      "smile"
+     ]
+    ],
+    "cap": "«هذا ابني»",
+    "capc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 233.31,
+   "end": 235.92,
+   "line": "ساعتك: ثلاثة أشهر. ساعة الأرض: عشر سنوات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "3 أشهر",
+    "b": "10 سنوات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 235.92,
+   "end": 238.39,
+   "line": "ساعتك: ثلاثة أشهر. ساعة الأرض: عشر سنوات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "3 أشهر",
+    "b": "10 سنوات",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 238.39,
+   "end": 242.33,
+   "line": "أخوك التوأم صار أكبر منك… بنحو عشر سنوات.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "أخوك صار أكبر منك… بعشر سنوات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 242.33,
+   "end": 244.41,
+   "line": "ثم تأتي رسالة من أمك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "3 أشهر",
+     "10 سنوات"
+    ],
+    "yex": "smile",
+    "yx": 0.62,
+    "msg": {
+     "who": "MOMT",
+     "cap": "رسالة من أمك",
+     "pose": "wave",
+     "ex": "smile"
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 244.41,
+   "end": 248.01,
+   "line": "صوتها أبطأ من قبل، وفيه تعب تحاول أن تخفيه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "MOMT",
+    "mpose": "sit",
+    "mex": "sad",
+    "cap": "تعب تحاول أن تخفيه…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 248.01,
+   "end": 251.91,
+   "line": "«لا تقلق علي يا حبيبي… أنا أعد الأيام.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "MOMT",
+    "mpose": "wave",
+    "mex": "smile",
+    "say": "لا تقلق علي يا حبيبي",
+    "sy": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 251.91,
+   "end": 256.27,
+   "line": "لكنها تعد أربعين يوما… مقابل كل يوم من أيامك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "يومك",
+    "b": "40 يومًا لها"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 256.27,
+   "end": 259.43,
+   "line": "وبعد تلك الرسالة… تتوقف رسائلها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "4 أشهر",
+     "13 سنة"
+    ],
+    "yex": "sad",
+    "lbl": "ثم توقفت رسائلها…",
+    "ly": 0.2,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 259.43,
+   "end": 263.77,
+   "line": "تسأل حمدا عنها، فيرسل صور ابنه… ولا يجيب.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "TWIN",
+      0.44,
+      "holdFront",
+      "sad"
+     ],
+     [
+      "SALMA",
+      0.6,
+      "stand",
+      "smile"
+     ]
+    ],
+    "cap": "صور ابنه… ولا يجيب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 263.77,
+   "end": 265.63,
+   "line": "فماذا يخفي عنك أخوك؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "ماذا يخفي عنك أخوك؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 265.63,
+   "end": 268.86,
+   "line": "وإذا أعجبتك القصة حتى الآن، فاضغط زر الإعجاب، واشترك في القناة… فأمامنا ما هو أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامنا ما هو أغرب"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s088",
+   "start": 268.86,
+   "end": 272.29,
+   "line": "وإذا أعجبتك القصة حتى الآن، فاضغط زر الإعجاب، واشترك في القناة… فأمامنا ما هو أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامنا ما هو أغرب",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s089",
+   "start": 272.29,
+   "end": 275.49,
+   "line": "وهنا تتخذ قرارك: يجب أن تعود الآن.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "ck": [
+     "5 أشهر",
+     "16 سنة"
+    ],
+    "yex": "determined",
+    "pose": "point",
+    "say": "يجب أن أعود الآن!",
+    "sx": 0.5,
+    "sy": 0.18,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 275.49,
+   "end": 277.69,
+   "line": "لكن قائد الرحلة يهز رأسه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "crowd": [
+     [
+      "ASTRO",
+      0.74,
+      "shrug",
+      "sad",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 277.69,
+   "end": 282.01,
+   "line": "«نحن في أبعد نقطة. وطريق العودة يحتاج الوقت نفسه.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "cabin",
+    "warp": 1,
+    "crowd": [
+     [
+      "ASTRO",
+      0.74,
+      "explain",
+      "sad",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "sad",
+    "say": "طريق العودة يحتاج الوقت نفسه",
+    "sx": 0.62,
+    "sy": 0.18
+   },
+   "notes": ""
+  },
+  {
+   "id": "s092",
+   "start": 282.01,
+   "end": 285.27,
+   "line": "فالسفر إلى المستقبل باب يفتح في اتجاه واحد.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "oneway",
+    "lbl": "باب في اتجاه واحد",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s093",
+   "start": 285.27,
+   "end": 288.6,
+   "line": "والعلم لا يعرف طريقا يعيدك إلى الماضي… لا بسفينة، ولا بسرعة، ولا بأي شيء نعرفه اليوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "oneway",
+    "no": true,
+    "lbl": "لا طريق إلى الماضي",
+    "ly": 0.2,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 288.6,
+   "end": 292.25,
+   "line": "والعلم لا يعرف طريقا يعيدك إلى الماضي… لا بسفينة، ولا بسرعة، ولا بأي شيء نعرفه اليوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "oneway",
+    "no": true,
+    "lbl": "لا طريق إلى الماضي",
+    "ly": 0.2,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 292.25,
+   "end": 294.77,
+   "line": "ولماذا أنت الأصغر، لا حمد؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "لماذا أنت الأصغر… لا حمد؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 294.77,
+   "end": 297.87,
+   "line": "لأنك أنت من أسرع، واستدار، وعاد…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 1.2,
+    "earth": true,
+    "ex": 0.15,
+    "lbl": "أسرعت… واستدرت… وعدت",
+    "ly": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 297.87,
+   "end": 299.79,
+   "line": "وحمد بقي في مكانه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWIN",
+      0.5,
+      "stand",
+      "sad"
+     ]
+    ],
+    "y": false,
+    "lbl": "وحمد بقي في مكانه",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 299.79,
+   "end": 302.26,
+   "line": "وتذكر: لماذا يبكي حفيد أخيك حين يراك؟ الجواب يقترب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "لماذا يبكي حفيد أخيك؟",
+    "small": "الجواب يقترب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 302.26,
+   "end": 304.63,
+   "line": "وتذكر: لماذا يبكي حفيد أخيك حين يراك؟ الجواب يقترب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "لماذا يبكي حفيد أخيك؟",
+    "small": "الجواب يقترب",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 304.63,
+   "end": 307.73,
+   "line": "وتتسارع الصور: حمد وقد شاب شعره.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "TWINOLD",
+    "mpose": "stand",
+    "mex": "smile",
+    "cap": "حمد… وقد شاب شعره",
+    "stamp": "30 سنة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 307.73,
+   "end": 311.17,
+   "line": "ثم ابنه مع ثلاثة أطفال صغار… أحفاد حمد.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "home": true,
+    "inmsg": [
+     [
+      "DAD",
+      0.3,
+      "stand",
+      "smile"
+     ],
+     [
+      "GRANDSON",
+      0.48,
+      "cheer",
+      "joy"
+     ],
+     [
+      "KID2",
+      0.6,
+      "wave",
+      "joy"
+     ],
+     [
+      "SALMA",
+      0.72,
+      "stand",
+      "smile"
+     ]
+    ],
+    "cap": "أحفاد حمد!",
+    "capc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 311.17,
+   "end": 313.71,
+   "line": "وما زال أمامك أغرب جزء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "وما زال أمامك أغرب جزء…"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 313.71,
+   "end": 316.06,
+   "line": "ساعتك: سنة واحدة. ساعة الأرض: أربعون سنة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "سنة",
+    "b": "40 سنة",
+    "lbl": "العودة",
+    "ly": 0.08
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 316.06,
+   "end": 318.23,
+   "line": "ساعتك: سنة واحدة. ساعة الأرض: أربعون سنة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "سنة",
+    "b": "40 سنة",
+    "lbl": "العودة",
+    "ly": 0.08,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 318.23,
+   "end": 319.73,
+   "line": "تهبط في دبي…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "land",
+    "tod": "dusk",
+    "y": true,
+    "crowd": [
+     [
+      "ENGR",
+      0.82,
+      "cheer",
+      "joy",
+      -1
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 319.73,
+   "end": 322.33,
+   "line": "وتحاول أن تقف، فتخونك ساقاك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "land",
+    "tod": "dusk",
+    "y": true,
+    "pose": "kneel",
+    "yex": "worried",
+    "crowd": [
+     [
+      "ENGR",
+      0.82,
+      "reach",
+      "worried",
+      -1
+     ]
+    ],
+    "lbl": "ساقاك تخونانك",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 322.33,
+   "end": 325.27,
+   "line": "سنة في انعدام الوزن أضعفت عضلاتك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "انعدام الوزن يُضعف العضلات"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 325.27,
+   "end": 326.51,
+   "line": "وهذا ليس خيالا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وهذا ليس خيالًا",
+    "set": "archive",
+    "coral": true,
+    "size": 62
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s109",
+   "start": 326.51,
+   "end": 330.11,
+   "line": "فناسا درست أثر الفضاء على توأمين حقيقيين:",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "ناسا: دراسة التوأمين"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 330.11,
+   "end": 333.75,
+   "line": "أرسلت سكوت كيلي ثلاثمئة وأربعين يوما إلى محطة الفضاء…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "سكوت كيلي — 340 يومًا"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 333.75,
+   "end": 337.11,
+   "line": "وأبقت توأمه مارك على الأرض للمقارنة.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "ومارك بقي على الأرض للمقارنة",
+    "set": "archive",
+    "coral": false,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s112",
+   "start": 337.11,
+   "end": 340.32,
+   "line": "والغريب؟ في الفضاء طالت أطراف كروموسومات سكوت، وتسمى التيلوميرات… كأنه يصغر.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "telo",
+    "l0": 0.4,
+    "l1": 1.0,
+    "n": "في الفضاء: طالت!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 340.32,
+   "end": 343.43,
+   "line": "والغريب؟ في الفضاء طالت أطراف كروموسومات سكوت، وتسمى التيلوميرات… كأنه يصغر.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "telo",
+    "l0": 0.4,
+    "l1": 1.0,
+    "n": "في الفضاء: طالت!",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 343.43,
+   "end": 347.05,
+   "line": "لكن بعد عودته قصرت بسرعة، وزاد عدد القصير منها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "telo",
+    "l0": 1.0,
+    "l1": 0.25,
+    "n": "بعد العودة: قصرت بسرعة",
+    "lbl": ""
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 347.05,
+   "end": 349.96,
+   "line": "وحمضه النووي لم يتغير في أساسه… ما تغير هو طريقة عمل بعض جيناته.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "telo",
+    "l0": 0.5,
+    "l1": 0.5,
+    "n": "الحمض النووي لم يتغير في أساسه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 349.96,
+   "end": 352.97,
+   "line": "وحمضه النووي لم يتغير في أساسه… ما تغير هو طريقة عمل بعض جيناته.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "telo",
+    "l0": 0.5,
+    "l1": 0.5,
+    "n": "الحمض النووي لم يتغير في أساسه",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 352.97,
+   "end": 358.75,
+   "line": "وبعد ستة أشهر من عودته، بقي نحو سبعة بالمئة من تلك الجينات المتغيرة مختلفا.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "7% من الجينات المتغيرة… بقيت مختلفة",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s118",
+   "start": 358.75,
+   "end": 363.13,
+   "line": "وبعد الهبوط صار أبطأ في التفكير وأقل دقة… لأشهر.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "confused",
+    "big": "أبطأ في التفكير… لأشهر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 363.13,
+   "end": 369.91,
+   "line": "لكن انتبه: هذا كله أثر الفضاء نفسه، من انعدام الوزن والإشعاع… لا أثر تمدد الزمن.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "أثر الفضاء… لا تمدد الزمن",
+    "set": "archive",
+    "coral": true,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s120",
+   "start": 369.91,
+   "end": 372.93,
+   "line": "وما زال سكوت ومارك توأمين متطابقين.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "وما زالا توأمين متطابقين",
+    "set": "archive",
+    "coral": false,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s121",
+   "start": 372.93,
+   "end": 375.27,
+   "line": "وترفع رأسك… فتراه.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "land",
+    "tod": "dusk",
+    "y": true,
+    "yex": "shocked",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.66,
+      "stand",
+      "sad",
+      -1,
+      1
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 375.27,
+   "end": 377.88,
+   "line": "رجل عجوز يتكئ على عكاز، وله وجهك أنت… بعد أربعين سنة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.64,
+      "stand",
+      "sad",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "shocked",
+    "lbl": "وجهك أنت… بعد 40 سنة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 377.88,
+   "end": 380.41,
+   "line": "رجل عجوز يتكئ على عكاز، وله وجهك أنت… بعد أربعين سنة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.64,
+      "stand",
+      "sad",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "shocked",
+    "lbl": "وجهك أنت… بعد 40 سنة",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 380.41,
+   "end": 384.59,
+   "line": "حمد في الثامنة والخمسين. وأنت ما زلت في التاسعة عشرة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.64,
+      "stand",
+      "smile",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "sad",
+    "lbl": "هو 58… وأنت 19",
+    "ly": 0.12,
+    "lc": "#ff8a7a",
+    "ls": 60
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 384.59,
+   "end": 386.74,
+   "line": "يضع يده المرتجفة على خدك، ويقول: «تأخرت يا أخي.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.58,
+      "reach",
+      "cry",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "sad",
+    "say": "تأخرت يا أخي",
+    "sx": 0.62
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 386.74,
+   "end": 389.03,
+   "line": "يضع يده المرتجفة على خدك، ويقول: «تأخرت يا أخي.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.58,
+      "reach",
+      "cry",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "sad",
+    "say": "تأخرت يا أخي",
+    "sx": 0.62,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 389.03,
+   "end": 392.25,
+   "line": "ثم تسأله السؤال الذي تخافه: «وأمي؟»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.62,
+      "stand",
+      "sad",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.38,
+    "yex": "scared",
+    "say": "وأمي؟",
+    "sx": 0.38,
+    "hot": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 392.25,
+   "end": 395.97,
+   "line": "فيسكت طويلا… ثم يخرج هاتفا قديما.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.62,
+      "phone",
+      "sad",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.38,
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 395.97,
+   "end": 399.73,
+   "line": "«رحلت قبل سنوات… لكنها تركت لك هذه.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "MOMT",
+    "mpose": "wave",
+    "mex": "smile",
+    "cap": "رحلت قبل سنوات…",
+    "capc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 399.73,
+   "end": 402.97,
+   "line": "تضغط على الرسالة، فتسمع صوتها الأخير:",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "MOMT",
+    "mpose": "sit",
+    "mex": "smile",
+    "cap": "صوتها الأخير"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 402.97,
+   "end": 406.31,
+   "line": "«إن رجعت ولم تجدني… فلا تحزن يا حبيبي.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "MOMT",
+    "mpose": "sit",
+    "mex": "smile",
+    "say": "فلا تحزن يا حبيبي",
+    "sy": 0.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 406.31,
+   "end": 409.45,
+   "line": "«أنت وفيت بوعدك. سنة واحدة بساعتك…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "msg",
+    "who": "MOMT",
+    "mpose": "holdFront",
+    "mex": "smile",
+    "cap": "«أنت وفيت بوعدك»",
+    "capc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 409.45,
+   "end": 412.51,
+   "line": "وأنا عشت ما بقي من عمري أنتظرك بحب.»",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "cry",
+    "big": "عشتُ ما بقي من عمري… أنتظرك بحب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 412.51,
+   "end": 414.36,
+   "line": "وتذكر: في البيت طفل ينتظرك… وسيبكي حين يراك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "في البيت طفل ينتظرك…",
+    "small": "وسيبكي حين يراك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 414.36,
+   "end": 417.11,
+   "line": "وتذكر: في البيت طفل ينتظرك… وسيبكي حين يراك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "في البيت طفل ينتظرك…",
+    "small": "وسيبكي حين يراك",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 417.11,
+   "end": 419.52,
+   "line": "ويأخذك حمد إلى البيت في الكرامة… والمدينة حولك لم تعد تعرفها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "future": true,
+    "crowd": [
+     [
+      "TWINOLD",
+      0.6,
+      "walk",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "pose": "walk",
+    "yex": "awe",
+    "lbl": "الكرامة… بعد 40 سنة",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 419.52,
+   "end": 422.03,
+   "line": "ويأخذك حمد إلى البيت في الكرامة… والمدينة حولك لم تعد تعرفها.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "future": true,
+    "crowd": [
+     [
+      "TWINOLD",
+      0.6,
+      "walk",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "pose": "walk",
+    "yex": "awe",
+    "lbl": "الكرامة… بعد 40 سنة",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 422.03,
+   "end": 423.67,
+   "line": "وتصعد إلى غرفتك…",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yx": 0.3,
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 423.67,
+   "end": 426.88,
+   "line": "فتجد الورقة نفسها على الباب، صفراء باهتة: «لا تلمسوا شيئا… سأعود بعد سنة.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yx": 0.3,
+    "yex": "cry",
+    "say": "لا تلمسوا شيئًا… سأعود بعد سنة",
+    "sx": 0.55,
+    "sy": 0.24
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 426.88,
+   "end": 430.09,
+   "line": "فتجد الورقة نفسها على الباب، صفراء باهتة: «لا تلمسوا شيئا… سأعود بعد سنة.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yx": 0.3,
+    "yex": "cry",
+    "say": "لا تلمسوا شيئًا… سأعود بعد سنة",
+    "sx": 0.55,
+    "sy": 0.24,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 430.09,
+   "end": 432.74,
+   "line": "وفي الداخل، كل شيء كما تركته. سريرك، وكتبك، وكرتك القديمة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yx": 0.3,
+    "yex": "sad",
+    "pose": "holdFront",
+    "lbl": "كل شيء كما تركته",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 432.74,
+   "end": 435.85,
+   "line": "وفي الداخل، كل شيء كما تركته. سريرك، وكتبك، وكرتك القديمة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "yx": 0.3,
+    "yex": "sad",
+    "pose": "holdFront",
+    "lbl": "كل شيء كما تركته",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 435.85,
+   "end": 438.46,
+   "line": "وفجأة يركض نحوك أصغر أحفاد حمد… ثم يتوقف، وينظر إلى وجهك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.7,
+      "walk",
+      "surprised",
+      -1
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "surprised"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 438.46,
+   "end": 441.43,
+   "line": "وفجأة يركض نحوك أصغر أحفاد حمد… ثم يتوقف، وينظر إلى وجهك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.7,
+      "walk",
+      "surprised",
+      -1
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "surprised",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 441.43,
+   "end": 442.19,
+   "line": "ويبكي.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.58,
+      "stand",
+      "cry",
+      -1
+     ]
+    ],
+    "yx": 0.38,
+    "yex": "awe"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 442.19,
+   "end": 446.17,
+   "line": "ثم يعانقك بقوة، كأنه يعرفك منذ زمن طويل.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.5,
+      "reach",
+      "joy",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "joy",
+    "pose": "reach"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 446.17,
+   "end": 447.83,
+   "line": "والآن تعرف الجواب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "والآن تعرف الجواب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 447.83,
+   "end": 451.25,
+   "line": "حمد كان يحكي لحفيده عنك كل ليلة قبل النوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.4,
+      "sit",
+      "smile"
+     ],
+     [
+      "GRANDSON",
+      0.6,
+      "sit",
+      "joy",
+      -1
+     ]
+    ],
+    "y": false,
+    "lbl": "كل ليلة… قبل النوم",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 451.25,
+   "end": 455.41,
+   "line": "عن أخيه الذي سافر إلى المستقبل… ووعد أن يعود.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.4,
+      "explain",
+      "smile"
+     ],
+     [
+      "GRANDSON",
+      0.6,
+      "sit",
+      "awe",
+      -1
+     ]
+    ],
+    "y": false,
+    "say": "سافر إلى المستقبل… ووعد أن يعود",
+    "sx": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 455.41,
+   "end": 457.82,
+   "line": "وكان يترك غرفتك كما هي، ويقول له: «سيعود… وستراه.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "y": false,
+    "crowd": [
+     [
+      "TWINOLD",
+      0.36,
+      "explain",
+      "smile"
+     ],
+     [
+      "GRANDSON",
+      0.56,
+      "stand",
+      "smile",
+      -1
+     ]
+    ],
+    "say": "سيعود… وستراه",
+    "sx": 0.4
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 457.82,
+   "end": 460.29,
+   "line": "وكان يترك غرفتك كما هي، ويقول له: «سيعود… وستراه.»",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "myroom",
+    "y": false,
+    "crowd": [
+     [
+      "TWINOLD",
+      0.36,
+      "explain",
+      "smile"
+     ],
+     [
+      "GRANDSON",
+      0.56,
+      "stand",
+      "smile",
+      -1
+     ]
+    ],
+    "say": "سيعود… وستراه",
+    "sx": 0.4,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 460.29,
+   "end": 464.15,
+   "line": "الطفل لم يقابلك قط… لكنه انتظرك عمره كله.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "crowd": [
+     [
+      "GRANDSON",
+      0.54,
+      "stand",
+      "smile",
+      -1
+     ],
+     [
+      "TWINOLD",
+      0.72,
+      "stand",
+      "joy",
+      -1,
+      1
+     ]
+    ],
+    "yx": 0.36,
+    "yex": "cry",
+    "lbl": "لم يقابلك قط… لكنه انتظرك عمره كله",
+    "ly": 0.12,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 464.15,
+   "end": 466.34,
+   "line": "وفي تلك الليلة، تخلع ساعتك، وتضعها بجانب ساعة أخيك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.62,
+      "sit",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.38,
+    "pose": "sit",
+    "yex": "smile",
+    "lbl": "ساعتك… بجانب ساعة أخيك",
+    "ly": 0.12
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 466.34,
+   "end": 468.55,
+   "line": "وفي تلك الليلة، تخلع ساعتك، وتضعها بجانب ساعة أخيك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.62,
+      "sit",
+      "smile",
+      -1
+     ]
+    ],
+    "yx": 0.38,
+    "pose": "sit",
+    "yex": "smile",
+    "lbl": "ساعتك… بجانب ساعة أخيك",
+    "ly": 0.12,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 468.55,
+   "end": 471.28,
+   "line": "لا رحلات بعد اليوم. ما بقي من عمر حمد… ستعيشه معه، بساعة واحدة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "k": 1.0,
+    "a": "ساعتك",
+    "b": "ساعة أخيك",
+    "lbl": "ساعة واحدة… بعد اليوم",
+    "ly": 0.08
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 471.28,
+   "end": 474.89,
+   "line": "لا رحلات بعد اليوم. ما بقي من عمر حمد… ستعيشه معه، بساعة واحدة.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "k": 1.0,
+    "a": "ساعتك",
+    "b": "ساعة أخيك",
+    "lbl": "ساعة واحدة… بعد اليوم",
+    "ly": 0.08,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 474.89,
+   "end": 478.01,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الحقيقي في هذه القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 478.01,
+   "end": 480.25,
+   "line": "حمد والسفينة ورسائلها خيال.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "حمد والسفينة والرسائل… خيال",
+    "set": "archive",
+    "coral": false,
+    "size": 56
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s159",
+   "start": 480.25,
+   "end": 483.84,
+   "line": "فأسرع آلة صنعناها، مسبار باركر الشمسي، لم تبلغ إلا أقل من عشر واحد بالمئة من سرعة الضوء.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.05,
+    "earth": true,
+    "ex": 0.2,
+    "lbl": "مسبار باركر: أقل من 0.1% من سرعة الضوء",
+    "ly": 0.2,
+    "ls": 40
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 483.84,
+   "end": 487.31,
+   "line": "فأسرع آلة صنعناها، مسبار باركر الشمسي، لم تبلغ إلا أقل من عشر واحد بالمئة من سرعة الضوء.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "space",
+    "warp": 0.05,
+    "earth": true,
+    "ex": 0.2,
+    "lbl": "مسبار باركر: أقل من 0.1% من سرعة الضوء",
+    "ly": 0.2,
+    "ls": 40,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 487.31,
+   "end": 491.49,
+   "line": "لكن تمدد الزمن نفسه حقيقي… وقد رأيته في ساعات هافيل وكيتنغ.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "plane",
+    "dir": "east",
+    "n": "تمدد الزمن… حقيقي!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 491.49,
+   "end": 494.21,
+   "line": "بل إنه في جيبك الآن.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "gps",
+    "n": "في جيبك الآن!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 494.21,
+   "end": 498.46,
+   "line": "فساعات الأقمار التي تحدد موقعك على الخريطة تسبق ساعاتنا بنحو ثمانية وثلاثين جزءا من مليون من الثانية كل يوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "gps",
+    "n": "+38 ميكروثانية",
+    "sub": "كل يوم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 498.46,
+   "end": 502.31,
+   "line": "فساعات الأقمار التي تحدد موقعك على الخريطة تسبق ساعاتنا بنحو ثمانية وثلاثين جزءا من مليون من الثانية كل يوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "gps",
+    "n": "+38 ميكروثانية",
+    "sub": "كل يوم",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 502.31,
+   "end": 506.28,
+   "line": "ولو لم يصححها المهندسون… لتراكم الخطأ في موقعك، ويقدره كثيرون بنحو عشرة كيلومترات في اليوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "gps",
+    "n": "~10 كم خطأ في اليوم",
+    "sub": "(تقدير شائع)"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 506.28,
+   "end": 509.83,
+   "line": "ولو لم يصححها المهندسون… لتراكم الخطأ في موقعك، ويقدره كثيرون بنحو عشرة كيلومترات في اليوم.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "gps",
+    "n": "~10 كم خطأ في اليوم",
+    "sub": "(تقدير شائع)",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 509.83,
+   "end": 512.44,
+   "line": "أما الحقيقة الأغرب… فهي أن هناك مسافرين حقيقيين إلى المستقبل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "مسافرون حقيقيون إلى المستقبل!"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 512.44,
+   "end": 514.79,
+   "line": "أما الحقيقة الأغرب… فهي أن هناك مسافرين حقيقيين إلى المستقبل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "shocked",
+    "big": "مسافرون حقيقيون إلى المستقبل!",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 514.79,
+   "end": 517.84,
+   "line": "رائد الفضاء الروسي سيرغي كريكاليف قضى في الفضاء ثمانمئة وثلاثة أيام، في ست رحلات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "سيرغي كريكاليف — 803 أيام"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 517.84,
+   "end": 521.03,
+   "line": "رائد الفضاء الروسي سيرغي كريكاليف قضى في الفضاء ثمانمئة وثلاثة أيام، في ست رحلات.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "سيرغي كريكاليف — 803 أيام",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 521.03,
+   "end": 526.35,
+   "line": "وبسبب سرعته هناك… عاد إلى المستقبل بنحو جزأين من مئة من الثانية.",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "عاد إلى المستقبل بـ0.02 ثانية",
+    "set": "archive",
+    "coral": false,
+    "size": 58
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s172",
+   "start": 526.35,
+   "end": 530.8,
+   "line": "ومن الإمارات، قضى سلطان النيادي مئة وستة وثمانين يوما في الفضاء سنة ألفين وثلاث وعشرين… في أطول مهمة فضائية عربية.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "سلطان النيادي — 186 يومًا (2023)"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 530.8,
+   "end": 535.45,
+   "line": "ومن الإمارات، قضى سلطان النيادي مئة وستة وثمانين يوما في الفضاء سنة ألفين وثلاث وعشرين… في أطول مهمة فضائية عربية.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "سلطان النيادي — 186 يومًا (2023)",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 535.45,
+   "end": 538.43,
+   "line": "وصار فيها أول عربي يسير في الفضاء.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "iss",
+    "astro": true,
+    "n": "أول عربي يسير في الفضاء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 538.43,
+   "end": 540.34,
+   "line": "وهو أيضا سافر إلى المستقبل… بجزء أصغر من ذلك بكثير.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "ساعته",
+    "b": "ساعة الأرض",
+    "lbl": "سافر إلى المستقبل… قليلًا",
+    "ly": 0.08
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 540.34,
+   "end": 542.97,
+   "line": "وهو أيضا سافر إلى المستقبل… بجزء أصغر من ذلك بكثير.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "clocks",
+    "a": "ساعته",
+    "b": "ساعة الأرض",
+    "lbl": "سافر إلى المستقبل… قليلًا",
+    "ly": 0.08,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 542.97,
+   "end": 546.06,
+   "line": "أجزاء صغيرة من الثانية… لكنها تثبت أن الباب الذي عبرته في القصة موجود فعلا.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "oneway",
+    "lbl": "الباب… موجود فعلًا",
+    "ly": 0.2,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 546.06,
+   "end": 548.99,
+   "line": "أجزاء صغيرة من الثانية… لكنها تثبت أن الباب الذي عبرته في القصة موجود فعلا.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "oneway",
+    "lbl": "الباب… موجود فعلًا",
+    "ly": 0.2,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 548.99,
+   "end": 552.52,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s180",
+   "start": 552.52,
+   "end": 556.11,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s181",
+   "start": 556.11,
+   "end": 557.94,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 557.94,
+   "end": 560.57,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 560.57,
+   "end": 563.6,
+   "line": "والآن سؤالي لك: هل أنت من دبي؟ ولو غبت سنة… فمن أول شخص تريد أن تراه؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "هل أنت من دبي؟",
+    "small": "من أول شخص تريد أن تراه؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 563.6,
+   "end": 566.73,
+   "line": "والآن سؤالي لك: هل أنت من دبي؟ ولو غبت سنة… فمن أول شخص تريد أن تراه؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "هل أنت من دبي؟",
+    "small": "من أول شخص تريد أن تراه؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 566.73,
+   "end": 570.52,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… وشارك القصة مع أخيك أو توأمك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.62,
+      "wave",
+      "joy",
+      -1,
+      1
+     ],
+     [
+      "GRANDSON",
+      0.78,
+      "cheer",
+      "joy",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "joy",
+    "pose": "wave",
+    "lbl": "شاركها مع أخيك ❤️",
+    "ly": 0.12,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s186",
+   "start": 570.52,
+   "end": 574.182,
+   "line": "اكتب لنا في التعليقات من أي مدينة تشاهدنا… وشارك القصة مع أخيك أو توأمك.",
+   "scene": "insert tw",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "tw",
+    "sc": "city",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "TWINOLD",
+      0.62,
+      "wave",
+      "joy",
+      -1,
+      1
+     ],
+     [
+      "GRANDSON",
+      0.78,
+      "cheer",
+      "joy",
+      -1
+     ]
+    ],
+    "yx": 0.4,
+    "yex": "joy",
+    "pose": "wave",
+    "lbl": "شاركها مع أخيك ❤️",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 2.91,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 2.91,
+   "end": 10.91,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 10.91,
+   "end": 24.77,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 24.77,
+   "end": 70.21,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 70.21,
+   "end": 132.83,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 132.83,
+   "end": 203.81,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 203.81,
+   "end": 272.29,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 272.29,
+   "end": 372.93,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 372.93,
+   "end": 446.17,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 446.17,
+   "end": 474.89,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 474.89,
+   "end": 574.182,
+   "mood": "calm",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": []
+}
