@@ -1,0 +1,5602 @@
+{
+ "title": "ماذا لو صار هارون الرشيد صديقك… وأنت تعرف أنه سيقتلك؟",
+ "duration": 578.049,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 2.135,
+   "line": "الخليفة يعانقك… وأنت تعرف أنه سيأمر بقتلك الليلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "day",
+    "crowd": [
+     [
+      "HARUN",
+      0.6,
+      "reach",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yw": "YOU",
+    "yx": 0.42,
+    "yex": "shocked",
+    "pose": "handsOnHead",
+    "lbl": "سيأمر بقتلي الليلة!",
+    "ly": 0.12,
+    "lc": "#ffd23a",
+    "ls": 58
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 2.135,
+   "end": 4.27,
+   "line": "الخليفة يعانقك… وأنت تعرف أنه سيأمر بقتلك الليلة.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.27,
+   "end": 6.52,
+   "line": "ماذا لو صار هارون الرشيد صديقك… وأنت تعرف أنه سيقتلك؟",
+   "scene": "title ",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "title",
+    "lines": [
+     "ماذا لو صار هارون الرشيد صديقك…",
+     "وأنت تعرف أنه سيقتلك؟"
+    ]
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s004",
+   "start": 6.52,
+   "end": 8.77,
+   "line": "ماذا لو صار هارون الرشيد صديقك… وأنت تعرف أنه سيقتلك؟",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 8.77,
+   "end": 10.86,
+   "line": "وفي آخر الحلقة ستعرف ما الذي لم يقله هارون الرشيد لأحد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "decree",
+    "head": "سرّ الخليفة",
+    "text": "ما لم يقله لأحد…",
+    "seal": "سرّ",
+    "sealAt": 1.2
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 10.86,
+   "end": 12.95,
+   "line": "وفي آخر الحلقة ستعرف ما الذي لم يقله هارون الرشيد لأحد.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "surprised",
+    "side": 0.0,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 12.95,
+   "end": 15.64,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 15.64,
+   "end": 18.21,
+   "line": "وفي هذه القصة شيء حقيقي فعلا… ستتعرف عليه في آخر الفيديو.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وفي القصة شيء حقيقي فعلًا…",
+    "small": "في آخر الفيديو",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 18.21,
+   "end": 21.18,
+   "line": "هذا خيال… لكن هذا العناق لم نخترعه، فقد رواه الطبري قبل أكثر من ألف ومئة سنة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري"
+    ],
+    "lbl": "خيال… لكن العناق حقيقي!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 21.18,
+   "end": 22.805,
+   "line": "هذا خيال… لكن هذا العناق لم نخترعه، فقد رواه الطبري قبل أكثر من ألف ومئة سنة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري"
+    ],
+    "lbl": "خيال… لكن العناق حقيقي!",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 22.805,
+   "end": 24.43,
+   "line": "هذا خيال… لكن هذا العناق لم نخترعه، فقد رواه الطبري قبل أكثر من ألف ومئة سنة.",
+   "scene": "face",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOU",
+    "set": "home",
+    "expr": "smile",
+    "side": 0.3,
+    "rimSide": 1
+   },
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 24.43,
+   "end": 27.63,
+   "line": "بغداد، نحو سنة ثمانمئة للميلاد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "round",
+    "n": "بغداد — نحو 800م"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 27.63,
+   "end": 30.3,
+   "line": "تفتح عينيك، فتسمع خادما يناديك: «يا جعفر… قم، فأبوك ينتظرك.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "crowd": [
+     [
+      "COURT2",
+      0.7,
+      "explain",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yw": "YOU",
+    "yx": 0.38,
+    "yex": "sleepy",
+    "pose": "sit",
+    "say": "يا جعفر… قم!",
+    "sx": 0.7
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 30.3,
+   "end": 33.21,
+   "line": "تفتح عينيك، فتسمع خادما يناديك: «يا جعفر… قم، فأبوك ينتظرك.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "crowd": [
+     [
+      "COURT2",
+      0.7,
+      "explain",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yw": "YOU",
+    "yx": 0.38,
+    "yex": "sleepy",
+    "pose": "sit",
+    "say": "يا جعفر… قم!",
+    "sx": 0.7,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 33.21,
+   "end": 37.39,
+   "line": "جعفر؟ تنظر إلى يدك… فترى خاتما ليس لك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "y": true,
+    "yw": "YOU",
+    "yx": 0.45,
+    "yex": "shocked",
+    "pose": "holdFront",
+    "lbl": "خاتم ليس لي!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 37.39,
+   "end": 39.55,
+   "line": "لقد صرت جعفر بن يحيى البرمكي،",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "y": true,
+    "yx": 0.3,
+    "yex": "surprised",
+    "hex": "smile",
+    "lbl": "جعفر بن يحيى البرمكي",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 39.55,
+   "end": 42.97,
+   "line": "نديم الخليفة هارون الرشيد، وأقرب أصدقائه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "y": true,
+    "yx": 0.3,
+    "yex": "smile",
+    "hex": "joy",
+    "hpose": "wave",
+    "lbl": "أقرب أصدقاء الخليفة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 42.97,
+   "end": 44.43,
+   "line": "وأبوك يحيى وزيره،",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "YAHYA",
+      0.62,
+      "stand",
+      "smile",
+      -1,
+      true
+     ]
+    ],
+    "y": true,
+    "yx": 0.38,
+    "yex": "smile",
+    "lbl": "أبوك: يحيى",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 44.43,
+   "end": 46.71,
+   "line": "والرشيد يناديه: «يا أبت».",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "crowd": [
+     [
+      "YAHYA",
+      0.74,
+      "stand",
+      "smile",
+      -1,
+      true
+     ]
+    ],
+    "hex": "smile",
+    "say": "يا أبتِ",
+    "sx": 0.5,
+    "sy": 0.3
+   },
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 46.71,
+   "end": 49.03,
+   "line": "وأخوك الفضل أخو الخليفة من الرضاعة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "FADL",
+      0.62,
+      "wave",
+      "joy",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.38,
+    "yex": "smile",
+    "lbl": "أخوك: الفضل",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 49.03,
+   "end": 51.64,
+   "line": "تخرج من باب خراسان، فترى دجلة أمامك، وعليها جسور من القوارب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "day",
+    "y": true,
+    "yx": 0.3,
+    "yex": "awe",
+    "pose": "point",
+    "lbl": "دجلة… وجسور القوارب",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 51.64,
+   "end": 54.17,
+   "line": "تخرج من باب خراسان، فترى دجلة أمامك، وعليها جسور من القوارب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "day",
+    "y": true,
+    "yx": 0.3,
+    "yex": "awe",
+    "pose": "point",
+    "lbl": "دجلة… وجسور القوارب",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 54.17,
+   "end": 58.13,
+   "line": "وخلفك مدينة المنصور المدورة، قطرها نحو كيلومترين،",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "round",
+    "n": "قطرها نحو 2 كم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 58.13,
+   "end": 60.89,
+   "line": "وفي وسطها قصر تعلوه قبة خضراء.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "round",
+    "n": "القبة الخضراء",
+    "center": true
+   },
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 60.89,
+   "end": 63.32,
+   "line": "وفي مجلسكم، يدخل الناس كل يوم حتى انتصاف النهار… ولا يحجب أحد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "throne": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.15,
+      "stand",
+      "neutral",
+      1
+     ],
+     [
+      "COURT2",
+      0.85,
+      "stand",
+      "neutral",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.5,
+    "yex": "smile",
+    "pose": "sit",
+    "lbl": "لا يُحجب أحد",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 63.32,
+   "end": 65.99,
+   "line": "وفي مجلسكم، يدخل الناس كل يوم حتى انتصاف النهار… ولا يحجب أحد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "throne": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.15,
+      "stand",
+      "neutral",
+      1
+     ],
+     [
+      "COURT2",
+      0.85,
+      "stand",
+      "neutral",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.5,
+    "yex": "smile",
+    "pose": "sit",
+    "lbl": "لا يُحجب أحد",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 65.99,
+   "end": 70.23,
+   "line": "فلاح يشكو، وشاعر يمدح، وتاجر يطلب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "souk",
+    "y": true,
+    "yx": 0.3,
+    "yex": "smile",
+    "crowd": [
+     [
+      "COURT1",
+      0.6,
+      "explain",
+      "worried",
+      -1
+     ],
+     [
+      "COURT2",
+      0.8,
+      "point",
+      "smile",
+      -1
+     ]
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 70.23,
+   "end": 71.79,
+   "line": "وكلمة منك تكفي.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "decree",
+    "head": "بأمر الوزير",
+    "text": "كلمتك… قانون",
+    "seal": "الوزير",
+    "sealAt": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 71.79,
+   "end": 74.92,
+   "line": "يبتسم شاعر عجوز: «أعطيتني أمس، فجئت اليوم أشكرك… وأطلب من جديد.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.65,
+      "explain",
+      "smile",
+      -1,
+      true
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "smile",
+    "pose": "sit",
+    "say": "أعطيتني أمس… وجئت أطلب من جديد!",
+    "sx": 0.6,
+    "sy": 0.26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 74.92,
+   "end": 77.49,
+   "line": "يبتسم شاعر عجوز: «أعطيتني أمس، فجئت اليوم أشكرك… وأطلب من جديد.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.65,
+      "explain",
+      "smile",
+      -1,
+      true
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "smile",
+    "pose": "sit",
+    "say": "أعطيتني أمس… وجئت أطلب من جديد!",
+    "sx": 0.6,
+    "sy": 0.26,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 77.49,
+   "end": 80.43,
+   "line": "تضحك، وتأمر له بالذهب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "gold",
+    "rain": true,
+    "y": true,
+    "yex": "joy",
+    "pose": "cheer",
+    "lbl": "ذهب!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 80.43,
+   "end": 83.29,
+   "line": "وفي الدواوين يكتب الكتاب على شيء جديد…",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "paper",
+    "lbl": "شيء جديد في الدواوين…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 83.29,
+   "end": 85.61,
+   "line": "أتعرف ما هو؟ الورق.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "paper",
+    "lbl": "الورق!",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "ls": 64
+   },
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 85.61,
+   "end": 88.38,
+   "line": "ففي عهد الرشيد صار الورق يصنع في بغداد، وينسب ذلك إلى أخيك الفضل.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "paper",
+    "crowd": [
+     [
+      "FADL",
+      0.62,
+      "point",
+      "smile",
+      -1
+     ]
+    ],
+    "lbl": "يُنسب إلى أخيك الفضل",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 88.38,
+   "end": 90.73,
+   "line": "ففي عهد الرشيد صار الورق يصنع في بغداد، وينسب ذلك إلى أخيك الفضل.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "paper",
+    "crowd": [
+     [
+      "FADL",
+      0.62,
+      "point",
+      "smile",
+      -1
+     ]
+    ],
+    "lbl": "يُنسب إلى أخيك الفضل",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 90.73,
+   "end": 92.92,
+   "line": "وفي خزانة الحكمة، خزانة كتب الخليفة، ينسخ النساخ ويترجمون…",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "hikma",
+    "lbl": "خزانة الحكمة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 92.92,
+   "end": 95.27,
+   "line": "وفي خزانة الحكمة، خزانة كتب الخليفة، ينسخ النساخ ويترجمون…",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "hikma",
+    "lbl": "خزانة الحكمة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 95.27,
+   "end": 97.27,
+   "line": "وأسرتك تدفع.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "hikma",
+    "crowd": [
+     [
+      "SCHOLAR",
+      0.3,
+      "holdFront",
+      "smile",
+      1
+     ],
+     [
+      "SCHOLAR",
+      0.7,
+      "think",
+      "thinking",
+      -1
+     ]
+    ],
+    "lbl": "ينسخون ويترجمون… وأسرتك تدفع",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 97.27,
+   "end": 101.15,
+   "line": "والأغرب؟ جد أبيك كان سادن معبد بوذي في بلخ…",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "والأغرب؟",
+    "small": "جد أبيك… سادن معبد في بلخ"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 101.15,
+   "end": 104.47,
+   "line": "وأبوك اليوم يدير دولة من خراسان إلى مصر.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "map",
+    "k0": 0,
+    "k": 1,
+    "kt": 2.5,
+    "n": "من خراسان إلى مصر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 104.47,
+   "end": 108.09,
+   "line": "فحين صار الرشيد خليفة، قال لأبيك، كما يروي الطبري:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "crowd": [
+     [
+      "YAHYA",
+      0.74,
+      "stand",
+      "smile",
+      -1,
+      true
+     ]
+    ],
+    "hpose": "explain",
+    "hex": "smile",
+    "lbl": "كما يروي الطبري",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 108.09,
+   "end": 111.73,
+   "line": "«قد قلدتك أمر الرعية، وأخرجته من عنقي إليك.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "decree",
+    "head": "الرشيد ليحيى",
+    "text": "أخرجته من عنقي إليك",
+    "seal": "الخليفة",
+    "sealAt": 1.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 111.73,
+   "end": 114.08,
+   "line": "وهكذا صارت الدولة كلها في يد أسرة واحدة… سبع عشرة سنة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "map",
+    "k0": 1,
+    "k": 1,
+    "n": "أسرة واحدة… 17 سنة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 114.08,
+   "end": 116.53,
+   "line": "وهكذا صارت الدولة كلها في يد أسرة واحدة… سبع عشرة سنة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "map",
+    "k0": 1,
+    "k": 1,
+    "n": "أسرة واحدة… 17 سنة",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 116.53,
+   "end": 119.96,
+   "line": "والخليفة لا يبقى في بغداد كثيرا، فقد اتخذ الرقة على الفرات وطنا، والبلاط يتنقل بين المدينتين.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "day",
+    "city": "الرقة",
+    "camels": true,
+    "lbl": "الرقة على الفرات",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 119.96,
+   "end": 123.61,
+   "line": "والخليفة لا يبقى في بغداد كثيرا، فقد اتخذ الرقة على الفرات وطنا، والبلاط يتنقل بين المدينتين.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "day",
+    "city": "الرقة",
+    "camels": true,
+    "lbl": "الرقة على الفرات",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 123.61,
+   "end": 125.95,
+   "line": "لكنك تبقى أقرب الناس إليه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "HARUN",
+      0.62,
+      "talk",
+      "joy",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.42,
+    "yex": "smile",
+    "pose": "talk"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 125.95,
+   "end": 129.93,
+   "line": "وأنت تبتسم له… وفي رأسك تاريخ واحد لا يفارقك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "crowd": [
+     [
+      "HARUN",
+      0.62,
+      "talk",
+      "joy",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.42,
+    "yex": "worried",
+    "pose": "stand",
+    "lbl": "تاريخ لا يفارقك…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 129.93,
+   "end": 133.91,
+   "line": "شهر المحرم، سنة مئة وسبع وثمانين للهجرة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "محرم 187هـ",
+    "m": "يناير 803م",
+    "sub": "التاريخ الذي تعرفه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 133.91,
+   "end": 136.18,
+   "line": "فقد قرأت في دروس التاريخ ما سيحدث فيه لجعفر… أي لك أنت.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري",
+     "الجهشياري",
+     "المسعودي",
+     "ابن خلدون"
+    ],
+    "lbl": "ما سيحدث لجعفر… أي لك",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 136.18,
+   "end": 138.53,
+   "line": "فقد قرأت في دروس التاريخ ما سيحدث فيه لجعفر… أي لك أنت.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري",
+     "الجهشياري",
+     "المسعودي",
+     "ابن خلدون"
+    ],
+    "lbl": "ما سيحدث لجعفر… أي لك",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 138.53,
+   "end": 140.37,
+   "line": "فهل تستطيع أن تغيره؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "فهل تستطيع أن تغيّره؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 140.37,
+   "end": 142.52,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب مما تظن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "في آخر القصة شيء حقيقي…",
+    "small": "أغرب مما تظن"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 142.52,
+   "end": 145.03,
+   "line": "وتذكر: في آخر القصة شيء حقيقي… أغرب مما تظن.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "في آخر القصة شيء حقيقي…",
+    "small": "أغرب مما تظن",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 145.03,
+   "end": 148.59,
+   "line": "لكن النعمة الكبيرة… تصنع أعداء كبارا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 2,
+    "lbl": "النعمة تصنع أعداء",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 148.59,
+   "end": 150.8,
+   "line": "تبني لنفسك دارا، ويروى أنك أنفقت عليها نحو عشرين مليون درهم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "y": true,
+    "yx": 0.4,
+    "yex": "joy",
+    "pose": "cheer",
+    "lbl": "نحو 20 مليون درهم!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 150.8,
+   "end": 153.25,
+   "line": "تبني لنفسك دارا، ويروى أنك أنفقت عليها نحو عشرين مليون درهم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "y": true,
+    "yx": 0.4,
+    "yex": "joy",
+    "pose": "cheer",
+    "lbl": "نحو 20 مليون درهم!",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 153.25,
+   "end": 156.62,
+   "line": "فيحذرك أخو الخليفة، كما يروي الطبري: «وهو شيء لا آمنه عليك غدا بين يدي أمير المؤمنين.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "crowd": [
+     [
+      "COURT2",
+      0.64,
+      "explain",
+      "worried",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.38,
+    "yex": "surprised",
+    "say": "لا آمنه عليك غدًا…",
+    "sx": 0.64
+   },
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 156.62,
+   "end": 159.91,
+   "line": "فيحذرك أخو الخليفة، كما يروي الطبري: «وهو شيء لا آمنه عليك غدا بين يدي أمير المؤمنين.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "day",
+    "crowd": [
+     [
+      "COURT2",
+      0.64,
+      "explain",
+      "worried",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.38,
+    "yex": "surprised",
+    "say": "لا آمنه عليك غدًا…",
+    "sx": 0.64,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 159.91,
+   "end": 163.41,
+   "line": "صديق يقول لك بأدب: هذا البيت قد يقتلك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "هذا البيت…",
+    "small": "قد يقتلك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s061",
+   "start": 163.41,
+   "end": 165.78,
+   "line": "وفي القصر رجل يسعى ضدكم: حاجب الخليفة، الرجل الذي يقف على بابه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 3,
+    "lbl": "حاجب الخليفة",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s062",
+   "start": 165.78,
+   "end": 168.19,
+   "line": "وفي القصر رجل يسعى ضدكم: حاجب الخليفة، الرجل الذي يقف على بابه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 3,
+    "lbl": "حاجب الخليفة",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s063",
+   "start": 168.19,
+   "end": 171.7,
+   "line": "والأقسى؟ أن من أشد الساعين عليكم، كما يقول ابن خلدون… أخوالك أنت، أهل أمك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 4,
+    "lbl": "أخوالك أنت!",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "ls": 60
+   },
+   "notes": ""
+  },
+  {
+   "id": "s064",
+   "start": 171.7,
+   "end": 175.23,
+   "line": "والأقسى؟ أن من أشد الساعين عليكم، كما يقول ابن خلدون… أخوالك أنت، أهل أمك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 4,
+    "lbl": "أخوالك أنت!",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "ls": 60,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s065",
+   "start": 175.23,
+   "end": 178.86,
+   "line": "ثم ترفع إلى الخليفة رقعة شعر، فيها: «هذا ابن يحيى قد غدا مالكا… مثلك، ما بينكما حد.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "decree",
+    "head": "رقعة إلى الخليفة",
+    "text": "مثلك… ما بينكما حد",
+    "sealAt": 99
+   },
+   "notes": ""
+  },
+  {
+   "id": "s066",
+   "start": 178.86,
+   "end": 182.33,
+   "line": "ثم ترفع إلى الخليفة رقعة شعر، فيها: «هذا ابن يحيى قد غدا مالكا… مثلك، ما بينكما حد.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "decree",
+    "head": "رقعة إلى الخليفة",
+    "text": "مثلك… ما بينكما حد",
+    "sealAt": 99,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s067",
+   "start": 182.33,
+   "end": 185.44,
+   "line": "ويوما يدخل أبوك على الخليفة كعادته… فلا يقوم له الغلمان، فقد أمروا بذلك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "crowd": [
+     [
+      "YAHYA",
+      0.76,
+      "stand",
+      "sad",
+      -1,
+      true
+     ],
+     [
+      "ABGUARD",
+      0.12,
+      "stand",
+      "neutral",
+      1
+     ],
+     [
+      "ABGUARD",
+      0.92,
+      "stand",
+      "neutral",
+      -1
+     ]
+    ],
+    "hex": "neutral",
+    "lbl": "لم يقم له أحد",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s068",
+   "start": 185.44,
+   "end": 188.17,
+   "line": "ويوما يدخل أبوك على الخليفة كعادته… فلا يقوم له الغلمان، فقد أمروا بذلك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "crowd": [
+     [
+      "YAHYA",
+      0.76,
+      "stand",
+      "sad",
+      -1,
+      true
+     ],
+     [
+      "ABGUARD",
+      0.12,
+      "stand",
+      "neutral",
+      1
+     ],
+     [
+      "ABGUARD",
+      0.92,
+      "stand",
+      "neutral",
+      -1
+     ]
+    ],
+    "hex": "neutral",
+    "lbl": "لم يقم له أحد",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s069",
+   "start": 188.17,
+   "end": 190.29,
+   "line": "وترى وجه أبيك يتغير.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YAHYA",
+    "set": "home",
+    "expr": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s070",
+   "start": 190.29,
+   "end": 193.08,
+   "line": "فتفهم: كل كلمة هنا تحسب… وكل ابتسامة قد تكون فخا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 4,
+    "y": true,
+    "yx": 0.75,
+    "yex": "scared",
+    "lbl": "كل ابتسامة… فخ",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s071",
+   "start": 193.08,
+   "end": 195.51,
+   "line": "فتفهم: كل كلمة هنا تحسب… وكل ابتسامة قد تكون فخا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "whisper",
+    "eyes": 4,
+    "y": true,
+    "yx": 0.75,
+    "yex": "scared",
+    "lbl": "كل ابتسامة… فخ",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s072",
+   "start": 195.51,
+   "end": 197.8,
+   "line": "وتذكر: ما الذي لم يقله الرشيد لأحد؟ الجواب في آخر القصة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الذي لم يقله الرشيد لأحد؟",
+    "small": "الجواب في آخر القصة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s073",
+   "start": 197.8,
+   "end": 200.49,
+   "line": "وتذكر: ما الذي لم يقله الرشيد لأحد؟ الجواب في آخر القصة.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "ما الذي لم يقله الرشيد لأحد؟",
+    "small": "الجواب في آخر القصة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s074",
+   "start": 200.49,
+   "end": 203.39,
+   "line": "لكن الخطر لا يأتي من الحساد وحدهم.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "لكن الخطر…",
+    "small": "لا يأتي من الحساد وحدهم"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s075",
+   "start": 203.39,
+   "end": 207.33,
+   "line": "في المجلس، تبكي امرأة وهي تحكي عن ابنها المسجون.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "MOMT",
+      0.66,
+      "reach",
+      "cry",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "neutral",
+    "pose": "sit"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s076",
+   "start": 207.33,
+   "end": 210.97,
+   "line": "وأنت تسمعها… وعقلك في رسائل الخليفة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "MOMT",
+      0.66,
+      "reach",
+      "cry",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "sleepy",
+    "pose": "sit",
+    "lbl": "عقلك في رسائل الخليفة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s077",
+   "start": 210.97,
+   "end": 212.23,
+   "line": "ثم تنتبه فجأة:",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "YOUVIZ",
+    "set": "home",
+    "expr": "shocked"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s078",
+   "start": 212.23,
+   "end": 214.49,
+   "line": "متى صرت لا تشعر بالناس؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "متى صرت لا تشعر بالناس؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s079",
+   "start": 214.49,
+   "end": 216.27,
+   "line": "وهذا ليس خيالا كله.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.2,
+    "k": 0.2,
+    "lbl": "وهذا ليس خيالًا كله",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s080",
+   "start": 216.27,
+   "end": 220.4,
+   "line": "ففي دراسة صغيرة نشرت سنة ألفين وأربع عشرة، جعل باحثون في كندا بعض المشاركين يتذكرون لحظة كانوا فيها أصحاب سلطة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.2,
+    "k": 0.8,
+    "kt": 3,
+    "n": "دراسة كندية — 2014"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s081",
+   "start": 220.4,
+   "end": 224.57,
+   "line": "ففي دراسة صغيرة نشرت سنة ألفين وأربع عشرة، جعل باحثون في كندا بعض المشاركين يتذكرون لحظة كانوا فيها أصحاب سلطة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.2,
+    "k": 0.8,
+    "kt": 3,
+    "n": "دراسة كندية — 2014",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s082",
+   "start": 224.57,
+   "end": 226.45,
+   "line": "خمسة وأربعون شخصا فقط.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.5,
+    "k": 0.5,
+    "n": "45 شخصًا فقط"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s083",
+   "start": 226.45,
+   "end": 229.67,
+   "line": "ثم شاهدوا فيديو ليد تضغط كرة مطاطية.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.4,
+    "k": 0.4,
+    "n": "يد تضغط كرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s084",
+   "start": 229.67,
+   "end": 232.93,
+   "line": "وقاس الباحثون استجابة أدمغتهم بتحفيز مغناطيسي.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.4,
+    "k": 0.6,
+    "n": "تحفيز مغناطيسي"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s085",
+   "start": 232.93,
+   "end": 236.68,
+   "line": "فوجدوا أن أدمغة من تذكروا السلطة كانت تحاكي حركة اليد أقل… من أدمغة من تذكروا أنهم كانوا تحت سلطة غيرهم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.3,
+    "k": 1,
+    "kt": 2.5,
+    "n": "السلطة ↑ … المحاكاة ↓"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s086",
+   "start": 236.68,
+   "end": 240.89,
+   "line": "فوجدوا أن أدمغة من تذكروا السلطة كانت تحاكي حركة اليد أقل… من أدمغة من تذكروا أنهم كانوا تحت سلطة غيرهم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.3,
+    "k": 1,
+    "kt": 2.5,
+    "n": "السلطة ↑ … المحاكاة ↓",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s087",
+   "start": 240.89,
+   "end": 243.98,
+   "line": "دراسة واحدة، وأثر بعد تمرين قصير… وبعض التجارب القريبة منها فشلت إعادتها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "دراسة واحدة…",
+    "small": "وبعض التجارب القريبة فشلت إعادتها"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s088",
+   "start": 243.98,
+   "end": 247.23,
+   "line": "دراسة واحدة، وأثر بعد تمرين قصير… وبعض التجارب القريبة منها فشلت إعادتها.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "دراسة واحدة…",
+    "small": "وبعض التجارب القريبة فشلت إعادتها",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s089",
+   "start": 247.23,
+   "end": 250.94,
+   "line": "لكنها تطرح سؤالا مخيفا: إن كانت دقائق من الشعور بالسلطة قد تفعل هذا… فماذا تفعل سنوات؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "دقائق تفعل هذا…",
+    "small": "فماذا تفعل سنوات؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s090",
+   "start": 250.94,
+   "end": 254.53,
+   "line": "لكنها تطرح سؤالا مخيفا: إن كانت دقائق من الشعور بالسلطة قد تفعل هذا… فماذا تفعل سنوات؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "worried",
+    "big": "دقائق تفعل هذا…",
+    "small": "فماذا تفعل سنوات؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s091",
+   "start": 254.53,
+   "end": 257.72,
+   "line": "وإذا أعجبتك القصة حتى الآن، فاضغط زر الإعجاب، واشترك في القناة… فأمامنا ما هو أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامنا ما هو أغرب"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s092",
+   "start": 257.72,
+   "end": 261.15,
+   "line": "وإذا أعجبتك القصة حتى الآن، فاضغط زر الإعجاب، واشترك في القناة… فأمامنا ما هو أغرب.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "فأمامنا ما هو أغرب",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s093",
+   "start": 261.15,
+   "end": 264.87,
+   "line": "وهنا تتخذ قرارك الأول: ستهرب قبل المحرم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "dusk",
+    "y": true,
+    "yx": 0.4,
+    "yex": "determined",
+    "pose": "ready",
+    "lbl": "ستهرب قبل المحرم!",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s094",
+   "start": 264.87,
+   "end": 268.15,
+   "line": "لكنك تتذكر ما كتبه الطبري عن تلك الليلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري"
+    ],
+    "lbl": "تلك الليلة…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s095",
+   "start": 268.15,
+   "end": 272.27,
+   "line": "لم يؤخذ جعفر وحده. أحيط بأبيه يحيى وجميع ولده…",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "YAHYA",
+      0.4,
+      "sit",
+      "sad",
+      1
+     ],
+     [
+      "FADL",
+      0.62,
+      "stand",
+      "sad",
+      -1
+     ]
+    ],
+    "lbl": "أحيط بأبيه وجميع ولده",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s096",
+   "start": 272.27,
+   "end": 275.63,
+   "line": "ونودي في الناس: «ألا أمان لمن آواهم».",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "lbl": "«ألا أمان لمن آواهم»",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "ls": 56
+   },
+   "notes": ""
+  },
+  {
+   "id": "s097",
+   "start": 275.63,
+   "end": 279.65,
+   "line": "فلو هربت وحدك… لبقي أبوك وأخوك يدفعان الثمن.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "YAHYA",
+      0.4,
+      "sit",
+      "sad",
+      1
+     ],
+     [
+      "FADL",
+      0.62,
+      "stand",
+      "sad",
+      -1
+     ]
+    ],
+    "lbl": "أبوك وأخوك يدفعان الثمن",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s098",
+   "start": 279.65,
+   "end": 281.95,
+   "line": "ومن يخفيك… يصير مثلك.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "ومن يخفيك…",
+    "small": "يصير مثلك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s099",
+   "start": 281.95,
+   "end": 284.14,
+   "line": "فتذهب إلى أبيك، الشيخ الذي يناديه الخليفة نفسه: يا أبت.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "YAHYA",
+      0.64,
+      "sit",
+      "neutral",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "worried"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s100",
+   "start": 284.14,
+   "end": 286.67,
+   "line": "فتذهب إلى أبيك، الشيخ الذي يناديه الخليفة نفسه: يا أبت.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "YAHYA",
+      0.64,
+      "sit",
+      "neutral",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "worried",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s101",
+   "start": 286.67,
+   "end": 289.38,
+   "line": "وتقول له: «يا أبي، لنترك المناصب الآن… قبل أن يفوت الوقت.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "YAHYA",
+      0.64,
+      "sit",
+      "neutral",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "worried",
+    "pose": "explain",
+    "say": "يا أبي… لنترك المناصب الآن",
+    "sx": 0.36
+   },
+   "notes": ""
+  },
+  {
+   "id": "s102",
+   "start": 289.38,
+   "end": 291.59,
+   "line": "وتقول له: «يا أبي، لنترك المناصب الآن… قبل أن يفوت الوقت.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "YAHYA",
+      0.64,
+      "sit",
+      "neutral",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "worried",
+    "pose": "explain",
+    "say": "يا أبي… لنترك المناصب الآن",
+    "sx": 0.36,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s103",
+   "start": 291.59,
+   "end": 294.67,
+   "line": "فينظر إليك طويلا… ولا يجيب.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YAHYA",
+    "set": "home",
+    "expr": "sad"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s104",
+   "start": 294.67,
+   "end": 298.7,
+   "line": "وكل ليلة تسأل نفسك: ما الخطأ الذي سيسقطنا؟ أهو المال؟ أم القرب؟ أم شيء لا يعرفه أحد؟",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "y": true,
+    "yx": 0.5,
+    "yex": "thinking",
+    "pose": "think",
+    "lbl": "المال؟ القرب؟ أم شيء لا يعرفه أحد؟",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s105",
+   "start": 298.7,
+   "end": 302.41,
+   "line": "وكل ليلة تسأل نفسك: ما الخطأ الذي سيسقطنا؟ أهو المال؟ أم القرب؟ أم شيء لا يعرفه أحد؟",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "y": true,
+    "yx": 0.5,
+    "yex": "thinking",
+    "pose": "think",
+    "lbl": "المال؟ القرب؟ أم شيء لا يعرفه أحد؟",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s106",
+   "start": 302.41,
+   "end": 304.53,
+   "line": "وما زال أمامك أغرب جزء.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "وما زال أمامك…",
+    "small": "أغرب جزء"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s107",
+   "start": 304.53,
+   "end": 308.89,
+   "line": "ثم يأتي الحج، فتخرج مع الخليفة إلى مكة، ومعكم أبوك.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "day",
+    "city": "مكة",
+    "camels": true,
+    "lbl": "الحج — 186هـ",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s108",
+   "start": 308.89,
+   "end": 312.18,
+   "line": "وعند الكعبة، يتعلق أبوك بأستارها، ومعه أخ لك، يروي عنه الطبري أنه سمعه يدعو:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري"
+    ],
+    "lbl": "سمعه ابنه يدعو عند الكعبة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s109",
+   "start": 312.18,
+   "end": 315.55,
+   "line": "وعند الكعبة، يتعلق أبوك بأستارها، ومعه أخ لك، يروي عنه الطبري أنه سمعه يدعو:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري"
+    ],
+    "lbl": "سمعه ابنه يدعو عند الكعبة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s110",
+   "start": 315.55,
+   "end": 321.65,
+   "line": "«اللهم إن كنت تعاقبني فاجعل عقوبتي في الدنيا، وإن أحاط ذلك بسمعي وبصري، ومالي وولدي.»",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«اللهم إن كنت تعاقبني فاجعل عقوبتي في الدنيا… ومالي وولدي»",
+    "set": "archive",
+    "coral": false,
+    "size": 48
+   },
+   "notes": ""
+  },
+  {
+   "id": "s111",
+   "start": 321.65,
+   "end": 326.21,
+   "line": "وولدي… وحين يحكيه لك أخوك، تشعر ببرد في ظهرك.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUVIZ",
+    "set": "home",
+    "expr": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s112",
+   "start": 326.21,
+   "end": 328.67,
+   "line": "هل يعرف أبوك ما تعرفه أنت؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "scared",
+    "big": "هل يعرف أبوك…",
+    "small": "ما تعرفه أنت؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s113",
+   "start": 328.67,
+   "end": 330.58,
+   "line": "وفي طريق العودة، يدخل شهر المحرم… الشهر الذي تخافه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "محرم 187هـ",
+    "m": "يناير 803م",
+    "sub": "الشهر الذي تخافه"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s114",
+   "start": 330.58,
+   "end": 333.27,
+   "line": "وفي طريق العودة، يدخل شهر المحرم… الشهر الذي تخافه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "محرم 187هـ",
+    "m": "يناير 803م",
+    "sub": "الشهر الذي تخافه",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s115",
+   "start": 333.27,
+   "end": 335.96,
+   "line": "ثم تركبون السفن في الفرات، حتى تنزلوا موضعا يسمى العمر، قرب الأنبار.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "dusk",
+    "city": "العمر — قرب الأنبار",
+    "lbl": "على الفرات",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s116",
+   "start": 335.96,
+   "end": 338.47,
+   "line": "ثم تركبون السفن في الفرات، حتى تنزلوا موضعا يسمى العمر، قرب الأنبار.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "dusk",
+    "city": "العمر — قرب الأنبار",
+    "lbl": "على الفرات",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s117",
+   "start": 338.47,
+   "end": 341.16,
+   "line": "وفي النهار يأخذك الخليفة إلى الصيد. يوم كامل معا، كأن شيئا لم يتغير.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "day",
+    "camels": true,
+    "crowd": [
+     [
+      "HARUN",
+      0.62,
+      "point",
+      "joy",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.4,
+    "yex": "smile",
+    "pose": "ready",
+    "lbl": "يوم صيد كامل",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s118",
+   "start": 341.16,
+   "end": 344.03,
+   "line": "وفي النهار يأخذك الخليفة إلى الصيد. يوم كامل معا، كأن شيئا لم يتغير.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "road",
+    "tod": "day",
+    "camels": true,
+    "crowd": [
+     [
+      "HARUN",
+      0.62,
+      "point",
+      "joy",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.4,
+    "yex": "smile",
+    "pose": "ready",
+    "lbl": "يوم صيد كامل",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s119",
+   "start": 344.03,
+   "end": 347.85,
+   "line": "وعند الفراق يضمك إلى صدره، ويقول، كما يروي الطبري:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "bridge": false,
+    "crowd": [
+     [
+      "HARUN",
+      0.55,
+      "reach",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.45,
+    "yex": "sad",
+    "lbl": "كما يروي الطبري",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s120",
+   "start": 347.85,
+   "end": 352.09,
+   "line": "«لولا أني على الجلوس الليلة مع النساء… لم أفارقك.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "bridge": false,
+    "crowd": [
+     [
+      "HARUN",
+      0.55,
+      "reach",
+      "joy",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.45,
+    "yex": "sad",
+    "say": "لولا أني على الجلوس الليلة… لم أفارقك",
+    "sx": 0.55,
+    "sy": 0.26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s121",
+   "start": 352.09,
+   "end": 354.43,
+   "line": "وأنت تعرف أن هذا آخر عناق.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUVIZ",
+    "set": "home",
+    "expr": "cry"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s122",
+   "start": 354.43,
+   "end": 357.08,
+   "line": "تكاد تسأله: لماذا؟… لكنك تضمه أنت أيضا، وتبتسم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "bridge": false,
+    "crowd": [
+     [
+      "HARUN",
+      0.53,
+      "reach",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.47,
+    "yex": "sad",
+    "pose": "reach",
+    "lbl": "لماذا؟",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s123",
+   "start": 357.08,
+   "end": 359.41,
+   "line": "تكاد تسأله: لماذا؟… لكنك تضمه أنت أيضا، وتبتسم.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "bridge": false,
+    "crowd": [
+     [
+      "HARUN",
+      0.53,
+      "reach",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.47,
+    "yex": "sad",
+    "pose": "reach",
+    "lbl": "لماذا؟",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s124",
+   "start": 359.41,
+   "end": 362.43,
+   "line": "ثم يأتي الليل… والجواب يقترب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "lbl": "والجواب يقترب…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s125",
+   "start": 362.43,
+   "end": 366.57,
+   "line": "في مجلسك طبيب، ومغن أعمى يغنيك بيتا يرويه الطبري:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.7,
+      "sit",
+      "neutral",
+      -1
+     ],
+     [
+      "COURT2",
+      0.18,
+      "sit",
+      "sad",
+      1
+     ]
+    ],
+    "y": true,
+    "yx": 0.45,
+    "yex": "sad",
+    "pose": "sit"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s126",
+   "start": 366.57,
+   "end": 370.95,
+   "line": "«فلا تبعد فكل فتى سيأتي… عليه الموت يطرق أو يغادي.»",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«فلا تبعد فكل فتى سيأتي… عليه الموت يطرق أو يغادي»",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": ""
+  },
+  {
+   "id": "s127",
+   "start": 370.95,
+   "end": 374.83,
+   "line": "وفجأة يدخل مسرور، خادم الخليفة، ومعه جند.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "crowd": [
+     [
+      "MASRUR",
+      0.6,
+      "point",
+      "angry",
+      -1,
+      {
+       "torch": true
+      }
+     ],
+     [
+      "ABGUARD",
+      0.78,
+      "stand",
+      "neutral",
+      -1,
+      {
+       "torch": true
+      }
+     ]
+    ],
+    "y": true,
+    "yx": 0.3,
+    "yex": "scared"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s128",
+   "start": 374.83,
+   "end": 377.7,
+   "line": "تطلب أن تدخل فتوصي، فيقول، كما يروي الطبري: «أما الدخول فلا سبيل إليه،",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "crowd": [
+     [
+      "MASRUR",
+      0.6,
+      "stand",
+      "neutral",
+      -1,
+      {
+       "torch": true
+      }
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "sad",
+    "pose": "explain",
+    "say": "أما الدخول فلا سبيل إليه…",
+    "sx": 0.6
+   },
+   "notes": ""
+  },
+  {
+   "id": "s129",
+   "start": 377.7,
+   "end": 380.21,
+   "line": "تطلب أن تدخل فتوصي، فيقول، كما يروي الطبري: «أما الدخول فلا سبيل إليه،",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "crowd": [
+     [
+      "MASRUR",
+      0.6,
+      "stand",
+      "neutral",
+      -1,
+      {
+       "torch": true
+      }
+     ]
+    ],
+    "y": true,
+    "yx": 0.36,
+    "yex": "sad",
+    "pose": "explain",
+    "say": "أما الدخول فلا سبيل إليه…",
+    "sx": 0.6,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s130",
+   "start": 380.21,
+   "end": 381.87,
+   "line": "ولكن أوص بما شئت.»",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "sad",
+    "big": "«أوصِ بما شئت»"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s131",
+   "start": 381.87,
+   "end": 384.15,
+   "line": "وهنا يأتي قرارك الأخير.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "وهنا يأتي قرارك الأخير"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s132",
+   "start": 384.15,
+   "end": 386.6,
+   "line": "خلفك الفرات، والظلام كثيف… وربما تستطيع أن تهرب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "night",
+    "bridge": false,
+    "y": true,
+    "yx": 0.5,
+    "yex": "worried",
+    "pose": "ready",
+    "lbl": "ربما تستطيع أن تهرب…",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s133",
+   "start": 386.6,
+   "end": 388.67,
+   "line": "خلفك الفرات، والظلام كثيف… وربما تستطيع أن تهرب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "night",
+    "bridge": false,
+    "y": true,
+    "yx": 0.5,
+    "yex": "worried",
+    "pose": "ready",
+    "lbl": "ربما تستطيع أن تهرب…",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s134",
+   "start": 388.67,
+   "end": 390.98,
+   "line": "لكنك تتذكر أباك وأخاك… وتلك الكلمة: «ألا أمان لمن آواهم».",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "YAHYA",
+      0.4,
+      "sit",
+      "sad",
+      1
+     ],
+     [
+      "FADL",
+      0.62,
+      "stand",
+      "sad",
+      -1
+     ]
+    ],
+    "lbl": "«ألا أمان لمن آواهم»",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s135",
+   "start": 390.98,
+   "end": 393.43,
+   "line": "لكنك تتذكر أباك وأخاك… وتلك الكلمة: «ألا أمان لمن آواهم».",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "YAHYA",
+      0.4,
+      "sit",
+      "sad",
+      1
+     ],
+     [
+      "FADL",
+      0.62,
+      "stand",
+      "sad",
+      -1
+     ]
+    ],
+    "lbl": "«ألا أمان لمن آواهم»",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s136",
+   "start": 393.43,
+   "end": 394.243,
+   "line": "فتبقى.",
+   "scene": "face home",
+   "set": "home",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "face",
+    "who": "YOUVIZ",
+    "set": "home",
+    "expr": "determined"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s137",
+   "start": 394.243,
+   "end": 398.57,
+   "line": "تعتق مماليكك، كما فعل جعفر حقا في تلك الليلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "home",
+    "tod": "night",
+    "crowd": [
+     [
+      "COURT1",
+      0.7,
+      "cheer",
+      "cry",
+      -1
+     ],
+     [
+      "COURT2",
+      0.85,
+      "stand",
+      "cry",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.4,
+    "yex": "sad",
+    "pose": "explain",
+    "lbl": "كما فعل جعفر حقًا",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s138",
+   "start": 398.57,
+   "end": 401.58,
+   "line": "ثم تكتب رسالة قصيرة لأبيك: «يا أبت، لم أهرب… حتى لا تدفعوا أنتم ثمن هروبي.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "يا أبتِ… لم أهرب",
+    "drop": 9,
+    "n": "رسالة إلى أبيك"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s139",
+   "start": 401.58,
+   "end": 404.91,
+   "line": "ثم تكتب رسالة قصيرة لأبيك: «يا أبت، لم أهرب… حتى لا تدفعوا أنتم ثمن هروبي.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "يا أبتِ… لم أهرب",
+    "drop": 9,
+    "n": "رسالة إلى أبيك",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s140",
+   "start": 404.91,
+   "end": 405.71,
+   "line": "سامحني.»",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "سامحني",
+    "drop": 9
+   },
+   "notes": ""
+  },
+  {
+   "id": "s141",
+   "start": 405.71,
+   "end": 408.32,
+   "line": "وتطوي الرسالة… وينطفئ السراج. ولا يطلع عليك الصباح.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -18
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "patrol": false,
+    "lbl": "ولا يطلع عليك الصباح",
+    "ly": 0.14,
+    "lc": "#ff8a7a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s142",
+   "start": 408.32,
+   "end": 411.17,
+   "line": "وتطوي الرسالة… وينطفئ السراج. ولا يطلع عليك الصباح.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "night",
+    "patrol": false,
+    "lbl": "ولا يطلع عليك الصباح",
+    "ly": 0.14,
+    "lc": "#ff8a7a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s143",
+   "start": 411.17,
+   "end": 412.41,
+   "line": "والآن تعرف الجواب.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "والآن تعرف الجواب"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s144",
+   "start": 412.41,
+   "end": 415.93,
+   "line": "هارون الرشيد لم يقل لأحد لماذا قتل صديقه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "hex": "neutral",
+    "lbl": "لم يقل لأحد لماذا",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s145",
+   "start": 415.93,
+   "end": 419.13,
+   "line": "لا يوجد في المصادر تصريح واحد منه بالسبب.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "الطبري",
+     "الجهشياري",
+     "المسعودي",
+     "ابن خلدون"
+    ],
+    "lbl": "لا تصريح واحد منه بالسبب",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s146",
+   "start": 419.13,
+   "end": 426.39,
+   "line": "حتى الطبري، من أقدم من كتبوا القصة، قال: «أما سبب غضبه عليه الذي قتله عنده، فإنه مختلف فيه.»",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«أما سبب غضبه عليه… فإنه مختلف فيه»",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": ""
+  },
+  {
+   "id": "s147",
+   "start": 426.39,
+   "end": 429.38,
+   "line": "قيل: بسبب ثائر علوي سلمه الرشيد إلى جعفر ليحبسه، فأطلقه جعفر سرا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "bars": true,
+    "crowd": [
+     [
+      "COURT2",
+      0.5,
+      "stand",
+      "neutral",
+      1
+     ]
+    ],
+    "lbl": "ثائر علوي… أُطلق سرًّا",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s148",
+   "start": 429.38,
+   "end": 432.43,
+   "line": "قيل: بسبب ثائر علوي سلمه الرشيد إلى جعفر ليحبسه، فأطلقه جعفر سرا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "bars": true,
+    "crowd": [
+     [
+      "COURT2",
+      0.5,
+      "stand",
+      "neutral",
+      1
+     ]
+    ],
+    "lbl": "ثائر علوي… أُطلق سرًّا",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s149",
+   "start": 432.43,
+   "end": 436.43,
+   "line": "ورأى ابن خلدون أن البرامكة صاروا شركاء للخليفة في سلطانه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "map",
+    "k0": 1,
+    "k": 1,
+    "n": "شركاء في السلطان"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s150",
+   "start": 436.43,
+   "end": 438.78,
+   "line": "أما الحكاية الأشهر عن العباسة أخت الرشيد… فقد كذبها ابن خلدون نفسه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "ابن خلدون"
+    ],
+    "lbl": "كذّب حكاية العباسة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s151",
+   "start": 438.78,
+   "end": 441.91,
+   "line": "أما الحكاية الأشهر عن العباسة أخت الرشيد… فقد كذبها ابن خلدون نفسه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "books",
+    "names": [
+     "ابن خلدون"
+    ],
+    "lbl": "كذّب حكاية العباسة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s152",
+   "start": 441.91,
+   "end": 444.63,
+   "line": "لكن الأغرب هو كيف كتم الرشيد خطته.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "surprised",
+    "big": "لكن الأغرب…",
+    "small": "كيف كتم الرشيد خطته"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s153",
+   "start": 444.63,
+   "end": 447.18,
+   "line": "فقبل الضربة، استدعى صاحب شرطته في بغداد، وقال له، كما يروي الطبري:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "crowd": [
+     [
+      "ABGUARD",
+      0.72,
+      "stand",
+      "neutral",
+      -1
+     ]
+    ],
+    "hpose": "explain",
+    "hex": "angry",
+    "lbl": "صاحب الشرطة في بغداد",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s154",
+   "start": 447.18,
+   "end": 450.01,
+   "line": "فقبل الضربة، استدعى صاحب شرطته في بغداد، وقال له، كما يروي الطبري:",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "crowd": [
+     [
+      "ABGUARD",
+      0.72,
+      "stand",
+      "neutral",
+      -1
+     ]
+    ],
+    "hpose": "explain",
+    "hex": "angry",
+    "lbl": "صاحب الشرطة في بغداد",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s155",
+   "start": 450.01,
+   "end": 455.27,
+   "line": "«قد بعثت إليك في أمر… لو علم به زر قميصي، رميت به في الفرات.»",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«لو علم به زرّ قميصي… رميت به في الفرات»",
+    "set": "archive",
+    "coral": false,
+    "size": 54
+   },
+   "notes": ""
+  },
+  {
+   "id": "s156",
+   "start": 455.27,
+   "end": 459.51,
+   "line": "سر لم يأمن عليه زر قميصه… ولم يشرح سببه لأحد.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "سرّ لم يأمن عليه زرّ قميصه",
+    "small": "ولم يشرح سببه لأحد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s157",
+   "start": 459.51,
+   "end": 462.73,
+   "line": "والآن… ما الحقيقي في هذه القصة؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "ما الحقيقي في هذه القصة؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s158",
+   "start": 462.73,
+   "end": 467.44,
+   "line": "جعفر بن يحيى البرمكي حقيقي. قتل في ليلة من أواخر يناير سنة ثمانمئة وثلاث، في العمر قرب الأنبار، وعمره سبع وثلاثون سنة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "أواخر يناير 803م",
+    "m": "العمر — قرب الأنبار",
+    "sub": "جعفر — 37 سنة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s159",
+   "start": 467.44,
+   "end": 472.31,
+   "line": "جعفر بن يحيى البرمكي حقيقي. قتل في ليلة من أواخر يناير سنة ثمانمئة وثلاث، في العمر قرب الأنبار، وعمره سبع وثلاثون سنة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "أواخر يناير 803م",
+    "m": "العمر — قرب الأنبار",
+    "sub": "جعفر — 37 سنة",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s160",
+   "start": 472.31,
+   "end": 476.47,
+   "line": "وحمل جسده إلى بغداد، وعلق على جسورها فوق دجلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "bridge",
+    "turban": true,
+    "torch": true,
+    "empty": true,
+    "lbl": "جسور بغداد",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s161",
+   "start": 476.47,
+   "end": 479.06,
+   "line": "وفي الليلة نفسها قبض على أبيه وإخوته، وصودرت أموالهم في كل الولايات.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "gold",
+    "rain": false,
+    "lbl": "صودرت أموالهم في كل الولايات",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s162",
+   "start": 479.06,
+   "end": 481.59,
+   "line": "وفي الليلة نفسها قبض على أبيه وإخوته، وصودرت أموالهم في كل الولايات.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "gold",
+    "rain": false,
+    "lbl": "صودرت أموالهم في كل الولايات",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s163",
+   "start": 481.59,
+   "end": 484.92,
+   "line": "وأبوه يحيى، الذي كان الخليفة يناديه: يا أبت… مات في سجن الرقة بعد سنوات قليلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "YAHYA",
+      0.5,
+      "sit",
+      "sad",
+      1
+     ]
+    ],
+    "lbl": "سجن الرقة",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s164",
+   "start": 484.92,
+   "end": 488.29,
+   "line": "وأبوه يحيى، الذي كان الخليفة يناديه: يا أبت… مات في سجن الرقة بعد سنوات قليلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "YAHYA",
+      0.5,
+      "sit",
+      "sad",
+      1
+     ]
+    ],
+    "lbl": "سجن الرقة",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s165",
+   "start": 488.29,
+   "end": 490.72,
+   "line": "ومات أخو جعفر، الفضل، في سجن الرقة أيضا سنة ثمانمئة وثمان…",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "FADL",
+      0.5,
+      "sit",
+      "sad",
+      1
+     ]
+    ],
+    "lbl": "الفضل — 808م",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s166",
+   "start": 490.72,
+   "end": 493.33,
+   "line": "ومات أخو جعفر، الفضل، في سجن الرقة أيضا سنة ثمانمئة وثمان…",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "prison",
+    "crowd": [
+     [
+      "FADL",
+      0.5,
+      "sit",
+      "sad",
+      1
+     ]
+    ],
+    "lbl": "الفضل — 808م",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s167",
+   "start": 493.33,
+   "end": 496.03,
+   "line": "ومات الرشيد بعده بأشهر قليلة.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "throne": true,
+    "lbl": "ومات الرشيد بعده بأشهر",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s168",
+   "start": 496.03,
+   "end": 501.83,
+   "line": "والأغرب؟ يروى أن يحيى لما قيل له: قتل ابنك، قال: «كذلك يقتل ابنه.»",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«كذلك يُقتل ابنه»",
+    "set": "archive",
+    "coral": false,
+    "size": 64
+   },
+   "notes": ""
+  },
+  {
+   "id": "s169",
+   "start": 501.83,
+   "end": 504.8,
+   "line": "وبعد عشر سنوات، سنة ثمانمئة وثلاث عشرة… قتل الأمين، ابن الرشيد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "813م",
+    "m": "قُتل الأمين",
+    "sub": "ابن الرشيد"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s170",
+   "start": 504.8,
+   "end": 507.87,
+   "line": "وبعد عشر سنوات، سنة ثمانمئة وثلاث عشرة… قتل الأمين، ابن الرشيد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "date",
+    "h": "813م",
+    "m": "قُتل الأمين",
+    "sub": "ابن الرشيد",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s171",
+   "start": 507.87,
+   "end": 511.65,
+   "line": "لكن القرب من السلطان لم يكن خطرا في زمن الرشيد وحده.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "القرب من السلطان…",
+    "small": "لم يكن خطرًا في زمن الرشيد وحده"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s172",
+   "start": 511.65,
+   "end": 515.92,
+   "line": "فبعد نحو مئة وثلاثين سنة، قطعت يد الوزير ابن مقلة اليمنى، وهو إمام الخط في زمانه، بأمر من الخليفة وأمير الأمراء.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "بسم الله الرحمن الرحيم",
+    "drop": 2.5,
+    "who": "IBNMUQLA",
+    "n": "ابن مقلة — بعد 130 سنة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s173",
+   "start": 515.92,
+   "end": 519.75,
+   "line": "فبعد نحو مئة وثلاثين سنة، قطعت يد الوزير ابن مقلة اليمنى، وهو إمام الخط في زمانه، بأمر من الخليفة وأمير الأمراء.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "بسم الله الرحمن الرحيم",
+    "drop": 2.5,
+    "who": "IBNMUQLA",
+    "n": "ابن مقلة — بعد 130 سنة",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s174",
+   "start": 519.75,
+   "end": 526.91,
+   "line": "فقال: «خدمت بها الخلفاء، وكتبت بها القرآن الكريم دفعتين… تقطع كما تقطع أيدي اللصوص.»",
+   "scene": "bigline archive",
+   "set": "archive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "bigline",
+    "str": "«خدمت بها الخلفاء، وكتبت بها القرآن دفعتين»",
+    "set": "archive",
+    "coral": false,
+    "size": 50
+   },
+   "notes": ""
+  },
+  {
+   "id": "s175",
+   "start": 526.91,
+   "end": 529.06,
+   "line": "ثم صار يشد القلم على ساعده ويكتب… حتى مات في سجنه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "ويكتب…",
+    "drop": 9,
+    "n": "القلم مشدود على ساعده"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s176",
+   "start": 529.06,
+   "end": 531.51,
+   "line": "ثم صار يشد القلم على ساعده ويكتب… حتى مات في سجنه.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "quill",
+    "text": "ويكتب…",
+    "drop": 9,
+    "n": "القلم مشدود على ساعده",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s177",
+   "start": 531.51,
+   "end": 534.08,
+   "line": "أما الدراسة فحقيقية، لكنها صغيرة، ولا تثبت أن السلطة تقتل التعاطف.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.5,
+    "k": 0.5,
+    "n": "حقيقية… لكنها صغيرة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s178",
+   "start": 534.08,
+   "end": 536.91,
+   "line": "أما الدراسة فحقيقية، لكنها صغيرة، ولا تثبت أن السلطة تقتل التعاطف.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "brain",
+    "k0": 0.5,
+    "k": 0.5,
+    "n": "حقيقية… لكنها صغيرة",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s179",
+   "start": 536.91,
+   "end": 539.72,
+   "line": "والمفارقة أن المصادر تصف البرامكة بالكرم، وبمجلس لا يحجب عنه أحد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "throne": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.2,
+      "stand",
+      "smile",
+      1
+     ],
+     [
+      "COURT2",
+      0.8,
+      "stand",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.5,
+    "yex": "smile",
+    "pose": "sit",
+    "lbl": "الكرم… ومجلس لا يُحجب",
+    "ly": 0.14
+   },
+   "notes": ""
+  },
+  {
+   "id": "s180",
+   "start": 539.72,
+   "end": 541.99,
+   "line": "والمفارقة أن المصادر تصف البرامكة بالكرم، وبمجلس لا يحجب عنه أحد.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "harun": false,
+    "throne": false,
+    "crowd": [
+     [
+      "COURT1",
+      0.2,
+      "stand",
+      "smile",
+      1
+     ],
+     [
+      "COURT2",
+      0.8,
+      "stand",
+      "smile",
+      -1
+     ]
+    ],
+    "y": true,
+    "yx": 0.5,
+    "yex": "smile",
+    "pose": "sit",
+    "lbl": "الكرم… ومجلس لا يُحجب",
+    "ly": 0.14,
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s181",
+   "start": 541.99,
+   "end": 544.92,
+   "line": "فربما لم تغير السلطة البرامكة وحدهم… بل غيرت صديقهم الخليفة أيضا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "hex": "thinking",
+    "lbl": "وغيّرت الخليفة أيضًا؟",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s182",
+   "start": 544.92,
+   "end": 547.73,
+   "line": "فربما لم تغير السلطة البرامكة وحدهم… بل غيرت صديقهم الخليفة أيضا.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "majlis",
+    "hex": "thinking",
+    "lbl": "وغيّرت الخليفة أيضًا؟",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s183",
+   "start": 547.73,
+   "end": 550.64,
+   "line": "أما أنت، وحوارك مع أبيك ورسالتك إليه، والشاعر والمرأة في المجلس… فخيال.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "أما أنت… فخيال",
+    "small": "والحوار والرسالة والشاعر"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s184",
+   "start": 550.64,
+   "end": 553.43,
+   "line": "أما أنت، وحوارك مع أبيك ورسالتك إليه، والشاعر والمرأة في المجلس… فخيال.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "أما أنت… فخيال",
+    "small": "والحوار والرسالة والشاعر",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s185",
+   "start": 553.43,
+   "end": 557.04,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة"
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s186",
+   "start": 557.04,
+   "end": 560.77,
+   "line": "إذا وصلت إلى هنا، فاضغط زر الإعجاب، واشترك في القناة وفعل الجرس… حتى لا تفوتك قصة.",
+   "scene": "insert likesub",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "likesub",
+    "label": "حتى لا تفوتك قصة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": "",
+   "captions": false
+  },
+  {
+   "id": "s187",
+   "start": 560.77,
+   "end": 562.62,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s188",
+   "start": 562.62,
+   "end": 565.23,
+   "line": "وفي الحلقة القادمة: قصة جديدة… أغرب مما تتخيل.",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "smile",
+    "big": "قصة جديدة… أغرب مما تتخيل",
+    "small": "الحلقة القادمة",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s189",
+   "start": 565.23,
+   "end": 568.36,
+   "line": "والآن سؤالي لك: هل تخيلت ذلك حقا؟ لو عرفت نهايتك… هل تبقى قرب السلطان؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "هل تخيلت ذلك حقًا؟",
+    "small": "لو عرفت نهايتك… هل تبقى قرب السلطان؟"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s190",
+   "start": 568.36,
+   "end": 571.35,
+   "line": "والآن سؤالي لك: هل تخيلت ذلك حقا؟ لو عرفت نهايتك… هل تبقى قرب السلطان؟",
+   "scene": "insert frz",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "frz",
+    "sc": "answer",
+    "who": "YOU",
+    "ex": "thinking",
+    "big": "هل تخيلت ذلك حقًا؟",
+    "small": "لو عرفت نهايتك… هل تبقى قرب السلطان؟",
+    "cam": {
+     "z0": 1.12,
+     "z1": 1.2,
+     "x0": 40,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  },
+  {
+   "id": "s191",
+   "start": 571.35,
+   "end": 574.76,
+   "line": "اكتب جوابك في التعليقات… وشارك القصة مع صديق تثق به.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "y": true,
+    "yx": 0.5,
+    "yex": "smile",
+    "pose": "wave",
+    "lbl": "شاركها مع صديق تثق به ❤️",
+    "ly": 0.14,
+    "lc": "#ffd23a"
+   },
+   "notes": ""
+  },
+  {
+   "id": "s192",
+   "start": 574.76,
+   "end": 578.049,
+   "line": "اكتب جوابك في التعليقات… وشارك القصة مع صديق تثق به.",
+   "scene": "insert bg",
+   "set": "",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "tpl": "insert",
+    "kind": "bg",
+    "sc": "tigris",
+    "tod": "dusk",
+    "y": true,
+    "yx": 0.5,
+    "yex": "smile",
+    "pose": "wave",
+    "lbl": "شاركها مع صديق تثق به ❤️",
+    "ly": 0.14,
+    "lc": "#ffd23a",
+    "cam": {
+     "z0": 1.0,
+     "z1": 1.03,
+     "x0": 30,
+     "x1": -20
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "end": 4.27,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 4.27,
+   "end": 12.27,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 12.27,
+   "end": 24.43,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 24.43,
+   "end": 123.61,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 123.61,
+   "end": 200.49,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 200.49,
+   "end": 261.15,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 261.15,
+   "end": 304.53,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 304.53,
+   "end": 328.67,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 328.67,
+   "end": 347.85,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 347.85,
+   "end": 359.41,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 359.41,
+   "end": 393.43,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 393.43,
+   "end": 411.17,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 411.17,
+   "end": 459.51,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 459.51,
+   "end": 536.91,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 536.91,
+   "end": 578.049,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": []
+}

@@ -1,7 +1,7 @@
 # المكتبة البصرية — الشخصيات والخلفيات الموجودة
-مولّد تلقائيًا من projects/dreams بـ tools/library_catalog.py. **راجعه قبل رسم أي شخصية أو خلفية جديدة.**
+مولّد تلقائيًا من projects/barmak بـ tools/library_catalog.py. **راجعه قبل رسم أي شخصية أو خلفية جديدة.**
 
-## الشخصيات (214) — scenes/cast.js
+## الشخصيات (289) — scenes/cast.js
 | الاسم | الشكل | ملاحظة |
 |---|---|---|
 | YOU | `{ top: 'hoodie', color: '#d64a33', head: 'none' }` | يوسف (you), red-orange hoodie |
@@ -218,6 +218,81 @@
 | ARMOND | `{ top: 'tshirt', color: '#5a8ac8', head: 'none', kid: true }` |  |
 | NARCO | `{ top: 'tshirt', color: '#7a6ab0', head: 'curly', headColor: '#3a2a1a' }` |  |
 | MAZUREK | `{ top: 'hoodie', color: '#4a4a5a', head: 'none' }` |  |
+| BLINDMAN | `{ top: 'suit', color: '#5a5a6a', head: 'none', face: 'sunglasses' }` | volunteer in Bach-y-Rita's chair, 1969 |
+| BACHYRITA | `{ top: 'labcoat', face: 'glasses', head: 'none' }` | Paul Bach-y-Rita |
+| VOLUNT | `{ top: 'tshirt', color: '#7a8a9a', head: 'none' }` | Harvard 2008 volunteers (blindfolded) |
+| LOUIS | `{ top: 'suit', color: '#2a3a6a', head: 'curly', headColor: '#3a2a1a', kid: true, face: 'sunglasses' }` | Louis Braille as a boy |
+| EYEDOC | `{ top: 'labcoat', head: 'bun', headColor: '#2a1a10', face: 'glasses' }` | eye doctor in Ashrafieh (fictional) |
+| BLINDWOMAN | `{ top: 'dress', color: '#4a7a8a', head: 'bun', headColor: '#5a4030', face: 'sunglasses' }` | Hamilton et al. 2000 case |
+| ERIK | `{ top: 'tracksuit', color: '#d6382a', color2: '#1a1a1a', head: 'beanie', headColor: '#1a1a1a', face: 'sunglasses' }` | Erik Weihenmayer |
+| KID1 | `{ top: 'tshirt', color: '#e0902a', head: 'none', kid: true }` |  |
+| KID3 | `{ top: 'dress', color: '#3ab0a0', head: 'ponytail', headColor: '#3ab0a0', kid: true }` |  |
+| MOM2 | `{ top: 'dress', color: '#a05a3a', head: 'hood', headColor: '#a05a3a' }` |  |
+| LEILA | `{ top: 'dress', color: '#2fa0c8', head: 'ponytail', headColor: '#2a2026' }` | ليلى، أخت "أنت" المراهقة |
+| MAJED | `{ top: 'suit', color: '#2a2e3a', face: 'glasses', head: 'none' }` | ماجد، المدير |
+| FAHD | `{ top: 'tshirt', color: '#2f8a5a', head: 'cap', headColor: '#1e5a3a' }` | فهد، صديقك |
+| YSF | `{ top: 'hoodie', color: '#3a7ac8', head: 'none', kid: true }` | يوسف، أخوك الصغير |
+| GUARD | `{ top: 'jersey', color: '#2a3a5a', head: 'cap', headColor: '#2a3a5a' }` | حارس بزي رسمي |
+| EXPER | `{ top: 'labcoat', color: '#8a8a8e', head: 'none', face: 'glasses' }` | المجرب بالمعطف الرمادي |
+| VOL | `{ top: 'tshirt', color: '#8a6a4a', head: 'none' }` | المتطوع (المعلّم) |
+| LEARNER | `{ top: 'tshirt', color: '#6a7a8a', head: 'none' }` | المتعلّم (ممثل) |
+| ASCHP | `{ top: 'tshirt', color: '#c8a040', head: 'none' }` | المشارك الحقيقي في تجربة آش |
+| UNCLE | `{ top: 'dress', color: '#f2f2ee', head: 'hood', headColor: '#f2f2ee' }` | عمك بالثوب والشماغ |
+| GRANDPA2 | `{ top: 'dress', color: '#f2f0ea', head: 'hood', headColor: '#f4f4f0', face: 'glasses' }` | بو ناصر، دشداشة وغترة بيضاء |
+| SARA | `{ top: 'dress', color: '#2a7a8a', head: 'hood', headColor: '#1e1e2a' }` | سارة الصيدلانية |
+| BADR | `{ top: 'tshirt', color: '#f2a31a', head: 'cap', headColor: '#f2a31a', kid: true }` | بدر صغيرًا |
+| BADR2 | `{ top: 'tshirt', color: '#f2a31a', head: 'spiky' }` | بدر شابًا |
+| HOARDER | `{ top: 'dress', color: '#d8ceb0', head: 'hood', headColor: '#c83a3a' }` | أبو مشعل، شماغ أحمر |
+| MISHAL | `{ top: 'tshirt', color: '#8a5ad6', head: 'curly', kid: true }` | مشعل |
+| KANDARI | `{ top: 'tshirt', color: '#b89a6a', head: 'headband', headColor: '#e8e0c8' }` | الكندري |
+| LANA | `{ top: 'dress', color: '#ff7ab8', head: 'ponytail', headColor: '#3a2418', kid: true }` | لانا، 6 سنوات |
+| ZAID2 | `{ top: 'tshirt', color: '#2a8ad6', head: 'capBack', headColor: '#1e3a6a' }` | زيد، صديقك |
+| MOM3 | `{ top: 'dress', color: '#6a4ab0', head: 'hood', headColor: '#2a2236' }` | أمك |
+| RESEARCHER | `{ top: 'labcoat', head: 'none', face: 'glasses' }` |  |
+| MKID | `{ top: 'tshirt', color: '#3fb950', head: 'spiky', headColor: '#2a1a10', kid: true }` | محمود طفلًا (نفس أخضر الأب) |
+| DAD2 | `{ top: 'tshirt', color: '#3fb950', head: 'none', face: 'glasses' }` | محمود اليوم، 47 |
+| GRANDPA3 | `{ top: 'suit', color: '#5a5a6a', head: 'none' }` | الجد سائق الأتوبيس (+ شارب) |
+| GRANDMA3 | `{ top: 'dress', color: '#2a4a6a', head: 'hood', headColor: '#1a2a3a' }` | الجدة |
+| BULLY | `{ top: 'tshirt', color: '#8a3a2a', head: 'curly', headColor: '#1a1a1a', kid: true }` | ولد الصف السادس |
+| PRINCIPAL | `{ top: 'suit', color: '#2a3a2a', head: 'none', face: 'glasses' }` | الناظر |
+| NOOR | `{ top: 'dress', color: '#2a8a8a', head: 'hood', headColor: '#1e5a5a' }` | نور — كاتبة الرسالة في الموصل |
+| ISHI | `{ top: 'tshirt', color: '#8a6a4a', head: 'none' }` | إيشي 1911 (تمثيل) |
+| JADDSALIM | `{ top: 'dress', color: '#f2f0ea', head: 'hood', headColor: '#e8e0c8', face: 'glasses' }` | الجد سالم: دشداشة ومصر |
+| ABU | `{ top: 'dress', color: '#f4f2ec', head: 'cap', headColor: '#d8b860' }` | الأب: دشداشة وكمة |
+| UMM | `{ top: 'dress', color: '#6a4ab0', head: 'hood', headColor: '#2a2236' }` | الأم |
+| HAMAD | `{ top: 'tshirt', color: '#2a8ad6', head: 'spiky', headColor: '#1a1a1a' }` | الأخ حمد |
+| REEM | `{ top: 'dress', color: '#f29ac0', head: 'ponytail', headColor: '#2a1a10', kid: true }` | ريم، 4 سنوات |
+| ABUKH | `{ top: 'dress', color: '#d8d0c0', head: 'cap', headColor: '#8a3a2a' }` | الجار أبو خالد |
+| GWKID | `{ top: 'tshirt', color: '#4a6aa8', head: 'none', kid: true }` | واشنطن طفلًا |
+| GWDAD | `{ top: 'suit', color: '#4a3a2a', head: 'none' }` |  |
+| PEEKKID | `{ top: 'tshirt', color: '#f2c21a', head: 'none', kid: true }` |  |
+| RASHID | `{ top: 'tshirt', color: '#d8cfb8', head: 'spiky', headColor: '#1a1a1a' }` | راشد، الغواص الشاب (جدّ جدّك) |
+| NOKHAD | `{ top: 'dress', color: '#f2f0ea', head: 'hood', headColor: '#e8e2d0', face: 'glasses' }` | النوخذة |
+| TAWWASH | `{ top: 'dress', color: '#5a3a1a', head: 'hood', headColor: '#ffffff' }` | الطواش، بشت بني |
+| NAHHAM | `{ top: 'dress', color: '#c8b898', head: 'cap', headColor: '#ffffff' }` | النهّام |
+| SAIB | `{ top: 'tshirt', color: '#a89070', head: 'none' }` | السيب |
+| MIKI | `{ top: 'suit', color: '#2a2a30', head: 'none', face: 'glasses' }` | ميكيموتو |
+| JADDNOW | `{ top: 'dress', color: '#f2f0ea', head: 'hood', headColor: '#f4f4f0', face: 'glasses' }` | جدك اليوم |
+| TWIN | `{ top: 'hoodie', color: '#2f7fd6', head: 'none' }` | حمد، توأمك (هودي أزرق) |
+| TWINOLD | `{ top: 'dress', color: '#f2f0ea', head: 'hood', headColor: '#f4f4f0', face: 'glasses' }` | حمد بعد 40 سنة (كندورة وغترة) |
+| MOMT | `{ top: 'dress', color: '#8a5ad6', head: 'hood', headColor: '#22222c' }` | أمك (شيلة سوداء) |
+| GRANDSON | `{ top: 'hoodie', color: '#2f7fd6', head: 'none', kid: true }` | حفيد حمد |
+| TWINWIFE | `{ top: 'dress', color: '#1fa38a', head: 'hood', headColor: '#22222c' }` | زوجة حمد |
+| ASTRO | `{ top: 'suit', color: '#e8ecf4', color2: '#3a6ea5', head: 'none' }` | رائد فضاء (تمثيل) |
+| ENGR | `{ top: 'labcoat', face: 'glasses', head: 'none' }` | مهندسة المهمة (خيالية) |
+| YOUVIZ | `{ top: 'dress', color: '#e0552a', color2: '#f2c21a', head: 'turban', headColor: '#f4f2ec', headTrim: '#f2c21a' }` | «أنت» وزيرًا: عباءة حمراء برتقالية وعمامة بيضاء بجوهرة |
+| HARUN | `{ top: 'dress', color: '#2a2634', color2: '#d4a840', head: 'qalansuwa', headColor: '#1e1b26', headTrim: '#d4a840' }` | هارون الرشيد: سواد العباسيين، قلنسوة طويلة بإطار ذهبي |
+| YAHYA | `{ top: 'dress', color: '#cfcac0', head: 'turban', headColor: '#f6f4ee' }` | يحيى البرمكي (عجوز): عباءة رمادية فاتحة، عمامة بيضاء |
+| JAFAR | `{ top: 'dress', color: '#22386a', color2: '#c8a040', head: 'turban', headColor: '#eee8da' }` | جعفر البرمكي: أزرق داكن بإطار ذهبي |
+| FADL | `{ top: 'dress', color: '#2f8a4a', head: 'turban', headColor: '#eee8da' }` | الفضل البرمكي: أخضر |
+| MASRUR | `{ top: 'dress', color: '#7a1e22', head: 'turban', headColor: '#6a2a30' }` | مسرور، رئيس الحرس: أحمر داكن وعمامة داكنة |
+| COURT1 | `{ top: 'dress', color: '#8a6a3a', head: 'turban', headColor: '#d8c8a0' }` | حاشية 1: بني ذهبي |
+| COURT2 | `{ top: 'dress', color: '#5a4a7a', head: 'turban', headColor: '#c8c0d8' }` | حاشية 2: بنفسجي باهت |
+| SCHOLAR | `{ top: 'dress', color: '#2f7a8a', head: 'turban', headColor: '#e8e2d0' }` | عالم بيت الحكمة: فيروزي |
+| ABGUARD | `{ top: 'tshirt', color: '#3a3442', legs: '#24202a', head: 'qalansuwa', headColor: '#24202a', headColor2: '#3a3442', headTrim: '#8a7a5a' }` | حارس عباسي (GUARD محجوز لحلقة 36) |
+| IBNMUQLA | `{ top: 'dress', color: '#6a4a2a', head: 'turban', headColor: '#ece6d6' }` | ابن مقلة الخطاط (تمثيل): بني |
+| YOUDAD | `{ top: 'dress', color: '#c8b07a', head: 'turban', headColor: '#f2eee4' }` | أبو «أنت»: بيج |
+| YOUBRO | `{ top: 'dress', color: '#e8923a', head: 'turban', headColor: '#f2eee4' }` | أخو «أنت»: برتقالي كهرماني |
 
 ## الخلفيات (حسب الدالة التي ترسمها في _tpl.js)
 - **mkBg**: alley، badi، barn، berlin، cave، farm، forest، prairie، roof، savanna، sea، souk، square
@@ -228,9 +303,39 @@
 - **cBg**: eid، home، hussein، khan، koshary، park، tower
 - **amBg**: campus، citadel، downtown، hall، home، rainbow، slope
 - **drBg**: bedroom، class، hospital، kitchen، koutoubia، lab، majorelle، souk، square، yard
+- **fnBg**: beach، bus، class، clinic، corniche، grotto، hamra، home، lab، party، peak، stairs، yard
+- **tnBg**: avenue، medina، sidi، train
+- **jdBg**: babmakkah، balad، cafe، corniche، lab، meeting، nystreet، office، port، restaurant، road، room، shop
+- **kwBg**: beach، coop، desert، gulfroad، kitchen، port، roof، salon، street، under
 
 ## الحيوانات (beast)
-bat، cat، chicken، cow، dog، donkey، elephant، horse، marmoset، mosquito، nest، pig، prairiedog، stork، whale
+airport، bat، cat، chicken، cow، dog، donkey، elephant، horse، hospital، mall، marmoset، mosquito، nest، pig، police، prairiedog، stork، whale
 
-## مشاهد الإدراج الجاهزة (233)
-abra، ac، adam، age، alarms، ambulance، anil، answer، arm، aser، audience، baby، ball، balltouch، barb، bars، bathwater، bear، bed، bell، bike، blend، blister، blood، blur، bodyclock، book، books، brake، bump، burj، cafe، campus، cane، cannon، car، carwait، cast، cat، cave، cells، chaletdoor، chart، chili، chilieat، circle، citadel، class، clean، cloak، clock، coach، contract، core، corniche، court، cow، crack، crib، crowd، crutch، cry، cube، cup، cycle، dance، darkwhite، desert، doctor، door، doors، dream، drinks، dubai، dyn، ears، egg، eidprayer، elevator، er، exam، eye، eyes، fade، fahidi، fazah، feet، fever، film، finger، fire، floor، fly، four، fridge، frog، gap، gauges، gface، giants، giesb، give، gloves، gold، goldshop، golgi، grandma، grandmaeid، grandpa، guess، guinness، gut، gymbrain، half، halqa، hand، handle، hands، height، hero، hide، home، hospital، hussein، iftar، jar، kahk، keys، khan، knafeh، knee، koshary، krebs، lancet، lenses، library، line، loftus، longer، lostgran، mall، mallname، map، metro، mice، mine، mint، mirror، mit، mitribah، mom، momtouch، narco، nerve، newborn، night، nobel، noise، notebook، palm، paste، pencil، phone، photo، photos، physics، pillow، pills، pitch، plane، pow، price، puzzle، rain، rainbow، retina، ring، road، rule، salma، salts، scale، seller، shade، shelf، shiver، shopwin، shower، silence، sister، sky، slope، slow، snow، souq، stairs، steam، stop، stroke، stroop، study، study88، suhoor، sweat، switch، table، tailor، talk، tally، tea، tell، thermal، think، tingle، tired، tower، towers، tv، twin، two، undress، uva، vr، wadi، wake، watch، wheel، whippet، window، wmo، xray، years، zip
+## مشاهد الإدراج الجاهزة (410)
+abra، ac، adam، age، airport، alarms، ambulance، anil، answer، arm، asch، aser، audience، avenue، baby، bac، balad، ball، balltouch، barb، bars، bathwater، bday، beach، bear، bed، bell، bern، bike، blend، blind، blister، blood، blue، blur، board، bodyclock، book، books، boom، braille، brain، brainport، brake، breakfast، bridge، broken، bully، bump، burger، burj، bus، cabin، cafe، calendar، call، calm، campus، cane، cannon، car، card، carwait، cast، cat، cave، cells، chain، chair، chaletdoor، chart، chat، cherry، chili، chilieat، chores، circle، citadel، city، clap، class، clean، clinic، cloak، clock، clocks، coach، contest، contract، convoy، coop، core، corniche، cortex، court، cous، cow، crack، crib، crowd، crutch، cry، cube، cup، cycle، dam، dance، dark، darkwhite، date، dawn، deadsea، decree، desert، desk، dhow، dinner، dive، doctor، door، doors، drawer، dream، dreams، drinks، dubai، dyn، ears، eeg، egg، eidprayer، elevator، er، everest، exam، eye، eyes، face، fact، fade، fahidi، family، fazah، feast، feet، fever، fight، film، final، finger، fire، first، flat، floor، fly، four، fridge، frog، ful، gamma، gap، gate، gauges، gface، giants، giesb، give، gloves، gma، gold، goldshop، golgi، gps، grandma، grandmaeid، grandpa، grotto، guess، guide، guinness، gut، gymbrain، half، halqa، hand، handle، hands، head، heat، height، hero، hide، hikma، hoarder، home، hospital، hummus، hush، hussein، iftar، inside، ishi، iss، japan، jar، jeddah، kabsa، kahk، kandasa، kawkab، keys، khan، kitchen، knafeh، knee، koshary، krebs، lab، lana، lanadoor، lancet، land، lane، laugh، lens، lenses، letter، liar، library، light، line، lines، loftus، longer، lostgran، lunch، majed، majlis، mall، mallname، map، mattress، medina، meet، metro، mice، milgram، mine، mint، mirror، mit، mitribah، mix، mom، momtouch، money، msg، myroom، narco، neigh، nerve، newborn، night، nobel، noise، note، notebook، nurse، oil، oneway، palm، paper، paris، paste، peek، peers، pencil، phone، photo، photos، physics، pillow، pills، pitch، plan، plane، plant، plate، plugs، poem، police، portnight، pow، price، prison، proud، puzzle، quill، radio، rail، rain، rainbow، raise، read، retina، ring، river، road، roof، roofs، rose، round، rudoy، rule، run، salma، salon، salt، salts، save، scale، screen، sea، search، seller، shade، shake، shatt، shelf، shells، shiver، shopwin، shore، shower، sick، sidi، sidiwalk، silence، sister، sketch، sky، sleep، slope، slow، snow، sofa، sorry، sort، souk، souq، sousse، space، stair، stairs، steam، still، stop، story، street، stroke، stroop، study، study88، suhoor، sweat، switch، table، tailor، talk، tally، tap، tape، tawwash، tea، tell، telo، thermal، thief، think، tidy، tigris، tingle، tired، tower، towers، train، truck، trust، tv، twin، two، undress، uniform، uva، vr، wadi، wake، wall، watch، wells، wheel، whippet، whisper، window، wmo، xray، year، years، zaid، zip
+
+## مجموعة الإدراج "bg" — بغداد العباسية نحو 800م (الحلقة 44، projects/barmak)
+الاستدعاء: `ins("bg", sc="<مشهد>", ...)` أي `{tpl:'insert', kind:'bg', sc:...}`. خيارات مشتركة: `lbl`/`ly` (0.12–0.2)/`ls`/`lc` تسمية علوية، `say`/`sx`/`sy`/`hot` فقاعة، `crowd=[[who,x,pose,expr,f,extra]]` (extra: `true`=عكاز أو `{torch:true|'out', seat, s, y, a}`؛ الوضع `sit` يرسم مقعدًا تلقائيًا، لونه `seatC`)، `y` لإظهار «أنت» (`yw` افتراضيًا YOUVIZ، أو 'YOU' للهودي) مع `yx`/`pose`/`yex`/`f`/`ys`.
+| sc | ما يرسمه | خيارات خاصة |
+|---|---|---|
+| round | بغداد المدوّرة من أعلى: خندق وسوران وأبراج، 4 أبواب بأسمائها، القبة الخضراء والجامع، دجلة شرقًا (تُبنى في 1.6ث) | `n` عنوان، `gates:false`، `center` |
+| tigris | ضفة دجلة، جسر قوارب، قصر بالقبة الخضراء، نخيل | `tod` day/dusk/night، `bridge:false`، `px` |
+| majlis | مجلس الخليفة: أقواس، نافذة مضيئة، فوانيس، سجاد، عرش مرتفع وهارون جالس | `harun:false`، `ruler`، `hpose`، `hex`، `hf`، `tx`، `throne:false` |
+| hikma | بيت الحكمة: رفوف كتب ومخطوطات، نافذة، عالمان يكتبان، حروف يونانية تتحول عربية | `letters:false`؛ `crowd` يلغي العالمين |
+| paper | ورّاقة: أحواض لب الورق، أوراق تجف على الحبال، رزمة | — |
+| souk | سوق مسقوف: توابل، أقمشة، نحاس، فوانيس، أشعة من السقف | `seed` |
+| gold | خزينة: صناديق مفتوحة، أكوام ذهب، عملات تلمع | `rain` مطر عملات؛ «أنت» افتراضيًا cheer/joy |
+| decree | رقعة مرسوم بختم شمع يُختم | `text`، `head`، `ts`، `seal`، `sealAt` |
+| whisper | حاشيتان تهمسان بين الأعمدة، عيون تلمع، باب مضيء بعيد | `eyes` (0–4)؛ «أنت» صغير في الباب |
+| map | خريطة الدولة من مصر إلى خراسان تتلون من بغداد داخل حدودها | `k0`/`k` (0–1)، `kt` مدة التلوين، `n` |
+| brain | دماغ وموجات «الرنين» تخفت كلما ارتفع مقياس «السلطة» | `k0`/`k` مستوى السلطة، `kt`، `who`/`wpose`/`wex`، `ra`/`pa` نصا التسميتين، `n` |
+| night | القصر ليلًا، هلال، حراس بمشاعل ودورية تمشي | `patrol:false` |
+| prison | زنزانة: حجر، نافذة صغيرة بقضبان وشعاع قمر، قضبان أمامية | `bars:false`، `wx` |
+| bridge | الجسر ليلًا، مشاعل، ضباب (رمزي بلا عنف) | `turban` عمامة ملقاة، `tc`، `torch` مشعل منطفئ، `tx`، `empty` بلا حراس |
+| date | لوحة تاريخ مذهّبة | `h` هجري، `m` ميلادي، `sub`، `hs`/`ms` |
+| quill | يد خطاط بقلم قصب تكتب نصًا ثم يسقط القلم (بلا دم) | `text`، `ts`، `drop` (ثانية السقوط، 9=لا يسقط)، `who` لون الكم، `n` |
+| books | مخطوطات المؤرخين بأسمائها تظهر تباعًا | `names` (افتراضي: الطبري، الجهشياري، المسعودي، ابن خلدون)، `q` علامات استفهام |
+| home | فناء بيت بغدادي: مشربيات، أقواس، نافورة، بلاط | `tod`، `fx` |
+| road | طريق صحراوي وقافلة جمال | `tod`، `city` مدينة بعيدة (الأنبار)، `camels` |
+
+الرأسان الجديدان في engine/rig2d.js: `head:'turban'` (عمامة مدوّرة بلون headColor، و`headTrim` جوهرة) و`head:'qalansuwa'` (قلنسوة عباسية طويلة، `headColor2` للفّة، و`headTrim` للإطار). والـ`dress` يقبل `color2` إطارًا للعباءة. في لقطة face لهارون استعمل `r: 210` حتى لا تُقص القلنسوة.

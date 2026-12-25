@@ -130,8 +130,8 @@ export function face(g, hx, hy, r, o = {}) {
 
 // ---------- outfits ----------
 // outfit = { top: 'hoodie'|'labcoat'|'trench'|'jersey'|'tshirt'|'suit'|'dress'|'tracksuit'|'none', color, color2,
-//            legs: colour (trousers) | null, head: 'cap'|'capBack'|'beanie'|'fedora'|'headband'|'visor'|'hood'|'ponytail'|'bun'|'curly'|'spiky'|'none',
-//            headColor, face: 'glasses'|'sunglasses'|null, gloves: colour|null, number: '1', kid: bool }
+//            legs: colour (trousers) | null, head: 'cap'|'capBack'|'beanie'|'fedora'|'headband'|'visor'|'hood'|'turban'|'qalansuwa'|'ponytail'|'bun'|'curly'|'spiky'|'none',
+//            headColor, headColor2 (qalansuwa band), headTrim (turban jewel / qalansuwa trim), face: 'glasses'|'sunglasses'|null, gloves: colour|null, number: '1', kid: bool }
 function drawHeadwear(g, o, hx, hy, r, pass) {
   const c = o.headColor || '#f2c21a', dark = shade(c, -0.25), hi = shade(c, 0.35);
   const sil = pass === 'sil';
@@ -160,6 +160,27 @@ function drawHeadwear(g, o, hx, hy, r, pass) {
       if (o.headColor && !sil) seg(g, [[hx - r * 0.9, hy - r * 0.75], [hx - r * 0.8, hy - r * 0.35]], r * 0.22, o.headColor); break; }
     case 'bun': circle(g, hx - r * 0.55, hy - r * 0.95, r * 0.45, fill(o._ink)); break;
     case 'curly': for (let i = 0; i < 7; i++) { const a = Math.PI * (1.05 + i * 0.13); circle(g, hx + Math.cos(a) * r * 0.92, hy + Math.sin(a) * r * 0.92, r * 0.34, fill(o._ink)); } break;
+    case 'turban': { // round wrapped turban (Abbasid court); headColor = cloth, headTrim = optional jewel
+      const top = -1.5, base = -0.5, cy0 = (top + base) / 2 - 0.08, ry = (base - top) / 2 + 0.08;
+      g.save(); g.beginPath(); g.rect(hx - r * 2, hy + top * r - r, r * 4, (base - top) * r + r); g.clip();
+      g.fillStyle = fill(c); g.beginPath(); g.ellipse(hx - r * 0.02, hy + cy0 * r, r * 1.2, r * ry, 0, 0, Math.PI * 2); g.fill(); g.restore();
+      rr(g, hx - r * 1.02, hy - r * 0.74, r * 2.04, r * 0.26, r * 0.13); g.fillStyle = fill(dark); g.fill();
+      if (!sil) {
+        g.strokeStyle = alpha(dark, 0.9); g.lineWidth = r * 0.08; g.lineCap = 'round';
+        for (const k of [0, 1, 2]) { g.beginPath(); g.ellipse(hx - r * 0.02, hy - r * (0.74 + k * 0.22), r * (1.04 - k * 0.2), r * 0.26, -0.32, Math.PI * 0.08, Math.PI * 0.9); g.stroke(); }
+        g.strokeStyle = alpha(hi, 0.85); g.lineWidth = r * 0.09; g.beginPath(); g.ellipse(hx - r * 0.2, hy - r * 1.08, r * 0.62, r * 0.32, 0, Math.PI * 1.1, Math.PI * 1.55); g.stroke();
+        if (o.headTrim) { circle(g, hx + r * 0.5, hy - r * 0.62, r * 0.15, o.headTrim); circle(g, hx + r * 0.46, hy - r * 0.66, r * 0.05, '#ffffff'); }
+      }
+      break; }
+    case 'qalansuwa': { // tall tapering Abbasid qalansuwa with a wrapped turban roll at its base
+      const qc = o.headColor || '#1e1b26', band = o.headColor2 || shade(qc, 0.18), trim = o.headTrim || '#d4a840';
+      g.fillStyle = fill(qc); g.beginPath(); g.moveTo(hx - r * 0.82, hy - r * 0.7); g.quadraticCurveTo(hx - r * 0.66, hy - r * 1.5, hx - r * 0.34, hy - r * 1.95);
+      g.quadraticCurveTo(hx + r * 0.02, hy - r * 2.32, hx + r * 0.38, hy - r * 1.95); g.quadraticCurveTo(hx + r * 0.7, hy - r * 1.5, hx + r * 0.84, hy - r * 0.7); g.closePath(); g.fill();
+      if (!sil) { g.strokeStyle = shade(qc, 0.45); g.lineWidth = r * 0.06; g.stroke(); seg(g, [[hx - r * 0.32, hy - r * 1.0], [hx - r * 0.2, hy - r * 1.8]], r * 0.08, alpha(shade(qc, 0.6), 0.55)); }
+      rr(g, hx - r * 1.04, hy - r * 0.92, r * 2.08, r * 0.42, r * 0.21); g.fillStyle = fill(band); g.fill();
+      if (!sil) { g.strokeStyle = alpha(shade(band, 0.35), 0.9); g.lineWidth = r * 0.06; for (const k of [0, 1]) { g.beginPath(); g.ellipse(hx, hy - r * (0.64 + k * 0.16), r * 0.95, r * 0.14, -0.22, Math.PI * 0.1, Math.PI * 0.9); g.stroke(); }
+        seg(g, [[hx - r * 0.98, hy - r * 0.5], [hx + r * 0.98, hy - r * 0.5]], r * 0.07, trim); circle(g, hx + r * 0.5, hy - r * 0.72, r * 0.12, trim); }
+      break; }
     case 'spiky': g.fillStyle = fill(o._ink); g.beginPath(); for (let i = 0; i <= 6; i++) { const a = Math.PI * (1.05 + i * 0.15); const rr2 = i % 2 ? r * 1.45 : r * 0.95; g.lineTo(hx + Math.cos(a) * rr2, hy + Math.sin(a) * rr2); } g.closePath(); g.fill(); break;
   }
 }
@@ -172,6 +193,7 @@ function torsoWear(g, o, p, pass) {
       const top = sy - 7, bot = hy + (o.top === 'jersey' || o.top === 'tshirt' ? 4 : 12);
       g.fillStyle = col; g.beginPath(); g.moveTo(sx - 15, top + 6); g.quadraticCurveTo(sx, top - 4, sx + 15, top + 6); g.lineTo(hx + 15, bot); g.lineTo(hx - 15, bot); g.closePath(); g.fill();
       if (o.top === 'dress') poly(g, [[hx - 14, hy - 8], [hx + 14, hy - 8], [hx + 34, hy + 50], [hx - 34, hy + 50]], col);
+      if (!sil && o.top === 'dress' && o.color2) { seg(g, [[sx + 4, sy - 4], [sx + 6, sy + 22], [hx + 10, hy + 48]], 3.5, o.color2); g.fillStyle = o.color2; g.fillRect(hx - 34, hy + 44, 68, 6); } // optional robe trim (Abbasid ep44)
       if (!sil && o.top === 'hoodie') { g.fillStyle = d; g.fillRect(hx - 15, bot - 7, 30, 7); seg(g, [[sx + 6, sy - 2], [sx + 7, sy + 18]], 2, shade(c, 0.4)); }
       if (!sil && o.top === 'suit') { poly(g, [[sx - 1, sy - 4], [sx + 4, sy - 4], [sx + 5, sy + 40], [sx + 1, sy + 46]], o.color2 || '#c0392b'); }
       if (!sil && o.top === 'jersey' && o.number) { g.fillStyle = o.color2 || '#fff'; g.font = '700 24px Nunito'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(o.number, (sx + hx) / 2 + 2, (sy + hy) / 2); }
