@@ -41,7 +41,7 @@ BG = lambda sc, **kw: ins("bg", sc=sc, **kw)
 HR = "HARUN"; YH = "YAHYA"; FD = "FADL"; MS = "MASRUR"; C1 = "COURT1"; C2 = "COURT2"; GU = "ABGUARD"
 YV = dict(y=True)
 # ---- cold open (= thumbnail A): the caliph embraces you, you know ----
-b("الخليفة يعانقك", BG("tigris", tod="day", crowd=[[HR, 0.6, "reach", "smile", -1]], y=True, yw="YOU", yx=0.42, yex="shocked", pose="handsOnHead", lbl="سيأمر بقتلي الليلة!", ly=0.12, lc=GOLDC, ls=58), sfx=[SFX("hit", 0, -10)])
+b("الخليفة يعانقك", BG("tigris", tod="day", crowd=[[HR, 0.6, "reach", "smile", -1]], y=True, yw="YOU", yx=0.45, yex="shocked", pose="stand", lbl="سيأمر بقتلي الليلة!", ly=0.12, lc=GOLDC, ls=58), sfx=[SFX("hit", 0, -10)])
 b("ماذا لو صار", dict(tpl="title", lines=["ماذا لو صار هارون الرشيد صديقك…", "وأنت تعرف أنه سيقتلك؟"]), cap=False, sfx=[SFX("shimmer", 0.2, -10)])
 b("وفي آخر الحلقة", BG("decree", head="سرّ الخليفة", text="ما لم يقله لأحد…", seal="سرّ", sealAt=1.2))
 b("وفي هذه القصة", FZ(big="وفي القصة شيء حقيقي فعلًا…", small="في آخر الفيديو"))
